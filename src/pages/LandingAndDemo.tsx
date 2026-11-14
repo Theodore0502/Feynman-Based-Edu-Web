@@ -10,7 +10,7 @@
 
 import React, { useState } from "react";
 import { Link } from "react-router-dom";
-import { EliseCatMascot } from "@/components/shared/EliseCatMascot";
+import { ElisOwlMascot } from "@/components/shared/ElisOwlMascot";
 import { FeynmanLiveTrialModule } from "@/components/landing/FeynmanLiveTrialModule";
 import { FallingLeavesDecor } from "@/components/landing/FallingLeavesDecor";
 import {
@@ -162,7 +162,7 @@ export const LandingAndDemo: React.FC = () => {
             className="inline-flex items-center justify-center gap-2.5 sm:gap-4 group transition-transform duration-300 hover:scale-105 shrink-0"
           >
             <div className="w-12 h-12 sm:w-16 sm:h-16 flex items-center justify-center shrink-0">
-              <EliseCatMascot className="w-12 h-12 sm:w-16 sm:h-16 object-contain drop-shadow-sm transition-transform duration-300 group-hover:rotate-3" />
+              <ElisOwlMascot className="w-12 h-12 sm:w-16 sm:h-16 object-contain drop-shadow-sm transition-transform duration-300 group-hover:rotate-3" />
             </div>
             <span
               className="font-black text-4xl sm:text-5xl lg:text-6xl tracking-tight text-slate-800 leading-none block select-none group-hover:text-[#5066A1] transition-colors pt-1"

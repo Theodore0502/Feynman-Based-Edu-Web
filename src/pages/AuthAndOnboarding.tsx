@@ -15,7 +15,7 @@
 import React, { useState, useEffect } from "react";
 import { useNavigate, Link } from "react-router-dom";
 import { useAuthStore } from "@/hooks/useAuthStore";
-import { EliseCatMascot } from "@/components/shared/EliseCatMascot";
+import { ElisOwlMascot } from "@/components/shared/ElisOwlMascot";
 import { FallingLeavesEffect } from "@/components/shared/FallingLeavesEffect";
 import { toast } from "sonner";
 import {
@@ -560,7 +560,7 @@ export const AuthAndOnboarding: React.FC = () => {
           {/* Logo & Headline */}
           <div className="text-center space-y-1">
             <div className="w-12 h-12 mx-auto flex items-center justify-center transition-transform duration-300 hover:scale-105">
-              <EliseCatMascot size={44} className="drop-shadow-xs" />
+              <ElisOwlMascot size={44} className="drop-shadow-xs" />
             </div>
             <h2 className="text-lg sm:text-xl font-black text-slate-800 tracking-tight transition-all duration-200">
               {activeTab === "LOGIN" && "Đăng Nhập Elis"}

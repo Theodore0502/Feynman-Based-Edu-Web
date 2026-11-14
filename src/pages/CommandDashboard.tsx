@@ -151,12 +151,12 @@ export const CommandDashboard: React.FC = () => {
             </div>
           </div>
 
-          {/* Khối 2 (Giữa): Linh vật Cú Theodore bay nổi sinh động ở không gian trung tâm */}
+          {/* Khối 2 (Giữa): Linh vật Cú Mèo Elis bay nổi sinh động ở không gian trung tâm */}
           <div className="flex items-center justify-center flex-1 my-1 lg:my-0 relative">
             <div className="relative group transition-transform duration-300 hover:scale-105">
               <img
                 src="/images/theodore-mascot.png"
-                alt="Linh vật Elis"
+                alt="Linh vật Cú Mèo Elis"
                 className="w-40 h-40 sm:w-52 sm:h-52 lg:w-60 lg:h-60 xl:w-64 xl:h-64 object-contain filter drop-shadow-[0_16px_32px_rgba(114,134,211,0.32)] animate-float select-none pointer-events-none"
               />
             </div>

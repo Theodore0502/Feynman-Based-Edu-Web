@@ -574,7 +574,7 @@ export const MaterialUploadHub: React.FC = () => {
         }
         description="Sau khi AI Agent trích xuất bài học, tài liệu sẽ được đưa vào hàng đợi Bàn Thẩm Định (Curator Validation Studio). Các Kiểm Định Viên chuyên môn sẽ kiểm tra, hiệu chỉnh Khái niệm cốt lõi & Bẫy thuật ngữ trước khi chính thức xuất bản lên Cây Tri Thức toàn sàn."
         mascotSrc="/images/theodore-upload-owl.png"
-        mascotAlt="Linh vật Tải tài liệu Elis"
+        mascotAlt="Linh vật Cú Mèo Tải tài liệu Elis"
         mascotClassName="w-52 h-52 sm:w-64 sm:h-64 lg:w-76 lg:h-76 xl:w-84 xl:h-84"
         actions={
           <>

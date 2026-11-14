@@ -12,7 +12,7 @@ import { LEARNER_NAVIGATION, ADMIN_NAVIGATION, CURATOR_NAVIGATION } from "@/conf
 import { useModalStore } from "@/hooks/useModalStore";
 import { useAuthStore } from "@/hooks/useAuthStore";
 import { useSidebarStore } from "@/hooks/useSidebarStore";
-import { EliseCatMascot } from "@/components/shared/EliseCatMascot";
+import { ElisOwlMascot } from "@/components/shared/ElisOwlMascot";
 import { cn } from "@/lib/utils";
 import {
   LayoutDashboard,
@@ -86,7 +86,7 @@ export const AppSidebar: React.FC = () => {
           title="Khám phá triết lý học tập"
         >
           <div className="w-11 h-11 flex items-center justify-center shrink-0 transition-transform duration-300 group-hover:scale-105">
-            <EliseCatMascot className="w-9 h-9 drop-shadow-xs" />
+            <ElisOwlMascot className="w-9 h-9 drop-shadow-xs" />
           </div>
           <span
             className={cn(

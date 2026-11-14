@@ -3,7 +3,7 @@
  * Mục đích: Hero Banner chuẩn hóa toàn hệ thống theo phong cách Dreamy Pastel của Dashboard.
  * Cấu trúc 3 khối:
  *   - Khối 1 (Trái): Thẻ frosted-glass chứa Eyebrow Badge, Tiêu đề h1, Mô tả & Nút hành động.
- *   - Khối 2 (Giữa): Linh vật Cú Theodore bay nổi với animation float & đổ bóng mềm.
+ *   - Khối 2 (Giữa): Linh vật Cú Mèo Elis bay nổi với animation float & đổ bóng mềm.
  *   - Khối 3 (Phải): Thẻ frosted-glass hiển thị widget chỉ số, thước đo hoặc trạng thái tóm tắt.
  * Nền:
  *   - Gradient đa sắc pastel: from-[#F0F4FC] via-[#F6F3FC] to-[#FCF4F7]
@@ -33,7 +33,7 @@ export const PageHeroBanner: React.FC<PageHeroBannerProps> = ({
   actions,
   rightWidget,
   mascotSrc = "/images/theodore-mascot.png",
-  mascotAlt = "Linh vật Elis",
+  mascotAlt = "Linh vật Cú Mèo Elis",
   mascotClassName,
   className = "",
   compact = false,
@@ -96,7 +96,7 @@ export const PageHeroBanner: React.FC<PageHeroBannerProps> = ({
           )}
         </div>
 
-        {/* Khối 2 (Giữa): Linh vật Cú Theodore bay nổi sinh động ở không gian trung tâm */}
+        {/* Khối 2 (Giữa): Linh vật Cú Mèo Elis bay nổi sinh động ở không gian trung tâm */}
         <div className="flex items-center justify-center flex-1 my-0 relative">
           <div className="relative group transition-transform duration-300 hover:scale-105">
             <img
