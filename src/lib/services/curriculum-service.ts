@@ -34,9 +34,17 @@ export const CurriculumService = {
         return THREE_TIER_DOMAINS;
       }
 
-      // Map Supabase rows sang format DomainCategory
+      // Map Supabase rows sang format DomainCategory với metrics tính toán động
       return data.map((d: any) => {
         const fallbackDomain = THREE_TIER_DOMAINS.find((fd) => fd.id === d.id || fd.slug === d.slug);
+        const domSubjects = getSubjectsByDomainSlug(d.slug);
+        const domLectures = THREE_TIER_LECTURES.filter((l) =>
+          domSubjects.some((s) => s.slug === l.subjectSlug || s.id === l.subjectId)
+        );
+        const completedLectures = domLectures.filter((l) => l.status === "COMPLETED").length;
+        const totalLectures = domLectures.length > 0 ? domLectures.length : (fallbackDomain?.totalLectures ?? 0);
+        const completionRate = totalLectures > 0 ? Math.round((completedLectures / totalLectures) * 100) : 0;
+
         return {
           id: d.id,
           slug: d.slug,
@@ -47,11 +55,11 @@ export const CurriculumService = {
           colorHex: d.color_hex || fallbackDomain?.colorHex || "#3B82F6",
           accentBg: d.accent_bg || fallbackDomain?.accentBg || "bg-blue-500/10",
           orderIndex: d.order_index,
-          subjectCount: fallbackDomain?.subjectCount || 4,
-          totalLectures: fallbackDomain?.totalLectures || 0,
-          completedLectures: fallbackDomain?.completedLectures || 0,
-          completionRate: fallbackDomain?.completionRate || 0,
-          topicCount: fallbackDomain?.topicCount || 0,
+          subjectCount: domSubjects.length > 0 ? domSubjects.length : (fallbackDomain?.subjectCount ?? 4),
+          totalLectures,
+          completedLectures,
+          completionRate,
+          topicCount: totalLectures,
         };
       });
     } catch (err) {
@@ -76,6 +84,14 @@ export const CurriculumService = {
       }
 
       const fallback = getDomainBySlug(slug);
+      const domSubjects = getSubjectsByDomainSlug(slug);
+      const domLectures = THREE_TIER_LECTURES.filter((l) =>
+        domSubjects.some((s) => s.slug === l.subjectSlug || s.id === l.subjectId)
+      );
+      const completedLectures = domLectures.filter((l) => l.status === "COMPLETED").length;
+      const totalLectures = domLectures.length > 0 ? domLectures.length : (fallback?.totalLectures ?? 0);
+      const completionRate = totalLectures > 0 ? Math.round((completedLectures / totalLectures) * 100) : 0;
+
       return {
         id: data.id,
         slug: data.slug,
@@ -86,11 +102,11 @@ export const CurriculumService = {
         colorHex: data.color_hex || fallback?.colorHex || "#3B82F6",
         accentBg: data.accent_bg || fallback?.accentBg || "bg-blue-500/10",
         orderIndex: data.order_index,
-        subjectCount: fallback?.subjectCount || 4,
-        totalLectures: fallback?.totalLectures || 0,
-        completedLectures: fallback?.completedLectures || 0,
-        completionRate: fallback?.completionRate || 0,
-        topicCount: fallback?.topicCount || 0,
+        subjectCount: domSubjects.length > 0 ? domSubjects.length : (fallback?.subjectCount ?? 4),
+        totalLectures,
+        completedLectures,
+        completionRate,
+        topicCount: totalLectures,
       };
     } catch (err) {
       return getDomainBySlug(slug);
@@ -141,6 +157,12 @@ export const CurriculumService = {
         if (!sub) continue;
 
         const fallbackSub = THREE_TIER_SUBJECTS.find((fs) => fs.id === sub.id || fs.slug === sub.slug);
+        const subLectures = THREE_TIER_LECTURES.filter(
+          (l) => l.subjectSlug === sub.slug || l.subjectId === sub.id
+        );
+        const completedCount = subLectures.filter((l) => l.status === "COMPLETED").length;
+        const topicCount = subLectures.length > 0 ? subLectures.length : (fallbackSub?.topicCount ?? 12);
+
         subjects.push({
           id: sub.id,
           domainId: domData.id,
@@ -150,8 +172,8 @@ export const CurriculumService = {
           description: sub.description,
           difficultyLevel: sub.difficulty_level,
           orderIndex: item.order_index || sub.order_index,
-          topicCount: fallbackSub?.topicCount || 12,
-          completedCount: fallbackSub?.completedCount || 4,
+          topicCount,
+          completedCount,
         });
       }
 
@@ -178,6 +200,12 @@ export const CurriculumService = {
       }
 
       const fallback = getSubjectBySlug(subjectSlug);
+      const subLectures = THREE_TIER_LECTURES.filter(
+        (l) => l.subjectSlug === subjectSlug || l.subjectId === data.id
+      );
+      const completedCount = subLectures.filter((l) => l.status === "COMPLETED").length;
+      const topicCount = subLectures.length > 0 ? subLectures.length : (fallback?.topicCount ?? 12);
+
       return {
         id: data.id,
         domainId: fallback?.domainId || "",
@@ -186,8 +214,8 @@ export const CurriculumService = {
         description: data.description,
         difficultyLevel: data.difficulty_level,
         orderIndex: data.order_index,
-        topicCount: fallback?.topicCount || 12,
-        completedCount: fallback?.completedCount || 4,
+        topicCount,
+        completedCount,
       };
     } catch (err) {
       return getSubjectBySlug(subjectSlug);

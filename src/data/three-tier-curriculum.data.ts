@@ -10823,12 +10823,37 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
 
 // Helper: Query Domain by Slug
 export function getDomainBySlug(slug: string): DomainCategory | undefined {
-  return THREE_TIER_DOMAINS.find((d) => d.slug === slug);
+  const d = THREE_TIER_DOMAINS.find((dom) => dom.slug === slug);
+  if (!d) return undefined;
+  const domSubjects = THREE_TIER_DOMAIN_SUBJECTS.filter((ds) => ds.domain_id === d.id);
+  const domLectures = THREE_TIER_LECTURES.filter((l) =>
+    domSubjects.some((ds) => ds.subject_id === l.subjectId)
+  );
+  const completedLectures = domLectures.filter((l) => l.status === "COMPLETED").length;
+  const totalLectures = domLectures.length > 0 ? domLectures.length : (d.totalLectures ?? 0);
+  const completionRate = totalLectures > 0 ? Math.round((completedLectures / totalLectures) * 100) : 0;
+  return {
+    ...d,
+    totalLectures,
+    completedLectures,
+    completionRate,
+  };
 }
 
 // Helper: Query Subject by Slug
 export function getSubjectBySlug(slug: string): AcademicSubject | undefined {
-  return THREE_TIER_SUBJECTS.find((s) => s.slug === slug);
+  const s = THREE_TIER_SUBJECTS.find((sub) => sub.slug === slug);
+  if (!s) return undefined;
+  const subLectures = THREE_TIER_LECTURES.filter(
+    (l) => l.subjectSlug === s.slug || l.subjectId === s.id
+  );
+  const completedCount = subLectures.filter((l) => l.status === "COMPLETED").length;
+  const topicCount = subLectures.length > 0 ? subLectures.length : (s.topicCount ?? 12);
+  return {
+    ...s,
+    topicCount,
+    completedCount,
+  };
 }
 
 // Helper: Query Subjects belonging to a Domain Slug (Supports Shared Subjects across multiple domains!)
@@ -10841,7 +10866,20 @@ export function getSubjectsByDomainSlug(domainSlug: string): AcademicSubject[] {
     .map((ds) => ds.subject_id);
 
   return subjectIds
-    .map((id) => THREE_TIER_SUBJECTS.find((s) => s.id === id))
+    .map((id) => {
+      const s = THREE_TIER_SUBJECTS.find((sub) => sub.id === id);
+      if (!s) return undefined;
+      const subLectures = THREE_TIER_LECTURES.filter(
+        (l) => l.subjectSlug === s.slug || l.subjectId === s.id
+      );
+      const completedCount = subLectures.filter((l) => l.status === "COMPLETED").length;
+      const topicCount = subLectures.length > 0 ? subLectures.length : (s.topicCount ?? 12);
+      return {
+        ...s,
+        topicCount,
+        completedCount,
+      };
+    })
     .filter(Boolean) as AcademicSubject[];
 }
 
