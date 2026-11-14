@@ -129,7 +129,7 @@ export const CommandDashboard: React.FC = () => {
                 to="/lectures"
                 className="px-5 py-2.5 rounded-2xl bg-white/95 hover:bg-white text-[#5066A1] text-xs font-bold border border-[#E8EEF8] shadow-xs transition-all cursor-pointer"
               >
-                Khám Phá Bài Giảng
+                Khám Phá Kiến Thức
               </Link>
               <Link
                 to="/stage"
