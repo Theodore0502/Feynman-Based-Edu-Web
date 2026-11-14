@@ -5,11 +5,8 @@
  *     kèm tính năng Chat văn bản + Voice thu âm cố định dưới đáy (không cần scroll).
  *   - BÊN PHẢI (50%): Nội dung kiến thức nguyên bản (Raw Knowledge) với Tiêu đề bài học cố định ở trên,
  *     chỉ có vùng nội dung cuộn độc lập.
- *   - CƠ CHẾ POPUP HOVER: Di chuột vào từ highlight sẽ nổi popup giải thích thuật ngữ:
- *     + Tiêu đề: "Thuật ngữ" & "{Tên thuật ngữ}"
- *     + Phần 1: Khái niệm & Ý nghĩa
- *     + Phần 2: Gợi ý giải thích đơn giản đời thường
- *     + Bỏ cảnh báo bẫy thuật ngữ, bỏ toàn bộ icon.
+ *   - GIẢI PHÁP 2 (PINNED FLOATING CARD): Di chuột vào từ highlight sẽ nổi thẻ chú thích cố định ở góc dưới
+ *     bên phải của khung bài học (bottom-4 right-4), hoàn toàn không che chữ người dùng đang đọc.
  */
 
 import React, { useState, useEffect, useMemo, useRef } from "react";
@@ -39,13 +36,6 @@ interface PracticeChatMessage {
   detectedAnalogy?: string | null;
   jargonDetected?: Array<{ term: string; isExplainedSimply: boolean; reason: string }>;
   isMastered?: boolean;
-}
-
-interface HoveredAnnotationState {
-  annotation: LectureAnnotation;
-  x: number;
-  y: number;
-  showAbove: boolean;
 }
 
 export const StageSetup: React.FC = () => {
@@ -81,8 +71,8 @@ export const StageSetup: React.FC = () => {
     }
   );
 
-  // State Popup Hover Chú Thích bên phải
-  const [hoveredAnnotation, setHoveredAnnotation] = useState<HoveredAnnotationState | null>(null);
+  // State Thẻ Chú Thích Ghim Nổi (Giải pháp 2: Pinned Floating Card ở góc dưới phải)
+  const [hoveredAnnotation, setHoveredAnnotation] = useState<LectureAnnotation | null>(null);
 
   // Nạp danh sách Persona AI
   useEffect(() => {
@@ -200,24 +190,16 @@ export const StageSetup: React.FC = () => {
     }
   };
 
-  // Handler rê chuột vào từ highlight (Mouse Enter -> Show Popup)
-  const handleTokenMouseEnter = (e: React.MouseEvent<HTMLSpanElement>, annotationId?: string) => {
+  // Handler rê chuột vào từ highlight (Mouse Enter -> Kích hoạt Thẻ Ghim ở góc dưới phải)
+  const handleTokenMouseEnter = (annotationId?: string) => {
     if (!annotationId) return;
     const ann = lectureData.annotations[annotationId];
-    if (!ann) return;
-
-    const rect = e.currentTarget.getBoundingClientRect();
-    const showAbove = rect.bottom + 260 > window.innerHeight;
-
-    setHoveredAnnotation({
-      annotation: ann,
-      x: Math.min(Math.max(rect.left + rect.width / 2, 190), window.innerWidth - 200),
-      y: showAbove ? rect.top - 8 : rect.bottom + 8,
-      showAbove,
-    });
+    if (ann) {
+      setHoveredAnnotation(ann);
+    }
   };
 
-  // Handler rê chuột ra ngoài (Mouse Leave -> Hide Popup)
+  // Handler rê chuột ra ngoài (Mouse Leave -> Tắt Thẻ Ghim)
   const handleTokenMouseLeave = () => {
     setHoveredAnnotation(null);
   };
@@ -429,7 +411,7 @@ export const StageSetup: React.FC = () => {
         {/* --------------------------------------------------------------------- */}
         {/* CỘT BÊN PHẢI (50%): NỘI DUNG KIẾN THỨC BÀI HỌC (RAW KNOWLEDGE)        */}
         {/* --------------------------------------------------------------------- */}
-        <div className="bg-white rounded-2xl sm:rounded-3xl border border-[#E8EEF8] shadow-xs flex flex-col h-full min-h-0 overflow-hidden">
+        <div className="relative bg-white rounded-2xl sm:rounded-3xl border border-[#E8EEF8] shadow-xs flex flex-col h-full min-h-0 overflow-hidden">
           {/* Header Cột Phải: Tiêu đề bài học & Nút Đổi bài (Cố định shrink-0) */}
           <div className="p-4 sm:p-5 border-b border-slate-100 bg-[#F8FAFD] shrink-0 space-y-2">
             <div className="flex items-start justify-between gap-3">
@@ -465,13 +447,13 @@ export const StageSetup: React.FC = () => {
             <div className="flex items-center justify-between text-[11px] text-slate-500 pt-0.5">
               <span>Thời lượng đọc: ~{lectureData.topic.estimatedReadingMinutes || 10} phút</span>
               <span className="italic text-slate-400">
-                Di chuột vào từ được đóng khung để xem giải thích
+                Di chuột vào từ được đóng khung để xem giải thích ở góc phải
               </span>
             </div>
           </div>
 
-          {/* Vùng Nội Dung Bài Học Cuộn Độc Lập (flex-1 min-h-0 overflow-y-auto) */}
-          <div className="flex-1 min-h-0 overflow-y-auto p-4 sm:p-6 space-y-5">
+          {/* Vùng Nội Dung Bài Học Cuộn Độc Lập (flex-1 min-h-0 overflow-y-auto pb-36) */}
+          <div className="flex-1 min-h-0 overflow-y-auto p-4 sm:p-6 space-y-5 pb-36">
             {/* Thẻ Tóm tắt bản chất Ground Truth */}
             <div className="p-3.5 rounded-2xl bg-[#EEF2FC]/70 border border-[#E2EAFD] space-y-1">
               <div className="text-xs font-bold text-[#5066A1] uppercase tracking-wider">
@@ -498,9 +480,9 @@ export const StageSetup: React.FC = () => {
                       return (
                         <span
                           key={tokIdx}
-                          onMouseEnter={(e) => handleTokenMouseEnter(e, token.annotationId)}
+                          onMouseEnter={() => handleTokenMouseEnter(token.annotationId)}
                           onMouseLeave={handleTokenMouseLeave}
-                          className="inline-block mx-0.5 my-0.5 px-2 py-0.5 rounded-md bg-[#EEF2FC] hover:bg-[#DCE6FA] text-[#334D8F] font-semibold text-xs border border-[#C8D7F7] cursor-pointer transition-colors shadow-2xs"
+                          className="inline-block mx-0.5 my-0.5 px-2 py-0.5 rounded-md bg-[#EEF2FC] hover:bg-[#DCE6FA] text-[#334D8F] font-semibold text-xs border border-[#C8D7F7] cursor-pointer transition-colors shadow-2xs hover:border-[#7286D3]"
                         >
                           {token.text}
                         </span>
@@ -511,56 +493,50 @@ export const StageSetup: React.FC = () => {
               ))}
             </div>
           </div>
+
+          {/* ========================================================================= */}
+          {/* GIẢI PHÁP 2: THẺ GHIM NỔI CỐ ĐỊNH Ở GÓC DƯỚI BÊN PHẢI (PINNED FLOATING CARD) */}
+          {/* Không bám theo chuột, không che khuất dòng chữ bạn đang đọc              */}
+          {/* ========================================================================= */}
+          {hoveredAnnotation && (
+            <div className="absolute bottom-4 right-4 z-30 w-[310px] sm:w-[350px] bg-white/95 backdrop-blur-md rounded-2xl shadow-xl border border-slate-200/90 p-4 space-y-2.5 pointer-events-none transition-all duration-200 animate-in fade-in slide-in-from-bottom-2">
+              {/* Header: Thuật ngữ & Tên thuật ngữ */}
+              <div className="pb-2 border-b border-slate-100 flex items-center justify-between gap-2">
+                <span className="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-md bg-[#EEF2FC] text-[#5066A1]">
+                  Thuật ngữ
+                </span>
+                <span className="text-[10px] text-slate-400 italic">Chú thích tự động</span>
+              </div>
+
+              <div>
+                <h4 className="text-sm font-bold text-slate-900 leading-snug">
+                  "{hoveredAnnotation.term}"
+                </h4>
+              </div>
+
+              {/* Phần 1: Giải thích khái niệm, ý nghĩa của thuật ngữ hoặc cụm từ đó */}
+              <div className="space-y-1">
+                <div className="text-[11px] font-bold text-slate-600 uppercase tracking-wider">
+                  Khái niệm & Ý nghĩa:
+                </div>
+                <p className="text-xs text-slate-700 leading-relaxed font-normal">
+                  {hoveredAnnotation.plainMeaning}
+                </p>
+              </div>
+
+              {/* Phần 2: Gợi ý giải thích đơn giản đời thường */}
+              <div className="space-y-1 bg-slate-50 p-2.5 rounded-xl border border-slate-100">
+                <div className="text-[11px] font-bold text-slate-800">
+                  Gợi ý giải thích đơn giản đời thường:
+                </div>
+                <p className="text-xs text-slate-700 leading-relaxed italic">
+                  "{hoveredAnnotation.analogy}"
+                </p>
+              </div>
+            </div>
+          )}
         </div>
       </div>
-
-      {/* ========================================================================= */}
-      {/* 3. POPUP HOVER CHÚ THÍCH THUẬT NGỮ (TỐI GIẢN, KHÔNG ICON, BỎ CẢNH BÁO BẪY) */}
-      {/* ========================================================================= */}
-      {hoveredAnnotation && (
-        <div
-          style={{
-            position: "fixed",
-            top: `${hoveredAnnotation.y}px`,
-            left: `${hoveredAnnotation.x}px`,
-            transform: hoveredAnnotation.showAbove
-              ? "translate(-50%, -100%)"
-              : "translate(-50%, 0)",
-            zIndex: 9999,
-          }}
-          className="w-[320px] sm:w-[360px] bg-white rounded-2xl shadow-xl border border-slate-200/90 p-4 space-y-3 pointer-events-none transition-all animate-in fade-in zoom-in-95 duration-150 backdrop-blur-md"
-        >
-          {/* Header Popup: Thuật ngữ & Tên thuật ngữ */}
-          <div className="pb-2 border-b border-slate-100">
-            <span className="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-md bg-[#EEF2FC] text-[#5066A1]">
-              Thuật ngữ
-            </span>
-            <h4 className="text-sm font-bold text-slate-900 mt-1 leading-snug">
-              "{hoveredAnnotation.annotation.term}"
-            </h4>
-          </div>
-
-          {/* Phần 1: Giải thích khái niệm, ý nghĩa của thuật ngữ hoặc cụm từ đó */}
-          <div className="space-y-1">
-            <div className="text-[11px] font-bold text-slate-600 uppercase tracking-wider">
-              Khái niệm & Ý nghĩa:
-            </div>
-            <p className="text-xs text-slate-700 leading-relaxed font-normal">
-              {hoveredAnnotation.annotation.plainMeaning}
-            </p>
-          </div>
-
-          {/* Phần 2: Gợi ý giải thích đơn giản đời thường */}
-          <div className="space-y-1 bg-slate-50 p-2.5 rounded-xl border border-slate-100">
-            <div className="text-[11px] font-bold text-slate-800">
-              Gợi ý giải thích đơn giản đời thường:
-            </div>
-            <p className="text-xs text-slate-700 leading-relaxed italic">
-              "{hoveredAnnotation.annotation.analogy}"
-            </p>
-          </div>
-        </div>
-      )}
     </div>
   );
 };
