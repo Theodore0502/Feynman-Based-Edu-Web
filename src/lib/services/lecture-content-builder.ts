@@ -153,6 +153,224 @@ const CONCEPT_KNOWLEDGE_BASE: Record<string, { plainMeaning: string; analogy: st
     plainMeaning: "Thuật toán tìm đường đi ngắn nhất từ một đỉnh xuất phát đến tất cả các đỉnh khác trong đồ thị có trọng số không âm.",
     analogy: "Giọt nước loang dần trên mặt phẳng: nó sẽ luôn tràn tới các vị trí trũng nhất và gần nhất trước tiên.",
   },
+
+  // --- Cơ Sở Dữ Liệu & Hệ Quản Trị SQL (Giáo trình Chuẩn & Nâng Cao) ---
+  "sql": {
+    plainMeaning: "Ngôn ngữ truy vấn có cấu trúc chuẩn để giao tiếp, thao tác và quản lý dữ liệu trong các hệ quản trị cơ sở dữ liệu quan hệ (RDBMS).",
+    analogy: "Chiếc chìa khóa vạn năng và ngôn ngữ chung giúp con người ra lệnh cho thủ thư dữ liệu làm việc chính xác 100%.",
+  },
+  "cơ sở dữ liệu (database)": {
+    plainMeaning: "Kho lưu trữ dữ liệu điện tử được tổ chức bài bản để phục vụ việc lưu trữ, truy xuất và bảo mật lâu dài.",
+    analogy: "Một kho lưu trữ thông minh có mã số định vị thay vì đống hồ sơ giấy chất đống trong phòng.",
+  },
+  "bảng (table: row & column)": {
+    plainMeaning: "Tập hợp dữ liệu được cấu trúc dưới dạng các Hàng (Row/Record đại diện cho từng đối tượng) và Cột (Column/Field đại diện cho thuộc tính).",
+    analogy: "Trang danh sách lớp học: mỗi dòng là thông tin một bạn học sinh, mỗi cột là Tên, Ngày sinh, Quê quán.",
+  },
+  "hệ quản trị csdl quan hệ (rdbms)": {
+    plainMeaning: "Hệ thống phần mềm chuyên dụng (như PostgreSQL, MySQL, SQL Server) quản lý các bảng dữ liệu có liên kết quan hệ và đảm bảo toàn vẹn dữ liệu.",
+    analogy: "Người quản lý thư viện chuyên nghiệp kiểm soát mọi giá sách và cấp quyền truy cập an toàn cho người mượn.",
+  },
+  "create table": {
+    plainMeaning: "Lệnh DDL khởi tạo một bảng dữ liệu mới kèm theo định nghĩa các cột, kiểu dữ liệu và ràng buộc nguyên vẹn.",
+    analogy: "Kẻ một khung bảng mới tinh vào cuốn sổ nhật ký trước khi bắt đầu viết nội dung.",
+  },
+  "alter table": {
+    plainMeaning: "Lệnh DDL thay đổi cấu trúc bảng đang tồn tại như thêm cột, đổi kiểu dữ liệu hoặc xóa bớt cột.",
+    analogy: "Kẻ thêm một cột ghi chú vào trang sổ có sẵn mà không cần xé bỏ cuốn sổ.",
+  },
+  "drop table": {
+    plainMeaning: "Lệnh DDL xóa vĩnh viễn toàn bộ bảng cùng cấu trúc và toàn bộ dữ liệu bên trong khỏi cơ sở dữ liệu.",
+    analogy: "Xé bỏ hoàn toàn một trang sổ và đốt đi, không thể phục hồi lại.",
+  },
+  "truncate table": {
+    plainMeaning: "Lệnh DDL làm sạch toàn bộ dữ liệu trong bảng trong tích tắc nhưng vẫn giữ nguyên khung cấu trúc bảng.",
+    analogy: "Dùng khăn lau sạch bảng đen, để lại khung bảng trống tinh tươm để viết tiết học mới.",
+  },
+  "insert into": {
+    plainMeaning: "Lệnh DML thêm một hoặc nhiều hàng dữ liệu mới vào bảng dữ liệu.",
+    analogy: "Điền thêm một dòng học sinh mới nhập học vào cuối danh sách lớp.",
+  },
+  "update": {
+    plainMeaning: "Lệnh DML chỉnh sửa giá trị dữ liệu của một hoặc nhiều cột trong các hàng đã tồn tại.",
+    analogy: "Dùng bút viết đè số điện thoại mới khi học sinh thông báo đổi số liên lạc.",
+  },
+  "delete": {
+    plainMeaning: "Lệnh DML xóa các hàng dữ liệu thỏa mãn điều kiện nhất định ra khỏi bảng.",
+    analogy: "Gạch tên một thành viên đã chuyển trường ra khỏi danh sách lớp.",
+  },
+  "mệnh đề where trong dml": {
+    plainMeaning: "Điều kiện bắt buộc đi kèm UPDATE/DELETE để chỉ tác động lên đúng các bản ghi mong muốn, tránh cập nhật hoặc xóa nhầm toàn bộ bảng.",
+    analogy: "Tấm biển chỉ định rõ tên người cần trao giải thay vì phát bừa cho tất cả mọi người trong khán phòng.",
+  },
+  "select": {
+    plainMeaning: "Lệnh DQL trích xuất dữ liệu từ một hoặc nhiều bảng theo các tiêu chí và cột được chọn.",
+    analogy: "Mở cuốn sổ danh bạ và đọc to những số điện thoại cần liên lạc.",
+  },
+  "mệnh đề where": {
+    plainMeaning: "Bộ lọc dữ liệu, chỉ giữ lại các hàng thỏa mãn biểu thức điều kiện logic.",
+    analogy: "Chiếc sàng lọc hạt cà phê: chỉ giữ lại những hạt đạt chuẩn kích thước và loại bỏ phần còn lại.",
+  },
+  "toán tử so sánh & logic": {
+    plainMeaning: "Các phép so sánh (=, <>, <, >) kết hợp với logic AND, OR, NOT để xây dựng điều kiện lọc dữ liệu chặt chẽ.",
+    analogy: "Luật tuyển sinh: học sinh phải có điểm toán trên 8 VÀ điểm văn trên 7 mới trúng tuyển.",
+  },
+  "toán tử tìm kiếm like & in": {
+    plainMeaning: "Toán tử kiểm tra dữ liệu nằm trong một danh sách (IN) hoặc khớp với mẫu ký tự đại diện (LIKE '%tu%').",
+    analogy: "Tìm kiếm danh bạ thông minh: gõ vài chữ cái đầu là gợi ý ra ngay những người có tên tương tự.",
+  },
+  "order by (asc / desc)": {
+    plainMeaning: "Mệnh đề sắp xếp dữ liệu theo thứ tự tăng dần (ASC) hoặc giảm dần (DESC).",
+    analogy: "Xếp hàng học sinh từ thấp đến cao trước khi bước vào lớp học.",
+  },
+  "group by": {
+    plainMeaning: "Mệnh đề gom nhóm các hàng có cùng giá trị ở một cột để thực hiện tính toán tổng hợp theo từng nhóm.",
+    analogy: "Tập hợp các học sinh về đúng nhóm tổ của mình để tính điểm thi đua từng tổ.",
+  },
+  "mệnh đề having": {
+    plainMeaning: "Mệnh đề lọc dữ liệu trên các nhóm sau khi đã gom bằng GROUP BY (khác với WHERE lọc từng dòng trước khi gom).",
+    analogy: "Sau khi tính điểm thi đua từng tổ, chỉ chọn khen thưởng những tổ đạt trên 90 điểm.",
+  },
+  "phân biệt where và having": {
+    plainMeaning: "WHERE lọc từng dòng trước khi nhóm; HAVING lọc trên kết quả tính toán của cả nhóm sau khi đã GROUP BY.",
+    analogy: "WHERE là cửa soát vé lọc từng người vào rạp; HAVING là ban giám khảo chọn ra các nhóm nhảy đạt giải.",
+  },
+  "count()": {
+    plainMeaning: "Hàm tổng hợp đếm số lượng hàng dữ liệu thỏa mãn điều kiện.",
+    analogy: "Người đếm số lượng người tham gia buổi hội thảo.",
+  },
+  "sum()": {
+    plainMeaning: "Hàm tổng hợp tính tổng các giá trị số trong một cột.",
+    analogy: "Cộng dồn tất cả các khoản chi tiêu trong tháng để ra tổng chi phí.",
+  },
+  "avg()": {
+    plainMeaning: "Hàm tổng hợp tính giá trị trung bình cộng của một cột số.",
+    analogy: "Tính điểm trung bình học kỳ của một học sinh từ điểm các môn học.",
+  },
+  "min() & max()": {
+    plainMeaning: "Hàm tổng hợp tìm giá trị nhỏ nhất và lớn nhất trong một tập hợp dữ liệu.",
+    analogy: "Tìm người cao nhất và người thấp nhất trong một đội bóng rổ.",
+  },
+  "khóa chính (pk) & khóa ngoại (fk)": {
+    plainMeaning: "Khóa chính (PK) định danh duy nhất một hàng trong bảng; Khóa ngoại (FK) tham chiếu tới khóa chính của bảng khác để tạo liên kết quan hệ.",
+    analogy: "Số Căn cước công dân của bạn là PK; mã số thẻ bảo hiểm y tế liên kết với CCCD của bạn là FK.",
+  },
+  "inner join": {
+    plainMeaning: "Phép kết hợp bảng chỉ giữ lại những hàng có khóa liên kết khớp ở cả hai bảng tham gia.",
+    analogy: "Phần giao thoa của hai vòng tròn: chỉ lấy những bạn vừa tham gia câu lạc bộ ghi-ta vừa tham gia câu lạc bộ ca hát.",
+  },
+  "left join": {
+    plainMeaning: "Phép kết hợp giữ lại toàn bộ các hàng từ bảng bên trái và ghép thêm thông tin bảng bên phải nếu khớp (không khớp thì để NULL).",
+    analogy: "Lấy danh sách tất cả nhân viên công ty, ai có xe ô tô thì ghi biển số, ai chưa có xe thì để trống.",
+  },
+  "right join": {
+    plainMeaning: "Phép kết hợp giữ lại toàn bộ các hàng từ bảng bên phải và chỉ lấy các hàng khớp từ bảng bên trái.",
+    analogy: "Lấy danh sách tất cả dự án trong công ty, dự án nào có người phụ trách thì ghi tên, dự án chưa có ai thì để trống.",
+  },
+  "full outer join": {
+    plainMeaning: "Phép kết hợp giữ lại toàn bộ dữ liệu của cả hai bảng, ghép đôi nếu khớp và để NULL nếu một bên thiếu.",
+    analogy: "Gộp chung danh sách khách mời của cả hai bên gia đình, ai có người đi kèm thì ngồi chung, ai đi một mình vẫn có chỗ.",
+  },
+  "truy vấn lồng (subquery)": {
+    plainMeaning: "Câu lệnh SELECT nhúng bên trong mệnh đề WHERE, FROM hoặc HAVING của một câu lệnh SQL khác.",
+    analogy: "Hộp quà nhiều lớp: mở chiếc hộp nhỏ bên trong để lấy chìa khóa mở chiếc hộp to bên ngoài.",
+  },
+  "bảng ảo (view)": {
+    plainMeaning: "Bảng ảo lưu câu lệnh truy vấn có sẵn, không chiếm bộ nhớ lưu dữ liệu nhưng giúp bảo mật và tái sử dụng logic phức tạp.",
+    analogy: "Ô cửa kính nhìn vào bếp nhà hàng: thực khách chỉ nhìn thấy món ăn đẹp mắt mà không thấy các công thức chế biến bí mật phía sau.",
+  },
+  "thủ tục lưu trữ (stored procedure)": {
+    plainMeaning: "Tập hợp các lệnh SQL được biên dịch và lưu trữ sẵn trên cơ sở dữ liệu, cho phép gọi thực thi tái sử dụng nhiều lần.",
+    analogy: "Nút bấm pha cà phê tự động: bấm một nút là máy tự đun nước, xay hạt và chiết xuất theo quy trình chuẩn hóa.",
+  },
+  "1nf (tính nguyên tử)": {
+    plainMeaning: "Dạng chuẩn 1: Mỗi ô dữ liệu chỉ chứa đúng một giá trị duy nhất, không chứa danh sách hoặc mảng giá trị lặp lại.",
+    analogy: "Mỗi ô trên bảng ghi điểm chỉ ghi một con số duy nhất, không ghi gộp '8, 9, 10' vào chung một ô.",
+  },
+  "2nf (phụ thuộc đầy đủ)": {
+    plainMeaning: "Dạng chuẩn 2: Đã đạt 1NF và mọi cột không khóa đều phải phụ thuộc vào toàn bộ khóa chính (loại bỏ phụ thuộc một phần).",
+    analogy: "Mỗi thông tin trên thẻ sinh viên phải gắn liền với toàn bộ mã sinh viên, không thể chỉ phụ thuộc vào mã lớp.",
+  },
+  "3nf (không bắc cầu)": {
+    plainMeaning: "Dạng chuẩn 3: Đã đạt 2NF và không có sự phụ thuộc bắc cầu (A suy ra B, B suy ra C) giữa các cột không khóa.",
+    analogy: "Biết mã nhân viên thì ra phòng ban, nhưng thông tin chi tiết của phòng ban (trưởng phòng) phải để ở bảng Phòng Ban riêng chứ không ghi trùng lặp ở từng nhân viên.",
+  },
+  "phi chuẩn hóa (denormalization)": {
+    plainMeaning: "Kỹ thuật chủ động chấp nhận dư thừa dữ liệu có kiểm soát để giảm bớt số lượng phép JOIN, tăng tốc độ đọc dữ liệu quy mô lớn.",
+    analogy: "In sẵn giá tiền từng món lên từng chiếc bánh thay vì bắt khách hàng lật mở cuốn sổ giá cả ở quầy thu ngân.",
+  },
+  "ctes (mệnh đề with)": {
+    plainMeaning: "Common Table Expressions: bảng tạm được định nghĩa bằng mệnh đề WITH, giúp chia tách truy vấn khổng lồ thành các module nhỏ dễ đọc.",
+    analogy: "Làm nháp các bước giải toán trung gian rõ ràng từng dòng trước khi ghi kết quả cuối cùng vào bài thi.",
+  },
+  "recursive cte (with recursive)": {
+    plainMeaning: "Truy vấn CTE đệ quy tự gọi lại chính nó để duyệt dữ liệu dạng cây nhiều cấp như danh mục khóa học, sơ đồ tổ chức công ty.",
+    analogy: "Cây gia phả: lần từ ông tổ xuống đời cha, rồi từ đời cha xuống đời con cháu theo từng thế hệ nối tiếp.",
+  },
+  "over() & partition by": {
+    plainMeaning: "Cú pháp định nghĩa phân vùng cửa sổ dữ liệu để áp dụng hàm phân tích Window Functions mà không làm gộp dòng.",
+    analogy: "Chia học sinh thành từng tổ để so sánh thứ bậc trong tổ đó mà không xóa tên bạn nào khỏi danh sách lớp.",
+  },
+  "row_number()": {
+    plainMeaning: "Hàm phân tích đánh số thứ tự tuần tự từ 1 đến N cho các hàng trong từng phân vùng cửa sổ.",
+    analogy: "Phát số thứ tự xếp hàng từ 1 đến hết cho từng người tại quầy giao dịch.",
+  },
+  "rank() & dense_rank()": {
+    plainMeaning: "Hàm phân tích xếp hạng dữ liệu (RANK nhảy bậc nếu đồng hạng, DENSE_RANK không nhảy bậc).",
+    analogy: "Bảng trao huy chương: hai người cùng điểm số 1 thì đồng hạng Nhất, người kế tiếp nhận hạng Nhì hoặc Ba tùy cách xếp.",
+  },
+  "hàm trượt lead() & lag()": {
+    plainMeaning: "Hàm trượt cửa sổ cho phép đọc dữ liệu của hàng đứng sau (LEAD) hoặc hàng đứng trước (LAG) để so sánh biến động.",
+    analogy: "Nhìn vào gương chiếu hậu (LAG) để xem xe phía sau và nhìn qua kính lái (LEAD) để xem khoảng cách xe phía trước.",
+  },
+  "giao dịch (begin / commit / rollback)": {
+    plainMeaning: "Cơ chế quản lý khối thao tác dữ liệu: BEGIN bắt đầu, COMMIT lưu vĩnh viễn khi thành công, ROLLBACK hoàn tác toàn bộ khi có lỗi.",
+    analogy: "Chức năng Undo trên máy tính: nếu vẽ sai một nét thì bấm Ctrl+Z để quay về trạng thái ban đầu như chưa có chuyện gì xảy ra.",
+  },
+  "đặc tính acid": {
+    plainMeaning: "Bốn tính chất vàng bảo đảm toàn vẹn dữ liệu: Nguyên tử (Atomicity), Nhất quán (Consistency), Cô lập (Isolation), Bền vững (Durability).",
+    analogy: "Quy trình chuyển tiền ngân hàng: tiền trừ ở người gửi thì bắt buộc phải cộng vào người nhận; nếu có sự cố giữa chừng thì tiền tự quay về.",
+  },
+  "mức độ cô lập (isolation levels)": {
+    plainMeaning: "Cấp độ kiểm soát mức độ nhìn thấy dữ liệu giữa các giao dịch chạy đồng thời (Read Committed, Repeatable Read, Serializable).",
+    analogy: "Phòng cách âm chuyên dụng: người bên trong bàn chuyện kinh doanh không bị người bên ngoài nhìn lén hay nghe trộm.",
+  },
+  "b-tree index": {
+    plainMeaning: "Cấu trúc chỉ mục dạng cây cân bằng giúp hệ quản trị CSDL tìm kiếm dữ liệu với độ phức tạp O(log n) cực nhanh.",
+    analogy: "Mục lục đầu sách: giúp bạn lật đúng trang cần đọc trong 1 giây thay vì phải đọc lướt qua hàng nghìn trang sách.",
+  },
+  "gin / gist index": {
+    plainMeaning: "Chỉ mục đảo ngược trong PostgreSQL chuyên dùng cho tìm kiếm mảng dữ liệu, tài liệu JSON/JSONB và tìm kiếm toàn văn.",
+    analogy: "Bảng tra cứu từ vựng ở cuối sách y khoa: tìm một triệu chứng bệnh là ra ngay danh sách tất cả các trang nhắc tới triệu chứng đó.",
+  },
+  "lệnh explain & explain analyze": {
+    plainMeaning: "Lệnh phân tích kế hoạch thực thi (Execution Plan) của câu truy vấn, đo lường thời gian chạy và chỉ ra chỗ nghẽn tài nguyên.",
+    analogy: "Bác sĩ chụp phim cộng hưởng từ MRI cho câu lệnh SQL để nhìn rõ từng mắt xích đang chạy nhanh hay chậm.",
+  },
+  "enable row level security": {
+    plainMeaning: "Lệnh kích hoạt tính năng bảo mật cấp độ từng hàng trong PostgreSQL, ngăn chặn mọi truy cập trái phép vào bảng.",
+    analogy: "Khóa cửa an ninh cho tòa nhà: từ nay chỉ những ai có thẻ từ hợp lệ mới được mở cửa vào phòng của mình.",
+  },
+  "create policy": {
+    plainMeaning: "Lệnh thiết lập chính sách phân quyền chi tiết cho phép user cụ thể được SELECT, INSERT, UPDATE, hoặc DELETE hàng nào.",
+    analogy: "Bản quy chế nội bộ ghi rõ: học viên chỉ được xem và sửa bài tập của chính mình, giảng viên được quyền xem bài của cả lớp.",
+  },
+  "auth.uid()": {
+    plainMeaning: "Hàm tiện ích trong Supabase/PostgreSQL trả về ID định danh duy nhất của người dùng hiện tại đang đăng nhập.",
+    analogy: "Mã căn cước công dân gắn chip xác nhận chính chủ mỗi khi bạn làm thủ tục hành chính.",
+  },
+  "kiểu dữ liệu jsonb": {
+    plainMeaning: "Kiểu dữ liệu nhị phân trong PostgreSQL lưu trữ JSON đã được tối ưu hóa, hỗ trợ đánh chỉ mục và truy vấn linh hoạt như NoSQL.",
+    analogy: "Chiếc túi thần kỳ Doraemon: bạn có thể nhét đủ loại đồ vật với kích thước và hình dạng khác nhau vào chung một chỗ mà vẫn lấy ra rất nhanh.",
+  },
+  "toán tử trích xuất (->, ->>)": {
+    plainMeaning: "Toán tử trong PostgreSQL: -> lấy ra đối tượng JSON, ->> lấy ra giá trị dạng chuỗi văn bản thuần túy.",
+    analogy: "Mở hộp quà: -> là lấy chiếc hộp con bên trong, ->> là lấy hẳn món quà bên trong ra để sử dụng.",
+  },
+  "toán tử chứa (@>)": {
+    plainMeaning: "Toán tử kiểm tra dữ liệu JSONB bên trái có chứa toàn bộ cặp key-value chỉ định ở bên phải hay không.",
+    analogy: "Bộ lọc kiểm tra giỏ hàng: kiểm tra xem giỏ hàng có chứa 'áo thun màu đỏ' hay không.",
+  },
 };
 
 /**
