@@ -10,6 +10,7 @@ import React, { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
 import { ClarityMeter } from "@/components/shared/ClarityMeter";
 import { MasteryCardPreview } from "@/components/shared/MasteryCardPreview";
+import { ElisOwlMascot } from "@/components/shared/ElisOwlMascot";
 import { useModalStore } from "@/hooks/useModalStore";
 import { useGamificationStore } from "@/hooks/useGamificationStore";
 import { useNotificationStore } from "@/hooks/useNotificationStore";
@@ -19,10 +20,6 @@ import { getPersonaById } from "@/config/personas.config";
 import { SupabaseService } from "@/lib/services/supabase-service";
 import type { FeynmanSession, VaultRecord } from "@/types/session.types";
 import { 
-  Mic, 
-  Sparkles, 
-  Flame, 
-  BookOpen, 
   ArrowUpRight, 
   ChevronRight,
   Trash2
@@ -130,17 +127,15 @@ export const CommandDashboard: React.FC = () => {
             <div className="flex flex-wrap items-center gap-3 pt-1">
               <Link
                 to="/lectures"
-                className="px-5 py-2.5 rounded-2xl bg-white/95 hover:bg-white text-[#5066A1] text-xs font-bold border border-[#E8EEF8] flex items-center gap-2 shadow-xs transition-all cursor-pointer"
+                className="px-5 py-2.5 rounded-2xl bg-white/95 hover:bg-white text-[#5066A1] text-xs font-bold border border-[#E8EEF8] shadow-xs transition-all cursor-pointer"
               >
-                <BookOpen className="w-4 h-4" />
-                <span>Khám Phá Bài Giảng</span>
+                Khám Phá Bài Giảng
               </Link>
               <Link
                 to="/stage"
-                className="px-5 py-2.5 rounded-2xl bg-[#7286D3] hover:bg-[#5066A1] text-white text-xs font-bold flex items-center gap-2 shadow-xs transition-all cursor-pointer"
+                className="px-5 py-2.5 rounded-2xl bg-[#7286D3] hover:bg-[#5066A1] text-white text-xs font-bold shadow-xs transition-all cursor-pointer"
               >
-                <Mic className="w-4 h-4" />
-                <span>Bắt Đầu Giảng Bài</span>
+                Bắt Đầu Giảng Bài
               </Link>
               <button
                 onClick={() => openModal("QUICK_DRILL")}
@@ -170,35 +165,46 @@ export const CommandDashboard: React.FC = () => {
         </div>
       </div>
 
-      {/* Grid: 3 Stats Cards */}
+      {/* Grid: 3 Stats Cards - Thiết kế tối giản, sắc nét, chuẩn Typography-first */}
       <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-        <div className="p-5 rounded-3xl bg-white border border-[#E8EEF8] shadow-subtle flex items-center gap-4">
-          <div className="w-12 h-12 rounded-2xl bg-[#EEF2FC] text-[#5066A1] flex items-center justify-center shrink-0">
-            <Mic className="w-6 h-6" />
+        <div className="p-5 rounded-2xl bg-white border border-[#E8EEF8] shadow-subtle hover:border-[#8299E0]/40 transition-all flex flex-col justify-between">
+          <div className="flex items-center justify-between">
+            <span className="text-xs font-semibold uppercase tracking-wider text-slate-400">Phiên Đã Giảng</span>
+            <span className="px-2 py-0.5 rounded-full text-[10px] font-semibold bg-[#EEF2FC] text-[#5066A1]">
+              Học tập
+            </span>
           </div>
-          <div>
-            <span className="text-2xl font-black text-slate-800">{sessions.length}</span>
-            <p className="text-xs text-slate-500 font-semibold">Phiên Đã Giảng</p>
-          </div>
-        </div>
-
-        <div className="p-5 rounded-3xl bg-white border border-[#E8EEF8] shadow-subtle flex items-center gap-4">
-          <div className="w-12 h-12 rounded-2xl bg-[#FFF8EE] text-[#E68A00] flex items-center justify-center shrink-0">
-            <Flame className="w-6 h-6 fill-[#FFA929] text-[#FFA929]" />
-          </div>
-          <div>
-            <span className="text-2xl font-black text-slate-800">{streakCount} Ngày</span>
-            <p className="text-xs text-slate-500 font-semibold">Chuỗi Rèn Luyện (Cấp {currentLevel}: {levelTitle})</p>
+          <div className="mt-3">
+            <div className="text-3xl font-black text-slate-800 tracking-tight">{sessions.length}</div>
+            <p className="mt-1 text-xs text-slate-400 font-medium">Phiên rèn luyện phản xạ hoàn tất</p>
           </div>
         </div>
 
-        <div className="p-5 rounded-3xl bg-white border border-[#E8EEF8] shadow-subtle flex items-center gap-4">
-          <div className="w-12 h-12 rounded-2xl bg-[#E8F8F5] text-[#1E7E50] flex items-center justify-center shrink-0">
-            <BookOpen className="w-6 h-6" />
+        <div className="p-5 rounded-2xl bg-white border border-[#E8EEF8] shadow-subtle hover:border-[#8299E0]/40 transition-all flex flex-col justify-between">
+          <div className="flex items-center justify-between">
+            <span className="text-xs font-semibold uppercase tracking-wider text-slate-400">Chuỗi Kỷ Luật</span>
+            <span className="px-2 py-0.5 rounded-full text-[10px] font-semibold bg-[#FFF8EE] text-[#E68A00] border border-[#FFE8CC]">
+              Cấp {currentLevel}
+            </span>
           </div>
-          <div>
-            <span className="text-2xl font-black text-slate-800">{vaultItems.length}</span>
-            <p className="text-xs text-slate-500 font-semibold">Thuật Ngữ Trong Sổ Tay</p>
+          <div className="mt-3">
+            <div className="text-3xl font-black text-slate-800 tracking-tight">
+              {streakCount} <span className="text-base font-bold text-slate-500">Ngày</span>
+            </div>
+            <p className="mt-1 text-xs text-slate-400 font-medium">{levelTitle}</p>
+          </div>
+        </div>
+
+        <div className="p-5 rounded-2xl bg-white border border-[#E8EEF8] shadow-subtle hover:border-[#8299E0]/40 transition-all flex flex-col justify-between">
+          <div className="flex items-center justify-between">
+            <span className="text-xs font-semibold uppercase tracking-wider text-slate-400">Sổ Tay Khái Niệm</span>
+            <span className="px-2 py-0.5 rounded-full text-[10px] font-semibold bg-[#E8F8F5] text-[#1E7E50] border border-[#C6F1E7]">
+              Kho từ vựng
+            </span>
+          </div>
+          <div className="mt-3">
+            <div className="text-3xl font-black text-slate-800 tracking-tight">{vaultItems.length}</div>
+            <p className="mt-1 text-xs text-slate-400 font-medium">Thuật ngữ & ẩn dụ đã tích lũy</p>
           </div>
         </div>
       </div>
@@ -306,8 +312,8 @@ export const CommandDashboard: React.FC = () => {
             />
           ) : (
             <div className="p-6 rounded-3xl bg-white border border-[#E8EEF8] shadow-subtle flex flex-col items-center text-center space-y-4">
-              <div className="w-16 h-16 rounded-2xl bg-[#EEF2FC] text-[#5066A1] flex items-center justify-center">
-                <Sparkles className="w-8 h-8 text-[#7286D3]" />
+              <div className="w-16 h-16 rounded-2xl bg-[#F4F7FD] border border-[#E2EAFD] flex items-center justify-center p-2.5 transition-transform hover:scale-105 shadow-2xs">
+                <ElisOwlMascot className="w-10 h-10 drop-shadow-xs" />
               </div>
               <div className="space-y-1">
                 <h4 className="text-base font-bold text-slate-800">
@@ -319,10 +325,9 @@ export const CommandDashboard: React.FC = () => {
               </div>
               <Link
                 to="/stage"
-                className="px-5 py-2.5 rounded-2xl bg-[#7286D3] hover:bg-[#5066A1] text-white text-xs font-bold flex items-center gap-2 shadow-xs transition-all cursor-pointer"
+                className="px-6 py-2.5 rounded-2xl bg-[#7286D3] hover:bg-[#5066A1] text-white text-xs font-bold transition-all shadow-xs"
               >
-                <Mic className="w-4 h-4" />
-                <span>Bắt Đầu Giảng Ngay</span>
+                Bắt Đầu Giảng Ngay
               </Link>
             </div>
           )}
