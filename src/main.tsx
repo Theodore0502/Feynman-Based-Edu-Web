@@ -1,6 +1,6 @@
 /**
  * File: src/main.tsx
- * Mục đích: Điểm khởi nhập (Entry Point) của ứng dụng React Theodore Feynman Technique Stage.
+ * Mục đích: Điểm khởi nhập (Entry Point) của ứng dụng React ELIS Feynman Technique Stage.
  * Thành phần chính: ReactDOM.createRoot, App mount, BrowserRouter.
  * Props/Inputs: Không có.
  */

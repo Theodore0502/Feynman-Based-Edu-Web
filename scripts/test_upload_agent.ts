@@ -41,9 +41,9 @@ async function runTest() {
   const mockUser = {
     id: "usr_curator_tester",
     username: "curator_tester",
-    email: "curator.test@theodore.edu.vn",
-    fullName: "Thẩm Định Viên Theodore",
-    displayName: "Thẩm Định Viên Theodore",
+    email: "curator.test@elis.edu.vn",
+    fullName: "Thẩm Định Viên ELIS",
+    displayName: "Thẩm Định Viên ELIS",
     role: "curator" as const,
     createdAt: new Date().toISOString(),
   };

@@ -69,8 +69,8 @@ export const PRECONFIGURED_USERS: Record<string, { password: string; profile: Us
       id: "9d99b36f-148f-441b-a272-25faaae6e076",
       username: "learn123",
       email: "learn123@elis.edu.vn",
-      fullName: "Nguyễn Giảng Viên (Learner)",
-      displayName: "Nguyễn Giảng Viên (Learner)",
+      fullName: "Nguyễn Người Học (Learner)",
+      displayName: "Nguyễn Người Học (Learner)",
       role: "learner",
       fieldOfStudy: "Công Nghệ Thông Tin & Toán",
       masteryPoints: 480,
@@ -262,7 +262,7 @@ export const useAuthStore = create<AuthState>()(
           }
 
           if (typeof window !== "undefined") {
-            localStorage.removeItem("theodore_persistent_sessions");
+            localStorage.removeItem("elis_persistent_sessions");
             if (targetEntry.profile.streakCount === 0) {
               localStorage.removeItem(`elis_sessions_${targetEntry.profile.id}`);
               localStorage.removeItem(`feynman_sm2_vault_${targetEntry.profile.id}`);
@@ -645,7 +645,7 @@ export const useAuthStore = create<AuthState>()(
           // Ignore
         }
         if (typeof window !== "undefined") {
-          localStorage.removeItem("theodore_persistent_sessions");
+          localStorage.removeItem("elis_persistent_sessions");
         }
         AuditLogService.logAction({
           action: "USER_LOGOUT",
@@ -736,7 +736,7 @@ export const useAuthStore = create<AuthState>()(
       },
     }),
     {
-      name: "theodore_auth_session",
+      name: "elis_auth_session",
     }
   )
 );

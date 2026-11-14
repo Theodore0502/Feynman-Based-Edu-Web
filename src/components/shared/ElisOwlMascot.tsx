@@ -19,7 +19,7 @@ export const ElisOwlMascot: React.FC<ElisOwlMascotProps> = ({
 }) => {
   return (
     <img
-      src="/images/theodore-logo.png"
+      src="/images/elis-logo.png"
       alt={alt}
       className={`object-contain select-none shrink-0 ${className}`}
       style={size ? { width: size, height: size } : undefined}
@@ -32,7 +32,7 @@ export const ElisOwlMascot: React.FC<ElisOwlMascotProps> = ({
 export const EliseCatMascot = ElisOwlMascot;
 export const ElisCatMascot = ElisOwlMascot;
 export const ElisLogo = ElisOwlMascot;
-export const TheodoreOwlLogo = ElisOwlMascot;
+export const ElisOwlLogo = ElisOwlMascot;
 export const AppBrandLogo = ElisOwlMascot;
 export default ElisOwlMascot;
 

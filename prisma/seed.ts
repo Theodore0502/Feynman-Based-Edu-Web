@@ -60,12 +60,12 @@ async function main() {
   const primaryDomainId = Object.values(domainMap)[0];
 
   const user1 = await prisma.profile.upsert({
-    where: { email: "theodore@feynmanstage.edu" },
+    where: { email: "elis@feynmanstage.edu" },
     update: {},
     create: {
       id: USER_1_ID,
-      email: "theodore@feynmanstage.edu",
-      fullName: "Theodore Vũ",
+      email: "elis@feynmanstage.edu",
+      fullName: "ELIS Vũ",
       avatarUrl: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150",
       primaryDomainId,
       streakCount: 7,

@@ -2,7 +2,7 @@
  * File: src/lib/services/audit-log-indexeddb.ts
  * Mục đích: Tầng lưu trữ bền vững IndexedDB cho Toàn bộ Nhật ký Kiểm toán & AI Telemetry.
  * Chức năng chính:
- *   - Khởi tạo Database "TheodoreAuditDB" với Object Store "audit_logs".
+ *   - Khởi tạo Database "ELISAuditDB" với Object Store "audit_logs".
  *   - Lưu trữ không giới hạn dung lượng (vượt qua rào cản 5MB của LocalStorage).
  *   - Hỗ trợ lưu trữ trọn vẹn Prompt dài và Output JSON của LLM.
  *   - Cung cấp các thao tác CRUD: saveLog, saveLogs, getAllLogs, clearLogs, countLogs.
@@ -11,7 +11,7 @@
 
 import type { AuditLogData } from "./audit-log-service";
 
-const DB_NAME = "TheodoreAuditDB";
+const DB_NAME = "ELISAuditDB";
 const DB_VERSION = 1;
 const STORE_NAME = "audit_logs";
 

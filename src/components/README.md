@@ -1,4 +1,4 @@
-# Module Components: Theodore Feynman Stage UI
+# Module Components: ELIS Feynman Stage UI
 
 ## 1. Tiêu Đề & Mục Đích Của Module
 Module `src/components/` chứa toàn bộ các thành phần giao diện người dùng (React Components) được thiết kế theo nguyên tắc kế thừa 100%, không trùng lặp mã nguồn (Code Reusability), phục vụ toàn bộ 10 trang của nền tảng **Feynman Technique Stage**.

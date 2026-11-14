@@ -7,7 +7,7 @@ Tài liệu này đề xuất phương án thiết kế và triển khai **3 ô 
 ## 1. Vị trí & Bố cục Giao diện (Placement & Layout)
 
 * **Vị trí:** Đặt ngay dưới thanh Topbar, phía trên khung đồ thị tri thức (thanh công cụ cố định kính mờ).
-* **Phong cách thị giác:** Chuẩn hệ thống Light Theme của Theodore:
+* **Phong cách thị giác:** Chuẩn hệ thống Light Theme của ELIS:
   * Nền trắng kính mờ: `bg-white/95 backdrop-blur-md`
   * Viền mảnh: `border border-slate-200/90 shadow-sm rounded-2xl`
   * Bố cục hàng ngang (Horizontal Flex), responsive tự co giãn trên màn hình laptop và desktop.

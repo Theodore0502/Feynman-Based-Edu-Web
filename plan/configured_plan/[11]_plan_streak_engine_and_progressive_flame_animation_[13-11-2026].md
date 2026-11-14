@@ -15,15 +15,15 @@
 Qua rà soát toàn bộ mã nguồn hiện tại, hệ thống tính chuỗi đang gặp **4 vấn đề lớn**:
 
 1. **Dữ liệu mẫu bị đóng cứng (Hardcoded Mock State):**
-   Trong [`src/hooks/useGamificationStore.ts`](file:///d:/Theodore/src/hooks/useGamificationStore.ts), giá trị mặc định đang bị gán cứng:
+   Trong [`src/hooks/useGamificationStore.ts`](file:///D:/ELIS/src/hooks/useGamificationStore.ts), giá trị mặc định đang bị gán cứng:
    ```ts
    streakCount: 14,
    totalXp: 850,
    currentLevel: 3
    ```
-   Do lưu trong `localStorage` chung (`theodore_gamification`), bất kỳ người dùng nào (kể cả 5 tài khoản mới tinh vừa tạo) khi đăng nhập vào hệ thống đều bị hiển thị chuỗi 14 ngày, không phản ánh đúng tài khoản thực.
+   Do lưu trong `localStorage` chung (`elis_gamification`), bất kỳ người dùng nào (kể cả 5 tài khoản mới tinh vừa tạo) khi đăng nhập vào hệ thống đều bị hiển thị chuỗi 14 ngày, không phản ánh đúng tài khoản thực.
 2. **Không đồng bộ với Supabase `profiles`:**
-   Bảng `profiles` trong Supabase đã có sẵn các cột `streak_count`, `last_active_at`, `total_xp`. Tuy nhiên, khi kết thúc phiên giảng bài tại [`FeynmanStageLiveRoom.tsx`](file:///d:/Theodore/src/pages/FeynmanStageLiveRoom.tsx), hệ thống chỉ gọi store cục bộ mà không gửi lệnh `update` lên Supabase.
+   Bảng `profiles` trong Supabase đã có sẵn các cột `streak_count`, `last_active_at`, `total_xp`. Tuy nhiên, khi kết thúc phiên giảng bài tại [`FeynmanStageLiveRoom.tsx`](file:///D:/ELIS/src/pages/FeynmanStageLiveRoom.tsx), hệ thống chỉ gọi store cục bộ mà không gửi lệnh `update` lên Supabase.
 3. **Lỗ hổng logic tính ngày:**
    Hàm `calculateStreak` trong `gamification.ts` dùng `Math.max(1, currentStreak)` khi `diff === 0`, khiến tài khoản mới tinh (chuỗi = 0) bị ép ngay lên 1 ngày dù chưa hề học buổi nào. Đồng thời, `syncStreak` chưa được gọi tự động mỗi khi người dùng đăng nhập hoặc mở lại app.
 4. **Ngọn lửa giao diện tĩnh (Static Icon):**
@@ -62,7 +62,7 @@ graph LR
 ## 3. Kiến Trúc Kỹ Thuật & Luồng Dữ Liệu
 
 ### 3.1. Thuật toán Tính Chuỗi Chuẩn Lịch (Calendar-Accurate Streak Engine)
-Được chuẩn hóa trong [`src/lib/algorithms/gamification.ts`](file:///d:/Theodore/src/lib/algorithms/gamification.ts):
+Được chuẩn hóa trong [`src/lib/algorithms/gamification.ts`](file:///D:/ELIS/src/lib/algorithms/gamification.ts):
 ```ts
 export interface StreakEvaluationResult {
   newStreak: number;

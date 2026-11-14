@@ -218,7 +218,7 @@ export const AdminSystemLogsTable: React.FC = () => {
     const dataStr = "data:text/json;charset=utf-8," + encodeURIComponent(JSON.stringify(filteredLogs, null, 2));
     const downloadAnchor = document.createElement("a");
     downloadAnchor.setAttribute("href", dataStr);
-    downloadAnchor.setAttribute("download", `theodore_system_logs_${new Date().toISOString().slice(0, 19).replace(/[:T]/g, "_")}.json`);
+    downloadAnchor.setAttribute("download", `elis_system_logs_${new Date().toISOString().slice(0, 19).replace(/[:T]/g, "_")}.json`);
     document.body.appendChild(downloadAnchor);
     downloadAnchor.click();
     downloadAnchor.remove();
@@ -248,7 +248,7 @@ export const AdminSystemLogsTable: React.FC = () => {
     const encodedUri = encodeURI(csvContent);
     const link = document.createElement("a");
     link.setAttribute("href", encodedUri);
-    link.setAttribute("download", `theodore_system_logs_${new Date().toISOString().slice(0, 19).replace(/[:T]/g, "_")}.csv`);
+    link.setAttribute("download", `elis_system_logs_${new Date().toISOString().slice(0, 19).replace(/[:T]/g, "_")}.csv`);
     document.body.appendChild(link);
     link.click();
     link.remove();

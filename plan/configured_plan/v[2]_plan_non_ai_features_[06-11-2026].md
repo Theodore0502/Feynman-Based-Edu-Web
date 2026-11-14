@@ -156,7 +156,7 @@ flowchart TD
   4. `src/lib/services/supabase-service.ts`: Added `updateVaultCardSM2()` and enhanced `addVaultItem()` with default SM-2 states.
   5. `src/pages/AnalogyJargonVault.tsx`: Added SM-2 review filters ("All", "Due Today", "Mastered"), Quick Drill modal launcher with due count badge, manual card creation modal, mastery level stars (1-5★), and next review badges.
   6. `src/lib/algorithms/gamification.ts`: Deterministic calendar-based streak calculator, XP rewards, level thresholds (Cấp 1 - 5).
-  7. `src/hooks/useGamificationStore.ts`: Persistent Zustand store with `theodore_gamification` key in `localStorage`.
+  7. `src/hooks/useGamificationStore.ts`: Persistent Zustand store with `elis_gamification` key in `localStorage`.
   8. `src/components/layout/TopHeader.tsx` & `src/pages/CommandDashboard.tsx`: Bound live dynamic streak counters, XP level display, and activity rewards.
   9. `src/components/modals/VoiceCalibrationModal.tsx`: Realtime microphone level monitoring via browser `AudioContext` and `createAnalyser()`, 20-bar visual VU meter, and volume quality indicators.
   10. `src/config/personas.config.ts` & `src/pages/PersonaStudio.tsx`: Added `feynman_custom_personas` persistence, skepticism level slider (1 to 10), preset avatar library, and dynamic audience integration in `StageSetup.tsx`.

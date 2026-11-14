@@ -12,7 +12,7 @@
 ```mermaid
 sequenceDiagram
     autonumber
-    actor Learner as Người Giảng (Learner)
+    actor Learner as Người Học (Learner)
     participant STT as Web Speech STT (useSpeechToText)
     participant Brain as AI Persona Core (LLM / Agent)
     participant TTS as Web Speech Synthesis (useTextToSpeech)
@@ -39,7 +39,7 @@ Sử dụng chuẩn W3C **Web Speech API - SpeechSynthesis** tích hợp sẵn t
    - Hàm `speak(text: string, options: PersonaVoiceOptions)`.
    - Trạng thái `isSpeaking`, `pause()`, `resume()`, `stop()`.
    - Cơ chế tự động giải phóng bộ nhớ và hủy lời nói cũ khi có câu nói mới.
-   - Lưu trữ tùy chọn `autoSpeak`, `isMuted`, `selectedVoiceURI` bền vững qua `localStorage` (`theodore_tts_settings_v1`).
+   - Lưu trữ tùy chọn `autoSpeak`, `isMuted`, `selectedVoiceURI` bền vững qua `localStorage` (`elis_tts_settings_v1`).
 
 2. **Bản đồ cấu hình giọng nói theo từng Khán giả AI (`persona-voice.config.ts`):**
    - **Bé Bắp (10 tuổi):** `pitch = 1.45`, `rate = 1.05` $\rightarrow$ Giọng trẻ con thanh cao, tò mò, nói lanh lợi.
@@ -49,17 +49,17 @@ Sử dụng chuẩn W3C **Web Speech API - SpeechSynthesis** tích hợp sẵn t
    - **Khán giả tùy chỉnh (Custom Persona):** Tự động suy ra `pitch` dựa vào độ tuổi và `rate` dựa vào mức độ hoài nghi (Skepticism Slider).
    - Hàm `cleanTextForSpeech` loại bỏ markdown, code, emoji và thẻ kỹ thuật trước khi đưa vào synthesizer.
 
-3. **Tích hợp vào Bục Giảng ([`FeynmanStageLiveRoom.tsx`](file:///d:/Theodore/src/pages/FeynmanStageLiveRoom.tsx)):**
+3. **Tích hợp vào Bục Giảng ([`FeynmanStageLiveRoom.tsx`](file:///D:/ELIS/src/pages/FeynmanStageLiveRoom.tsx)):**
    - Nút bật/tắt âm thanh AI: `Bật tiếng / Tắt tiếng (Mute/Unmute)`.
    - Tùy chọn `Tự động đọc phản hồi (Auto-speak)` khi AI gửi câu hỏi.
    - Nút icon loa nhỏ trên từng bong bóng chat của AI để người học có thể bấm nghe lại bất cứ lúc nào.
    - Khử nhiễu micro hai chiều: Bấm mic tự động dập tắt TTS đang phát để tránh micro thu lại tiếng AI.
 
-4. **Tích hợp vào Landing Page Live Trial ([`FeynmanLiveTrialModule.tsx`](file:///d:/Theodore/src/components/landing/FeynmanLiveTrialModule.tsx)):**
+4. **Tích hợp vào Landing Page Live Trial ([`FeynmanLiveTrialModule.tsx`](file:///D:/ELIS/src/components/landing/FeynmanLiveTrialModule.tsx)):**
    - Giọng đọc Bé Bắp tự động cất lên khi AI trả lời hoặc khi bấm nút "Nghe Bé Bắp nói" trên bong bóng chat.
    - Nút bật/tắt giọng Bé Bắp nhanh trên thanh tiêu đề Live Trial.
 
-5. **Trang Cấu hình ([`SettingsAndAIConfig.tsx`](file:///d:/Theodore/src/pages/SettingsAndAIConfig.tsx)):**
+5. **Trang Cấu hình ([`SettingsAndAIConfig.tsx`](file:///D:/ELIS/src/pages/SettingsAndAIConfig.tsx)):**
    - Dropdown chọn giọng tiếng Việt ưu tiên.
    - Bảng nghe thử mẫu giọng nói của 4 Persona mặc định (Bé Bắp, Chị Mai, Bác Năm, Shark Tuấn).
    - Công tắc Auto-Speak và Mute toàn hệ thống.

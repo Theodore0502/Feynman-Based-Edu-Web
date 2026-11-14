@@ -22,7 +22,7 @@ interface LogItem {
 
 function checkLogs() {
   console.log("================================================================================");
-  console.log("📋 THEODORE SYSTEM LOG INSPECTOR - KIỂM TRA NHẬT KÝ HỆ THỐNG");
+  console.log("📋 ELIS SYSTEM LOG INSPECTOR - KIỂM TRA NHẬT KÝ HỆ THỐNG");
   console.log("================================================================================\n");
 
   const logFilePath = path.resolve(process.cwd(), "logs/system_events.log");

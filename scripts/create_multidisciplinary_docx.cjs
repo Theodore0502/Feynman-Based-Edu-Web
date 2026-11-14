@@ -115,7 +115,7 @@ const multiDocs = [
 
 async function main() {
   const dirs = [
-    path.resolve("D:/Theodore/docs"),
+    path.resolve("D:/ELIS/docs"),
     path.resolve(__dirname, "../public/sample-documents/cntt"),
     path.resolve(__dirname, "../sample-documents/cntt")
   ];

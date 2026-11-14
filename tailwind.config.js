@@ -1,6 +1,6 @@
 /**
  * File: tailwind.config.js
- * Muc dich: Cau hinh Tailwind CSS cho du an Theodore Feynman Technique Stage theo phong cach pastel tham my.
+ * Muc dich: Cau hinh Tailwind CSS cho du an ELIS Feynman Technique Stage theo phong cach pastel tham my.
  * Thanh phan chinh:
  *   - content paths: Quet tat ca cac file trong src
  *   - theme colors: Tich hop bang mau pastel diu mat.

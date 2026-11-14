@@ -1,6 +1,6 @@
 /**
  * File: src/lib/supabase.ts
- * Mục đích: Khởi tạo kết nối Supabase Client Singleton cho ứng dụng Theodore Feynman Stage.
+ * Mục đích: Khởi tạo kết nối Supabase Client Singleton cho ứng dụng ELIS Feynman Stage.
  * Thành phần chính:
  *   - supabase: Đối tượng SupabaseClient toàn cục kết nối tới dự án gvhxqjoggnoyijtguvxb.
  * Props/Inputs: Không có.

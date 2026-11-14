@@ -87,7 +87,7 @@ export function getGMT7Time(date: Date = new Date()): FormattedGMT7Time {
   };
 }
 
-const STORAGE_AUDIT_KEY = "THEODORE_AUDIT_LOGS_V1";
+const STORAGE_AUDIT_KEY = "ELIS_AUDIT_LOGS_V1";
 const MAX_LOCAL_LOGS = 300;
 const memoryLogs: AuditLogData[] = [];
 

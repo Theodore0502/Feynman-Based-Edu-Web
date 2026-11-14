@@ -164,14 +164,14 @@ def create_document():
     doc.add_paragraph().paragraph_format.space_after = Pt(10)
 
     # -------------------------------------------------------------
-    # PHẦN 3: BẢNG TIÊU CHÍ ĐÁNH GIÁ (RUBRICS) CHUẨN THEODORE
+    # PHẦN 3: BẢNG TIÊU CHÍ ĐÁNH GIÁ (RUBRICS) CHUẨN ELIS
     # -------------------------------------------------------------
     h3 = doc.add_heading("III. BẢNG TIÊU CHÍ ĐÁNH GIÁ VÀ THẨM ĐỊNH (FEYNMAN RUBRICS)", level=1)
     h3.paragraph_format.space_before = Pt(18)
     h3.paragraph_format.space_after = Pt(8)
 
     p_rub = doc.add_paragraph(
-        "Hệ thống giáo dục Theodore cụ thể hóa lý thuyết Feynman thành bộ thang đo định lượng 4 chiều "
+        "Hệ thống giáo dục ELIS cụ thể hóa lý thuyết Feynman thành bộ thang đo định lượng 4 chiều "
         "để AI Agent và Kiểm định viên (Curator) thẩm định độ tinh thông của người học:"
     )
     p_rub.paragraph_format.space_after = Pt(10)
@@ -249,7 +249,7 @@ def create_document():
         cp.add_run(content)
 
     # -------------------------------------------------------------
-    # PHẦN 5: LỜI KẾT & QUY TRÌNH HỌC TẬP VỚI THEODORE
+    # PHẦN 5: LỜI KẾT & QUY TRÌNH HỌC TẬP VỚI ELIS
     # -------------------------------------------------------------
     h5 = doc.add_heading("V. TỔNG KẾT VÀ ỨNG DỤNG TRONG THỰC TIỄN", level=1)
     h5.paragraph_format.space_before = Pt(18)
@@ -263,7 +263,7 @@ def create_document():
         "mà là một kim chỉ nam rèn luyện tư duy phản biện và khả năng truyền đạt cả đời. "
         "Khi bạn buộc mình phải diễn giải mọi thứ một cách đơn giản, bạn đang dọn sạch sự mù mờ trong nhận thức "
         "và biến kiến thức của nhân loại thành tài sản trí tuệ vĩnh cửu của chính mình.\n\n"
-        "Nền tảng Theodore ra đời nhằm hiện thực hóa phương pháp này thông qua Bục giảng AI (Feynman Stage), "
+        "Nền tảng ELIS ra đời nhằm hiện thực hóa phương pháp này thông qua Bục giảng AI (Feynman Stage), "
         "giúp người học tương tác đa chiều với các nhân vật mô phỏng, nhận phản hồi tức thì và tiến bước trên con đường thấu suốt tri thức."
     )
 

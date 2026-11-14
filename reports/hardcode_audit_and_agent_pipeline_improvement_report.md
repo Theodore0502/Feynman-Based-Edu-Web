@@ -1,7 +1,7 @@
 # BÁO CÁO TOÀN DIỆN: RÀ SOÁT TÀN DƯ HARDCODE, CẢI THIỆN AI AGENT VÀ THIẾT LẬP HỆ THỐNG LOG
 
 **Thời điểm thực hiện:** 09/11/2026 18:35:00 (GMT+7)  
-**Dự án:** Theodore Feynman Stage (`theodore-feynman-stage`)  
+**Dự án:** ELIS Feynman Stage (`elis-feynman-stage`)  
 **Tác nhân thực hiện:** Antigravity AI Engineer  
 **Cơ sở dữ liệu:** Supabase PostgreSQL (`gvhxqjoggnoyijtguvxb`)  
 **Mô hình AI:** Gemini 3.1 Flash Lite (`gemini-3.1-flash-lite`)  
@@ -66,7 +66,7 @@ Qua 2 đợt quét toàn diện trên toàn bộ các tệp `.ts` và `.tsx` tro
 ## IV. TỔNG KẾT TRẠNG THÁI HỆ THỐNG
 
 1. **100% Giao diện đã kết nối Supabase:**
-   * Trang Luyện tập ([`StudyPrepLab.tsx`](file:///d:/Theodore/src/pages/StudyPrepLab.tsx)), Trang Thiết lập ([`StageSetup.tsx`](file:///d:/Theodore/src/pages/StageSetup.tsx)), và Trang Quản trị ([`AdminCurriculumManager.tsx`](file:///d:/Theodore/src/pages/admin/AdminCurriculumManager.tsx)) đã chuyển đổi hoàn toàn sang dữ liệu sống từ Supabase.
+   * Trang Luyện tập ([`StudyPrepLab.tsx`](file:///D:/ELIS/src/pages/StudyPrepLab.tsx)), Trang Thiết lập ([`StageSetup.tsx`](file:///D:/ELIS/src/pages/StageSetup.tsx)), và Trang Quản trị ([`AdminCurriculumManager.tsx`](file:///D:/ELIS/src/pages/admin/AdminCurriculumManager.tsx)) đã chuyển đổi hoàn toàn sang dữ liệu sống từ Supabase.
 2. **100% Mock AI đã được thay thế bằng Gemini 3.1 Flash Lite:**
    * Không còn bất kỳ câu trả lời dựng sẵn hay `setTimeout` giả mạo nào.
 3. **Biên dịch & Build:**

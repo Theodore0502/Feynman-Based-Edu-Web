@@ -1,12 +1,12 @@
 # Feynman-Based-Edu-Web
 
-**Theodore • Feynman Technique Stage** — Nền tảng học tập tương tác giúp người học hiểu sâu và ghi nhớ lâu bằng cách giảng lại kiến thức cho AI Agent theo phương pháp Feynman.
+**ELIS • Feynman Technique Stage** — Nền tảng học tập tương tác giúp người học hiểu sâu và ghi nhớ lâu bằng cách giảng lại kiến thức cho AI Agent theo phương pháp Feynman.
 
 ---
 
 ## 🌟 Tính Năng Nổi Bật
 
-1. **Học Qua Giảng Giải (Learning by Teaching):** Người học đóng vai trò người giảng dạy, AI đóng vai trò người nghe tò mò chưa biết gì (Đứa trẻ 10 tuổi, Chuyên viên trái ngành, Bác nông dân, Nhà đầu tư).
+1. **Học Qua Giảng Giải (Learning by Teaching):** Người học đóng vai trò chủ động giải thích kiến thức, AI đóng vai trò người nghe tò mò chưa biết gì (Đứa trẻ 10 tuổi, Chuyên viên trái ngành, Bác nông dân, Nhà đầu tư).
 2. **Kiến Trúc Tác Nhân 2 Tầng (2-Layer Agent Pipeline):**
    - **Tầng 1 (Background Analytical Engine):** Phân tích ngầm phát hiện thuật ngữ chuyên ngành chưa giải thích (`JargonDetector`), bước nhảy cóc tư duy (`LogicGapFinder`) và tính điểm mạch lạc (`ClarityEvaluator`).
    - **Tầng 2 (Persona Socratic Stream):** Phản hồi bằng câu hỏi Socrates ngắn gọn (1-2 câu) đúng với lăng kính thế giới quan của nhân vật.

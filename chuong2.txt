@@ -1,0 +1,124 @@
+CHƯƠNG 2: CƠ SỞ LÝ THUYẾT VÀ GIẢI PHÁP KỸ THUẬT
+
+2.1. Phương pháp học tập Feynman và Đối thoại Socrates
+
+2.1.1. Bốn bước của Kỹ thuật Feynman
+(Hình 2.1. Quy trình 4 bước của kỹ thuật học tập Feynman cổ điển)
+
+Kỹ thuật Feynman được phát triển dựa trên thói quen tự học nổi tiếng của nhà vật lý đoạt giải Nobel Richard Feynman. Bản chất của kỹ thuật này gồm 4 giai đoạn tuần hoàn:
+
+- Bước 1 (Chọn khái niệm): Người học xác định chính xác chủ đề kiến thức kỹ thuật cần làm chủ (ví dụ: Cơ chế cấp phát bộ nhớ Stack và Heap trong C/C++, mô hình mạng OSI/TCP-IP, hay tính chất ACID trong Hệ quản trị cơ sở dữ liệu).
+- Bước 2 (Giảng giải lại bằng ngôn ngữ bình dân): Người học chủ động đóng vai trò người truyền đạt, diễn giải lại khái niệm đó bằng ngôn ngữ đơn giản, mộc mạc nhất như đang giải thích cho một đứa trẻ 10 tuổi hoặc một người hoàn toàn trái ngành, không sử dụng các từ ngữ đao to búa lớn.
+- Bước 3 (Xác định lỗ hổng kiến thức): Khi gặp các câu hỏi vặn vẹo từ người nghe hoặc khi nhận thấy bản thân phải dựa dẫm vào một thuật ngữ phức tạp để nói vòng vo, người học ngay lập tức nhận diện được "điểm nghẽn" (bottleneck) và lỗ hổng trong tư duy của mình.
+- Bước 4 (Tái cấu trúc và Dùng phép ẩn dụ): Người học quay trở lại tài liệu gốc để nghiên cứu lại bản chất điểm nghẽn, sau đó sáng tạo ra một phép ẩn dụ đời thường trực quan (ví dụ: Bộ nhớ Stack giống như một chồng đĩa thức ăn, đĩa nào đặt vào sau cùng sẽ được lấy ra đầu tiên theo nguyên lý LIFO).
+
+2.1.2. Nghệ thuật Đối thoại Socrates (Socratic Dialogue)
+Phương pháp Socrates là hình thức tranh luận mang tính khai phóng tư duy bằng cách liên tục đặt ra các câu hỏi kích thích suy nghĩ và bóc tách các giả định tiềm ẩn. Thay vì trực tiếp giải thích hộ hoặc sửa sai một cách thụ động, người phản biện Socrates đóng vai trò truy vấn bản chất:
+- "Tại sao bạn lại cho rằng việc chuyển từ bước A sang bước B sẽ tối ưu hơn?"
+- "Nếu điều kiện ngược lại xảy ra trong môi trường thực tế thì hệ thống sẽ xử lý thế nào?"
+- "Khái niệm kỹ thuật bạn vừa nhắc tới, nếu giải thích bằng một cơ chế ngoài đời sống thì nó tương đương với việc gì?"
+
+Hệ thống ELIS kết hợp hài hòa hai phương pháp luận giáo dục này: Kỹ thuật Feynman đóng vai trò là kim chỉ nam định hướng cho người học (buộc phải bình dân hóa tri thức), trong khi Phương pháp Socrates đóng vai trò là động cơ kích hoạt tư duy cho AI (liên tục truy vấn, không bao giờ giảng thay, buộc người học phải tự hoàn thiện chuỗi lập luận).
+
+2.2. Mô hình ngôn ngữ lớn và Kỹ thuật Prompt Engineering
+
+2.2.1. Mô hình ngôn ngữ lớn (Google Gemini Flash-Lite)
+Các mô hình ngôn ngữ lớn hiện đại như Google Gemini Flash-Lite (phiên bản gemini-3.1-flash-lite) được huấn luyện trên hàng nghìn tỷ token văn bản, sở hữu khả năng nắm bắt ngữ nghĩa sâu sắc và khả năng suy luận logic linh hoạt. Với cửa sổ ngữ cảnh rộng (lên tới 1 triệu token), tốc độ sinh phản hồi cực nhanh (độ trễ mạng trung bình dưới 1.5 giây) và chi phí vận hành tối ưu, Gemini Flash-Lite là lựa chọn lý tưởng cho các ứng dụng giáo dục đòi hỏi tính tương tác đàm thoại thời gian thực.
+
+2.2.2. Kỹ thuật Prompt Engineering nâng cao
+Để biến một mô hình LLM đa năng thành một Khán giả Socratic nghiêm cẩn và am hiểu phương pháp sư phạm, hệ thống ELIS áp dụng các kỹ thuật Prompting tiên tiến:
+- Role Assignment & System Prompts chuyên biệt: Khóa chặt danh tính, lăng kính và phong thái phản ứng của từng nhân vật AI.
+- Ràng buộc xưng hô bất biến (Strict Pronoun Enforcement): Đưa ra các chỉ thị phủ định nghiêm ngặt (Negative Constraints) nhằm triệt tiêu hoàn toàn hiện tượng lẫn lộn vai vế trong giao tiếp tiếng Việt.
+- Kỹ thuật hợp nhất 1-lệnh (Unified Turn Call): Kết hợp tác vụ phân tích ngầm (Jargon/Gap/Clarity) và sinh lời thoại Socrates trong một yêu cầu duy nhất, giúp giảm hơn 60% lượng token tiêu thụ và triệt tiêu độ trễ mạng phát sinh từ việc gọi API tuần tự.
+- Structured JSON Output: Bắt buộc mô hình trả về đúng lược đồ JSON chuẩn mực (responseMimeType: "application/json"), phục vụ việc bóc tách song song cả câu thoại và các siêu dữ liệu phân tích học thuật.
+
+2.3. Kiến trúc tác nhân Socratic đa vai (Multi-Persona Architecture)
+Mỗi người học có một ngưỡng hiểu biết và phong cách tiếp thu khác nhau. Để cá nhân hóa trải nghiệm, ELIS xây dựng 4 hình tượng Khán giả AI chuyên biệt:
+
+Bảng 2.1. Bảng cấu hình lăng kính nhận thức và đặc trưng của 4 Persona AI trong ELIS
+---------------------------------------------------------------------------------------------------------------------------------------------
+Persona            | Danh xưng bắt buộc | Lăng kính nhận thức        | Phong cách phản biện Socratic      | Mục tiêu sư phạm
+---------------------------------------------------------------------------------------------------------------------------------------------
+Bé Bắp (10 tuổi)   | Xưng: "con"        | Trẻ thơ lớp 4: Đồ chơi    | Ngơ ngác, tò mò, hỏi "Ủa tại sao?",| Loại bỏ 100% biệt ngữ (ELI5).
+                   | Gọi: "chú/cô"      | Lego, truyện tranh, phim   | yêu cầu ví von với đồ chơi, kẹo    | Buộc người học phải dùng ngôn
+                   |                    | hoạt hình, kẹo bánh.       | bánh, sân bóng quen thuộc.         | từ bình dị, mộc mạc nhất.
+---------------------------------------------------------------------------------------------------------------------------------------------
+Chị Mai (29 tuổi)  | Xưng: "mình"       | Công sở văn phòng: Quản lý | Lịch thiệp, thực tế: Yêu cầu giải  | Gắn kết khái niệm kỹ thuật với
+                   | Gọi: "bạn"         | nhân sự (HR), JD, tuyển    | thích cơ chế kỹ thuật tương đương  | tính ứng dụng thực tế. Ngăn
+                   |                    | dụng, KPI, deadline, team. | với quy trình công việc ngoài đời. | chặn việc học vẹt lý thuyết suông.
+---------------------------------------------------------------------------------------------------------------------------------------------
+Bác Năm (58 tuổi)  | Xưng: "tui"        | Nông dân Nam Bộ: Ruộng     | Chất phác, mộc mạc: Đòi hỏi giải   | Trực quan hóa cơ chế vận hành.
+                   | Gọi: "cháu"        | đồng, cây lúa, con mương,  | thích cơ chế giống như việc tưới   | Rèn luyện tư duy liên tưởng thực
+                   |                    | tưới tiêu, mùa nước nổi.   | tiêu, gặt lúa đồng quê miền Tây.   | tiễn gần gũi, không dùng buzzword.
+---------------------------------------------------------------------------------------------------------------------------------------------
+Thầy Tuấn (45 tuổi)| Xưng: "thầy"       | Giảng viên IT lão luyện:   | Nghiêm khắc, đanh thép: Cắt ngang  | Chinh phục tầng sâu kỹ thuật,
+                   | Gọi: "em"          | Kiến trúc máy tính, RAM,   | từ đao to búa lớn, truy vấn bản    | bản chất hệ thống và tối ưu hóa.
+                   |                    | Cache, Big-O, Trade-offs.  | chất vận hành bên dưới (under hood)| Đạt chuẩn trình độ kỹ sư chuyên sâu.
+---------------------------------------------------------------------------------------------------------------------------------------------
+(Hình 2.3. Lăng kính thế giới quan của các Persona AI cốt lõi)
+
+2.4. Động cơ phân tích văn bản thời gian thực (Real-time Analytical Engine)
+Song song với việc sinh câu hỏi đối thoại, hệ thống kích hoạt một động cơ phân tích ngầm để lượng hóa chất lượng bài giải thích của người học:
+(Hình 2.2. Kiến trúc 2 tầng kết hợp phân tích ngầm và đối thoại Socratic)
+
+2.4.1. Nhận diện biệt ngữ chuyên môn (Jargon Detection)
+Một từ ngữ được hệ thống định nghĩa là "Biệt ngữ" (Jargon) nếu nó là thuật ngữ học thuật chuyên ngành mà người bình thường không thể nắm bắt nếu chưa được giải thích (ví dụ: Con trỏ, Đệ quy, Deadlock, Bất biến, Độ trễ mạng). Động cơ tiến hành kiểm tra theo quy tắc:
+- isExplainedSimply = TRUE: Nếu thuật ngữ đi kèm định nghĩa bình dân, ví dụ cụ thể hoặc hình ảnh ví von trực quan.
+- isExplainedSimply = FALSE: Nếu thuật ngữ được nói lướt qua hoặc sử dụng mặc định như một điều hiển nhiên mà không được bóc tách.
+Các thuật ngữ chưa được giải thích sẽ được hệ thống đánh dấu nổi bật trên giao diện thời gian thực để người học nhận biết và kịp thời điều chỉnh cách diễn đạt.
+
+2.4.2. Phát hiện bước nhảy cóc tư duy (Logic Gap Analysis)
+Nhiều sinh viên thường mắc lỗi suy luận: nêu tiền đề A rồi nhảy vội sang kết luận B mà bỏ qua mắt xích chuyển giao logic cần thiết (ví dụ: khẳng định "Dùng con trỏ sẽ làm chương trình chạy nhanh hơn" nhưng không giải thích được vì sao truyền địa chỉ ô nhớ lại tiết kiệm chi phí sao chép dữ liệu trên bộ nhớ RAM). Bộ phát hiện LogicGapFinder tự động trích xuất các lỗ hổng theo cấu trúc bộ ba chuẩn hóa:
+  LogicGap = < Nhận định (Claim), Mắt xích thiếu (Missing Link), Mức độ nghiêm trọng (Severity: LOW / MEDIUM / HIGH) >
+
+2.4.3. Thuật toán đo lường độ sáng rõ ngôn từ (Clarity Scoring)
+Điểm sáng rõ ngôn từ (Clarity Score, ký hiệu là C) dao động trên thang điểm từ 0 đến 100 điểm, được lượng hóa dựa trên 3 thành phần toán học:
+  C = w1 * S_analogy + w2 * (100 - P_jargon) + w3 * S_logic
+
+Trong đó:
+- S_analogy (Trọng số w1 = 0.4): Điểm số đánh giá tính trực quan và khả năng sáng tạo phép ẩn dụ đời thường (đạt từ 85 đến 100 điểm nếu có hình tượng so sánh đắt giá).
+- P_jargon (Trọng số w2 = 0.3): Điểm phạt tỷ lệ thuận với số lượng biệt ngữ chuyên ngành chưa được giải thích, xác định theo công thức:
+    P_jargon = min(100, n_unexplained * 20)
+  (Trong đó n_unexplained là số lượng biệt ngữ học thuật chưa được bình dân hóa).
+- S_logic (Trọng số w3 = 0.3): Điểm số đánh giá tính liên tục và mạch lạc của chuỗi suy luận, bị trừ điểm tương ứng với số lượng và mức độ nghiêm trọng của các bước nhảy cóc tư duy.
+
+2.5. Công nghệ nhận diện và tổng hợp giọng nói hai chiều (Web Speech STT/TTS)
+Để đem lại trải nghiệm sống động như đang thuyết trình trước khán phòng thực tế, hệ thống ELIS tích hợp công nghệ giọng nói không độ trễ:
+- Chuyển giọng nói sang văn bản (STT): Khai thác Browser Native webkitSpeechRecognition vận hành trực tiếp trên nhân Chromium. Ưu điểm nổi bật là độ trễ xử lý xấp xỉ 0ms, không tiêu tốn chi phí gọi API máy chủ trung gian và bảo mật tuyệt đối luồng dữ liệu thoại của người dùng. Hệ thống ứng dụng giải pháp bộ đệm Base-text offset giúp triệt tiêu hoàn toàn lỗi lặp từ khi nói liên tục, kết hợp lệnh abort() ngắt kết nối micro tức thì khi dừng phiên.
+- Tổng hợp giọng nói từ văn bản (TTS): Khai thác SpeechSynthesisUtterance với các thông số cao độ (pitch), tốc độ đọc (rate) và giọng nói tiếng Việt chuẩn (vi-VN) được tinh chỉnh riêng cho từng nhân vật (Bé Bắp có giọng trong trẻo với nhịp điệu nhanh; Thầy Tuấn có giọng trầm ổn định, đĩnh đạc).
+
+2.6. Khung chương trình đào tạo chuẩn hóa ba cấp độ và Cơ sở dữ liệu Supabase
+Nhằm gắn kết chặt chẽ với chương trình đào tạo kỹ sư Công nghệ Phần mềm của Trường Đại học Điện lực (EPU), hệ thống thiết kế mô hình dữ liệu 3 cấp độ (Three-Tier Curriculum Architecture) quản lý trên hệ quản trị cơ sở dữ liệu Supabase PostgreSQL:
+- Tầng 1 - Khối ngành (Academic Domains): Đại diện bởi dom-it (Chương trình đào tạo Công nghệ Thông tin chuẩn).
+- Tầng 2 - Học phần đặc thù (Academic Subjects): Gồm 37 môn học chuyên ngành cốt lõi (Kiến trúc máy tính, Nguyên lý hệ điều hành, Cơ sở dữ liệu, Cấu trúc dữ liệu và giải thuật, Mạng máy tính, An toàn thông tin, Trí tuệ nhân tạo, v.v.).
+- Tầng 3 - Bài giảng chi tiết (Academic Topics/Lectures): Mỗi môn học được chuẩn hóa thành 15 bài học chuyên sâu, tạo thành kho tri thức chuẩn hóa với tổng cộng 555 bài giảng.
+- Toàn bộ dữ liệu được quản lý đồng bộ qua 12 bảng quan hệ chặt chẽ: academic_domains, academic_subjects, domain_subjects (liên kết nhiều-nhiều), academic_topics, user_progress, sessions, session_messages, evaluation_reports, jargon_vault_cards, profiles, user_ai_configs và audit_logs.
+
+2.7. Động cơ duy trì thói quen học tập (Streak Engine, XP và Gamification)
+Để duy trì động lực rèn luyện bền bỉ cho sinh viên, hệ thống tích hợp các cơ chế Game hóa (Gamification) hiện đại:
+- Động cơ chuỗi học tập (Streak Engine): Theo dõi chuỗi ngày thực hành giảng giải liên tục dựa trên mốc thời gian ISO chuẩn, tự động đồng bộ hóa trên mọi thiết bị.
+- Ngọn lửa tiến trình (Progressive Flame Animation): Hiệu ứng ngọn lửa biến đổi trực quan theo thời gian thực: ngọn lửa đỏ cam rực rỡ ở giai đoạn khởi động (1-2 ngày), chuyển sang ngọn lửa xanh lam nhiệt huyết (3-6 ngày) và bùng cháy thành ngọn lửa hoàng kim rực rỡ khi vượt mốc 7 ngày liên tục.
+- Hệ thống XP và Cấp độ học thuật: Người học tích lũy điểm kinh nghiệm (XP) sau mỗi phiên giảng đài đạt điểm sáng rõ cao hoặc sau khi vượt qua thử thách phản xạ nhanh 60 giây (Quick Drill Studio), từng bước thăng hạng từ "Tập sự Feynman" lên "Bậc thầy Khảo thí".
+- Thuật toán lặp lại ngắt quãng (SM-2 Spaced Repetition): Tự động tính toán chu kỳ ôn tập tối ưu cho từng thẻ thuật ngữ trong Kho Từ Vựng (Vault), đảm bảo kiến thức được củng cố vào đúng thời điểm chuẩn bị suy giảm trí nhớ.
+
+2.8. Danh mục công nghệ và thư viện kỹ thuật sử dụng trong dự án ELIS
+
+Bảng 2.2. Danh mục công nghệ và thư viện kỹ thuật sử dụng trong hệ thống ELIS
+---------------------------------------------------------------------------------------------------------------------------------------------
+Công nghệ / Thư viện       | Phiên bản       | Vai trò kỹ thuật trong hệ sinh thái ELIS
+---------------------------------------------------------------------------------------------------------------------------------------------
+React                      | 18.3.1          | Thư viện UI cốt lõi, quản lý vòng đời component và Virtual DOM
+TypeScript                 | 5.6.3           | Định kiểu tĩnh an toàn, ngăn ngừa lỗi runtime cho toàn bộ codebase
+Tailwind CSS               | 3.4.14          | Thiết kế giao diện phong cách Pastel thẩm mỹ, hỗ trợ responsive
+Vite                       | 5.4.21          | Công cụ build frontend tốc độ cao, tối ưu dung lượng và hot-reload
+Supabase (PostgreSQL)      | 2.119.0         | Cơ sở dữ liệu đám mây lưu trữ 37 môn học, 555 bài giảng và User Progress
+Google Gemini API          | 3.1 Flash-Lite  | Mô hình ngôn ngữ lớn thực thi Pipeline hợp nhất Socratic & Analytics
+Web Speech API             | Native Browser  | Công nghệ nhận dạng STT và phát âm TTS thời gian thực không độ trễ
+Zustand                    | 4.5.5           | Quản lý state toàn cục nhẹ nhàng, phân tách ranh giới rõ ràng
+React Force Graph 2D & D3  | 1.29.2 / 3.0.1  | Trực quan hóa mạng lưới đồ thị tri thức môn học (Knowledge Graph)
+Lucide React               | 0.453.0         | Bộ biểu tượng vector hiện đại, đồng bộ hóa thẩm mỹ toàn hệ thống
+Sonner                     | 2.0.8           | Hệ thống thông báo toast hiện đại, không gây chặn luồng người dùng
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+2.9. Kết luận chương 2
+Chương 2 đã thiết lập một nền tảng cơ sở lý luận sư phạm vững chắc và giải pháp kỹ thuật công nghệ toàn diện cho đề tài. Sự kết hợp giữa Kỹ thuật Feynman, Đối thoại Socrates, động cơ phân tích ngầm 2 tầng, công nghệ tương tác giọng nói Web Speech STT/TTS và kho dữ liệu học thuật 37 môn CNTT trên Supabase đã cấu thành một giải pháp EdTech hoàn chỉnh, làm tiền đề vững chắc cho quá trình triển khai chi tiết và đánh giá thực nghiệm được trình bày trong Chương 3.

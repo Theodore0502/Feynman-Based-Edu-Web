@@ -225,7 +225,7 @@ export const TopHeader: React.FC<TopHeaderProps> = () => {
           <button
             onClick={() => setShowUserMenu(!showUserMenu)}
             className="flex items-center gap-1.5 p-0.5 rounded-full ring-2 ring-[#7286D3]/20 hover:ring-[#7286D3]/50 transition-all cursor-pointer"
-            title={`${user?.fullName} (${isAdmin ? "Quản Trị Viên" : "Người Giảng"})`}
+            title={`${user?.fullName} (${isAdmin ? "Quản Trị Viên" : "Người Học"})`}
           >
             <img
               src={
@@ -262,7 +262,7 @@ export const TopHeader: React.FC<TopHeaderProps> = () => {
                         : "bg-blue-100 text-blue-700"
                     }`}
                   >
-                    {isAdmin ? "🛡️ Quản Trị Viên (Admin)" : "🎓 Người Giảng (Learner)"}
+                    {isAdmin ? "🛡️ Quản Trị Viên (Admin)" : "🎓 Người Học (Learner)"}
                   </span>
                 </div>
 
@@ -276,7 +276,7 @@ export const TopHeader: React.FC<TopHeaderProps> = () => {
                 >
                   <div className="flex items-center gap-2">
                     <Sliders className="w-3.5 h-3.5 text-[#7286D3]" />
-                    <span>Đổi sang {isAdmin ? "Người Giảng" : "Quản Trị"}</span>
+                    <span>Đổi sang {isAdmin ? "Người Học" : "Quản Trị"}</span>
                   </div>
                   <span className="text-[10px] text-slate-400">1-click</span>
                 </button>

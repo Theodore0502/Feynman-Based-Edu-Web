@@ -1,7 +1,7 @@
 /**
  * File: src/hooks/useGamificationStore.ts
  * Purpose: Persistent Zustand store for User Streaks, XP progression, and badges.
- * Stored in localStorage key: "theodore_gamification".
+ * Stored in localStorage key: "elis_gamification".
  */
 
 import { create } from "zustand";
@@ -150,7 +150,7 @@ export const useGamificationStore = create<GamificationStore>()(
       },
     }),
     {
-      name: "theodore_gamification",
+      name: "elis_gamification",
     }
   )
 );

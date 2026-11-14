@@ -123,7 +123,7 @@ export const QUICK_ACCOUNTS_LIST: QuickAccountItem[] = [
   // 3 Tài khoản mẫu có sẵn
   {
     key: "learn123",
-    name: "Nguyễn Giảng Viên",
+    name: "Nguyễn Người Học",
     username: "learn123",
     email: "learn123@elis.edu.vn",
     password: "123123",

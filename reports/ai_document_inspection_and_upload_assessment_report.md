@@ -1,7 +1,7 @@
 # BÁO CÁO KỸ THUẬT: CẢI TỔ HỆ THỐNG AI ĐỌC HIỂU TÀI LIỆU, ĐÁNH GIÁ CHUẨN HỌC THUẬT & TỐI GIẢN GIAO DIỆN ĐỐI SOÁT
 
 **Thời điểm lập báo cáo:** 14/11/2026 (GMT+7)  
-**Dự án:** Theodore Feynman Stage (`theodore-feynman-stage`)  
+**Dự án:** ELIS Feynman Stage (`elis-feynman-stage`)  
 **Tác nhân thực hiện:** Antigravity AI Engineering Agent  
 **Cơ sở dữ liệu:** Supabase PostgreSQL (`gvhxqjoggnoyijtguvxb`)  
 **Mô hình AI chủ đạo:** Gemini 3.1 Flash Lite (`gemini-3.1-flash-lite`)  
@@ -30,7 +30,7 @@ Trong quá trình người dùng thử nghiệm thực tế tại Trung tâm T�
 
 ---
 
-## II. ĐỐI SOÁT VÀ TUÂN THỦ CÁC QUY TẮC DỰ ÁN (`D:\Theodore\.agents\rules`)
+## II. ĐỐI SOÁT VÀ TUÂN THỦ CÁC QUY TẮC DỰ ÁN (`D:/ELIS\.agents\rules`)
 
 Hệ thống đã rà soát toàn bộ các quy định tại thư mục `.agents/rules` và tuân thủ nghiêm ngặt trong suốt quá trình triển khai:
 
@@ -39,7 +39,7 @@ Hệ thống đã rà soát toàn bộ các quy định tại thư mục `.agent
 | **`no-hardcoded-data-supabase-source-of-truth.md`** | Cấm tuyệt đối hardcode dữ liệu tĩnh; Supabase là nguồn chân lý duy nhất (Single Source of Truth). Không lưu dữ liệu cô lập tại local. | **Tuân thủ 100%**: Danh mục 8 Ngành và 37 Môn học được đồng bộ động trực tiếp từ Supabase qua `TaxonomyClassifier.syncSystemTaxonomy()`. Không sử dụng danh sách hằng số cứng. |
 | **`documentation-standards.md`** | Bắt buộc có khối File Header Comment ở đầu mỗi file mã nguồn (.ts, .tsx, .py, .sql) mô tả mục đích, thành phần chính, dependencies. | **Tuân thủ 100%**: Cả `fast-document-scanner.ts` và `MaterialUploadHub.tsx` đều duy trì khối docstring chuẩn mực ở đầu file. |
 | **`git-workflow.md`** | Tuyệt đối cấm tự động `git push` lên remote khi chưa có yêu cầu rõ ràng từ người dùng. Chỉ thực hiện thao tác Git cục bộ (`add`, `commit`, `status`). | **Tuân thủ 100%**: Ghi nhận và cố định quy trình cam kết: Mọi thay đổi lưu trữ cục bộ (`git commit`), chỉ đẩy lên remote khi người dùng chỉ định. |
-| **`ui-hero-banner-standard.md`** | Tiêu chuẩn Hero Banner 3 khối đồng bộ (Container gradient, linh vật Theodore bay nổi ở giữa, thẻ widget bên phải). | **Tuân thủ 100%**: `MaterialUploadHub.tsx` sử dụng thành phần dùng chung `PageHeroBanner` đảm bảo tính nhất quán toàn hệ thống. |
+| **`ui-hero-banner-standard.md`** | Tiêu chuẩn Hero Banner 3 khối đồng bộ (Container gradient, linh vật ELIS bay nổi ở giữa, thẻ widget bên phải). | **Tuân thủ 100%**: `MaterialUploadHub.tsx` sử dụng thành phần dùng chung `PageHeroBanner` đảm bảo tính nhất quán toàn hệ thống. |
 | **Zero-Icons Rule** (Quy chuẩn thiết kế riêng) | Cấm tuyệt đối dùng thẻ SVG hoặc thư viện Lucide React trong các khối tính năng mới. | **Tuân thủ 100%**: Giao diện chỉ sử dụng ký tự phân cách typographic (`-`, `[XÓA]`, `•`), thẻ badges màu, và typography tiêu chuẩn Tailwind CSS. |
 
 ---
@@ -123,8 +123,8 @@ npm run build
 ## V. TỔNG KẾT VÀ BÀN GIAO
 
 1. **Trạng thái tệp mã nguồn:**
-   - [`src/lib/services/fast-document-scanner.ts`](file:///d:/Theodore/src/lib/services/fast-document-scanner.ts): Đã cập nhật đầy đủ schema, prompt, parser, truncation guard và fallback an toàn.
-   - [`src/pages/MaterialUploadHub.tsx`](file:///d:/Theodore/src/pages/MaterialUploadHub.tsx): Đã cập nhật giao diện thẻ thẩm định học thuật, box mục tiêu cần đạt, danh sách kiến thức gạch đầu dòng `-`, loại bỏ dòng mô hình, giữ vững quy chuẩn Zero-Icons và layout 2 cột cố định.
+   - [`src/lib/services/fast-document-scanner.ts`](file:///D:/ELIS/src/lib/services/fast-document-scanner.ts): Đã cập nhật đầy đủ schema, prompt, parser, truncation guard và fallback an toàn.
+   - [`src/pages/MaterialUploadHub.tsx`](file:///D:/ELIS/src/pages/MaterialUploadHub.tsx): Đã cập nhật giao diện thẻ thẩm định học thuật, box mục tiêu cần đạt, danh sách kiến thức gạch đầu dòng `-`, loại bỏ dòng mô hình, giữ vững quy chuẩn Zero-Icons và layout 2 cột cố định.
 2. **Tuân thủ quy tắc dự án:**
    - 100% dữ liệu đồng bộ từ Supabase (`no-hardcoded-data`).
    - 100% tuân thủ cấu trúc comment header (`documentation-standards`).

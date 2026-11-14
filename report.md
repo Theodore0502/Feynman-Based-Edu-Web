@@ -9,8 +9,8 @@ BÁO CÁO THỰC TẬP TỐT NGHIỆP
 ĐỀ TÀI: NGHIÊN CỨU VÀ XÂY DỰNG HỆ THỐNG CHATBOT HỎI ĐÁP ĐA TÀI LIỆU DỰA TRÊN RAG
 
 Giảng viên hướng dẫn	: TS. LÊ HOÀN
-Sinh viên thực hiện	: ĐÀO DUY QUYỀN
-Mã sinh viên	: 22810310231
+Sinh viên thực hiện	: NGUYỄN HOÀNG THANH TÙNG
+Mã sinh viên	: 22810310248
 Ngành	: CÔNG NGHỆ THÔNG TIN
 Chuyên ngành	: CÔNG NGHỆ PHẦN MỀM
 Lớp	: D17CNPM4
@@ -25,13 +25,13 @@ Hà Nội, tháng 11 năm 2026
 ĐỀ CƯƠNG THỰC TẬP TỐT NGHIỆP.
 1. Tên đề tài: Nghiên cứu và xây dựng hệ thống chatbot hỏi đáp đa tài liệu dựa trên RAG.
 2. Sinh viên thực hiện:
-		Họ và tên: Đào Duy Quyền		MSSV: 22810310231
-		Số điện thoại: 0868491865		Email: quyenne3704@gmail.com
-		Vị trí thực tập: 
+		Họ và tên: Nguyễn Hoàng Thanh Tùng		MSSV: 22810310248
+		Số điện thoại: 0969386663		Email: tung2004nguyen52@gmail.com
+		Vị trí thực tập: Thực tập sinh Trí tuệ nhân tạo
 3. Giảng viên hướng dẫn:
 		Họ và tên: Lê Hoàn			Học vị: Tiến Sĩ
 		Số điện thoại: 0918301081		Email: hoanle@epu.edu.vn
-		Đơn vị công tác: Khoa Điện Toán và Công Nghệ Số Năng Lượng, Trường Đại Học Điện lực.
+		Đơn vị công tác: Khoa Công nghệ thông tin, Trường Đại Học Điện lực.
 4. Mô tả tóm tắt đề tài 
 Đề tài nghiên cứu kỹ thuật Retrieval-Augmented Generation (RAG) và áp dụng để xây dựng hệ thống chatbot hỏi đáp đa tài liệu (Streamlit, LangChain, ChromaDB, Groq). Hệ thống cho phép người dùng tải lên các tệp PDF, DOCX, PPTX, CSV, XLSX, TXT và đặt câu hỏi bằng ngôn ngữ tự nhiên; câu trả lời được sinh dựa trên nội dung tài liệu, kèm trích dẫn nguồn. Các thành phần chính gồm: truy xuất đa ngôn ngữ hỗ trợ tiếng Việt (multilingual-e5 kết hợp BM25), xếp hạng lại bằng cross-encoder hợp nhất với thứ hạng lai, ghi nhớ hội thoại, mô tả hình ảnh trong PDF bằng mô hình thị giác - ngôn ngữ, prompt chống ảo giác, lưu chỉ mục bền vững. Điểm mở rộng của đề tài so với RAG thông thường: (1) chế độ Agent, trong đó LLM tự chọn công cụ - tra cứu tài liệu, truy vấn bảng dữ liệu, máy tính - để trả lời các câu hỏi cần tổng hợp và tính toán; (2) phát hiện mâu thuẫn giữa các tài liệu, cả sau từng câu trả lời lẫn khi rà soát toàn bộ kho tài liệu; (3) module đánh giá định lượng gồm so sánh 6 cấu hình truy xuất (ablation) và so sánh RAG cơ bản với Agent theo từng nhóm câu hỏi.
 5. Nội dung báo cáo thực tập:
@@ -225,7 +225,7 @@ Và lời cuối cùng, em xin bày tỏ lòng chân thành và biết ơn tới
 Sinh viên thực hiện
 
 
-Đào Duy Quyền
+Nguyễn Hoàng Thanh Tùng
  
 LỜI NÓI ĐẦU
 Các mô hình ngôn ngữ lớn (Large Language Model - LLM) như GPT, Llama hay Qwen có thể trả lời câu hỏi bằng ngôn ngữ tự nhiên rất mạch lạc. Tuy nhiên, trong doanh nghiệp, mô hình không biết gì về quy chế, sổ tay hay báo cáo nội bộ, và khi không biết thì có xu hướng “bịa” ra câu trả lời nghe rất thuyết phục.

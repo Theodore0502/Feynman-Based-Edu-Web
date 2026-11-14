@@ -1772,7 +1772,7 @@ RAW_TOPICS: List[TopicDefinition] = [
 def fetch_wikipedia_metadata(client: httpx.Client, topic: TopicDefinition) -> None:
     """Fetches summary, canonical page URL, and thumbnail from Wikipedia REST API."""
     url = f"https://en.wikipedia.org/api/rest_v1/page/summary/{topic.wikipedia_slug}"
-    headers = {"User-Agent": "TheodoreFeynmanAcademic/1.0 (academic-enrichment@theodore.edu)"}
+    headers = {"User-Agent": "ELISFeynmanAcademic/1.0 (academic-enrichment@elis.edu)"}
     try:
         response = client.get(url, headers=headers, timeout=10.0)
         if response.status_code == 200:

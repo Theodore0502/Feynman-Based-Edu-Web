@@ -35,25 +35,25 @@ flowchart TD
 ## 2. Chi Tiết Thực Hiện Từng Phân Hệ
 
 ### Phân Hệ 1: Cập Nhật Sidebar & Routes
-- Cập nhật [`src/config/routes.config.ts`](file:///d:/Theodore/src/config/routes.config.ts):
+- Cập nhật [`src/config/routes.config.ts`](file:///D:/ELIS/src/config/routes.config.ts):
   - Đổi `STUDY: "/study"` thành `LECTURES: "/lectures"`.
   - Đổi `STAGE: "/stage"`.
   - 7 mục: `LayoutDashboard`, `BookOpen`, `Mic`, `Bot`, `Network`, `Bookmark`, `Settings`.
-- Cập nhật [`src/components/layout/AppSidebar.tsx`](file:///d:/Theodore/src/components/layout/AppSidebar.tsx):
+- Cập nhật [`src/components/layout/AppSidebar.tsx`](file:///D:/ELIS/src/components/layout/AppSidebar.tsx):
   - Header thương hiệu: **"KHÔNG GIAN FEYNMAN"**.
   - Bỏ nhãn "Bước 1, Bước 2".
   - Thêm icon `Bot`, `Bookmark`.
-- Cập nhật [`src/App.tsx`](file:///d:/Theodore/src/App.tsx):
+- Cập nhật [`src/App.tsx`](file:///D:/ELIS/src/App.tsx):
   - Tuyến đường `/lectures`, `/lectures/:domainSlug`, `/lectures/:domainSlug/:subjectSlug`.
   - Alias `/stage` $\rightarrow$ redirect hoặc render `StageSetup`.
 
 ### Phân Hệ 2: Nâng Cấp Schema & Seed Data
-- Cập nhật [`prisma/schema.prisma`](file:///d:/Theodore/prisma/schema.prisma):
+- Cập nhật [`prisma/schema.prisma`](file:///D:/ELIS/prisma/schema.prisma):
   - Bổ sung model `AcademicSubject` với `domainId`, `name`, `slug`, `description`, `orderIndex`, `difficultyLevel`.
   - Bổ sung `subjectId` và `orderIndex` cho `AcademicTopic`.
-- Cập nhật [`src/types/catalog.types.ts`](file:///d:/Theodore/src/types/catalog.types.ts):
+- Cập nhật [`src/types/catalog.types.ts`](file:///D:/ELIS/src/types/catalog.types.ts):
   - Định nghĩa interface `AcademicSubject` và `LectureStatus` (`NOT_STARTED` | `IN_PROGRESS` | `COMPLETED` | `NEEDS_REVIEW`).
-- Xây dựng dữ liệu phong phú tại [`src/data/academic-catalog.data.ts`](file:///d:/Theodore/src/data/academic-catalog.data.ts):
+- Xây dựng dữ liệu phong phú tại [`src/data/academic-catalog.data.ts`](file:///D:/ELIS/src/data/academic-catalog.data.ts):
   - 8 Nhóm ngành:
     1. Khoa Học Máy Tính & Kỹ Thuật Phần Mềm
     2. Toán Học Ứng Dụng & Giải Tích
@@ -66,7 +66,7 @@ flowchart TD
   - Mỗi ngành có 4–5 Môn học, mỗi môn có 5–8 Bài giảng với đầy đủ trạng thái và điểm số mẫu.
 
 ### Phân Hệ 3: Thiết Kế Giao Diện 3 Tầng Cho `/lectures`
-- Component chính: [`src/pages/LecturesExplorer.tsx`](file:///d:/Theodore/src/pages/LecturesExplorer.tsx) (hoặc cụm component trong `src/components/lectures/`):
+- Component chính: [`src/pages/LecturesExplorer.tsx`](file:///D:/ELIS/src/pages/LecturesExplorer.tsx) (hoặc cụm component trong `src/components/lectures/`):
   - **Thanh Breadcrumb:** `Bài Giảng` > `[Tên Ngành]` > `[Tên Môn]` cho phép quay ngược cấp nhanh 1-click.
   - **Cấp 1 - `DomainGrid`:** Lưới 4 cột, card nhóm ngành hiển thị Icon, Tên ngành, Số môn, Số bài giảng, Thanh tiến độ hoàn thành (%).
   - **Cấp 2 - `SubjectGrid`:** Lưới 4 cột (thứ tự 1 2 3 4 / 5 6 7 8), card môn học hiển thị STT, Tên môn, Mô tả ngắn, Badge độ khó, Tiến độ học `Đã học X/Y bài`.

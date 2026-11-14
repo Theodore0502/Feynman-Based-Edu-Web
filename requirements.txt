@@ -1,5 +1,5 @@
 # ==============================================================================
-# Theodore - Backend Python Dependencies
+# ELIS - Backend Python Dependencies
 # ==============================================================================
 
 # Core Framework & Server

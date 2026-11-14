@@ -23,7 +23,7 @@ import {
 
 export type { QuickDrillEvaluationInput, QuickDrillEvaluationResult };
 
-const STORAGE_DRILL_KEY = "THEODORE_DRILL_QUESTIONS_V2";
+const STORAGE_DRILL_KEY = "ELIS_DRILL_QUESTIONS_V2";
 
 export interface DrillFilterOptions {
   personaId?: string;

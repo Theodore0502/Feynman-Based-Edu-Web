@@ -14,7 +14,7 @@ import {
 } from "@/config/persona-voice.config";
 import { SystemLogger } from "@/lib/services/system-logger";
 
-const STORAGE_TTS_KEY = "theodore_tts_settings_v1";
+const STORAGE_TTS_KEY = "elis_tts_settings_v1";
 
 interface TTSSettingsState {
   isMuted: boolean;

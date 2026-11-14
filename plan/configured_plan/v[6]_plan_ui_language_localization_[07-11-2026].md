@@ -75,6 +75,6 @@ Execution Sequence: **Navigation & Layout Components First**, followed by **Lear
   - Breadcrumb: `KHÔNG GIAN LÀM VIỆC / [TÊN TRANG]`
   - Quick action: `Thử Thách 60 Giây`
   - Streak: `14 Ngày Liên Tiếp`
-  - Role pills: `🎓 Người Giảng` / `🛡️ Quản Trị Viên`
+  - Role pills: `🎓 Người Học` / `🛡️ Quản Trị Viên`
 - **Technical & Academic Term Preservation:**
   - Preserved standard international and algorithmic terms: *Feynman, Ground Truth, Jargon, Rubric, Flashcard, SM-2, Prompt, Token, LLM, Vector, Graph Node, CNN, YOLO, B-Tree, Dijkstra, SVD, ResNet, ViT*.

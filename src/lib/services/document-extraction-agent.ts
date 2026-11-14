@@ -63,7 +63,7 @@ export interface ExtractedLessonDraft {
   validatedAt?: string;
 }
 
-const STORAGE_KEY = "theodore_curator_lesson_drafts";
+const STORAGE_KEY = "elis_curator_lesson_drafts";
 
 export const DocumentExtractionAgent = {
   /**

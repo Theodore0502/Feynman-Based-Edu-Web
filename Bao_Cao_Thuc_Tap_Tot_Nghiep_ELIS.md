@@ -6,11 +6,11 @@ KHOA ĐIỆN TOÁN VÀ CÔNG NGHỆ SỐ NĂNG LƯỢNG
 
 # BÁO CÁO THỰC TẬP TỐT NGHIỆP
 
-**ĐỀ TÀI: NGHIÊN CỨU VÀ XÂY DỰNG NỀN TẢNG HỌC TẬP TƯƠNG TÁC THỜI GIAN THỰC DỰA TRÊN PHƯƠNG PHÁP FEYNMAN VÀ HỆ THỐNG TÁC NHÂN SOCRATIC AI**
+**ĐỀ TÀI: NGHIÊN CỨU VÀ XÂY DỰNG HỆ THỐNG CHATBOT HỎI ĐÁP ĐA TÀI LIỆU DỰA TRÊN RAG**
 
 - **Giảng viên hướng dẫn**: TS. LÊ HOÀN
-- **Sinh viên thực hiện**: [HỌ VÀ TÊN SINH VIÊN]
-- **Mã sinh viên**: [MÃ SINH VIÊN]
+- **Sinh viên thực hiện**: NGUYỄN HOÀNG THANH TÙNG
+- **Mã sinh viên**: 22810310248
 - **Ngành**: CÔNG NGHỆ THÔNG TIN
 - **Chuyên ngành**: CÔNG NGHỆ PHẦN MỀM
 - **Lớp**: D17CNPM4
@@ -22,12 +22,12 @@ KHOA ĐIỆN TOÁN VÀ CÔNG NGHỆ SỐ NĂNG LƯỢNG
 
 ## ĐỀ CƯƠNG THỰC TẬP TỐT NGHIỆP
 
-1. **Tên đề tài**: Nghiên cứu và xây dựng nền tảng học tập tương tác thời gian thực dựa trên phương pháp Feynman và hệ thống tác nhân Socratic AI (Theodore Feynman Stage).
+1. **Tên đề tài**: Nghiên cứu và xây dựng hệ thống chatbot hỏi đáp đa tài liệu dựa trên RAG.
 2. **Sinh viên thực hiện**:
-   - Họ và tên: [HỌ VÀ TÊN SINH VIÊN]1.2.2. Yêu cầu chức năng
-   - MSSV: [MÃ SINH VIÊN]
-   - Số điện thoại: [SỐ ĐIỆN THOẠI]
-   - Email: [EMAIL SINH VIÊN]
+   - Họ và tên: Nguyễn Hoàng Thanh Tùng
+   - MSSV: 22810310248
+   - Số điện thoại: 0969386663
+   - Email: tung2004nguyen52@gmail.com
    - Lớp: D17CNPM4
    - Chuyên ngành: Công nghệ Phần mềm
 3. **Giảng viên hướng dẫn**:
@@ -35,7 +35,7 @@ KHOA ĐIỆN TOÁN VÀ CÔNG NGHỆ SỐ NĂNG LƯỢNG
    - Học vị: Tiến Sĩ
    - Số điện thoại: 0918301081
    - Email: hoanle@epu.edu.vn
-   - Đơn vị công tác: Khoa Điện Toán và Công Nghệ Số Năng Lượng, Trường Đại học Điện lực.
+   - Đơn vị công tác: Khoa Công nghệ thông tin, Trường Đại học Điện lực.
 4. **Mô tả tóm tắt đề tài**:
    Đề tài nghiên cứu ứng dụng phương pháp học tập đảo ngược Feynman (Learning by Teaching) kết hợp phương pháp phản biện Socrates (Socratic Probing) và các mô hình ngôn ngữ lớn (LLM - Gemini Flash-Lite) để giải quyết hiện tượng "ảo tưởng thấu suốt" (Illusion of Explanatory Depth) trong đào tạo Công nghệ Thông tin. Hệ thống cho phép người học đóng vai trò giảng giải viên, chủ động trình bày khái niệm cho các Persona AI đóng vai người nghe tò mò thông qua văn bản hoặc giọng nói thời gian thực (Web Speech API). Hệ thống bao gồm:
    - **Động cơ phân tích ngầm thời gian thực (Real-time Analytical Engine)**: Phát hiện thuật ngữ kỹ thuật chưa giải thích bình dân (`JargonDetector`), vạch ra các bước nhảy cóc tư duy (`LogicGapFinder`) và tính điểm sáng rõ (`ClarityEvaluator`).
@@ -55,7 +55,7 @@ KHOA ĐIỆN TOÁN VÀ CÔNG NGHỆ SỐ NĂNG LƯỢNG
 
 
 
-           TS. Lê Hoàn                                   [Họ và tên sinh viên]
+           TS. Lê Hoàn                                   Nguyễn Hoàng Thanh Tùng
 ```
 
 ---
@@ -181,7 +181,7 @@ Ngày ...... tháng ...... năm 2026
 - **Hình 2.1**: Quy trình 4 bước của kỹ thuật học tập Feynman cổ điển.
 - **Hình 2.2**: Kiến trúc 2 tầng (2-Layer Pipeline) kết hợp phân tích ngầm và đối thoại Socratic.
 - **Hình 2.3**: Lăng kính thế giới quan của 4 Persona AI cốt lõi (Bé Bắp, Chị Mai, Bác Năm, Thầy Tuấn).
-- **Hình 3.1**: Sơ đồ kiến trúc 4 tầng của nền tảng Theodore Feynman Stage.
+- **Hình 3.1**: Sơ đồ kiến trúc 4 tầng của nền tảng ELIS Feynman Stage.
 - **Hình 3.2**: Biểu đồ Use-Case tổng quát của hệ thống.
 - **Hình 3.3**: Biểu đồ tuần tự (Sequence Diagram) quy trình đối thoại Socratic thời gian thực 1-lệnh.
 - **Hình 3.4**: Quy trình bóc tách và lập chỉ mục tài liệu đa định dạng (Fast Document Scanner).
@@ -201,7 +201,7 @@ Ngày ...... tháng ...... năm 2026
 ## DANH MỤC BẢNG BIỂU
 
 - **Bảng 1.1**: Bảng đặc tả 18 yêu cầu chức năng công nghệ cao cấp của hệ thống (F1 – F18).
-- **Bảng 1.2**: Ma trận so sánh các phương pháp học tập hiện nay và nền tảng Theodore.
+- **Bảng 1.2**: Ma trận so sánh các phương pháp học tập hiện nay và nền tảng ELIS.
 - **Bảng 2.1**: Bảng cấu hình lăng kính nhận thức và đặc trưng của 4 Persona AI.
 - **Bảng 2.2**: Cấu trúc dữ liệu chuẩn hóa của đối tượng Biệt ngữ (Jargon Item).
 - **Bảng 2.3**: Bảng phân tích mẫu một số bước nhảy cóc tư duy phổ biến trong giảng dạy CNTT.
@@ -211,7 +211,7 @@ Ngày ...... tháng ...... năm 2026
 - **Bảng 3.1**: Tổng hợp các vấn đề kỹ thuật hóc búa và giải pháp kiến trúc đã triển khai.
 - **Bảng 3.2**: Danh mục 14 Use-Case của hệ thống ELIS phân theo 3 phân hệ nghiệp vụ.
 - **Bảng 3.3**: Đặc tả chi tiết Use-Case "Thực hành giảng giải với AI Persona trên Giảng đài Live".
-- **Bảng 3.4**: Cấu trúc tổ chức mã nguồn của dự án Theodore.
+- **Bảng 3.4**: Cấu trúc tổ chức mã nguồn của dự án ELIS.
 - **Bảng 3.5**: Danh mục 37 môn học đặc thù CNTT được chuẩn hóa trên cơ sở dữ liệu.
 - **Bảng 3.6**: Bảng các tham số cấu hình hệ thống và ngưỡng kích hoạt Socratic.
 - **Bảng 3.7**: Bảng ma trận kịch bản thử nghiệm đánh giá độ sáng rõ trên các chủ đề CNTT.
@@ -240,7 +240,7 @@ Cuối cùng, con xin bày tỏ lòng tri ân sâu sắc nhất tới gia đình
 
 
 
-                                                     [Họ và tên sinh viên]
+                                                     Nguyễn Hoàng Thanh Tùng
 ```
 
 ---
@@ -251,10 +251,10 @@ Trong thời đại bùng nổ của Trí tuệ Nhân tạo và các Mô hình N
 
 Kỹ thuật học tập nổi tiếng của nhà vật lý đoạt giải Nobel Richard Feynman khẳng định: *"Nếu bạn không thể giải thích một khái niệm cho một đứa trẻ 10 tuổi hiểu bằng ngôn từ bình dân nhất, điều đó có nghĩa là chính bạn cũng chưa thực sự hiểu bản chất của nó"*. Học bằng cách giảng lại (Learning by Teaching) là phương pháp có tỷ lệ lưu giữ tri thức cao nhất (lên tới 90% theo Tháp Tiếp Thu Kiến Thức). Tuy nhiên, trong thực tế, việc tìm được một người nghe kiên nhẫn, sẵn sàng đặt các câu hỏi truy vấn sâu mà không gây áp lực tâm lý cho người học là rào cản rất lớn.
 
-Xuất phát từ thực tiễn trên, đề tài **"Nghiên cứu và xây dựng nền tảng học tập tương tác thời gian thực dựa trên phương pháp Feynman và hệ thống tác nhân Socratic AI" (Theodore)** được triển khai nhằm mục tiêu giải quyết triệt để rào cản này. Bằng cách đảo ngược vai trò của AI từ "người trả lời hộ" thành "người nghe tò mò, phản biện sâu", hệ thống tạo ra một môi trường luyện tập an toàn, nơi người học buộc phải bóc tách lớp vỏ thuật ngữ, tái cấu trúc tư duy logic và sử dụng các phép ẩn dụ thực tế.
+Xuất phát từ thực tiễn trên, đề tài **"Nghiên cứu và xây dựng nền tảng học tập tương tác thời gian thực dựa trên phương pháp Feynman và hệ thống tác nhân Socratic AI" (ELIS)** được triển khai nhằm mục tiêu giải quyết triệt để rào cản này. Bằng cách đảo ngược vai trò của AI từ "người trả lời hộ" thành "người nghe tò mò, phản biện sâu", hệ thống tạo ra một môi trường luyện tập an toàn, nơi người học buộc phải bóc tách lớp vỏ thuật ngữ, tái cấu trúc tư duy logic và sử dụng các phép ẩn dụ thực tế.
 
 Nội dung báo cáo thực tập tốt nghiệp được cấu trúc thành 03 chương chính:
-- **Chương 1: Đặt vấn đề và tổng quan giải pháp** – Trình bày bối cảnh giáo dục, phát biểu bài toán, phân tích 18 yêu cầu chức năng công nghệ cao, so sánh các hướng tiếp cận học tập và đề xuất giải pháp kiến trúc Theodore.
+- **Chương 1: Đặt vấn đề và tổng quan giải pháp** – Trình bày bối cảnh giáo dục, phát biểu bài toán, phân tích 18 yêu cầu chức năng công nghệ cao, so sánh các hướng tiếp cận học tập và đề xuất giải pháp kiến trúc ELIS.
 - **Chương 2: Cơ sở lý thuyết và giải pháp kỹ thuật** – Trình bày cơ sở khoa học của phương pháp Feynman, đối thoại Socrates, kiến trúc phân tích ngầm 2 tầng, công nghệ Web Speech STT/TTS không độ trễ, và cấu trúc dữ liệu 37 môn CNTT trên Supabase.
 - **Chương 3: Triển khai và đánh giá hệ thống** – Chi tiết hóa thiết kế hệ thống, lược đồ Use-Case, quy trình xử lý 1-lệnh (Unified Turn Call), cấu trúc mã nguồn, demo các phân hệ chức năng và đánh giá thực nghiệm định lượng trên 50 phiên đàm thoại thực tế.
 
@@ -302,7 +302,7 @@ Chính vì vậy, em quyết định chọn đề tài **"Nghiên cứu và xây
 ## 1.2. Phát biểu bài toán
 
 ### 1.2.1. Mô tả bài toán
-Xây dựng một nền tảng web hoàn chỉnh, nơi người học đóng vai trò là "Người giảng dạy", lựa chọn một bài học trong chương trình CNTT (hoặc tự tải lên tài liệu học tập của mình) và tiến hành giảng giải bằng văn bản hoặc giọng nói thời gian thực cho một trong các Khán giả AI (AI Personas). Hệ thống cần giải quyết các bài toán kỹ thuật sau:
+Xây dựng một nền tảng web hoàn chỉnh, nơi người học đóng vai trò trung tâm chủ động giảng giải, lựa chọn một bài học trong chương trình CNTT (hoặc tự tải lên tài liệu học tập của mình) và tiến hành giảng giải bằng văn bản hoặc giọng nói thời gian thực cho một trong các Khán giả AI (AI Personas). Hệ thống cần giải quyết các bài toán kỹ thuật sau:
 - **Lắng nghe và phân tích đa chiều thời gian thực**: Khi người học phát biểu, hệ thống phải song song bóc tách các thuật ngữ chuyên môn (Jargon) chưa được bình dân hóa, nhận diện các bước nhảy cóc logic (Logic Gaps) và tính toán điểm sáng rõ ngôn từ (Clarity Score).
 - **Phản biện Socrates trung thành theo nhân vật**: AI phải đóng đúng vai người nghe được chọn, sử dụng đúng lăng kính thế giới quan của nhân vật (đồ chơi trẻ thơ, quy trình văn phòng, việc đồng áng, kiến trúc hệ thống), tuân thủ 100% quy tắc xưng hô và chỉ đặt từ 1 đến 2 câu hỏi truy vấn bản chất, tuyệt đối không giảng thay người học.
 - **Tương tác giọng nói tự nhiên với độ trễ tối thiểu**: Cung cấp cơ chế thu âm giọng nói STT mượt mà, chuyển đổi văn bản không lặp từ và giải phóng phần cứng mic lập tức khi tắt; hỗ trợ phát âm thanh phản hồi TTS theo ngữ điệu nhân vật.
@@ -311,7 +311,7 @@ Xây dựng một nền tảng web hoàn chỉnh, nơi người học đóng vai
 ### 1.2.2. Yêu cầu chức năng
 Hệ thống được thiết kế với **18 yêu cầu chức năng trọng tâm (F1 – F18)** được phân nhóm khoa học vào 5 phân hệ công nghệ cao cấp (Bảng 1.1), bao quát trọn vẹn từ khâu tiếp nhận tài liệu, xử lý giọng nói, đối thoại Socratic, phân tích học thuật ngầm cho tới đánh giá thấu suốt và game hóa.
 
-*Bảng 1.1. Bảng đặc tả 18 yêu cầu chức năng công nghệ cao cấp của hệ thống Theodore*
+*Bảng 1.1. Bảng đặc tả 18 yêu cầu chức năng công nghệ cao cấp của hệ thống ELIS*
 
 | Mã | Phân hệ nghiệp vụ | Tên chức năng công nghệ cao | Mô tả chi tiết giải pháp kỹ thuật & Giá trị mang lại |
 | :---: | :--- | :--- | :--- |
@@ -348,7 +348,7 @@ Hệ thống được thiết kế với **18 yêu cầu chức năng trọng t�
 - **Mục tiêu nghiên cứu**:
   1. Nghiên cứu phương pháp luận Feynman và nghệ thuật phản biện Socrates trong giáo dục đại học.
   2. Nghiên cứu kỹ thuật thiết kế Prompt đa nhiệm và tối ưu hóa chi phí gọi LLM thông qua cơ chế hợp nhất 1-lệnh (Unified Turn Call).
-  3. Xây dựng hoàn chỉnh nền tảng web Theodore Feynman Stage với đầy đủ các phân hệ chức năng từ đàm thoại Socratic, phân tích Jargon, Web Speech STT/TTS đến quản lý 37 môn học CNTT.
+  3. Xây dựng hoàn chỉnh nền tảng web ELIS Feynman Stage với đầy đủ các phân hệ chức năng từ đàm thoại Socratic, phân tích Jargon, Web Speech STT/TTS đến quản lý 37 môn học CNTT.
   4. Đánh giá thực nghiệm định lượng độ chính xác phân tích và tính ổn định của hệ thống.
 - **Đối tượng nghiên cứu**:
   - Các kỹ thuật Prompt Engineering nâng cao (Few-shot, Socratic Probing, System Roleplay).
@@ -364,14 +364,14 @@ Hệ thống được thiết kế với **18 yêu cầu chức năng trọng t�
 
 ## 1.4. Các hướng tiếp cận
 
-Hiện nay có nhiều phương pháp và công cụ hỗ trợ sinh viên học tập kiến thức CNTT. Bảng 1.2 so sánh chi tiết giữa các hướng tiếp cận truyền thống, flashcard lặp lại ngắt quãng, chatbot AI thông thường và nền tảng Theodore.
+Hiện nay có nhiều phương pháp và công cụ hỗ trợ sinh viên học tập kiến thức CNTT. Bảng 1.2 so sánh chi tiết giữa các hướng tiếp cận truyền thống, flashcard lặp lại ngắt quãng, chatbot AI thông thường và nền tảng ELIS.
 
-*Bảng 1.2. Ma trận so sánh các phương pháp học tập hiện nay và nền tảng Theodore*
+*Bảng 1.2. Ma trận so sánh các phương pháp học tập hiện nay và nền tảng ELIS*
 
-| Tiêu chí so sánh | Học truyền thống (Slide/Sách) | Flashcard (Anki/Quizlet) | Chatbot AI (ChatGPT/Claude) | Nền tảng Theodore (Feynman Stage) |
+| Tiêu chí so sánh | Học truyền thống (Slide/Sách) | Flashcard (Anki/Quizlet) | Chatbot AI (ChatGPT/Claude) | Nền tảng ELIS (Feynman Stage) |
 | :--- | :---: | :---: | :---: | :---: |
 | **Cơ chế học tập** | Tiếp thu thụ động (Passive) | Ghi nhớ lặp lại ngắt quãng | Hỏi - Đáp một chiều (Hỏi AI trả lời) | **Học qua giảng giải đảo ngược (Teaching by Learning)** |
-| **Vai trò người học** | Người tiếp nhận | Người ghi nhớ | Người ra lệnh (Prompt user) | **Người giảng dạy chủ động (Instructor)** |
+| **Vai trò người học** | Người tiếp nhận | Người ghi nhớ | Người ra lệnh (Prompt user) | **Người học chủ động giảng giải (Learner)** |
 | **Vai trò của AI** | Không có | Không có | Chuyên gia giải bài hộ | **Khán giả tò mò, phản biện Socrates** |
 | **Phát hiện bẫy Jargon** | Không | Không | Rất hiếm khi vặn vẹo | **Tự động bóc trần theo thời gian thực** |
 | **Đo lường độ sáng rõ** | Không | Đánh giá chủ quan | Không có thước đo | **Thanh đo Clarity Meter định lượng (0-100)** |
@@ -379,13 +379,13 @@ Hiện nay có nhiều phương pháp và công cụ hỗ trợ sinh viên học
 | **Gắn kết giáo trình CNTT** | Tùy trường | Người dùng tự soạn | Không có ngữ cảnh môn | **Tích hợp sẵn 37 môn & 555 bài học chuẩn** |
 | **Tỷ lệ ghi nhớ tri thức** | Thấp (~10%) | Trung bình (~30%) | Trung bình (~25%) | **Rất cao (~90% theo tháp Feynman)** |
 
-Qua bảng so sánh trên, nền tảng Theodore là giải pháp duy nhất chuyển hóa hoàn toàn người học từ thế thụ động sang vị thế chủ động giảng giải, buộc người học phải thấu suốt bản chất kiến thức thay vì học vẹt.
+Qua bảng so sánh trên, nền tảng ELIS là giải pháp duy nhất chuyển hóa hoàn toàn người học từ thế thụ động sang vị thế chủ động giảng giải, buộc người học phải thấu suốt bản chất kiến thức thay vì học vẹt.
 
 ---
 
 ## 1.5. Tổng quan giải pháp đề xuất
 
-Để hiện thực hóa nền tảng Theodore, đề tài đề xuất giải pháp kiến trúc tổng thể gồm các khối thành phần sau:
+Để hiện thực hóa nền tảng ELIS, đề tài đề xuất giải pháp kiến trúc tổng thể gồm các khối thành phần sau:
 1. **Khối Giao diện Người dùng (Presentation Layer)**:
    - Xây dựng bằng React 18, Vite và TypeScript với thiết kế chia đôi màn hình 1:1: Bên trái là Khung đàm thoại Socratic kết hợp phím Micro thu âm giọng nói; Bên phải là Khung kiến thức nguyên bản (Raw Knowledge) với thanh tra thuật ngữ đáy và thanh đo Clarity Meter.
 2. **Khối Xử lý & Dịch vụ (Application Services Layer)**:
@@ -401,13 +401,13 @@ Qua bảng so sánh trên, nền tảng Theodore là giải pháp duy nhất chu
 
 ## 1.6. Kết luận chương 1
 
-Chương 1 đã phân tích rõ thực trạng của việc học tập thụ động và hiện tượng ảo tưởng tri thức trong đào tạo Công nghệ Thông tin, từ đó khẳng định tính cấp thiết của việc áp dụng phương pháp Feynman kết hợp Socratic AI. Đề tài đã xác định 18 yêu cầu chức năng công nghệ cao cấp, phân tích ma trận so sánh các phương pháp học tập và phác thảo giải pháp kiến trúc tổng thể của nền tảng Theodore. Chương 2 sẽ đi sâu vào cơ sở lý thuyết khoa học và các giải pháp kỹ thuật nền tảng được áp dụng trong hệ thống.
+Chương 1 đã phân tích rõ thực trạng của việc học tập thụ động và hiện tượng ảo tưởng tri thức trong đào tạo Công nghệ Thông tin, từ đó khẳng định tính cấp thiết của việc áp dụng phương pháp Feynman kết hợp Socratic AI. Đề tài đã xác định 18 yêu cầu chức năng công nghệ cao cấp, phân tích ma trận so sánh các phương pháp học tập và phác thảo giải pháp kiến trúc tổng thể của nền tảng ELIS. Chương 2 sẽ đi sâu vào cơ sở lý thuyết khoa học và các giải pháp kỹ thuật nền tảng được áp dụng trong hệ thống.
 
 ---
 
 # CHƯƠNG 2: CƠ SỞ LÝ THUYẾT VÀ GIẢI PHÁP KỸ THUẬT
 
-Chương này trình bày các cơ sở khoa học giáo dục, nguyên lý vận hành của các mô hình ngôn ngữ lớn, kiến trúc tác nhân đa vai và các giải pháp kỹ thuật cốt lõi được xây dựng trong nền tảng Theodore.
+Chương này trình bày các cơ sở khoa học giáo dục, nguyên lý vận hành của các mô hình ngôn ngữ lớn, kiến trúc tác nhân đa vai và các giải pháp kỹ thuật cốt lõi được xây dựng trong nền tảng ELIS.
 
 ## 2.1. Phương pháp học tập Feynman và Đối thoại Socrates
 
@@ -446,7 +446,7 @@ Phương pháp Socrates là hình thức tranh luận hợp tác bằng cách li
 - *"Nếu trường hợp ngược lại xảy ra thì hệ thống sẽ hoạt động thế nào?"*
 - *"Từ kỹ thuật bạn vừa dùng thực chất bên dưới nó làm nhiệm vụ gì trong thực tế?"*
 
-Theodore kết hợp hai phương pháp này: **Feynman đóng vai trò là kim chỉ nam cho người học (buộc phải bình dân hóa), còn Socrates đóng vai trò là động cơ kích hoạt cho AI (liên tục đặt câu hỏi truy vấn sâu)**.
+ELIS kết hợp hai phương pháp này: **Feynman đóng vai trò là kim chỉ nam cho người học (buộc phải bình dân hóa), còn Socrates đóng vai trò là động cơ kích hoạt cho AI (liên tục đặt câu hỏi truy vấn sâu)**.
 
 ---
 
@@ -465,7 +465,7 @@ Các mô hình ngôn ngữ lớn hiện đại như Google Gemini Flash-Lite đ�
 
 ## 2.3. Kiến trúc tác nhân Socratic đa vai (Multi-Persona Architecture)
 
-Mỗi người học có một ngưỡng hiểu biết và phong cách tiếp thu khác nhau. Để cá nhân hóa trải nghiệm, Theodore xây dựng 4 hình tượng Khán giả AI (Bảng 2.1 và Hình 2.3).
+Mỗi người học có một ngưỡng hiểu biết và phong cách tiếp thu khác nhau. Để cá nhân hóa trải nghiệm, ELIS xây dựng 4 hình tượng Khán giả AI (Bảng 2.1 và Hình 2.3).
 
 *Bảng 2.1. Bảng cấu hình lăng kính nhận thức và đặc trưng của 4 Persona AI*
 
@@ -508,7 +508,7 @@ Song song với việc sinh câu hỏi đối thoại, hệ thống chạy một
 
 ### 2.4.1. Nhận diện và bóc trần biệt ngữ chuyên môn (Jargon Detection)
 
-Trong phương pháp học tập Feynman, "Biệt ngữ" (Jargon) được định nghĩa là các từ ngữ hoặc khái niệm mang tính học thuật chuyên sâu (ví dụ: *Polymorphism, Recursion, Concurrency, Deadlock, Latency, Stack/Heap*) mà người nghe phổ thông không thể hiểu được nếu chỉ tiếp cận từ ngữ trần trụi. Động cơ phân tích ngầm của Theodore tiến hành kiểm tra từng âm tiết trong lời giảng để xác định trạng thái giải thích thông qua cờ nhị phân: **isExplainedSimply**.
+Trong phương pháp học tập Feynman, "Biệt ngữ" (Jargon) được định nghĩa là các từ ngữ hoặc khái niệm mang tính học thuật chuyên sâu (ví dụ: *Polymorphism, Recursion, Concurrency, Deadlock, Latency, Stack/Heap*) mà người nghe phổ thông không thể hiểu được nếu chỉ tiếp cận từ ngữ trần trụi. Động cơ phân tích ngầm của ELIS tiến hành kiểm tra từng âm tiết trong lời giảng để xác định trạng thái giải thích thông qua cờ nhị phân: **isExplainedSimply**.
 
 Quy tắc phân loại trạng thái thuật ngữ được hệ thống định nghĩa như sau:
 
@@ -640,7 +640,7 @@ Mô hình dữ liệu được quản lý qua các bảng quan hệ: `academic_d
 
 ## 2.8. Các công nghệ và thư viện sử dụng
 
-*Bảng 2.6. Danh mục công nghệ và thư viện kỹ thuật sử dụng trong dự án Theodore*
+*Bảng 2.6. Danh mục công nghệ và thư viện kỹ thuật sử dụng trong dự án ELIS*
 
 | Công nghệ / Thư viện | Phiên bản | Vai trò kỹ thuật trong hệ thống |
 | :--- | :---: | :--- |
@@ -667,11 +667,11 @@ Chương 2 đã thiết lập vững chắc nền tảng lý thuyết và cơ s�
 
 ## 3.1. Các vấn đề kỹ thuật cần giải quyết
 
-Trong quá trình phát triển nền tảng Theodore, nhóm nghiên cứu đã đối mặt và giải quyết 5 bài toán kỹ thuật phức tạp (Bảng 3.1).
+Trong quá trình phát triển nền tảng ELIS, nhóm nghiên cứu đã đối mặt và giải quyết 5 bài toán kỹ thuật phức tạp (Bảng 3.1).
 
 *Bảng 3.1. Tổng hợp các vấn đề kỹ thuật hóc búa và giải pháp kiến trúc đã triển khai*
 
-| STT | Vấn đề kỹ thuật thực tế | Hậu quả nếu không xử lý | Giải pháp kiến trúc của Theodore |
+| STT | Vấn đề kỹ thuật thực tế | Hậu quả nếu không xử lý | Giải pháp kiến trúc của ELIS |
 | :---: | :--- | :--- | :--- |
 | **1** | **Lặp từ cấp số nhân khi thu âm giọng nói STT** | Khi người dùng phát âm, văn bản trong ô input bị lặp lại liên tục: *"cái cái này cái này chú cái này chú không biết..."* do kết quả tích lũy của `interimResults` bị nối đè lên state cũ. | Xây dựng cơ chế **Base-text offset (`baseSpeechInputRef`)**: Ghi nhận chuỗi văn bản gốc trước khi bấm mic, hiển thị văn bản mới bằng công thức `baseText + cleanSpokenText`. |
 | **2** | **Treo Microphone và xuất hiện lỗi `aborted`** | Khi bấm tắt mic, hàm `stop()` giữ phần cứng mic treo 3-5 giây chờ lọc khoảng lặng; instance bị tái khởi tạo làm bắn lỗi giả lập `toast.error("Mã lỗi: aborted")`. | Thay thế bằng **ngắt luồng phần cứng tức thì (`recognition.abort()`)**, unhook mọi event listener trước khi hủy và lọc bỏ hoàn toàn các mã vô hại (`aborted`, `no-speech`). |
@@ -684,188 +684,435 @@ Trong quá trình phát triển nền tảng Theodore, nhóm nghiên cứu đã 
 ## 3.2. Thiết kế hệ thống
 
 ### 3.2.1. Kiến trúc tổng quan
-Hệ thống được thiết kế theo mô hình kiến trúc phân tầng 4 tầng hiện đại (Hình 3.1):
 
-```
-┌────────────────────────────────────────────────────────────────────────┐
-│                   1. PRESENTATION LAYER (GIAO DIỆN)                    │
-│   Trang chủ & Live Trial │ Chương trình 37 môn CNTT │ Giảng đài Live   │
-│   Mastery Report Card    │ Kho Thuật Ngữ (Vault)   │ Quick Drill Studio│
-├────────────────────────────────────────────────────────────────────────┤
-│             2. APPLICATION SERVICES LAYER (DỊCH VỤ ỨNG DỤNG)           │
-│   FastDocumentScanner    │ useSpeechToText (STT)   │ useTextToSpeech   │
-│   UserProgressService    │ SystemLogger Telemetry  │ GamificationStore │
-├────────────────────────────────────────────────────────────────────────┤
-│           3. SOCRATIC AGENT & ANALYTICS LAYER (ĐỘNG CƠ AI)             │
-│   Unified Turn Call      │ Jargon & Logic Analyzer │ Clarity Evaluator │
-│   Persona Engine (4 Vai) │ Persona Fallback Engine │ Analogy Suggester │
-├────────────────────────────────────────────────────────────────────────┤
-│               4. DATA PERSISTENCE LAYER (TẦNG DỮ LIỆU)                 │
-│   Supabase PostgreSQL (Domains, Subjects, Topics, Sessions, Vault)     │
-│   Google Gemini REST API (gemini-3.1-flash-lite)                       │
-└────────────────────────────────────────────────────────────────────────┘
-```
-*Hình 3.1. Sơ đồ kiến trúc 4 tầng của nền tảng Theodore Feynman Stage*
+Để đảm bảo tính mở rộng cao, khả năng bảo trì linh hoạt và độ trễ phản hồi thời gian thực, hệ thống ELIS được thiết kế theo mô hình kiến trúc phân tầng 4 tầng hiện đại (Layered Architecture). Mỗi tầng đảm nhận một nhóm trách nhiệm nghiệp vụ chuyên biệt, hoạt động độc lập và chỉ giao tiếp với tầng liền kề thông qua các giao diện lập trình (APIs) và dịch vụ được chuẩn hóa:
 
-### 3.2.2. Biểu đồ Use-Case và Phân quyền Tác nhân Hệ thống
+**a) Tầng Giao diện Người dùng (Presentation Layer)**
 
-Hệ thống ELIS / Theodore được thiết kế phân định ranh giới trách nhiệm rõ ràng theo mô hình **3 nhóm tác nhân độc lập (Independent Actors)**, không áp đặt quan hệ kế thừa khiên cưỡng:
+Tầng giao diện được xây dựng trên nền tảng ứng dụng một trang (Single Page Application - SPA) sử dụng React 18, TypeScript và Tailwind CSS, mang phong cách thẩm mỹ Pastel êm dịu nhằm tạo cảm giác thoải mái, giảm căng thẳng tâm lý cho người học khi phải đối mặt với các môn học kỹ thuật phức tạp. Tầng này bao gồm các phân hệ màn hình chức năng chính:
+- **Trang chủ và Mô-đun thử nghiệm trực tiếp (Landing & Live Trial)**: Cho phép sinh viên trải nghiệm ngay quy trình học tập Feynman mà không bắt buộc phải đăng nhập.
+- **Danh mục bài giảng (Lectures Explorer)**: Khám phá toàn diện cây tri thức 37 môn học đặc thù ngành CNTT với 555 bài giảng chuyên sâu theo cấu trúc phân tầng.
+- **Giảng đài thực hành Feynman (Live Room)**: Màn hình đàm thoại trực tiếp 1:1 giữa người học và AI Persona, tích hợp khung chat trực quan, nút thu âm giọng nói thời gian thực và thanh đo độ sáng rõ (Clarity Meter).
+- **Thẻ năng lực thấu suốt (Feynman Mastery Card)**: Báo cáo năng lực tổng thể sau buổi học, xếp loại mức độ thấu hiểu, trích xuất câu ví von đời thường hay nhất và vạch ra các lỗ hổng cần củng cố.
+- **Kho từ vựng và phép ẩn dụ (Vault)**: Nơi lưu trữ, quản lý và ôn tập các thuật ngữ chuyên ngành đã chinh phục thành công theo thuật toán lặp lại ngắt quãng SM-2.
+- **Phòng luyện phản xạ Socratic 60 giây (Quick Drill Studio)**: Thử thách giải thích thuật ngữ kỹ thuật trong áp lực thời gian mà không được vi phạm danh sách từ cấm kỵ.
 
+**b) Tầng Dịch vụ Ứng dụng (Application Services Layer)**
+
+Đóng vai trò là cầu nối điều phối giữa giao diện người dùng và các động cơ xử lý ngầm, tầng dịch vụ ứng dụng quản lý trạng thái luồng dữ liệu và tích hợp các công nghệ phần cứng trình duyệt:
+- **Dịch vụ bóc tách tài liệu (FastDocumentScanner)**: Tiếp nhận và xử lý đa định dạng tệp (PDF, DOCX, TXT) tải lên từ người dùng, chuẩn hóa văn bản và bóc tách các khái niệm kỹ thuật cốt lõi.
+- **Dịch vụ giọng nói hai chiều (Speech Services)**: Hook `useSpeechToText` khai thác Web Speech API với cơ chế Base-text offset và ngắt kết nối micro tức thì (`abort()`); Hook `useTextToSpeech` phát âm thanh giọng đọc Persona tùy biến âm học (pitch, rate) theo độ tuổi nhân vật.
+- **Quản lý tiến trình học tập (UserProgressService)**: Theo dõi và cập nhật trạng thái học tập của từng sinh viên độc lập theo User ID trên cơ sở dữ liệu.
+- **Quản lý trạng thái và Game hóa (GamificationStore)**: Quản lý điểm kinh nghiệm (XP), chuỗi ngày học liên tục (Streak Engine) và ngọn lửa tiến trình (Progressive Flame Animation) thông qua thư viện Zustand.
+- **Hệ thống viễn trắc và nhật ký kiểm toán (SystemLogger & Telemetry)**: Thu thập và ghi nhận toàn diện nhật ký vận hành, đo lường độ trễ mạng và phát hiện lỗi hệ thống theo thời gian thực.
+
+**c) Tầng Động cơ Tác nhân AI và Phân tích Học thuật (Socratic Agent & Analytics Layer)**
+
+Đây là "bộ não" thông minh của hệ thống, chịu trách nhiệm hiện thực hóa phương pháp sư phạm Feynman và Socrates:
+- **Đường ống xử lý hợp nhất (Unified Turn Call Pipeline)**: Kỹ thuật gửi yêu cầu 1-lệnh tới mô hình ngôn ngữ lớn để thực thi song song cả hai nhiệm vụ: phân tích học thuật ngầm và sinh câu hỏi đối thoại Socrates trong một phản hồi JSON duy nhất.
+- **Bộ bóc trần thuật ngữ (JargonDetector)**: Phân tích văn bản thời gian thực để nhận diện các biệt ngữ kỹ thuật mà người học sử dụng nhưng chưa được bình dân hóa hoặc giải thích bằng hình ảnh đời thường.
+- **Bộ định vị lỗ hổng tư duy (LogicGapFinder)**: Quét mạch suy luận của người học để phát hiện các bước nhảy cóc logic thiếu căn cứ, trích xuất cấu trúc bộ ba gồm nhận định, mắt xích thiếu và mức độ nghiêm trọng.
+- **Bộ đo lường độ sáng rõ ngôn từ (ClarityEvaluator)**: Thuật toán toán học lượng hóa điểm số mạch lạc của bài giảng trên thang điểm 100 dựa trên trọng số của ẩn dụ, điểm phạt Jargon và tính liên tục logic.
+- **Động cơ đối thoại đa nhân vật (Persona Socratic Engine)**: Đóng vai 4 hình tượng người nghe tò mò (Bé Bắp, Chị Mai, Bác Năm, Thầy Tuấn) tuân thủ 100% lăng kính nhận thức và đại từ nhân xưng bất biến.
+- **Động cơ dự phòng thông minh (Dynamic Persona Fallback Engine)**: Tự động phản hồi bằng câu thoại mẫu bảo toàn danh xưng khi gặp sự cố ngắt kết nối mạng hoặc lỗi API, đảm bảo trải nghiệm học tập không gián đoạn.
+
+**d) Tầng Lưu trữ Dữ liệu Bền vững (Data Persistence Layer)**
+
+Đảm bảo an toàn, bảo mật và tính toàn vẹn của dữ liệu học thuật trên nền tảng đám mây:
+- **Cơ sở dữ liệu Supabase (PostgreSQL)**: Lưu trữ các bảng dữ liệu có cấu trúc: `academic_domains` (Nhóm ngành), `academic_subjects` (37 môn học CNTT), `academic_topics` (555 bài giảng), `stage_sessions` (Phiên giảng), `vault_terms` (Kho thuật ngữ) và `user_progress` (Tiến trình sinh viên).
+- **Bộ nhớ đệm cục bộ (Local Curriculum Cache)**: Bộ dữ liệu tĩnh `three-tier-curriculum.data.ts` dự phòng khởi tạo sẵn sàng cho chế độ ngoại tuyến.
+- **Mô hình Ngôn ngữ Lớn Google Gemini REST API**: Sử dụng mô hình `gemini-3.1-flash-lite` phục vụ đàm thoại thời gian thực tốc độ cao và chi phí tối ưu.
+
+### 3.2.2. Biểu đồ Use-Case tổng quát
+
+Hệ thống ELIS được thiết kế phân định ranh giới trách nhiệm rõ ràng theo mô hình **3 nhóm tác nhân độc lập (Independent Actors)**:
 1. **Người dùng / Sinh viên (`User` / `Learner`)**: Tác nhân trung tâm tham gia quy trình học tập theo phương pháp Feynman, có quyền đăng nhập tài khoản, duyệt cây chương trình 37 môn học CNTT, bóc tách tài liệu bài giảng, thực hành giảng giải 1:1 với AI Persona, tra cứu kho thuật ngữ (Vault), luyện phản xạ 60 giây, nhận thẻ chứng nhận năng lực và gửi khiếu nại đánh giá.
 2. **Kiểm duyệt viên học thuật (`Curator`)**: Chuyên gia phụ trách từng nhóm ngành học thuật, có nhiệm vụ thẩm định chất lượng tài liệu bài giảng do sinh viên đóng góp và chuẩn hóa danh mục biệt ngữ kỹ thuật cùng các câu ví von đời thường.
 3. **Quản trị viên hệ thống (`Admin`)**: Quản trị toàn diện nền tảng: quản lý danh mục môn học và bài giảng, cấu hình tiêu chí và Rubric chấm điểm Socratic, tiếp nhận và xử lý các khiếu nại học thuật của sinh viên (Audit Center), và tinh chỉnh tham số mô hình AI.
 
-Dưới đây là mã PlantUML mô tả biểu đồ Use-Case tổng quát của hệ thống (Hình 3.2), áp dụng cơ chế `.[norank].>` để đảm bảo bố cục phân chia 3 phân hệ trực quan, cân đối và triệt tiêu 100% hiện tượng đan chéo đường nối hay đường dây vồng lên đỉnh tiêu đề:
+Dưới đây là mã PlantUML mô tả biểu đồ Use-Case tổng quát của hệ thống (Hình 3.1), phân định rõ 2 nhóm chức năng: Nhóm chức năng chính (Core) và Nhóm chức năng phụ/hỗ trợ & quản trị:
 
-```plantuml
-@startuml
-skinparam monochrome true
-skinparam shadowing false
-skinparam defaultFontName Arial
-skinparam defaultFontSize 12
-skinparam packageStyle rectangle
-skinparam roundcorner 8
-left to right direction
+![Hình 3.1. Biểu đồ Use-Case tổng quát phân chia 3 phân hệ của hệ thống ELIS](scratch/diagrams/fig_3_1.png)
+*Hình 3.1. Biểu đồ Use-Case tổng quát phân chia 3 phân hệ của hệ thống ELIS*
 
-' ==========================================
-' TÁC NHÂN BÊN TRÁI
-' ==========================================
-actor "Người dùng" as User
+---
 
-' ==========================================
-' KHUNG HỆ THỐNG PHÂN CHIA 3 PHÂN HỆ
-' ==========================================
-rectangle "HỆ THỐNG HỌC TẬP TƯƠNG TÁC ELIS" {
+### 3.2.3. Bảng đặc tả Use-Case tổng hợp
 
-    package "Phân hệ Người dùng" {
-        usecase "Đăng nhập và Quản lý tài khoản" as UC1
-        usecase "Duyệt danh mục 37 môn học CNTT" as UC2
-        usecase "Bóc tách tài liệu bài giảng" as UC3
-        usecase "Thực hành giảng giải với AI" as UC4
-        usecase "Gợi ý phép ẩn dụ đời thường" as UC4_Ext
-        usecase "Tra cứu kho thuật ngữ và ẩn dụ" as UC5
-        usecase "Luyện phản xạ Socratic 60 giây" as UC6
-        usecase "Nhận thẻ chứng nhận năng lực" as UC7
-        usecase "Gửi khiếu nại đánh giá" as UC8
+Toàn bộ các ca sử dụng (Use-Case) của hệ thống ELIS được phân định rành mạch thành **8 chức năng chính** (Bảng 3.2) và **10 chức năng phụ, hỗ trợ & quản trị** (Bảng 3.3):
 
-        ' Dùng [norank] để ép không tách cột, chống vồng dây lên nóc
-        UC4 .[norank].> UC2 : <<include>>
-        UC7 .[norank].> UC4 : <<include>>
-        UC8 .[norank].> UC7 : <<include>>
-        UC4_Ext .[norank]..> UC4 : <<extend>>
-    }
+*Bảng 3.2. Bảng đặc tả tổng hợp 8 chức năng chính của hệ thống ELIS*
 
-    package "Phân hệ Kiểm duyệt viên" {
-        usecase "Thẩm định tài liệu bài giảng tải lên" as UC9
-        usecase "Chuẩn hóa danh mục thuật ngữ" as UC10
+| STT | Mã Use-Case | Tên Chức Năng Chính | Tác Nhân Chính | Quan Hệ Phụ Thuộc | Mục Tiêu Nghiệp Vụ Cốt Lõi |
+| :---: | :---: | :--- | :--- | :--- | :--- |
+| 1 | **UC-CORE-01** | Giảng đài thực hành Feynman Live 1:1 với AI Persona | Người học, AI Persona | `<<include>>` UC-CORE-08 | Không gian đàm thoại 1:1 với 4 Persona Socratic (Bé Bắp, Chị Mai, Bác Năm, Thầy Tuấn), đóng vai người nghe tò mò vặn vẹo. |
+| 2 | **UC-CORE-02** | Giao tiếp giọng nói 2 chiều STT & TTS thích ứng nhân vật | Người học, AI Persona | `<<include>>` UC-CORE-01 | Web Speech STT chống lặp từ bằng Base-text offset, ngắt micro 0ms và TTS phát âm thanh giọng đọc tương ứng độ tuổi nhân vật. |
+| 3 | **UC-CORE-03** | Bóc trần Jargon & Lỗ hổng logic qua Unified Turn Call | Động cơ Phân tích | `<<include>>` UC-CORE-01 | Chạy ngầm trong lượt gọi 1-lệnh: Gán nhãn Jargon Đỏ/Xanh và bóc trần bước nhảy cóc logic [Claim, Missing Link, Severity]. |
+| 4 | **UC-CORE-04** | Thước đo độ sáng rõ (Clarity Meter) & Gợi ý phép ẩn dụ | Người học, Động cơ AI | `<<include>>` UC-CORE-01 | Lượng hóa điểm mạch lạc (0-100) theo công thức toán học và đề xuất 2 hình ảnh ví von đời thường phù hợp khi bế tắc tư duy. |
+| 5 | **UC-CORE-05** | Thẩm định mức độ thấu suốt & Xuất Thẻ Feynman | Người học, Động cơ AI | `<<include>>` UC-CORE-01 | Đánh giá tổng phổ phiên học, cấp thẻ Feynman Mastery Card, trích xuất Best Analogy Quote và cập nhật trạng thái bài học COMPLETED. |
+| 6 | **UC-CORE-06** | Đấu trường luyện phản xạ Socratic 60 giây loại trừ từ cấm | Người học, Giám khảo AI | Độc lập | Thử thách giải thích thuật ngữ trong 60 giây loại trừ từ cấm (Banned Jargons), AI bắt lỗi thời gian thực và thưởng điểm XP. |
+| 7 | **UC-CORE-07** | Bóc tách tài liệu học thuật đa định dạng tự động | Người học | Độc lập | Xử lý đa định dạng (PDF/DOCX/TXT), chuẩn hóa Unicode NFC, chunking thông minh và trích xuất danh mục biệt ngữ bẫy. |
+| 8 | **UC-CORE-08** | Khám phá cây chương trình 37 môn học và 555 bài giảng | Người học | Độc lập | Duyệt toàn diện 37 môn học CNTT và 555 bài giảng chuyên sâu theo 3 tầng Domain -> Subject -> Topic kèm chuẩn đầu ra. |
 
-        UC9 .[norank].> UC10 : <<include>>
-    }
+*Bảng 3.3. Bảng đặc tả tổng hợp 10 chức năng phụ, hỗ trợ học tập và quản trị hệ thống*
 
-    package "Phân hệ Quản trị viên" {
-        usecase "Quản lý chương trình đào tạo" as UC11
-        usecase "Cấu hình tiêu chí và Rubric chấm" as UC12
-        usecase "Xử lý khiếu nại học thuật" as UC13
-        usecase "Cấu hình hệ thống và Mô hình AI" as UC14
-    }
-}
+| STT | Mã Use-Case | Tên Chức Năng Phụ / Hỗ Trợ | Phân Hệ Nghiệp Vụ | Tác Nhân | Mục Tiêu & Vai Trò Hỗ Trợ |
+| :---: | :---: | :--- | :--- | :--- | :--- |
+| 1 | **UC-SUB-01** | Đăng ký, Đăng nhập & Xác thực tài khoản | Phân hệ Người học | Người học | Xác thực an toàn qua Supabase Auth JWT, đăng nhập 1-click hoặc chế độ Khách vãng lai. |
+| 2 | **UC-SUB-02** | Bàn chỉ huy tiến độ học tập (Command Dashboard) | Phân hệ Người học | Người học | Trung tâm chỉ huy theo dõi số bài học, tỷ lệ thấu suốt, biểu đồ tuần tự và lối tắt vào học nhanh. |
+| 3 | **UC-SUB-03** | Kho Thuật Ngữ & Ẩn Dụ cá nhân hóa (Vault) | Phân hệ Người học | Người học | Lưu trữ các cặp Thuật ngữ - Ẩn dụ và ôn tập Flashcard lặp lại ngắt quãng (Spaced Repetition SM-2). |
+| 4 | **UC-SUB-04** | Động cơ Game hóa (XP, Streak, Progressive Flame) | Phân hệ Người học | Toàn hệ thống | Tích lũy điểm XP, duy trì chuỗi học tập liên tục (Streak Engine 36h) và ngọn lửa tiến trình 3 cấp độ. |
+| 5 | **UC-SUB-05** | Chia sẻ Thẻ Thấu Suốt công khai | Phân hệ Người học | Người học, Cộng đồng | Tạo liên kết bảo mật (Share Token) cho phép người học chia sẻ thành tích và thẻ chứng nhận ra mạng xã hội. |
+| 6 | **UC-SUB-06** | Kiểm duyệt giáo trình học thuật tải lên | Phân hệ Kiểm duyệt | Kiểm duyệt viên | Thẩm định chất lượng tài liệu sinh viên đóng góp và chuẩn hóa các cặp thuật ngữ trước khi nạp vào kho. |
+| 7 | **UC-SUB-07** | Quản trị chương trình đào tạo 37 môn học | Phân hệ Quản trị | Quản trị viên | Thêm, sửa, cập nhật cấu trúc bài giảng, môn học và chuẩn đầu ra trên Supabase. |
+| 8 | **UC-SUB-08** | Cấu hình Rubric & Trung tâm kiểm toán khiếu nại | Phân hệ Quản trị | Quản trị viên | Tinh chỉnh trọng số chấm điểm Clarity, ngưỡng Socratic và tiếp nhận/xử lý các khiếu nại học thuật. |
+| 9 | **UC-SUB-09** | Cấu hình tham số AI & Cài đặt hệ thống | Phân hệ Quản trị | Quản trị viên | Quản lý khóa Gemini API Key, điều chỉnh nhiệt độ lấy mẫu (Temperature), timeout và Prompt Persona. |
+| 10 | **UC-SUB-10** | Động cơ dự phòng thông minh bảo toàn danh xưng | Động cơ AI | AI Engine | Tự động phát sinh câu thoại gợi mở đúng danh xưng nhân vật khi gặp sự cố mạng hoặc timeout API. |
 
-' ==========================================
-' TÁC NHÂN BÊN PHẢI (ĐỘC LẬP)
-' ==========================================
-actor "Kiểm duyệt viên" as Curator
-actor "Quản trị viên" as Admin
+---
 
-' ==========================================
-' ĐƯỜNG NỐI TRỰC TIẾP (NAN QUẠT PHẲNG)
-' ==========================================
+### 3.2.4. Đặc tả chi tiết các chức năng chính (kèm Biểu đồ tuần tự)
 
-' Người dùng nối thẳng vào các nghiệp vụ học tập
-User --> UC1
-User --> UC2
-User --> UC3
-User --> UC4
-User --> UC5
-User --> UC6
-User --> UC7
-User --> UC8
+Dưới đây là đặc tả chi tiết 8 chức năng chính của hệ thống ELIS, được sắp xếp ưu tiên từ các chức năng đột phá AI và công nghệ giọng nói ấn tượng nhất, mỗi chức năng gồm bảng đặc tả nghiệp vụ và Biểu đồ tuần tự (Sequence Diagram) tương ứng:
 
-' Kiểm duyệt viên nối vào phân hệ kiểm duyệt
-UC9 <-- Curator
+#### 3.2.4.1. Chức năng chính 1: Giảng đài thực hành Feynman Live 1:1 với AI Persona (UC-CORE-01)
 
-' Quản trị viên nối vào phân hệ quản trị
-UC11 <-- Admin
-UC12 <-- Admin
-UC13 <-- Admin
-UC14 <-- Admin
-
-@enduml
-```
-*Hình 3.2. Biểu đồ Use-Case tổng quát phân chia 3 phân hệ của hệ thống ELIS*
-
-Toàn bộ 14 Use-Case nghiệp vụ và các quan hệ phụ thuộc của hệ thống được tổng hợp chi tiết trong Bảng 3.2.
-
-*Bảng 3.2. Danh mục 14 Use-Case của hệ thống ELIS phân theo 3 phân hệ nghiệp vụ*
-
-| STT | Mã Use-Case | Tên Use-Case | Phân hệ nghiệp vụ | Tác nhân chính | Quan hệ phụ thuộc | Mục tiêu nghiệp vụ của người dùng |
-| :---: | :---: | :--- | :--- | :--- | :--- | :--- |
-| 1 | **UC1** | Đăng nhập và Quản lý tài khoản | Phân hệ Người dùng | Người dùng | — | Quản lý phiên đăng nhập an toàn, cập nhật thông tin cá nhân và theo dõi chỉ số tiến độ (Streak, XP). |
-| 2 | **UC2** | Duyệt danh mục 37 môn học CNTT | Phân hệ Người dùng | Người dùng | Included by UC4 | Khám phá cây tri thức 37 môn học CNTT chuyên ngành và 555 bài giảng đã được chuẩn hóa. |
-| 3 | **UC3** | Bóc tách tài liệu bài giảng | Phân hệ Người dùng | Người dùng | — | Tải lên tài liệu cá nhân (PDF, DOCX, TXT) và trích xuất cấu trúc văn bản qua Fast Document Scanner. |
-| 4 | **UC4** | Thực hành giảng giải với AI *(Cốt lõi)* | Phân hệ Người dùng | Người dùng | `<<include>>` UC2<br>`<<extend>>` UC4_Ext | Giảng giải bài học cho Khán giả AI Socratic nghe, nhận diện biệt ngữ và bóc trần bước nhảy cóc logic thời gian thực. |
-| 5 | **UC4_Ext** | Gợi ý phép ẩn dụ đời thường | Phân hệ Người dùng | Người dùng | `<<extend>>` UC4 | Nhánh mở rộng tùy chọn: Đề xuất 2 hình ảnh ví von đời thường phù hợp với Persona khi người học bị bí ý tưởng. |
-| 6 | **UC5** | Tra cứu kho thuật ngữ và ẩn dụ | Phân hệ Người dùng | Người dùng | — | Tra cứu và ôn tập danh mục các thuật ngữ chuyên ngành đã chinh phục thành công kèm phép ẩn dụ cá nhân hóa (Vault). |
-| 7 | **UC6** | Luyện phản xạ Socratic 60 giây | Phân hệ Người dùng | Người dùng | — | Tham gia phòng thử thách phản xạ nhanh 60 giây giải thích khái niệm với các từ cấm kỵ (Quick Drill Studio). |
-| 8 | **UC7** | Nhận thẻ chứng nhận năng lực | Phân hệ Người dùng | Người dùng | `<<include>>` UC4 | Thẩm định tổng thể phiên học, xuất thẻ Feynman Mastery Card với điểm Clarity, Logic và trích dẫn ví von đắt giá. |
-| 9 | **UC8** | Gửi khiếu nại đánh giá | Phân hệ Người dùng | Người dùng | `<<include>>` UC7 | Gửi báo cáo phản hồi khiếu nại (Audit Challenge) nếu nhận thấy AI đánh giá độ sáng rõ hoặc bắt lỗi chưa chính xác. |
-| 10 | **UC9** | Thẩm định tài liệu bài giảng tải lên | Phân hệ Kiểm duyệt | Kiểm duyệt viên | `<<include>>` UC10 | Kiểm tra tính học thuật, định dạng và độ chuẩn xác của các giáo trình, tài liệu do cộng đồng sinh viên tải lên. |
-| 11 | **UC10** | Chuẩn hóa danh mục thuật ngữ | Phân hệ Kiểm duyệt | Kiểm duyệt viên | Included by UC9 | Rà soát, hiệu chỉnh và chuẩn hóa các cặp Thuật ngữ - Định nghĩa bình dân - Phép ẩn dụ trong các bài giảng. |
-| 12 | **UC11** | Quản lý chương trình đào tạo | Phân hệ Quản trị | Quản trị viên | — | Quản lý cây danh mục 37 môn học, 555 bài giảng, phân bổ môn học theo khối ngành và cập nhật nội dung bài học. |
-| 13 | **UC12** | Cấu hình tiêu chí và Rubric chấm | Phân hệ Quản trị | Quản trị viên | — | Thiết lập các trọng số đánh giá (Ẩn dụ, Điểm phạt Jargon, Tính liên tục Logic) và ngưỡng kích hoạt Socratic. |
-| 14 | **UC13** | Xử lý khiếu nại học thuật | Phân hệ Quản trị | Quản trị viên | — | Tiếp nhận, kiểm toán và phê duyệt hoặc bác bỏ các yêu cầu khiếu nại kết quả đánh giá của sinh viên (Audit Center). |
-| 15 | **UC14** | Cấu hình hệ thống và Mô hình AI | Phân hệ Quản trị | Quản trị viên | — | Quản lý khóa Gemini API, cấu hình System Prompt cho từng Persona AI và tinh chỉnh các tham số âm học (Pitch, Rate). |
-
-Trong các Use-Case trên, nghiệp vụ hạt nhân quan trọng nhất của toàn bộ nền tảng là **"Thực hành giảng giải với AI Persona" (UC4)**, được đặc tả chi tiết ở Bảng 3.3.
-
-*Bảng 3.3. Đặc tả chi tiết Use-Case "Thực hành giảng giải với AI Persona"*
+*Bảng 3.4. Đặc tả chi tiết chức năng chính "Giảng đài thực hành Feynman Live 1:1 với AI Persona"*
 
 | Thuộc tính | Chi tiết đặc tả |
 | :--- | :--- |
-| **Mã Use-Case** | **UC4 - PRACTICE_FEYNMAN_STAGE** |
-| **Tác nhân chính** | Sinh viên / Người học |
-| **Tiền điều kiện** | Sinh viên đã chọn 1 bài học trong 37 môn CNTT và chọn 1 Khán giả AI (hoặc tải tài liệu cá nhân). |
-| **Luồng sự kiện chính** | 1. Hệ thống hiển thị giao diện đối thoại 1:1, Persona gửi lời chào ban đầu theo đúng danh xưng.<br>2. Người học nhập nội dung giảng giải qua bàn phím hoặc nhấn nút Mic để nói trực tiếp.<br>3. Hook `useSpeechToText` ghi nhận âm thanh, chuyển thành văn bản tức thì theo cơ chế Base-text offset.<br>4. Người học nhấn gửi tin nhắn.<br>5. Hệ thống kích hoạt `Unified Turn Call` gửi lời giảng tới Gemini API.<br>6. Phân tích Jargon, Logic Gap và Clarity Score hiển thị trên thanh tra trực quan bên phải.<br>7. Persona phản hồi 1-2 câu hỏi Socratic vặn vẹo theo đúng lăng kính nhân vật.<br>8. Nếu auto-speak được bật, hệ thống tự động phát âm thanh TTS lời thoại của Persona.<br>9. Tiến trình bài học được cập nhật trạng thái `IN_PROGRESS` lên Supabase. |
+| **Mã Use-Case** | **UC-CORE-01 - FEYNMAN_STAGE_LIVE_ROOM** |
+| **Tác nhân chính** | Người học / Sinh viên, Khán giả AI Persona |
+| **Tiền điều kiện** | Người học đã chọn bài học (hoặc tài liệu cá nhân) và chọn 1 trong 4 Khán giả AI Socratic. |
+| **Luồng sự kiện chính** | 1. Hệ thống hiển thị giao diện Giảng đài Live 1:1 khớp chiều cao màn hình: Cột trái là khung đàm thoại Socratic; Cột phải là thanh tra thuật ngữ và tóm tắt kiến thức.<br>2. Persona gửi lời chào ban đầu theo đúng danh xưng quy định (Bé Bắp: "chú/cô", Chị Mai: "bạn", Bác Năm: "cháu", Thầy Tuấn: "bạn").<br>3. Người học nhập nội dung giảng giải qua bàn phím hoặc nói qua Micro.<br>4. Hệ thống kích hoạt Unified Turn Call gửi lời giảng tới Gemini API.<br>5. Persona phản hồi 1-2 câu hỏi Socratic vặn vẹo theo đúng lăng kính nhận thức nhân vật, tuyệt đối không giảng thay người học.<br>6. Thanh đo độ sáng rõ (Clarity Meter) và danh sách thuật ngữ Jargon ở cột phải tự động cập nhật.<br>7. Nếu auto-speak bật, hệ thống tự động phát âm thanh TTS lời thoại Persona.<br>8. Tiến trình bài học được cập nhật trạng thái `IN_PROGRESS` lên Supabase. |
 | **Luồng ngoại lệ** | - **4a. Mất kết nối mạng / Lỗi API**: Động cơ `buildPersonaFallbackReply` tự động kích hoạt, phản hồi câu thoại gợi mở đúng danh xưng nhân vật, đảm bảo bài học không bị ngắt quãng.<br>- **4b. Người học nói "Không biết"**: AI động viên theo đúng phong thái nhân vật và gợi mở góc nhìn thực tế. |
-| **Hậu điều kiện** | Toàn bộ phiên giảng, các thuật ngữ đã giải thích và điểm sáng rõ được lưu trữ bền vững. |
+| **Hậu điều kiện** | Toàn bộ phiên giảng, các thuật ngữ đã giải thích và điểm sáng rõ được lưu trữ bền vững trên Supabase. |
 
-### 3.2.3. Quy trình bóc tách tài liệu học thuật (Fast Document Scanner)
-Khi sinh viên tải lên tệp tài liệu cá nhân (Slide, Giáo trình PDF/DOCX/TXT), module `FastDocumentScanner` tiến hành bóc tách theo quy trình Hình 3.4: Trích xuất text thô -> Chuẩn hóa Unicode NFC -> Tách đoạn thông minh (Paragraph Chunking) -> Trích xuất danh mục thuật ngữ tiềm năng làm cơ sở cho Persona vặn vẹo.
+![Hình 3.2. Biểu đồ tuần tự chức năng Giảng đài thực hành Feynman Live 1:1 (UC-CORE-01)](scratch/diagrams/fig_3_2.png)
+*Hình 3.2. Biểu đồ tuần tự chức năng Giảng đài thực hành Feynman Live 1:1 (UC-CORE-01)*
 
-### 3.2.4. Quy trình đối thoại và phân tích đồng thời 1-lệnh (Unified Turn Pipeline)
-Quy trình trao đổi thông điệp giữa Sinh viên, Trình duyệt và AI Engine được mô hình hóa bằng Biểu đồ tuần tự (Hình 3.3).
+---
 
-```
-Sinh viên            useSpeechToText           StageSetup            Gemini Engine        Supabase DB
-   │                        │                       │                      │                   │
-   │─── 1. Bấm nút Mic ────►│                       │                      │                   │
-   │    (Ghi âm lời nói)    │                       │                      │                   │
-   │                        │─── 2. BaseText STT ──►│                      │                   │
-   │─── 3. Nhấn Gửi tin ───────────────────────────►│                      │                   │
-   │                        │                       │── 4. Unified Turn ──►│                   │
-   │                        │                       │   (Prompt 1-lệnh)    │                   │
-   │                        │                       │                      │                   │
-   │                        │                       │◄─ 5. JSON Response ──│                   │
-   │                        │                       │   (Reply + Analytics)│                   │
-   │                        │                       │                      │                   │
-   │                        │                       │── 6. Lưu Message & Progress ────────────►│
-   │◄── 7. Hiển thị Chat & Clarity Score ───────────│                      │                   │
-```
-*Hình 3.3. Biểu đồ tuần tự (Sequence Diagram) quy trình đối thoại Socratic thời gian thực 1-lệnh*
+#### 3.2.4.2. Chức năng chính 2: Giao tiếp giọng nói hai chiều STT & TTS (UC-CORE-02)
 
-### 3.2.5. Cấu trúc mã nguồn của hệ thống
-Hệ thống được tổ chức module hóa chặt chẽ theo tiêu chuẩn phần mềm hiện đại (Bảng 3.4).
+*Bảng 3.5. Đặc tả chi tiết chức năng chính "Giao tiếp giọng nói hai chiều STT & TTS"*
 
-*Bảng 3.4. Cấu trúc tổ chức mã nguồn của dự án Theodore*
+| Thuộc tính | Chi tiết đặc tả |
+| :--- | :--- |
+| **Mã Use-Case** | **UC-CORE-02 - DUAL_VOICE_SPEECH_SERVICES** |
+| **Tác nhân chính** | Người học, Khán giả AI Persona |
+| **Tiền điều kiện** | Trình duyệt người học hỗ trợ Web Speech API và đã cấp quyền truy cập Microphone. |
+| **Luồng sự kiện chính** | 1. Người học nhấn nút Bật Micro trên giao diện Giảng đài Live.<br>2. Hook `useSpeechToText` ghi nhận chuỗi văn bản gốc tại mốc bắt đầu (`baseSpeechInputRef`).<br>3. Người học nói lời giảng giải; hệ thống nhận diện âm thanh và hiển thị văn bản theo công thức `baseText + cleanSpokenText` triệt tiêu lỗi lặp từ.<br>4. Người học nhấn nút Tắt Micro (hoặc nhấn Gửi).<br>5. Hệ thống gọi phương thức ngắt luồng phần cứng tức thì (`recognition.abort()`), giải phóng micro 0ms delay.<br>6. Lời giảng được gửi đi; khi nhận phản hồi từ Persona, Hook `useTextToSpeech` tự động tổng hợp giọng nói.<br>7. Âm thanh lời thoại Persona được phát với cao độ (Pitch) và tốc độ (Rate) đặc trưng theo độ tuổi nhân vật.<br>8. Nếu người học bấm Micro nói chen ngang, hệ thống tự động ngắt âm thanh TTS đang phát để chống xung đột âm thanh hai chiều. |
+| **Luồng ngoại lệ** | - **1a. Trình duyệt không hỗ trợ Web Speech API**: Ẩn nút Micro, thông báo người học nhập văn bản bằng bàn phím.<br>- **1b. Người dùng từ chối cấp quyền Micro**: Hiển thị hướng dẫn cấp quyền Microphone trên trình duyệt. |
+| **Hậu điều kiện** | Lời nói được chuyển thành văn bản chính xác; âm thanh Persona được phát mượt mà. |
+
+![Hình 3.3. Biểu đồ tuần tự chức năng Giao tiếp giọng nói hai chiều STT & TTS (UC-CORE-02)](scratch/diagrams/fig_3_3.png)
+*Hình 3.3. Biểu đồ tuần tự chức năng Giao tiếp giọng nói hai chiều STT & TTS (UC-CORE-02)*
+
+---
+
+#### 3.2.4.3. Chức năng chính 3: Bóc trần Jargon & Lỗ hổng logic thời gian thực (UC-CORE-03)
+
+*Bảng 3.6. Đặc tả chi tiết chức năng chính "Bóc trần Jargon & Lỗ hổng logic thời gian thực"*
+
+| Thuộc tính | Chi tiết đặc tả |
+| :--- | :--- |
+| **Mã Use-Case** | **UC-CORE-03 - REALTIME_JARGON_LOGIC_ANALYZER** |
+| **Tác nhân chính** | Động cơ Phân tích Học thuật (AI Analytics Engine) |
+| **Tiền điều kiện** | Tiếp nhận văn bản lời giảng giải của người học từ UC-CORE-01. |
+| **Luồng sự kiện chính** | 1. Động cơ phân tích chạy đồng thời trong cấu trúc JSON của Unified Turn Call.<br>2. **Phân tích Jargon**: Quét toàn bộ từ ngữ trong lượt phát biểu, đối chiếu với từ điển thuật ngữ chuyên ngành bài học:<br>- Nhận diện các biệt ngữ chưa được giải thích bình dân (Unexplained Jargons) -> Đánh dấu Badge Đỏ.<br>- Nhận diện các biệt ngữ đã được giải thích hoặc ví von đời thường thành công (Explained Jargons) -> Đánh dấu Badge Xanh.<br>3. **Phân tích Logic Gap**: Đánh giá tính liên tục của mạch lập luận giữa các câu giảng:<br>- Phát hiện các tiền đề bị bỏ qua hoặc kết luận đột ngột thiếu cơ sở chứng minh.<br>- Bóc tách theo cấu trúc bộ ba chuẩn hóa: `[claim, missingLink, severity]`.<br>4. Hệ thống chuyển đổi dữ liệu phân tích thành các thẻ giao diện trực quan.<br>5. Cập nhật thẻ Jargon và thẻ Logic Gap lên Thanh tra Thuật ngữ gắn đáy (Docked Terminology Inspector) ở cột bên phải màn hình. |
+| **Luồng ngoại lệ** | - **2a. Không dùng thuật ngữ nhưng giải thích sai**: Hệ thống không gán cờ Jargon mà kích hoạt cờ cảnh báo khái niệm sai để Persona vặn vẹo. |
+| **Hậu điều kiện** | Danh sách bẫy thuật ngữ và lỗ hổng tư duy được lưu vết trong biên bản phiên học. |
+
+![Hình 3.4. Biểu đồ tuần tự chức năng Bóc trần Jargon & Lỗ hổng logic thời gian thực (UC-CORE-03)](scratch/diagrams/fig_3_4.png)
+*Hình 3.4. Biểu đồ tuần tự chức năng Bóc trần Jargon & Lỗ hổng logic thời gian thực (UC-CORE-03)*
+
+---
+
+#### 3.2.4.4. Chức năng chính 4: Thước đo độ sáng rõ ngôn từ & Gợi ý phép ẩn dụ (UC-CORE-04)
+
+*Bảng 3.7. Đặc tả chi tiết chức năng chính "Thước đo độ sáng rõ ngôn từ & Gợi ý phép ẩn dụ"*
+
+| Thuộc tính | Chi tiết đặc tả |
+| :--- | :--- |
+| **Mã Use-Case** | **UC-CORE-04 - CLARITY_METER_AND_ANALOGY_SUGGESTER** |
+| **Tác nhân chính** | Người học, Động cơ AI |
+| **Tiền điều kiện** | Đang trong phiên đàm thoại Live Room. |
+| **Luồng sự kiện chính** | 1. Sau mỗi lượt trao đổi, hệ thống tính toán điểm sáng rõ ngôn từ `ClarityScore` theo công thức đa trọng số (phép ẩn dụ, phạt biệt ngữ, tính liên tục logic).<br>2. Chuẩn hóa điểm số về dải từ 0 đến 100 điểm.<br>3. Cập nhật thanh đo độ sáng rõ (Clarity Meter) với màu sắc chuyển động: Đỏ (<50 điểm), Vàng (50-79 điểm), Xanh lá (>=80 điểm - Đạt chuẩn thấu suốt Feynman).<br>4. Nếu người học gặp bế tắc trong việc tìm hình ảnh đời thường: Bấm nút "Cần gợi ý ẩn dụ" trên giao diện.<br>5. Hệ thống gửi prompt truy vấn Gemini để sinh 2 phép ẩn dụ quen thuộc phù hợp với lăng kính của Persona đang trò chuyện.<br>6. Hiển thị hộp thoại gợi ý ẩn dụ; người học đọc tham khảo và tiếp tục lượt giảng giải. |
+| **Luồng ngoại lệ** | - **5a. Mất kết nối khi yêu cầu gợi ý**: Tự động lấy các câu ẩn dụ mẫu được chuẩn bị sẵn trong bộ đệm tĩnh `vault_terms`. |
+| **Hậu điều kiện** | Điểm số được hiển thị liên tục, người học nhận được gợi ý trợ giúp kịp thời. |
+
+![Hình 3.5. Biểu đồ tuần tự chức năng Thước đo độ sáng rõ ngôn từ & Gợi ý phép ẩn dụ (UC-CORE-04)](scratch/diagrams/fig_3_5.png)
+*Hình 3.5. Biểu đồ tuần tự chức năng Thước đo độ sáng rõ ngôn từ & Gợi ý phép ẩn dụ (UC-CORE-04)*
+
+---
+
+#### 3.2.4.5. Chức năng chính 5: Thẩm định mức độ thấu suốt & Xuất Thẻ Feynman (UC-CORE-05)
+
+*Bảng 3.8. Đặc tả chi tiết chức năng chính "Thẩm định mức độ thấu suốt & Xuất Thẻ Feynman"*
+
+| Thuộc tính | Chi tiết đặc tả |
+| :--- | :--- |
+| **Mã Use-Case** | **UC-CORE-05 - FEYNMAN_MASTERY_CARD_EVALUATION** |
+| **Tác nhân chính** | Người học / Sinh viên |
+| **Tiền điều kiện** | Phiên giảng đài đã hoàn thành tối thiểu 3 lượt trao đổi đàm thoại. |
+| **Luồng sự kiện chính** | 1. Người học nhấn nút "Kết thúc phiên giảng" trên thanh công cụ.<br>2. Hệ thống hiển thị hộp thoại xác nhận kết thúc buổi học.<br>3. Người học xác nhận; hệ thống kích hoạt hàm `buildMasteryReportPrompt` thu thập toàn bộ biên bản cuộc đàm thoại.<br>4. Gửi yêu cầu thẩm định tổng thể tới Gemini API để tính toán: Điểm số Clarity trung bình, Điểm độ hoàn thiện Logic, Trích xuất câu ví von đời thường hay nhất (Best Analogy Quote), Danh sách 2-3 lỗ hổng kiến thức cần ôn tập lại.<br>5. Nếu Điểm Clarity >= 80 điểm: Hệ thống cập nhật trạng thái bài học thành `COMPLETED` (Đã thấu suốt) trên Supabase; cộng thưởng 100 XP và tăng chuỗi Streak.<br>6. Nếu Điểm Clarity < 80 điểm: Đánh dấu trạng thái `IN_PROGRESS` (Cần củng cố thêm).<br>7. Điều hướng sang màn hình Thẻ Năng Lực Thấu Suốt (`/stage/:sessionId/report`).<br>8. Hiển thị Thẻ Feynman Mastery Card với hiệu ứng thẩm mỹ Pastel sắc nét; cung cấp các nút: "Tải ảnh thẻ chứng nhận (PNG)", "Sao chép liên kết chia sẻ công khai" và "Lưu vào Kho Thuật Ngữ Vault". |
+| **Luồng ngoại lệ** | - **4a. Phiên đàm thoại quá ngắn (< 3 lượt thoại)**: Thông báo người học cần giảng giải thêm ít nhất 1-2 lượt để có đủ dữ liệu đánh giá học thuật.<br>- **4b. Lỗi API thẩm định**: Sử dụng thuật toán heuristic dự phòng tính điểm trung bình từ các lượt trước đó để kết xuất thẻ. |
+| **Hậu điều kiện** | Bài giảng được cập nhật trạng thái tiến trình, thẻ chứng nhận được lưu trữ bền vững trên Supabase. |
+
+![Hình 3.6. Biểu đồ tuần tự chức năng Thẩm định mức độ thấu suốt & Xuất Thẻ Feynman (UC-CORE-05)](scratch/diagrams/fig_3_6.png)
+*Hình 3.6. Biểu đồ tuần tự chức năng Thẩm định mức độ thấu suốt & Xuất Thẻ Feynman (UC-CORE-05)*
+
+---
+
+#### 3.2.4.6. Chức năng chính 6: Đấu trường luyện phản xạ Socratic 60 giây (UC-CORE-06)
+
+*Bảng 3.9. Đặc tả chi tiết chức năng chính "Đấu trường luyện phản xạ Socratic 60 giây"*
+
+| Thuộc tính | Chi tiết đặc tả |
+| :--- | :--- |
+| **Mã Use-Case** | **UC-CORE-06 - QUICK_DRILL_STUDIO** |
+| **Tác nhân chính** | Người học / Sinh viên |
+| **Tiền điều kiện** | Người học vào phân hệ Quick Drill Studio (`/admin/quick-drills`). |
+| **Luồng sự kiện chính** | 1. Người học chọn một môn học CNTT và nhấn "Bắt đầu thử thách phản xạ".<br>2. Hệ thống tải ngẫu nhiên một khái niệm kỹ thuật từ `persona-drill-questions.data.ts` cùng danh sách 3 - 5 từ cấm kỵ (Banned Jargons).<br>3. Đồng hồ đếm ngược 60 giây bắt đầu chạy; hệ thống tự động bật Micro thu âm STT.<br>4. Người học giảng giải khái niệm bằng giọng nói, cố gắng sử dụng các ví dụ đời thường mà tuyệt đối không buột miệng nhắc đến từ cấm.<br>5. Động cơ phân tích thời gian thực quét chuỗi âm thanh/văn bản: Nếu phát hiện vi phạm từ cấm, hệ thống phát âm thanh cảnh báo "Tít" và đánh dấu thẻ vi phạm đỏ.<br>6. Khi hết 60 giây (hoặc người học bấm Hoàn thành sớm):<br>- Hệ thống dừng thu âm.<br>- Hội đồng giám khảo AI tính toán: Số từ cấm vi phạm, Mức độ sáng rõ của lời giải thích.<br>- Xuất kết quả xếp loại (Xuất sắc, Đạt, Thất bại) và cộng điểm XP thưởng.<br>7. Cập nhật bảng thành tích phản xạ của người học. |
+| **Luồng ngoại lệ** | - **4a. Người học bấm "Bỏ cuộc"**: Dừng đồng hồ, hiển thị câu giải thích mẫu của Thầy Tuấn hoặc Chị Mai và không trừ điểm. |
+| **Hậu điều kiện** | Kết quả lượt phản xạ được ghi nhận, điểm thưởng XP được cộng vào tài khoản. |
+
+![Hình 3.7. Biểu đồ tuần tự chức năng Đấu trường luyện phản xạ Socratic 60 giây (UC-CORE-06)](scratch/diagrams/fig_3_7.png)
+*Hình 3.7. Biểu đồ tuần tự chức năng Đấu trường luyện phản xạ Socratic 60 giây (UC-CORE-06)*
+
+---
+
+#### 3.2.4.7. Chức năng chính 7: Bóc tách tài liệu học thuật đa định dạng tự động (UC-CORE-07)
+
+*Bảng 3.10. Đặc tả chi tiết chức năng chính "Bóc tách tài liệu học thuật đa định dạng tự động"*
+
+| Thuộc tính | Chi tiết đặc tả |
+| :--- | :--- |
+| **Mã Use-Case** | **UC-CORE-07 - FAST_DOCUMENT_SCANNER** |
+| **Tác nhân chính** | Người học / Sinh viên |
+| **Tiền điều kiện** | Người học có tệp tài liệu cá nhân (Slide, Giáo trình) định dạng PDF, DOCX hoặc TXT (dung lượng <= 20MB). |
+| **Luồng sự kiện chính** | 1. Người học truy cập trang Tải tài liệu cá nhân (`/materials/upload`) hoặc chọn tab "Tự tải tài liệu" tại Stage Setup.<br>2. Người học kéo thả hoặc bấm nút chọn tệp tài liệu từ thiết bị cục bộ.<br>3. Hệ thống kiểm tra phần mở rộng tệp và dung lượng tệp tải lên.<br>4. Module `FastDocumentScanner` nhận diện định dạng tệp và kích hoạt trình phân tích tương ứng (`pdfjs-dist` cho PDF, `mammoth` cho DOCX, UTF-8 parser cho TXT).<br>5. Chuẩn hóa chuỗi văn bản theo chuẩn Unicode NFC, loại bỏ ký tự điều khiển và ngắt trang thừa.<br>6. Áp dụng thuật toán Tách đoạn thông minh (Paragraph Chunking) theo ranh giới tiêu đề và ngữ nghĩa.<br>7. Bóc tách danh mục thuật ngữ kỹ thuật tiềm năng (Potential Jargon Candidates) làm căn cứ cho AI Persona phản biện.<br>8. Hiển thị bản xem trước nội dung bóc tách, số lượng từ và danh sách thuật ngữ phát hiện; người học xác nhận sử dụng tài liệu làm bài giảng thực hành. |
+| **Luồng ngoại lệ** | - **3a. Định dạng không hỗ trợ**: Hiển thị cảnh báo "Định dạng không hợp lệ, vui lòng chỉ tải PDF, DOCX hoặc TXT".<br>- **3b. Tệp vượt 20MB**: Báo lỗi dung lượng vượt ngưỡng cho phép.<br>- **4a. PDF ảnh scan (không có text layer)**: Báo lỗi "Tài liệu dạng ảnh scan, vui lòng sử dụng tài liệu có lớp chữ số". |
+| **Hậu điều kiện** | Văn bản bóc tách và danh mục thuật ngữ được cấu trúc hóa, sẵn sàng truyền vào Socratic Persona Prompt. |
+
+![Hình 3.8. Biểu đồ tuần tự chức năng Bóc tách tài liệu học thuật tự động (UC-CORE-07)](scratch/diagrams/fig_3_8.png)
+*Hình 3.8. Biểu đồ tuần tự chức năng Bóc tách tài liệu học thuật tự động (UC-CORE-07)*
+
+---
+
+#### 3.2.4.8. Chức năng chính 8: Khám phá cây chương trình 37 môn học và 555 bài giảng (UC-CORE-08)
+
+*Bảng 3.11. Đặc tả chi tiết chức năng chính "Khám phá cây chương trình 37 môn học và 555 bài giảng"*
+
+| Thuộc tính | Chi tiết đặc tả |
+| :--- | :--- |
+| **Mã Use-Case** | **UC-CORE-08 - CURRICULUM_LECTURE_EXPLORER** |
+| **Tác nhân chính** | Người học / Sinh viên |
+| **Tiền điều kiện** | Người học truy cập ứng dụng ELIS (đã đăng nhập hoặc ở chế độ Khách vãng lai). |
+| **Luồng sự kiện chính** | 1. Người học chọn mục "Bài giảng CNTT" trên thanh điều hướng (`/lectures`).<br>2. Hệ thống tải cây cấu trúc 3 tầng từ Supabase (hoặc đệm `three-tier-curriculum.data.ts`): Nhóm ngành -> Môn học -> Bài giảng.<br>3. Người học chọn một môn học chuyên ngành trong 37 môn học đặc thù CNTT (ví dụ: Kiến trúc máy tính, Hệ điều hành, Mạng máy tính).<br>4. Hệ thống hiển thị danh sách 15 bài học chuyên sâu của môn học cùng mục tiêu chuẩn đầu ra (Learning Objectives) và trạng thái tiến độ (`Chưa học`, `Đang học`, `Đã thấu suốt`).<br>5. Người học tìm kiếm hoặc lọc bài giảng theo từ khóa kỹ thuật.<br>6. Người học nhấn "Vào phòng luyện Feynman" tại một bài học cụ thể.<br>7. Hệ thống chuyển tiếp người học sang màn hình Thiết lập giảng đài (`/stage/new`) với thông tin bài giảng đã được nạp sẵn. |
+| **Luồng ngoại lệ** | - **2a. Mất kết nối Supabase**: Tự động đọc dữ liệu từ tệp bộ đệm tĩnh `three-tier-curriculum.data.ts`, đảm bảo người học vẫn duyệt được đầy đủ 37 môn học.<br>- **5a. Không tìm thấy bài giảng theo từ khóa**: Hiển thị thông báo "Không tìm thấy bài học phù hợp" và đề xuất các chủ đề gần nhất. |
+| **Hậu điều kiện** | Thông tin bài học được chọn được lưu vào bộ nhớ đệm chuẩn bị cho phiên giảng. |
+
+![Hình 3.9. Biểu đồ tuần tự chức năng Khám phá cây chương trình 37 môn học và 555 bài giảng (UC-CORE-08)](scratch/diagrams/fig_3_9.png)
+*Hình 3.9. Biểu đồ tuần tự chức năng Khám phá cây chương trình 37 môn học và 555 bài giảng (UC-CORE-08)*
+
+---
+
+### 3.2.5. Đặc tả chi tiết các chức năng phụ, hỗ trợ học tập và quản trị hệ thống
+
+Nhóm chức năng phụ đảm nhận vai trò quản trị tài khoản, lưu trữ tri thức lâu dài, kích thích động lực học tập (Game hóa) và công cụ dành cho Quản trị viên/Kiểm duyệt viên. Mỗi chức năng được đặc tả chi tiết kèm Biểu đồ tuần tự:
+
+#### 3.2.5.1. Chức năng phụ 1: Đăng ký, Đăng nhập & Xác thực tài khoản người học (UC-SUB-01)
+
+*Bảng 3.12. Đặc tả chi tiết chức năng phụ "Đăng ký, Đăng nhập & Xác thực tài khoản người học"*
+
+| Thuộc tính | Chi tiết đặc tả |
+| :--- | :--- |
+| **Mã Use-Case** | **UC-SUB-01 - AUTH_AND_ONBOARDING** |
+| **Tác nhân chính** | Người học / Sinh viên |
+| **Tiền điều kiện** | Người học truy cập ứng dụng ELIS trên trình duyệt web có kết nối mạng Internet. |
+| **Luồng sự kiện chính** | 1. Người học truy cập màn hình Đăng nhập/Đăng ký (`/auth`).<br>2. Người học nhập thông tin tài khoản (Email, Mật khẩu) hoặc chọn chế độ Đăng nhập nhanh 1-click trải nghiệm.<br>3. Hệ thống kiểm tra tính hợp lệ của định dạng dữ liệu đầu vào.<br>4. Hệ thống gửi yêu cầu xác thực tới dịch vụ Supabase Auth API.<br>5. Supabase trả về JWT Session token và thông tin định danh người dùng.<br>6. Hệ thống truy vấn thông tin Profile người học, nạp điểm kinh nghiệm (XP), cấp độ và kiểm tra chuỗi học tập liên tục (Streak Engine).<br>7. Lưu thông tin phiên đăng nhập vào bộ nhớ bảo mật và điều hướng người học đến Bàn chỉ huy trung tâm (`/dashboard`). |
+| **Luồng ngoại lệ** | - **3a. Dữ liệu không hợp lệ**: Email sai định dạng hoặc mật khẩu dưới 6 ký tự, hiển thị cảnh báo đỏ tại ô nhập.<br>- **4a. Xác thực thất bại**: Mật khẩu không đúng hoặc tài khoản chưa đăng ký, hệ thống báo lỗi và cho phép nhập lại.<br>- **4b. Mất kết nối Supabase**: Tự động chuyển sang chế độ Khách vãng lai cục bộ (Local Guest Mode) để trải nghiệm ngoại tuyến. |
+| **Hậu điều kiện** | Phiên đăng nhập được thiết lập, trạng thái người dùng hiển thị trên thanh điều hướng. |
+
+![Hình 3.10. Biểu đồ tuần tự chức năng Đăng ký, Đăng nhập & Xác thực tài khoản (UC-SUB-01)](scratch/diagrams/fig_3_10.png)
+*Hình 3.10. Biểu đồ tuần tự chức năng Đăng ký, Đăng nhập & Xác thực tài khoản (UC-SUB-01)*
+
+---
+
+#### 3.2.5.2. Chức năng phụ 2: Bàn chỉ huy tiến độ học tập Command Dashboard (UC-SUB-02)
+
+*Bảng 3.13. Đặc tả chi tiết chức năng phụ "Bàn chỉ huy tiến độ học tập Command Dashboard"*
+
+| Thuộc tính | Chi tiết đặc tả |
+| :--- | :--- |
+| **Mã Use-Case** | **UC-SUB-02 - COMMAND_DASHBOARD** |
+| **Tác nhân chính** | Người học / Sinh viên |
+| **Tiền điều kiện** | Người học đã đăng nhập vào hệ thống. |
+| **Luồng sự kiện chính** | 1. Người học truy cập Bàn chỉ huy trung tâm (`/dashboard`).<br>2. Hệ thống truy vấn đồng thời dữ liệu từ bảng `stage_sessions` và `user_progress` theo `user_id`.<br>3. Tính toán và hiển thị các chỉ số đo lường hiệu quả học tập: Tổng số giờ luyện giảng giải, Tổng số môn đã tiếp cận, Số bài đạt chuẩn Thấu suốt (`COMPLETED`), Điểm Clarity trung bình.<br>4. Hiển thị Biểu đồ nhiệt hoạt động học tập (Heatmap Calendar) và ngọn lửa chuỗi ngày học liên tục (Streak).<br>5. Hiển thị thẻ lối tắt "Tiếp tục bài học gần nhất" và danh sách gợi ý các môn học chuyên ngành trọng tâm. |
+| **Luồng ngoại lệ** | - **2a. Người học mới chưa có dữ liệu**: Hiển thị trạng thái khởi đầu thân thiện kèm nút hướng dẫn "Bắt đầu bài học đầu tiên". |
+| **Hậu điều kiện** | Bàn chỉ huy hiển thị trực quan dữ liệu học tập cá nhân hóa thời gian thực. |
+
+![Hình 3.11. Biểu đồ tuần tự chức năng Bàn chỉ huy tiến độ học tập (UC-SUB-02)](scratch/diagrams/fig_3_11.png)
+*Hình 3.11. Biểu đồ tuần tự chức năng Bàn chỉ huy tiến độ học tập (UC-SUB-02)*
+
+---
+
+#### 3.2.5.3. Chức năng phụ 3: Kho Thuật Ngữ & Ẩn Dụ cá nhân hóa Vault (UC-SUB-03)
+
+*Bảng 3.14. Đặc tả chi tiết chức năng phụ "Kho Thuật Ngữ & Ẩn Dụ cá nhân hóa Vault"*
+
+| Thuộc tính | Chi tiết đặc tả |
+| :--- | :--- |
+| **Mã Use-Case** | **UC-SUB-03 - ANALOGY_JARGON_VAULT** |
+| **Tác nhân chính** | Người học / Sinh viên |
+| **Tiền điều kiện** | Người học đã thực hiện ít nhất 1 phiên giảng hoặc muốn tra cứu thuật ngữ 37 môn CNTT. |
+| **Luồng sự kiện chính** | 1. Người học truy cập phân hệ "Kho Thuật Ngữ" (`/vault`).<br>2. Hệ thống truy vấn danh mục thuật ngữ từ bảng `vault_terms` trên Supabase theo `user_id` và danh mục môn học.<br>3. Hiển thị danh sách các thẻ thuật ngữ dạng Grid trực quan, mỗi thẻ gồm: Tên thuật ngữ, Định nghĩa bình dân, Phép ẩn dụ thực tế do người học tự sáng tạo hoặc hệ thống gợi ý, và Mức độ thấu hiểu.<br>4. Người học tìm kiếm nhanh theo từ khóa hoặc lọc theo danh mục môn học.<br>5. Người học chuyển sang chế độ "Ôn tập Flashcard (Spaced Repetition)":<br>- Hệ thống hiển thị mặt trước của thẻ (Thuật ngữ kỹ thuật).<br>- Người học tự giải thích thầm hoặc nói to phép ví von.<br>- Bấm lật thẻ để xem định nghĩa bình dân chuẩn và câu ẩn dụ mẫu.<br>- Đánh dấu mức độ nhớ: "Chưa nhớ" (1 ngày), "Nhớ tạm" (3 ngày), "Thấu suốt" (7 ngày).<br>6. Hệ thống cập nhật thời gian ôn tập tiếp theo theo thuật toán lặp lại ngắt quãng SM-2. |
+| **Luồng ngoại lệ** | - **2a. Kho chưa có thuật ngữ**: Hiển thị trạng thái trống và gợi ý người học tham gia phiên giảng để tích lũy thuật ngữ đầu tiên. |
+| **Hậu điều kiện** | Lịch ôn tập Spaced Repetition của các thuật ngữ được cập nhật trên cơ sở dữ liệu. |
+
+![Hình 3.12. Biểu đồ tuần tự chức năng Kho Thuật Ngữ & Ẩn Dụ cá nhân hóa Vault (UC-SUB-03)](scratch/diagrams/fig_3_12.png)
+*Hình 3.12. Biểu đồ tuần tự chức năng Kho Thuật Ngữ & Ẩn Dụ cá nhân hóa Vault (UC-SUB-03)*
+
+---
+
+#### 3.2.5.4. Chức năng phụ 4: Động cơ Game hóa (XP, Streak, Progressive Flame) (UC-SUB-04)
+
+*Bảng 3.15. Đặc tả chi tiết chức năng phụ "Động cơ Game hóa (XP, Streak, Progressive Flame)"*
+
+| Thuộc tính | Chi tiết đặc tả |
+| :--- | :--- |
+| **Mã Use-Case** | **UC-SUB-04 - GAMIFICATION_ENGINE** |
+| **Tác nhân chính** | Toàn hệ thống, Người học |
+| **Tiền điều kiện** | Người học hoàn thành một hoạt động học tập (giảng bài, luyện phản xạ, ôn flashcard). |
+| **Luồng sự kiện chính** | 1. Khi người học hoàn thành buổi học hoặc đạt cột mốc thấu suốt, sự kiện kích hoạt thưởng điểm XP.<br>2. Hệ thống cộng điểm XP tương ứng (ví dụ: +100 XP khi thấu suốt bài giảng, +50 XP khi thắng Quick Drill, +10 XP khi ôn flashcard).<br>3. Kiểm tra ngưỡng thăng cấp (Level Up); nếu đạt đủ XP, hệ thống nâng cấp bậc học thuật cho người học.<br>4. Động cơ Chuỗi Học Tập (Streak Engine) kiểm tra thời gian học gần nhất: nếu cách buổi học trước trong vòng 36 giờ, chuỗi Streak tăng thêm 1 ngày.<br>5. Hiệu ứng Ngọn Lửa Tiến Trình (Progressive Flame Animation) cập nhật tương ứng theo cấp độ chuỗi: Tia lửa cam (1-3 ngày) -> Ngọn lửa xanh bùng cháy (4-7 ngày) -> Ngọn lửa hoàng kim rực rỡ (>7 ngày).<br>6. Đồng bộ toàn bộ dữ liệu Gamification lên bảng `user_progress` trên Supabase. |
+| **Luồng ngoại lệ** | - **4a. Quá 36 giờ không học bài**: Hệ thống reset chuỗi Streak về 1 và thông báo khích lệ người học thắp lại ngọn lửa học tập. |
+| **Hậu điều kiện** | Điểm số XP, Cấp bậc và Chuỗi ngày học liên tục được cập nhật tức thì. |
+
+![Hình 3.13. Biểu đồ tuần tự chức năng Động cơ Game hóa (UC-SUB-04)](scratch/diagrams/fig_3_13.png)
+*Hình 3.13. Biểu đồ tuần tự chức năng Động cơ Game hóa (UC-SUB-04)*
+
+---
+
+#### 3.2.5.5. Chức năng phụ 5: Chia sẻ Thẻ Thấu Suốt công khai (UC-SUB-05)
+
+*Bảng 3.16. Đặc tả chi tiết chức năng phụ "Chia sẻ Thẻ Thấu Suốt công khai"*
+
+| Thuộc tính | Chi tiết đặc tả |
+| :--- | :--- |
+| **Mã Use-Case** | **UC-SUB-05 - PUBLIC_MASTERY_SHARE** |
+| **Tác nhân chính** | Người học, Cộng đồng người xem bên ngoài |
+| **Tiền điều kiện** | Người học đã hoàn tất phiên giảng và nhận Thẻ Feynman Mastery Card. |
+| **Luồng sự kiện chính** | 1. Người học nhấn nút "Chia sẻ thẻ thấu suốt" trên màn hình Thẻ Năng Lực.<br>2. Hệ thống sinh mã token định danh bảo mật duy nhất (`shareToken`) liên kết với phiên giảng.<br>3. Tạo liên kết công khai định dạng `/share/:shareToken`.<br>4. Người học sao chép liên kết hoặc nhấn nút "Tải ảnh chứng nhận PNG" độ phân giải cao.<br>5. Khi một người dùng ngoài mạng Internet truy cập liên kết chia sẻ, hệ thống hiển thị giao diện xem công khai (`PublicMasteryShareView`) với thẻ Feynman sắc nét mà không yêu cầu đăng nhập và không lộ thông tin cá nhân của người học. |
+| **Luồng ngoại lệ** | - **5a. Mã shareToken không hợp lệ hoặc đã bị hủy**: Hiển thị trang thông báo "Thẻ chứng nhận không tồn tại hoặc đã hết hạn". |
+| **Hậu điều kiện** | Thẻ chứng nhận năng lực được công khai an toàn, phục vụ mục đích xây dựng hồ sơ năng lực học thuật. |
+
+![Hình 3.14. Biểu đồ tuần tự chức năng Chia sẻ Thẻ Thấu Suốt công khai (UC-SUB-05)](scratch/diagrams/fig_3_14.png)
+*Hình 3.14. Biểu đồ tuần tự chức năng Chia sẻ Thẻ Thấu Suốt công khai (UC-SUB-05)*
+
+---
+
+#### 3.2.5.6. Chức năng phụ 6: Kiểm duyệt giáo trình học thuật tải lên (UC-SUB-06)
+
+*Bảng 3.17. Đặc tả chi tiết chức năng phụ "Kiểm duyệt giáo trình học thuật tải lên"*
+
+| Thuộc tính | Chi tiết đặc tả |
+| :--- | :--- |
+| **Mã Use-Case** | **UC-SUB-06 - CURATOR_VALIDATION_CENTER** |
+| **Tác nhân chính** | Kiểm duyệt viên học thuật (Curator) |
+| **Tiền điều kiện** | Đăng nhập tài khoản có quyền `curator` hoặc `admin` (được bảo vệ qua `RoleGuard`). |
+| **Luồng sự kiện chính** | 1. Kiểm duyệt viên truy cập Trung tâm Kiểm duyệt (`/curator/validation`).<br>2. Hệ thống tải danh sách các tệp tài liệu giáo trình do cộng đồng sinh viên đóng góp.<br>3. Kiểm duyệt viên chọn một tài liệu để thẩm định: xem văn bản đã bóc tách, danh mục biệt ngữ kỹ thuật và các câu ví von gợi ý.<br>4. Kiểm duyệt viên chỉnh sửa, chuẩn hóa các định nghĩa và câu ví von chưa chuẩn xác.<br>5. Bấm nút "Phê duyệt" (Approve) hoặc "Từ chối" (Reject) kèm lý do phản hồi.<br>6. Nếu được duyệt, hệ thống đánh dấu trạng thái `is_verified = true` và nạp các thuật ngữ chuẩn vào kho dữ liệu chính thức của nền tảng. |
+| **Luồng ngoại lệ** | - **1a. Tài khoản không có quyền Curator**: `RoleGuard` chặn truy cập và chuyển hướng về Dashboard. |
+| **Hậu điều kiện** | Giáo trình và thuật ngữ được chuẩn hóa học thuật, sẵn sàng phục vụ toàn bộ sinh viên. |
+
+![Hình 3.15. Biểu đồ tuần tự chức năng Kiểm duyệt giáo trình học thuật tải lên (UC-SUB-06)](scratch/diagrams/fig_3_15.png)
+*Hình 3.15. Biểu đồ tuần tự chức năng Kiểm duyệt giáo trình học thuật tải lên (UC-SUB-06)*
+
+---
+
+#### 3.2.5.7. Chức năng phụ 7: Quản trị chương trình đào tạo 37 môn học (UC-SUB-07)
+
+*Bảng 3.18. Đặc tả chi tiết chức năng phụ "Quản trị chương trình đào tạo 37 môn học"*
+
+| Thuộc tính | Chi tiết đặc tả |
+| :--- | :--- |
+| **Mã Use-Case** | **UC-SUB-07 - ADMIN_CURRICULUM_MANAGER** |
+| **Tác nhân chính** | Quản trị viên hệ thống (Admin) |
+| **Tiền điều kiện** | Đăng nhập tài khoản có quyền `admin`. |
+| **Luồng sự kiện chính** | 1. Quản trị viên truy cập phân hệ Quản lý Chương trình (`/admin/curriculum`).<br>2. Hệ thống tải toàn bộ cây phân cấp: 3 Khối ngành học thuật -> 37 Môn học CNTT -> 555 Bài giảng.<br>3. Quản trị viên chọn một môn học hoặc bài giảng để cập nhật: chỉnh sửa tiêu đề bài học, cập nhật nội dung lý thuyết chuẩn, bổ sung chuẩn đầu ra (Learning Objectives) và danh mục thuật ngữ bẫy.<br>4. Quản trị viên có thể thêm mới bài học hoặc đổi trạng thái hiển thị của môn học.<br>5. Bấm nút "Lưu thay đổi"; hệ thống gửi yêu cầu cập nhật lên cơ sở dữ liệu Supabase.<br>6. Cập nhật được áp dụng tức thì cho toàn bộ người học trên hệ thống. |
+| **Luồng ngoại lệ** | - **5a. Lỗi ràng buộc khóa ngoại**: Báo lỗi và không cho phép xóa bài học nếu đã có người học tham gia phiên giảng liên kết. |
+| **Hậu điều kiện** | Cây tri thức đào tạo CNTT được cập nhật nhất quán và an toàn. |
+
+![Hình 3.16. Biểu đồ tuần tự chức năng Quản trị chương trình đào tạo 37 môn học (UC-SUB-07)](scratch/diagrams/fig_3_16.png)
+*Hình 3.16. Biểu đồ tuần tự chức năng Quản trị chương trình đào tạo 37 môn học (UC-SUB-07)*
+
+---
+
+#### 3.2.5.8. Chức năng phụ 8: Cấu hình Rubric & Trung tâm kiểm toán khiếu nại (UC-SUB-08)
+
+*Bảng 3.19. Đặc tả chi tiết chức năng phụ "Cấu hình Rubric & Trung tâm kiểm toán khiếu nại"*
+
+| Thuộc tính | Chi tiết đặc tả |
+| :--- | :--- |
+| **Mã Use-Case** | **UC-SUB-08 - ADMIN_RUBRIC_AND_AUDIT_CENTER** |
+| **Tác nhân chính** | Quản trị viên hệ thống (Admin) |
+| **Tiền điều kiện** | Đăng nhập tài khoản có quyền `admin`. |
+| **Luồng sự kiện chính** | 1. Quản trị viên truy cập phân hệ Cấu hình Rubric (`/admin/rubrics`) hoặc Trung tâm Kiểm toán (`/admin/audits`).<br>2. **Cấu hình Rubric**: Tinh chỉnh các trọng số tính điểm Clarity (Trọng số ẩn dụ $w_{analogy}$, Mức phạt thuật ngữ $P_{jargon}$, Mức phạt lỗ hổng logic $P_{logic}$) và ngưỡng điểm tối thiểu để công nhận thấu suốt bài giảng (mặc định 80 điểm).<br>3. **Xử lý khiếu nại (Audit Challenges)**: Xem danh sách các yêu cầu khiếu nại của sinh viên (khi sinh viên cho rằng AI bắt lỗi thuật ngữ chưa chính xác hoặc trừ điểm oan).<br>4. Quản trị viên xem lại trích đoạn đàm thoại gốc, quyết định Phê duyệt (cộng bù điểm và cập nhật thẻ) hoặc Bác bỏ khiếu nại kèm phản hồi.<br>5. Lưu kết quả xử lý và thông báo đến người học. |
+| **Luồng ngoại lệ** | - **3a. Không có khiếu nại nào**: Hiển thị trạng thái "Hộp thư kiểm toán trống". |
+| **Hậu điều kiện** | Tiêu chí chấm điểm được cập nhật; các khiếu nại học thuật được phân xử minh bạch. |
+
+![Hình 3.17. Biểu đồ tuần tự chức năng Cấu hình Rubric & Trung tâm kiểm toán khiếu nại (UC-SUB-08)](scratch/diagrams/fig_3_17.png)
+*Hình 3.17. Biểu đồ tuần tự chức năng Cấu hình Rubric & Trung tâm kiểm toán khiếu nại (UC-SUB-08)*
+
+---
+
+#### 3.2.5.9. Chức năng phụ 9: Cấu hình tham số AI & Cài đặt hệ thống (UC-SUB-09)
+
+*Bảng 3.20. Đặc tả chi tiết chức năng phụ "Cấu hình tham số AI & Cài đặt hệ thống"*
+
+| Thuộc tính | Chi tiết đặc tả |
+| :--- | :--- |
+| **Mã Use-Case** | **UC-SUB-09 - ADMIN_AI_SETTINGS_AND_CONFIG** |
+| **Tác nhân chính** | Quản trị viên hệ thống (Admin) |
+| **Tiền điều kiện** | Đăng nhập tài khoản có quyền `admin`. |
+| **Luồng sự kiện chính** | 1. Quản trị viên truy cập phân hệ Cấu hình AI (`/admin/ai-config`) hoặc Cài đặt (`/settings`).<br>2. Cấu hình khóa bảo mật Google Gemini API Key.<br>3. Điều chỉnh các siêu tham số mô hình ngôn ngữ lớn: Nhiệt độ lấy mẫu `Temperature` (mặc định 0.3 nhằm đảm bảo tính ổn định và bám sát lăng kính nhân vật), Thời gian chờ tối đa `Timeout` (mặc định 20.000 ms), Số câu hỏi phản biện tối đa mỗi lượt (1 - 2 câu).<br>4. Quản trị viên có thể tinh chỉnh các đoạn System Prompt nền tảng của 4 Persona AI để tối ưu văn phong đối thoại.<br>5. Bấm nút "Lưu cấu hình"; hệ thống kiểm tra tính hợp lệ của khóa API bằng một lượt ping thử nghiệm trước khi lưu bền vững vào bảng cấu hình bảo mật. |
+| **Luồng ngoại lệ** | - **5a. Khóa API không hợp lệ hoặc hết hạn quota**: Hệ thống cảnh báo đỏ "Khóa API không hoạt động, vui lòng kiểm tra lại". |
+| **Hậu điều kiện** | Toàn bộ các yêu cầu gọi AI trên toàn hệ thống sẽ áp dụng cấu hình và tham số mới. |
+
+![Hình 3.18. Biểu đồ tuần tự chức năng Cấu hình tham số AI & Cài đặt hệ thống (UC-SUB-09)](scratch/diagrams/fig_3_18.png)
+*Hình 3.18. Biểu đồ tuần tự chức năng Cấu hình tham số AI & Cài đặt hệ thống (UC-SUB-09)*
+
+---
+
+#### 3.2.5.10. Chức năng phụ 10: Động cơ dự phòng thông minh bảo toàn danh xưng (UC-SUB-10)
+
+*Bảng 3.21. Đặc tả chi tiết chức năng phụ "Động cơ dự phòng thông minh bảo toàn danh xưng"*
+
+| Thuộc tính | Chi tiết đặc tả |
+| :--- | :--- |
+| **Mã Use-Case** | **UC-SUB-10 - DYNAMIC_PERSONA_FALLBACK_ENGINE** |
+| **Tác nhân chính** | Động cơ AI Fallback (Hệ thống ngầm) |
+| **Tiền điều kiện** | Gặp sự cố kết nối mạng, chạm ngưỡng Rate Limit hoặc Gemini API không phản hồi quá 20 giây trong lúc đàm thoại. |
+| **Luồng sự kiện chính** | 1. Khi lệnh gọi API gặp lỗi hoặc timeout, khối `catch` trong `executeLiveTrialTurn` tự động kích hoạt hàm `buildPersonaFallbackReply`.<br>2. Động cơ phân tích tin nhắn gần nhất của người học: phân loại xem người học nói "không biết", nói câu ngắn, hay có nhắc tới các từ khóa kỹ thuật.<br>3. Truy vấn ngân hàng câu thoại dự phòng tương ứng với Persona đang trò chuyện (Bé Bắp, Chị Mai, Bác Năm, Thầy Tuấn).<br>4. Áp dụng quy tắc danh xưng bất biến (Chị Mai tuyệt đối xưng "mình - bạn", Thầy Tuấn xưng "tôi - bạn", Bác Năm xưng "bác - cháu", Bé Bắp xưng "con - chú").<br>5. Trả về cấu trúc phản hồi giả lập hoàn chỉnh gồm câu thoại gợi mở động viên và điểm số giữ nguyên, hiển thị lên khung chat.<br>6. Người học tiếp tục phiên giảng giải mà không hề nhận ra hệ thống vừa vượt qua một sự cố mạng. |
+| **Luồng ngoại lệ** | - Không có luồng ngoại lệ: Động cơ dự phòng hoạt động 100% cục bộ trên trình duyệt bằng mã TypeScript thuần, không phụ thuộc vào bất kỳ dịch vụ ngoài nào. |
+| **Hậu điều kiện** | Phiên học không bị gián đoạn; trải nghiệm học tập của người học được bảo vệ liền mạch. |
+
+![Hình 3.19. Biểu đồ tuần tự chức năng Động cơ dự phòng thông minh bảo toàn danh xưng (UC-SUB-10)](scratch/diagrams/fig_3_19.png)
+*Hình 3.19. Biểu đồ tuần tự chức năng Động cơ dự phòng thông minh bảo toàn danh xưng (UC-SUB-10)*
+
+---
+
+### 3.2.6. Quy trình đối thoại và phân tích đồng thời 1-lệnh (Unified Turn Pipeline)
+Quy trình trao đổi thông điệp giữa Sinh viên, Trình duyệt và AI Engine được mô hình hóa bằng Biểu đồ tuần tự (Hình 3.20).
+
+![Hình 3.20. Biểu đồ tuần tự (Sequence Diagram) quy trình đối thoại Socratic thời gian thực 1-lệnh](scratch/diagrams/fig_3_20.png)
+*Hình 3.20. Biểu đồ tuần tự (Sequence Diagram) quy trình đối thoại Socratic thời gian thực 1-lệnh*
+
+### 3.2.7. Cấu trúc mã nguồn của hệ thống
+Hệ thống được tổ chức module hóa chặt chẽ theo tiêu chuẩn phần mềm hiện đại (Bảng 3.28).
+
+*Bảng 3.22. Cấu trúc tổ chức mã nguồn của dự án ELIS*
 
 | Thư mục / Tệp tin | Chức năng chi tiết trong kiến trúc hệ thống |
 | :--- | :--- |
@@ -898,7 +1145,7 @@ Module `FastDocumentScanner` xử lý thông minh các định dạng tài liệ
 - **Tệp TXT**: Xử lý giải mã UTF-8, chuẩn hóa khoảng trắng và ngắt đoạn theo logic ngữ nghĩa.
 
 ### 3.3.2. Động cơ đối thoại Socratic đa Persona
-Mỗi Persona được cài đặt với System Prompt chặt chẽ. Dưới đây là đoạn mã cài đặt chuẩn mực cho **Chị Mai** trong [personas-system-prompts.ts](file:///d:/Theodore/src/prompts/personas-system-prompts.ts):
+Mỗi Persona được cài đặt với System Prompt chặt chẽ. Dưới đây là đoạn mã cài đặt chuẩn mực cho **Chị Mai** trong [personas-system-prompts.ts](file:///D:/ELIS/src/prompts/personas-system-prompts.ts):
 
 ```ts
 export const NON_TECH_SYSTEM_PROMPT = `Bạn là Chị Mai, 29 tuổi, làm việc trong ngành Nhân sự (HR). Bạn là người thông minh, lịch thiệp nhưng hoàn toàn trái ngành và không hiểu sâu các thuật ngữ kỹ thuật trừu tượng.
@@ -915,7 +1162,7 @@ QUY TẮC PHẢN BIỆN & LĂNG KÍNH CÔNG SỞ:
 ```
 
 ### 3.3.3. Động cơ phân tích thời gian thực và đo lường độ sáng rõ
-Trong [gemini-service.ts](file:///d:/Theodore/src/lib/services/gemini-service.ts), phương thức `executeLiveTrialTurn` gửi prompt hợp nhất và bóc tách kết quả an toàn bằng biểu thức chính quy:
+Trong [gemini-service.ts](file:///D:/ELIS/src/lib/services/gemini-service.ts), phương thức `executeLiveTrialTurn` gửi prompt hợp nhất và bóc tách kết quả an toàn bằng biểu thức chính quy:
 
 ```ts
 // Trích xuất an toàn JSON ngoài cùng, chống crash khi LLM trả kèm markdown codeblock
@@ -932,7 +1179,7 @@ const parsed = JSON.parse(clean);
 ```
 
 ### 3.3.4. Hệ thống nhận diện giọng nói Web Speech STT tối ưu
-Cơ chế Base-text offset và ngắt kết nối phần cứng tức thì được cài đặt trong [useSpeechToText.ts](file:///d:/Theodore/src/hooks/useSpeechToText.ts) và [StageSetup.tsx](file:///d:/Theodore/src/pages/StageSetup.tsx):
+Cơ chế Base-text offset và ngắt kết nối phần cứng tức thì được cài đặt trong [useSpeechToText.ts](file:///D:/ELIS/src/hooks/useSpeechToText.ts) và [StageSetup.tsx](file:///D:/ELIS/src/pages/StageSetup.tsx):
 
 ```ts
 // 1. Quản lý văn bản nền chống lặp từ
@@ -968,9 +1215,9 @@ const stopListening = useCallback(() => {
 ```
 
 ### 3.3.5. Cơ chế lưu trữ và đồng bộ hóa tiến trình học trên Supabase
-Dữ liệu 37 môn học chuyên ngành CNTT (Bảng 3.5) được nạp vào Supabase qua kịch bản `scripts/deploy_37_cntt_curriculum.cjs`, kết nối chặt chẽ giữa các bảng quan hệ với định danh chuẩn `sub-cntt-[slug]`.
+Dữ liệu 37 môn học chuyên ngành CNTT (Bảng 3.14) được nạp vào Supabase qua kịch bản `scripts/deploy_37_cntt_curriculum.cjs`, kết nối chặt chẽ giữa các bảng quan hệ với định danh chuẩn `sub-cntt-[slug]`.
 
-*Bảng 3.5. Danh mục 37 môn học đặc thù CNTT được chuẩn hóa trên cơ sở dữ liệu*
+*Bảng 3.23. Danh mục 37 môn học đặc thù CNTT được chuẩn hóa trên cơ sở dữ liệu*
 
 | STT | Mã định danh môn | Tên môn học chuyên ngành CNTT | Số bài học |
 | :---: | :--- | :--- | :---: |
@@ -1014,11 +1261,11 @@ Dữ liệu 37 môn học chuyên ngành CNTT (Bảng 3.5) được nạp vào S
 | **TỔNG** | **37 MÔN HỌC CHUYÊN NGÀNH CNTT** | **ĐÃ HOÀN TẤT TRIỂN KHAI TRÊN SUPABASE** | **555 BÀI** |
 
 ### 3.3.6. Module thử thách phản xạ nhanh 60 giây (Quick Drill Studio)
-Tích hợp ngân hàng câu hỏi phản xạ nhanh trong [persona-drill-questions.data.ts](file:///d:/Theodore/src/data/persona-drill-questions.data.ts). Sinh viên phải giải thích một khái niệm trong vòng 60 giây mà không được sử dụng danh sách các từ cấm (Banned Jargons). Hội đồng giám khảo AI chấm điểm trực tiếp và thưởng điểm XP.
+Tích hợp ngân hàng câu hỏi phản xạ nhanh trong [persona-drill-questions.data.ts](file:///D:/ELIS/src/data/persona-drill-questions.data.ts). Sinh viên phải giải thích một khái niệm trong vòng 60 giây mà không được sử dụng danh sách các từ cấm (Banned Jargons). Hội đồng giám khảo AI chấm điểm trực tiếp và thưởng điểm XP.
 
 ### 3.3.7. Các tham số cấu hình chính của hệ thống
 
-*Bảng 3.6. Bảng các tham số cấu hình hệ thống và ngưỡng kích hoạt Socratic*
+*Bảng 3.24. Bảng các tham số cấu hình hệ thống và ngưỡng kích hoạt Socratic*
 
 | Tham số cấu hình | Giá trị thiết lập | Ý nghĩa và mục đích kỹ thuật |
 | :--- | :---: | :--- |
@@ -1054,21 +1301,68 @@ Tích hợp ngân hàng câu hỏi phản xạ nhanh trong [persona-drill-questi
 
 ## 3.5. Demo kết quả thực nghiệm hệ thống
 
-- **Hình 3.7 (Giao diện Trang chủ và Thử nghiệm trực tiếp)**: Cho phép người học trải nghiệm ngay phương pháp Feynman với Bé Bắp, hiển thị bộ đếm từ và phân tích Jargon ngay tại trang đích.
-- **Hình 3.8 (Giao diện Cây chương trình 37 môn CNTT)**: Hiển thị trực quan danh mục 37 môn học đặc thù CNTT, kèm trạng thái hoàn thành (`Chưa học`, `Đang học`, `Đã thấu suốt`) và tỷ lệ tiến độ từng môn.
-- **Hình 3.9 (Giảng đài Feynman Live Room)**: Bố cục chia đôi màn hình 1:1. Người học phát biểu bằng giọng nói qua micro, ô chat cập nhật tức thì; cột bên phải hiển thị danh sách từ Jargon và thanh đo độ sáng rõ ngôn từ (Clarity Meter).
-- **Hình 3.10 (Thẻ Thấu Suốt Feynman Mastery Card)**: Khi kết thúc buổi học, hệ thống xuất thẻ vinh danh hình ảnh sắc nét, hiển thị điểm Clarity (ví dụ: 92/100), điểm Logic (88/100), trích dẫn câu ví von hay nhất và 2 điểm kiến thức cần ôn lại.
-- **Hình 3.11 (Kho Thuật Ngữ - Vault)**: Danh mục các thuật ngữ chuyên ngành đã được người học giải thích thành công, kèm theo phép ẩn dụ đời thường để ôn tập lại bất kỳ lúc nào.
-- **Hình 3.12 (Phòng luyện Quick Drill Studio)**: Giao diện đồng hồ đếm ngược 60 giây, hiển thị danh sách các từ cấm kỵ và phản ứng tức thì của Persona khi người học vi phạm.
+Hệ thống ELIS đã được triển khai hoàn chỉnh và vận hành thực tế trên môi trường máy chủ cục bộ và đám mây Supabase. Dưới đây là các giao diện chức năng chính trực quan của nền tảng:
+
+### 3.5.1. Giao diện Trang chủ và Thử nghiệm trực tiếp (Landing & Quick Demo)
+
+Trang chủ của hệ thống cung cấp giao diện chào đón hiện đại, giới thiệu phương pháp học tập đảo ngược Feynman và cho phép người học trải nghiệm ngay một lượt đối thoại thử nghiệm với Persona Bé Bắp. Giao diện tích hợp bộ đếm từ ngữ và hệ thống bóc tách Jargon trực quan ngay tại trang đích.
+
+![Hình 3.21. Giao diện Trang chủ và Thử nghiệm trực tiếp với Persona Bé Bắp](scratch/diagrams/fig_3_21.png)
+*Hình 3.21. Giao diện Trang chủ và Thử nghiệm trực tiếp*
+
+---
+
+### 3.5.2. Giao diện Cây chương trình 37 môn học và 555 bài giảng CNTT
+
+Màn hình khám phá chương trình đào tạo hiển thị trực quan toàn bộ 37 môn học chuyên ngành Công nghệ Thông tin, phân loại theo 4 khối kiến thức cốt lõi. Mỗi thẻ môn học hiển thị tỷ lệ phần trăm tiến độ, số bài học đã thấu suốt, đang học hoặc chưa học cùng bộ lọc tìm kiếm tức thì.
+
+![Hình 3.22. Giao diện Cây chương trình 37 môn học và 555 bài giảng CNTT](scratch/diagrams/fig_3_22.png)
+*Hình 3.22. Giao diện Cây chương trình 37 môn CNTT*
+
+---
+
+### 3.5.3. Giao diện Giảng đài thực hành Feynman Live Room
+
+Giảng đài Live là không gian tương tác cốt lõi của nền tảng với bố cục chia đôi màn hình 1:1. Cột bên trái là khung hội thoại thời gian thực, hỗ trợ nhập liệu bằng giọng nói hai chiều qua Web Speech API (STT & TTS). Cột bên phải là Thanh tra phân tích trực quan: danh mục thuật ngữ Jargon bóc tách theo màu sắc và Thước đo độ sáng rõ ngôn từ (Clarity Meter) cập nhật đồng thời.
+
+![Hình 3.23. Giao diện Giảng đài thực hành Feynman Live Room](scratch/diagrams/fig_3_23.png)
+*Hình 3.23. Giảng đài Feynman Live Room*
+
+---
+
+### 3.5.4. Giao diện Thẻ Thấu Suốt Feynman Mastery Card
+
+Sau khi hoàn thành phiên giảng giải, hệ thống tổng kết toàn diện và xuất Thẻ Thấu Suốt (Feynman Mastery Card) đồ họa sắc nét. Thẻ vinh danh hiển thị cấp độ thấu suốt, điểm Clarity, điểm Logic, trích dẫn câu ví von ẩn dụ hay nhất và gợi ý 2 mắt xích kiến thức cần ôn tập lại, hỗ trợ tải ảnh PNG và chia sẻ liên kết công khai.
+
+![Hình 3.24. Giao diện Thẻ Thấu Suốt Feynman Mastery Card](scratch/diagrams/fig_3_24.png)
+*Hình 3.24. Thẻ Thấu Suốt Feynman Mastery Card*
+
+---
+
+### 3.5.5. Giao diện Kho Thuật Ngữ và Phép Ẩn Dụ cá nhân hóa (Vault)
+
+Kho Thuật Ngữ (Analogy & Jargon Vault) lưu trữ toàn bộ các thuật ngữ chuyên ngành mà người học đã hóa giải thành công bằng các phép ví von đời thường. Giao diện hỗ trợ cơ chế ôn tập thẻ ghi nhớ hai mặt (Flashcard) tích hợp thuật toán lặp lại ngắt quãng SM-2 giúp ghi nhớ dài hạn.
+
+![Hình 3.25. Giao diện Kho Thuật Ngữ và Phép Ẩn Dụ cá nhân hóa (Vault)](scratch/diagrams/fig_3_25.png)
+*Hình 3.25. Kho Thuật Ngữ - Vault*
+
+---
+
+### 3.5.6. Giao diện Phòng luyện phản xạ Socratic 60 giây (Quick Drill Studio)
+
+Phòng luyện Quick Drill Studio là đấu trường phản xạ nhanh với đồng hồ đếm ngược 60 giây. Màn hình hiển thị danh sách các từ ngữ cấm kỵ (Taboo Words) ngẫu nhiên, cảnh báo rung đỏ và trừ phạt thời gian khi người học vi phạm bẫy biệt ngữ, đồng thời kích hoạt các câu hỏi vặn vẹo sắc bén từ Persona AI.
+
+![Hình 3.26. Giao diện Phòng luyện phản xạ Socratic 60 giây (Quick Drill Studio)](scratch/diagrams/fig_3_26.png)
+*Hình 3.26. Phòng luyện Quick Drill Studio*
 
 ---
 
 ## 3.6. Đánh giá thực nghiệm
 
 ### 3.6.1. Bộ dữ liệu và kịch bản thử nghiệm
-Thực hiện đánh giá thực nghiệm trên **50 phiên đàm thoại hoàn chỉnh** bao phủ 5 môn học CNTT cốt lõi: Kiến trúc máy tính, Hệ điều hành, Cơ sở dữ liệu, Lập trình C nâng cao và Mạng máy tính. Mỗi phiên kéo dài từ 4 đến 6 lượt đàm thoại với sự tham gia thử nghiệm của sinh viên lớp D17CNPM4 (Bảng 3.7).
+Thực hiện đánh giá thực nghiệm trên **50 phiên đàm thoại hoàn chỉnh** bao phủ 5 môn học CNTT cốt lõi: Kiến trúc máy tính, Hệ điều hành, Cơ sở dữ liệu, Lập trình C nâng cao và Mạng máy tính. Mỗi phiên kéo dài từ 4 đến 6 lượt đàm thoại với sự tham gia thử nghiệm của sinh viên lớp D17CNPM4 (Bảng 3.14).
 
-*Bảng 3.7. Ma trận kịch bản thử nghiệm đánh giá trên 5 môn học CNTT cốt lõi*
+*Bảng 3.25. Ma trận kịch bản thử nghiệm đánh giá trên 5 môn học CNTT cốt lõi*
 
 | STT | Môn học CNTT thử nghiệm | Khái niệm kỹ thuật trọng tâm | Persona đối thoại | Số phiên thử nghiệm | Tổng số lượt thoại |
 | :---: | :--- | :--- | :--- | :---: | :---: |
@@ -1080,9 +1374,9 @@ Thực hiện đánh giá thực nghiệm trên **50 phiên đàm thoại hoàn 
 | **TỔNG** | **5 HỌC PHẦN CỐT LÕI** | **15 CHỦ ĐỀ HỌC THUẬT CHUYÊN SÂU** | **4 PERSONA ĐA VAI** | **50 PHIÊN** | **250 LƯỢT THOẠI** |
 
 ### 3.6.2. Đánh giá độ chính xác nhận diện biệt ngữ và lỗ hổng logic
-Đánh giá độ chính xác của `JargonDetector` và `LogicGapFinder` so với nhãn chuẩn do nhóm nghiên cứu gán nhãn thủ công (Ground Truth) trên 200 lượt phát biểu của người học (Bảng 3.8).
+Đánh giá độ chính xác của `JargonDetector` và `LogicGapFinder` so với nhãn chuẩn do nhóm nghiên cứu gán nhãn thủ công (Ground Truth) trên 200 lượt phát biểu của người học (Bảng 3.14).
 
-*Bảng 3.8. Kết quả đo lường độ chính xác phân loại Jargon và phát hiện lỗ hổng logic*
+*Bảng 3.26. Kết quả đo lường độ chính xác phân loại Jargon và phát hiện lỗ hổng logic*
 
 | Thành phần phân tích | Tổng số mẫu thử | Số trường hợp phát hiện đúng (TP) | Bỏ sót (FN) | Báo nhầm (FP) | Độ chính xác (Precision) | Độ thu hồi (Recall) | Điểm F1-Score |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -1093,9 +1387,9 @@ Thực hiện đánh giá thực nghiệm trên **50 phiên đàm thoại hoàn 
 Kết quả cho thấy hệ thống có khả năng nhận diện biệt ngữ với độ chính xác cao (**94.5%**), giúp bắt kịp gần như toàn bộ các thuật ngữ chuyên ngành mà sinh viên buột miệng sử dụng mà chưa bình dân hóa.
 
 ### 3.6.3. Đánh giá tính nhất quán danh xưng và phong thái Persona
-Đo lường tỷ lệ duy trì đúng đại từ xưng hô trong 200 lượt đàm thoại của 4 Persona trước và sau khi áp dụng bộ quy tắc Negative Constraints và Dynamic Fallback (Bảng 3.9).
+Đo lường tỷ lệ duy trì đúng đại từ xưng hô trong 200 lượt đàm thoại của 4 Persona trước và sau khi áp dụng bộ quy tắc Negative Constraints và Dynamic Fallback (Bảng 3.14).
 
-*Bảng 3.9. Đánh giá tính nhất quán danh xưng của Persona trước và sau khi tối ưu hóa Prompt*
+*Bảng 3.27. Đánh giá tính nhất quán danh xưng của Persona trước và sau khi tối ưu hóa Prompt*
 
 | Persona AI | Danh xưng chuẩn | Tỷ lệ nhất quán danh xưng (Trước khi sửa) | Tỷ lệ nhất quán danh xưng (Sau khi tối ưu) | Trạng thái Fallback khi gặp sự cố |
 | :--- | :---: | :---: | :---: | :--- |
@@ -1107,11 +1401,11 @@ Kết quả cho thấy hệ thống có khả năng nhận diện biệt ngữ v
 Sau khi cập nhật `NON_TECH_SYSTEM_PROMPT` và xây dựng `buildPersonaFallbackReply`, hiện tượng Chị Mai xưng "con" gọi "chú" hoặc lẫn lộn "em/anh" đã bị **triệt tiêu hoàn toàn (đạt độ nhất quán 100%)**.
 
 ### 3.6.4. Đánh giá hiệu năng và độ trễ xử lý
-So sánh thời gian xử lý và lượng token tiêu thụ giữa giải pháp gọi API song song và giải pháp Unified Turn Call (Bảng 3.10).
+So sánh thời gian xử lý và lượng token tiêu thụ giữa giải pháp gọi API song song và giải pháp Unified Turn Call (Bảng 3.14).
 
-*Bảng 3.10. So sánh độ trễ (Latency) và lượng Token tiêu thụ giữa các phiên bản kiến trúc*
+*Bảng 3.28. So sánh độ trễ (Latency) và lượng Token tiêu thụ giữa các phiên bản kiến trúc*
 
-| Chỉ số đo lường hiệu năng | Kiến trúc gọi song song 2 API | Kiến trúc Unified Turn Call (Theodore) | Mức độ cải thiện |
+| Chỉ số đo lường hiệu năng | Kiến trúc gọi song song 2 API | Kiến trúc Unified Turn Call (ELIS) | Mức độ cải thiện |
 | :--- | :---: | :---: | :---: |
 | **Thời gian phản hồi trung bình (Latency)** | 3.28 giây | **1.24 giây** | **Giảm 62.2% độ trễ** |
 | **Lượng Token tiêu thụ mỗi lượt (Tokens/turn)** | 1,450 tokens | **580 tokens** | **Tiết kiệm 60.0% chi phí token** |
@@ -1121,13 +1415,15 @@ So sánh thời gian xử lý và lượng token tiêu thụ giữa giải pháp
 ### 3.6.5. Nhận xét và thảo luận
 1. **Về mặt sư phạm**: Sinh viên tham gia thử nghiệm đều phản hồi rằng việc bị Persona AI vặn vẹo buộc họ phải động não tìm kiếm các hình ảnh quen thuộc trong đời sống, giúp họ nhớ rất lâu bản chất vấn đề thay vì chỉ học thuộc lòng slide.
 2. **Về mặt công nghệ**: Việc áp dụng Unified Turn Call và Base-text offset đã giải quyết triệt để bài toán độ trễ và hiện tượng lặp từ, mang lại trải nghiệm mượt mà không thua kém một ứng dụng đàm thoại trực tiếp với người thật.
-3. **Về mặt dữ liệu**: Việc tích hợp trọn vẹn 37 môn học và 555 bài giảng CNTT trên Supabase biến Theodore thành một nền tảng thực chiến, có thể đưa vào áp dụng trực tiếp cho các khóa sinh viên CNTT tại Trường Đại học Điện lực.
+3. **Về mặt dữ liệu**: Việc tích hợp trọn vẹn 37 môn học và 555 bài giảng CNTT trên Supabase biến ELIS thành một nền tảng thực chiến, có thể đưa vào áp dụng trực tiếp cho các khóa sinh viên CNTT tại Trường Đại học Điện lực.
 
 ---
 
 ## 3.7. Kết luận chương 3
 
-Chương 3 đã trình bày chi tiết toàn bộ quy trình thiết kế, triển khai và đánh giá thực nghiệm nền tảng Theodore. Hệ thống đã vượt qua các bài kiểm thử nghiêm ngặt về độ chính xác phân loại Jargon (**94.5%**), tính nhất quán danh xưng Persona (**100%**) và tối ưu hóa độ trễ phản hồi (**giảm 62% thời gian chờ**). Toàn bộ 37 môn học CNTT và 555 bài giảng đã được nạp thành công và vận hành trơn tru trên môi trường thực tế.
+Chương 3 đã trình bày chi tiết toàn bộ quy trình thiết kế, triển khai và đánh giá thực nghiệm nền tảng ELIS. Hệ thống đã vượt qua các bài kiểm thử nghiêm ngặt về độ chính xác phân loại Jargon (**94.5%**), tính nhất quán danh xưng Persona (**100%**) và tối ưu hóa độ trễ phản hồi (**giảm 62% thời gian chờ**). Toàn bộ 37 môn học CNTT và 555 bài giảng đã được nạp thành công và vận hành trơn tru trên môi trường thực tế.
+
+---
 
 ---
 
@@ -1137,7 +1433,7 @@ Chương 3 đã trình bày chi tiết toàn bộ quy trình thiết kế, tri�
 Sau thời gian nghiên cứu và thực hiện đề tài thực tập tốt nghiệp, em đã hoàn thành toàn diện các mục tiêu đề ra:
 1. **Về mặt lý thuyết & phương pháp luận**: Nắm vững phương pháp học tập Feynman và nghệ thuật phản biện Socrates; làm chủ kỹ thuật Prompt Engineering đa nhiệm trên mô hình ngôn ngữ lớn thế hệ mới.
 2. **Về mặt kiến trúc & xây dựng hệ thống**:
-   - Xây dựng thành công nền tảng web Theodore Feynman Stage với kiến trúc phân tầng 4 tầng hiện đại, giao diện Pastel trực quan, thân thiện.
+   - Xây dựng thành công nền tảng web ELIS Feynman Stage với kiến trúc phân tầng 4 tầng hiện đại, giao diện Pastel trực quan, thân thiện.
    - Hiện thực hóa thành công **Kiến trúc tác nhân Socratic 2 tầng** với 4 Persona AI đặc sắc, tuân thủ 100% lăng kính nhận thức và danh xưng bất biến.
    - Sáng tạo giải pháp **Unified Turn Call**, giúp giảm 60% lượng token và rút ngắn độ trễ phản hồi xuống dưới 1.3 giây.
    - Xử lý dứt điểm các lỗi phần cứng trình duyệt phức tạp: cơ chế Base-text offset triệt tiêu lỗi lặp từ STT và giải phóng micro tức thì bằng lệnh `abort()`.
@@ -1153,7 +1449,7 @@ Bên cạnh những kết quả nổi bật, đề tài vẫn còn một số đ
 - Bộ dữ liệu thử nghiệm hiện mới tập trung vào các môn học ngành Công nghệ Thông tin, chưa mở rộng sang các khối ngành khác như Kinh tế, Điện tử hay Năng lượng.
 
 ## 3. Hướng phát triển trong tương lai
-Để phát triển Theodore thành một nền tảng EdTech LXP hoàn chỉnh phục vụ toàn trường, các hướng nghiên cứu tiếp theo bao gồm:
+Để phát triển ELIS thành một nền tảng EdTech LXP hoàn chỉnh phục vụ toàn trường, các hướng nghiên cứu tiếp theo bao gồm:
 1. **Tích hợp Bảng vẽ tương tác thời gian thực (Interactive Multi-modal Whiteboard)**: Cho phép sinh viên vừa nói vừa vẽ sơ đồ kiến trúc, AI sử dụng mô hình thị giác (Vision LLM) để phân tích trực tiếp hình vẽ.
 2. **Hệ thống AI Voice Clone thời gian thực**: Triển khai các mô hình Text-to-Speech mã nguồn mở chạy cục bộ để tạo ra giọng nói tiếng Việt tự nhiên, giàu cảm xúc và đặc trưng vùng miền cho từng Persona.
 3. **Mở rộng sang toàn bộ các chương trình đào tạo của Trường Đại học Điện lực**: Bổ sung các khối ngành Năng lượng, Điện - Điện tử, Quản trị Kinh doanh và Tự động hóa.

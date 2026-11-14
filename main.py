@@ -23,7 +23,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 app = FastAPI(
-    title="Theodore - Feynman Stage Backend API",
+    title="ELIS - Feynman Stage Backend API",
     description="Backend AI API hỗ trợ học tập theo phương pháp Feynman",
     version="1.0.0",
 )
@@ -133,7 +133,7 @@ def read_root():
     """Trang chủ API & Kiểm tra trạng thái hoạt động."""
     return {
         "status": "online",
-        "service": "Theodore Feynman Stage Backend API",
+        "service": "ELIS Feynman Stage Backend API",
         "version": "1.0.0",
         "endpoints": ["/api/chat", "/api/hint", "/api/evaluate", "/api/study/extract", "/docs"]
     }

@@ -32,7 +32,7 @@ export const PageHeroBanner: React.FC<PageHeroBannerProps> = ({
   description,
   actions,
   rightWidget,
-  mascotSrc = "/images/theodore-mascot.png",
+  mascotSrc = "/images/elis-mascot.png",
   mascotAlt = "Linh vật Cú Mèo Elis",
   mascotClassName,
   className = "",

@@ -14,7 +14,7 @@ import { supabase } from "@/lib/supabase";
 import type { FeynmanSession, ChatMessage, ReportData, VaultRecord } from "@/types/session.types";
 import type { AnalyticalResult } from "@/types/agent.types";
 
-const LOCAL_SESSIONS_STORAGE_KEY = "theodore_persistent_sessions";
+const LOCAL_SESSIONS_STORAGE_KEY = "elis_persistent_sessions";
 
 function getLocalSessions(userId?: string): FeynmanSession[] {
   if (typeof window === "undefined") return [];
@@ -94,7 +94,7 @@ export const SupabaseService = {
     }
 
     // Luôn lưu session vào bộ nhớ bền vững phía client
-    saveLocalSession(newSession, (typeof window !== "undefined" ? JSON.parse(localStorage.getItem("theodore_auth_session") || "{}")?.state?.user?.id : undefined));
+    saveLocalSession(newSession, (typeof window !== "undefined" ? JSON.parse(localStorage.getItem("elis_auth_session") || "{}")?.state?.user?.id : undefined));
     return newSession;
   },
 
@@ -138,7 +138,7 @@ export const SupabaseService = {
     }
 
     // Kết hợp dữ liệu từ Cloud và LocalStorage theo userId
-    const effectiveUserId = userId || (typeof window !== "undefined" ? JSON.parse(localStorage.getItem("theodore_auth_session") || "{}")?.state?.user?.id : undefined);
+    const effectiveUserId = userId || (typeof window !== "undefined" ? JSON.parse(localStorage.getItem("elis_auth_session") || "{}")?.state?.user?.id : undefined);
     const local = getLocalSessions(effectiveUserId);
     const mergedMap = new Map<string, FeynmanSession>();
 
@@ -194,7 +194,7 @@ export const SupabaseService = {
       console.warn("Supabase getSessionById fallback:", err);
     }
 
-    const activeUserId = typeof window !== "undefined" ? JSON.parse(localStorage.getItem("theodore_auth_session") || "{}")?.state?.user?.id : undefined;
+    const activeUserId = typeof window !== "undefined" ? JSON.parse(localStorage.getItem("elis_auth_session") || "{}")?.state?.user?.id : undefined;
     const local = getLocalSessions(activeUserId);
     return local.find((s) => s.id === id) || null;
   },
@@ -210,7 +210,7 @@ export const SupabaseService = {
     }
 
     if (typeof window !== "undefined") {
-      const activeUserId = userId || JSON.parse(localStorage.getItem("theodore_auth_session") || "{}")?.state?.user?.id;
+      const activeUserId = userId || JSON.parse(localStorage.getItem("elis_auth_session") || "{}")?.state?.user?.id;
       if (activeUserId) {
         const local = getLocalSessions(activeUserId).filter((s) => s.id !== id);
         localStorage.setItem(`elis_sessions_${activeUserId}`, JSON.stringify(local));
@@ -332,7 +332,7 @@ export const SupabaseService = {
 
     // Luôn cập nhật trạng thái session local thành COMPLETED
     if (typeof window !== "undefined") {
-      const activeUserId = JSON.parse(localStorage.getItem("theodore_auth_session") || "{}")?.state?.user?.id;
+      const activeUserId = JSON.parse(localStorage.getItem("elis_auth_session") || "{}")?.state?.user?.id;
       const local = getLocalSessions(activeUserId);
       const target = local.find((s) => s.id === sessionId);
       if (target) {

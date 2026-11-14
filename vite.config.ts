@@ -1,6 +1,6 @@
 /**
  * File: vite.config.ts
- * Mục đích: Cấu hình Vite cho ứng dụng Theodore Feynman Stage với React và path alias @/.
+ * Mục đích: Cấu hình Vite cho ứng dụng ELIS Feynman Stage với React và path alias @/.
  * Thành phần chính: defineConfig, react plugin, alias @.
  * Props/Inputs: Cấu hình chuẩn.
  */

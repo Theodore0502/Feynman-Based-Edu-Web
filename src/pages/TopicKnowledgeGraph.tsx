@@ -12,7 +12,7 @@
  *   - NÚT TỰ ĐỘNG SẮP XẾP (Auto Layout): 1-click đưa toàn bộ các node về lại vị trí cân bằng đối xứng tối ưu.
  *   - DỮ LIỆU ĐƯỢC LOAD 100% ĐỘNG TỪ SUPABASE (CẤM HARDCODE DỮ LIỆU).
  *
- * Giao diện sáng chuẩn Theodore (#f8fafc / trắng / slate / xanh #8299E0), phong cách nhẹ nhàng, tinh tế.
+ * Giao diện sáng chuẩn ELIS (#f8fafc / trắng / slate / xanh #8299E0), phong cách nhẹ nhàng, tinh tế.
  */
 
 import React, { useMemo, useState, useRef, useCallback, useEffect, useLayoutEffect } from "react";

@@ -13,7 +13,7 @@ export interface PersonaVoiceProfile {
 }
 
 /**
- * Bản đồ cấu hình giọng nói chuẩn cho 4 Persona mặc định của Theodore
+ * Bản đồ cấu hình giọng nói chuẩn cho 4 Persona mặc định của ELIS
  */
 export const DEFAULT_PERSONA_VOICES: Record<string, PersonaVoiceProfile> = {
   // 1. Bé Bắp (10 tuổi): Giọng trẻ con thanh cao, tò mò, nói lanh lợi, trong trẻo

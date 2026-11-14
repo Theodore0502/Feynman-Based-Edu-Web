@@ -38,7 +38,7 @@ async function resetUserData() {
   const user = usersData.users.find(
     (u) =>
       u.email === "minhanh.it@elis.edu.vn" ||
-      u.email === "minhanh.it@theodore.edu" ||
+      u.email === "minhanh.it@elis.edu" ||
       u.user_metadata?.username === "minhanh_it" ||
       u.user_metadata?.username === "minhanhit"
   );

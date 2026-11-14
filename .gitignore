@@ -42,3 +42,7 @@ Thumbs.db
 1lenh.txt
 supabase/.temp/
 scratch/
+
+# Office temporary lock files
+~$*
+~$*.docx

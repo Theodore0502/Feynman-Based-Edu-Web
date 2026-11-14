@@ -1,6 +1,6 @@
 /**
  * File: src/lib/services/system-logger.ts
- * Purpose: Hệ thống Quản lý và Thu thập Log (System Logger) toàn diện cho Theodore Feynman Stage.
+ * Purpose: Hệ thống Quản lý và Thu thập Log (System Logger) toàn diện cho ELIS Feynman Stage.
  * Chức năng:
  *   1. Ghi nhận log sự kiện có cấu trúc: Level (DEBUG, INFO, WARN, ERROR), Source, Action, Payload, Duration, Error.
  *   2. Xuất log trực quan, có badge màu sắc và nhóm collapsible trực tiếp lên DevTools Console trình duyệt.
@@ -47,7 +47,7 @@ export interface SystemLogEntry {
 
 const MAX_MEMORY_LOGS = 300;
 const memoryLogs: SystemLogEntry[] = [];
-const STORAGE_LOG_KEY = "THEODORE_SYSTEM_LOGS_V1";
+const STORAGE_LOG_KEY = "ELIS_SYSTEM_LOGS_V1";
 
 export const SystemLogger = {
   /**
@@ -415,7 +415,7 @@ if (typeof window !== "undefined") {
     },
   };
 
-  (window as any).__THEODORE_LOGGER__ = (window as any).__ELIS_LOGS__;
+  (window as any).__ELIS_LOGGER__ = (window as any).__ELIS_LOGS__;
 
   // Tự động thông báo trên Browser DevTools Console khi khởi chạy
   console.log(
