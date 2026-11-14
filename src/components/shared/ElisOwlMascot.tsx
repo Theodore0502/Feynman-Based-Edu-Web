@@ -35,3 +35,4 @@ export const ElisLogo = ElisOwlMascot;
 export const TheodoreOwlLogo = ElisOwlMascot;
 export const AppBrandLogo = ElisOwlMascot;
 export default ElisOwlMascot;
+
