@@ -17,6 +17,8 @@ import { SupabaseService } from "@/lib/services/supabase-service";
 import { SpeakerScratchpadDrawer } from "@/components/study/SpeakerScratchpadDrawer";
 import { useGamificationStore } from "@/hooks/useGamificationStore";
 import { useNotificationStore } from "@/hooks/useNotificationStore";
+import { useAuthStore } from "@/hooks/useAuthStore";
+import { UserProgressService } from "@/lib/services/user-progress-service";
 import { getSubjectBySlug } from "@/data/three-tier-curriculum.data";
 import { toast } from "sonner";
 import { GeminiCurriculumService } from "@/lib/services/gemini-service";
@@ -44,6 +46,10 @@ export const FeynmanStageLiveRoom: React.FC = () => {
   const [isStreaming, setIsStreaming] = useState(false);
   const [latestAnalysis, setLatestAnalysis] = useState<AnalyticalResult | null>(null);
   const [isScratchpadOpen, setIsScratchpadOpen] = useState(false);
+
+  // Người dùng hiện tại để ghi nhận tiến trình cá nhân
+  const { user } = useAuthStore();
+  const userId = user?.id || user?.email || user?.username || "guest";
 
   const persona = getPersonaById(personaId);
 
@@ -92,6 +98,12 @@ export const FeynmanStageLiveRoom: React.FC = () => {
     const userText = input.trim();
     setInput("");
     setIsStreaming(true);
+
+    // Ghi nhận bài giảng đang học (IN_PROGRESS) cho user hiện tại trong JSON state
+    UserProgressService.recordTopicProgress(userId, topic, {
+      status: "IN_PROGRESS",
+      activeSessionId: sessionId,
+    });
 
     try {
       // 1. Phân tích lượt giảng giải thời gian thực bằng Gemini AI
@@ -188,6 +200,14 @@ export const FeynmanStageLiveRoom: React.FC = () => {
 
       // Cập nhật chuỗi ngày và XP trong Gamification Store
       useGamificationStore.getState().recordSessionComplete(score);
+
+      // Cập nhật tiến trình hoàn thành bài học vào JSON state độc lập của user
+      const isCompleted = score >= 80;
+      UserProgressService.recordTopicProgress(userId, topic, {
+        status: isCompleted ? "COMPLETED" : "NEEDS_REVIEW",
+        highestClarityScore: score,
+        activeSessionId: sessionId,
+      });
 
       const reportParams = new URLSearchParams({
         topic,

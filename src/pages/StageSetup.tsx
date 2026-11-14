@@ -16,6 +16,8 @@ import { SupabaseService } from "@/lib/services/supabase-service";
 import { GeminiCurriculumService } from "@/lib/services/gemini-service";
 import { useSpeechToText } from "@/hooks/useSpeechToText";
 import { VoiceRecorderButton } from "@/components/shared/VoiceRecorderButton";
+import { useAuthStore } from "@/hooks/useAuthStore";
+import { UserProgressService } from "@/lib/services/user-progress-service";
 import {
   buildLectureContent,
   type LectureAnnotation,
@@ -46,6 +48,10 @@ export const StageSetup: React.FC = () => {
   const topicQuery = searchParams.get("topic") || "";
   const domainQuery = searchParams.get("domain") || "";
   const subjectQuery = searchParams.get("subject") || "";
+
+  // Người dùng hiện tại để ghi nhận tiến trình độc lập
+  const { user } = useAuthStore();
+  const userId = user?.id || user?.email || user?.username || "guest";
 
   // Nạp toàn bộ dữ liệu nội dung bài học và chú thích tương tác
   const lectureData = useMemo(() => {
@@ -137,6 +143,13 @@ export const StageSetup: React.FC = () => {
     setMessages(nextMessages);
     setIsSending(true);
 
+    // Ghi nhận bài giảng đang học (IN_PROGRESS) cho user hiện tại trong JSON state
+    const currentTopicSlug = lectureData.topic.slug || lectureData.topic.id || topicQuery;
+    UserProgressService.recordTopicProgress(userId, currentTopicSlug, {
+      status: "IN_PROGRESS",
+      highestClarityScore: clarityScore,
+    });
+
     try {
       const chatHistory = nextMessages.map((m) => ({
         role: m.role,
@@ -164,9 +177,16 @@ export const StageSetup: React.FC = () => {
 
       setMessages((prev) => [...prev, assistantMsg]);
       setClarityScore(result.currentClarityScore);
-      if (result.isMastered) {
+      const isNowMastered = Boolean(result.isMastered || (result.currentClarityScore && result.currentClarityScore >= 80));
+      if (isNowMastered) {
         setIsMastered(true);
       }
+
+      // Cập nhật tiến trình hoàn thành vào JSON state độc lập của user
+      UserProgressService.recordTopicProgress(userId, currentTopicSlug, {
+        status: isNowMastered ? "COMPLETED" : "IN_PROGRESS",
+        highestClarityScore: result.currentClarityScore,
+      });
     } catch (err: any) {
       console.warn("Lỗi đối thoại AI Practice:", err);
       // Fallback câu hỏi Socratic nhẹ nhàng

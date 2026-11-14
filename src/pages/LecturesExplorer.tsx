@@ -18,6 +18,8 @@ import {
   getLecturesBySubjectSlug,
 } from "@/data/three-tier-curriculum.data";
 import { CurriculumService } from "@/lib/services/curriculum-service";
+import { UserProgressService } from "@/lib/services/user-progress-service";
+import { useAuthStore } from "@/hooks/useAuthStore";
 import { DomainCard } from "@/components/lectures/DomainCard";
 import { SubjectCard } from "@/components/lectures/SubjectCard";
 import { LectureRow } from "@/components/lectures/LectureRow";
@@ -89,6 +91,18 @@ export const LecturesExplorer: React.FC = () => {
   // Cấp 3 Filter States
   const [searchQuery, setSearchQuery] = useState("");
   const [selectedStatusFilter, setSelectedStatusFilter] = useState<string>("ALL");
+
+  // User Authentication & Progress State
+  const { user } = useAuthStore();
+  const userId = user?.id || user?.email || user?.username || "guest";
+  const [progressTick, setProgressTick] = useState(0);
+
+  // Subscribe to progress updates
+  useEffect(() => {
+    return UserProgressService.subscribe(() => {
+      setProgressTick((prev) => prev + 1);
+    });
+  }, []);
 
   // Dynamic State with Instant Fallback
   const [domains, setDomains] = useState<DomainCategory[]>(THREE_TIER_DOMAINS);
@@ -162,9 +176,46 @@ export const LecturesExplorer: React.FC = () => {
     };
   }, [subjectSlug]);
 
+  // Enriched State for Current User
+  const enrichedDomains = useMemo(() => {
+    return domains.map((d) => UserProgressService.enrichDomain(d, userId));
+  }, [domains, userId, progressTick]);
+
+  const enrichedDomainSubjects = useMemo(() => {
+    return domainSubjects.map((s) => UserProgressService.enrichSubject(s, userId));
+  }, [domainSubjects, userId, progressTick]);
+
+  const enrichedCurrentDomain = useMemo(() => {
+    return currentDomain ? UserProgressService.enrichDomain(currentDomain, userId) : undefined;
+  }, [currentDomain, userId, progressTick]);
+
+  const enrichedCurrentSubject = useMemo(() => {
+    return currentSubject ? UserProgressService.enrichSubject(currentSubject, userId) : undefined;
+  }, [currentSubject, userId, progressTick]);
+
+  const enrichedSubjectLectures = useMemo(() => {
+    return UserProgressService.enrichLectures(subjectLectures, userId);
+  }, [subjectLectures, userId, progressTick]);
+
+  // Global totals for Level 1 Hero
+  const enrichedGlobalLectures = useMemo(() => {
+    return UserProgressService.enrichLectures(THREE_TIER_LECTURES, userId);
+  }, [userId, progressTick]);
+
+  const totalCompletedGlobal = useMemo(() => {
+    return enrichedGlobalLectures.filter((l) => l.status === "COMPLETED").length;
+  }, [enrichedGlobalLectures]);
+
+  // Danh sách các bài giảng đang học dở để hiển thị ngay đầu Cấp 1
+  const inProgressLectures = useMemo(() => {
+    return enrichedGlobalLectures.filter(
+      (l) => l.status === "IN_PROGRESS" || l.status === "NEEDS_REVIEW"
+    ).slice(0, 3);
+  }, [enrichedGlobalLectures]);
+
   // Filtered lectures for Level 3
   const filteredLectures = useMemo(() => {
-    return subjectLectures.filter((lec) => {
+    return enrichedSubjectLectures.filter((lec) => {
       // 1. Search filter
       const matchesSearch =
         !searchQuery.trim() ||
@@ -180,12 +231,12 @@ export const LecturesExplorer: React.FC = () => {
 
       return matchesSearch && matchesStatus;
     });
-  }, [subjectLectures, searchQuery, selectedStatusFilter]);
+  }, [enrichedSubjectLectures, searchQuery, selectedStatusFilter]);
 
   // Counts for status tabs
   const statusCounts = useMemo(() => {
     const counts: Record<string, number> = {
-      ALL: subjectLectures.length,
+      ALL: enrichedSubjectLectures.length,
       COMPLETED: 0,
       IN_PROGRESS: 0,
       NEEDS_REVIEW: 0,
@@ -193,24 +244,12 @@ export const LecturesExplorer: React.FC = () => {
       VALIDATED: 0,
       PENDING_VALIDATION: 0,
     };
-    subjectLectures.forEach((l) => {
+    enrichedSubjectLectures.forEach((l) => {
       const s = l.status || "NOT_STARTED";
       counts[s] = (counts[s] || 0) + 1;
     });
     return counts;
-  }, [subjectLectures]);
-
-  // Global totals for Level 1 Hero
-  const totalCompletedGlobal = useMemo(() => {
-    return THREE_TIER_LECTURES.filter((l) => l.status === "COMPLETED").length;
-  }, []);
-
-  // Danh sách các bài giảng đang học dở để hiển thị ngay đầu Cấp 1
-  const inProgressLectures = useMemo(() => {
-    return THREE_TIER_LECTURES.filter(
-      (l) => l.status === "IN_PROGRESS" || l.status === "NEEDS_REVIEW"
-    ).slice(0, 3);
-  }, []);
+  }, [enrichedSubjectLectures]);
 
   return (
     <div className="space-y-6 w-full pb-16">
@@ -335,7 +374,7 @@ export const LecturesExplorer: React.FC = () => {
             </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-              {domains.map((domain, idx) => (
+              {enrichedDomains.map((domain, idx) => (
                 <DomainCard key={domain.id} domain={domain} index={idx} />
               ))}
             </div>
@@ -346,7 +385,7 @@ export const LecturesExplorer: React.FC = () => {
       {/* ========================================================================= */}
       {/* CẤP 2: DANH SÁCH MÔN HỌC (GRID 4 CỘT THEO THỨ TỰ 1 2 3 4 / 5 6 7 8)      */}
       {/* ========================================================================= */}
-      {currentLevel === 2 && currentDomain && (
+      {currentLevel === 2 && enrichedCurrentDomain && (
         <div className="space-y-6">
           {/* Page Title Header (Cấp 2: Nhóm Ngành) */}
           <div>
@@ -363,22 +402,22 @@ export const LecturesExplorer: React.FC = () => {
                 <div
                   className="w-14 h-14 rounded-2xl flex items-center justify-center shadow-xs shrink-0 mt-0.5"
                   style={{
-                    backgroundColor: `${currentDomain.colorHex || "#7286D3"}15`,
-                    color: currentDomain.colorHex || "#7286D3",
+                    backgroundColor: `${enrichedCurrentDomain.colorHex || "#7286D3"}15`,
+                    color: enrichedCurrentDomain.colorHex || "#7286D3",
                   }}
                 >
                   {React.createElement(
-                    DOMAIN_ICONS[currentDomain.iconName || "Cpu"] || BookOpen,
+                    DOMAIN_ICONS[enrichedCurrentDomain.iconName || "Cpu"] || BookOpen,
                     { className: "w-7 h-7" }
                   )}
                 </div>
 
                 <div className="space-y-1.5">
                   <h1 className="text-2xl sm:text-3xl font-black text-slate-800 tracking-tight">
-                    {currentDomain.name}
+                    {enrichedCurrentDomain.name}
                   </h1>
                   <p className="text-xs sm:text-sm text-slate-600 max-w-2xl leading-relaxed">
-                    {currentDomain.description}
+                    {enrichedCurrentDomain.description}
                   </p>
                 </div>
               </div>
@@ -387,7 +426,7 @@ export const LecturesExplorer: React.FC = () => {
               <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 bg-[#F8FAFD] p-4 rounded-2xl border border-[#E2EAFD] shrink-0">
                 <div className="text-center px-3">
                   <div className="text-xl font-black text-slate-800">
-                    {domainSubjects.length}
+                    {enrichedDomainSubjects.length}
                   </div>
                   <div className="text-[10px] text-slate-500 font-bold uppercase">
                     Môn Học
@@ -400,15 +439,15 @@ export const LecturesExplorer: React.FC = () => {
                   <div className="flex items-center justify-between text-xs font-bold">
                     <span className="text-slate-500">Tiến độ ngành:</span>
                     <span className="text-[#5066A1]">
-                      {currentDomain.completedLectures}/{currentDomain.totalLectures} ({currentDomain.completionRate}%)
+                      {enrichedCurrentDomain.completedLectures}/{enrichedCurrentDomain.totalLectures} ({enrichedCurrentDomain.completionRate}%)
                     </span>
                   </div>
                   <div className="w-full h-2 rounded-full bg-slate-200 overflow-hidden">
                     <div
                       className="h-full rounded-full transition-all duration-500"
                       style={{
-                        width: `${currentDomain.completionRate || 0}%`,
-                        backgroundColor: currentDomain.colorHex || "#7286D3",
+                        width: `${enrichedCurrentDomain.completionRate || 0}%`,
+                        backgroundColor: enrichedCurrentDomain.colorHex || "#7286D3",
                       }}
                     />
                   </div>
@@ -419,7 +458,7 @@ export const LecturesExplorer: React.FC = () => {
 
           {/* Grid 4 Cột Môn Học (1 2 3 4 / 5 6 7 8) */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            {domainSubjects.map((subject, idx) => (
+            {enrichedDomainSubjects.map((subject, idx) => (
               <SubjectCard
                 key={subject.id}
                 subject={subject}
@@ -434,7 +473,7 @@ export const LecturesExplorer: React.FC = () => {
       {/* ========================================================================= */}
       {/* CẤP 3: DANH SÁCH BÀI GIẢNG TRONG MÔN (VERTICAL LIST / TABLE VIEW)          */}
       {/* ========================================================================= */}
-      {currentLevel === 3 && currentSubject && (
+      {currentLevel === 3 && enrichedCurrentSubject && (
         <div className="space-y-6">
           {/* Page Title Header (Cấp 3: Môn Học) */}
           <div>
@@ -443,7 +482,7 @@ export const LecturesExplorer: React.FC = () => {
               className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white hover:bg-slate-50 border border-[#E2EAFD] text-xs font-bold text-slate-600 hover:text-[#5066A1] shadow-2xs transition-all cursor-pointer group mb-3"
             >
               <ArrowLeft className="w-3.5 h-3.5 text-slate-400 group-hover:-translate-x-0.5 transition-transform" />
-              <span>Quay lại {currentDomain?.name || "Nhóm Ngành"}</span>
+              <span>Quay lại {enrichedCurrentDomain?.name || "Nhóm Ngành"}</span>
             </button>
 
             <div className="bg-white rounded-3xl p-6 sm:p-7 border border-[#E8EEF8] shadow-subtle flex flex-col md:flex-row md:items-center justify-between gap-6">
@@ -455,24 +494,24 @@ export const LecturesExplorer: React.FC = () => {
                 <div className="space-y-1.5">
                   <div className="flex flex-wrap items-center gap-2">
                     <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-[#EEF2FC] text-[#5066A1] text-[11px] font-black tracking-wide border border-[#D5E1FA] uppercase">
-                      <span>{currentDomain?.name || "Môn Học"}</span>
+                      <span>{enrichedCurrentDomain?.name || "Môn Học"}</span>
                     </span>
 
                     {/* Difficulty Badge */}
                     <span
                       className={`text-[10px] font-bold px-2.5 py-0.5 rounded-full border ${
-                        getDifficultyBadge(currentSubject.difficultyLevel).color
+                        getDifficultyBadge(enrichedCurrentSubject.difficultyLevel).color
                       }`}
                     >
-                      {getDifficultyBadge(currentSubject.difficultyLevel).text}
+                      {getDifficultyBadge(enrichedCurrentSubject.difficultyLevel).text}
                     </span>
                   </div>
 
                   <h1 className="text-2xl sm:text-3xl font-black text-slate-800 tracking-tight">
-                    {currentSubject.name}
+                    {enrichedCurrentSubject.name}
                   </h1>
                   <p className="text-xs sm:text-sm text-slate-600 max-w-2xl leading-relaxed">
-                    {currentSubject.description}
+                    {enrichedCurrentSubject.description}
                   </p>
                 </div>
               </div>
@@ -481,7 +520,7 @@ export const LecturesExplorer: React.FC = () => {
               <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 bg-[#F8FAFD] p-4 rounded-2xl border border-[#E2EAFD] shrink-0">
                 <div className="text-center px-3">
                   <div className="text-xl font-black text-slate-800">
-                    {subjectLectures.length}
+                    {enrichedSubjectLectures.length}
                   </div>
                   <div className="text-[10px] text-slate-500 font-bold uppercase">
                     Bài Giảng
@@ -494,14 +533,14 @@ export const LecturesExplorer: React.FC = () => {
                   <div className="flex items-center justify-between text-xs font-bold">
                     <span className="text-slate-500">Đã hoàn thành:</span>
                     <span className="text-emerald-600">
-                      {currentSubject.completedCount}/{currentSubject.topicCount} ({Math.round(((currentSubject.completedCount || 0) / (currentSubject.topicCount || 1)) * 100)}%)
+                      {enrichedCurrentSubject.completedCount}/{enrichedCurrentSubject.topicCount} ({Math.round(((enrichedCurrentSubject.completedCount || 0) / (enrichedCurrentSubject.topicCount || 1)) * 100)}%)
                     </span>
                   </div>
                   <div className="w-full h-2 rounded-full bg-slate-200 overflow-hidden">
                     <div
                       className="h-full rounded-full bg-emerald-500 transition-all duration-500"
                       style={{
-                        width: `${Math.round(((currentSubject.completedCount || 0) / (currentSubject.topicCount || 1)) * 100)}%`,
+                        width: `${Math.round(((enrichedCurrentSubject.completedCount || 0) / (enrichedCurrentSubject.topicCount || 1)) * 100)}%`,
                       }}
                     />
                   </div>
