@@ -8,6 +8,7 @@
 export interface GamificationState {
   streakCount: number;
   lastActiveDate: string | null; // YYYY-MM-DD
+  lastQuickDrillDate?: string | null; // YYYY-MM-DD - ngày hoàn thành thử thách 60s gần nhất
   totalXp: number;
   currentLevel: number;
   levelTitle: string;

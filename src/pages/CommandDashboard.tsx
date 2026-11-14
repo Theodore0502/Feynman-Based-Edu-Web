@@ -137,12 +137,6 @@ export const CommandDashboard: React.FC = () => {
               >
                 Bắt Đầu Luyện Tập
               </Link>
-              <button
-                onClick={() => openModal("QUICK_DRILL")}
-                className="px-5 py-2.5 rounded-2xl bg-white/95 hover:bg-white text-slate-700 text-xs font-semibold border border-slate-200/80 shadow-xs transition-all cursor-pointer"
-              >
-                Thử Thách 60 Giây
-              </button>
             </div>
           </div>
 

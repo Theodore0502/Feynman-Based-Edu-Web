@@ -169,9 +169,12 @@ export const QuickDrillModal: React.FC = () => {
 
       setEvaluationResult(result);
 
-      // Thưởng điểm Gamification
+      // Thưởng điểm Gamification & ghi nhận hoàn thành thử thách 60s hôm nay
+      useGamificationStore
+        .getState()
+        .recordQuickDrillComplete(result.score, result.xpEarned);
+
       if (result.passed) {
-        useGamificationStore.getState().recordSessionComplete(result.score);
         toast.success(
           `${currentPersona.name} chấm bạn ${result.score}/100 điểm! (+${result.xpEarned} XP)`
         );

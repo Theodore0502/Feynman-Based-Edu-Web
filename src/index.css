@@ -154,3 +154,19 @@
   animation: float 4s ease-in-out infinite;
 }
 
+/* Animation nhấp nháy phát sáng cho nút Thử Thách 60s trên Topbar khi chưa làm trong ngày */
+@keyframes drillGlow {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(245, 158, 11, 0.45);
+    transform: scale(1);
+  }
+  50% {
+    box-shadow: 0 0 12px 3px rgba(245, 158, 11, 0.35);
+    transform: scale(1.03);
+  }
+}
+
+.animate-drill-pulse {
+  animation: drillGlow 1.8s ease-in-out infinite;
+}
+

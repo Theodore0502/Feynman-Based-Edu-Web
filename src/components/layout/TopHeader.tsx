@@ -11,6 +11,8 @@ import { Link, useNavigate, useLocation } from "react-router-dom";
 import { useModalStore } from "@/hooks/useModalStore";
 import { useAuthStore } from "@/hooks/useAuthStore";
 import { useGamificationStore } from "@/hooks/useGamificationStore";
+import { getTodayDateString } from "@/lib/algorithms/gamification";
+import { cn } from "@/lib/utils";
 import { NotificationBell } from "@/components/layout/NotificationBell";
 import {
   getDomainBySlug,
@@ -40,8 +42,9 @@ export const TopHeader: React.FC<TopHeaderProps> = () => {
 
   const { openModal } = useModalStore();
   const { user, switchRole, logout } = useAuthStore();
-  const { streakCount, currentLevel, totalXp, getLevelDetails } = useGamificationStore();
+  const { streakCount, currentLevel, totalXp, getLevelDetails, lastQuickDrillDate } = useGamificationStore();
   const levelInfo = getLevelDetails();
+  const isDrillDoneToday = lastQuickDrillDate === getTodayDateString();
 
   const [showUserMenu, setShowUserMenu] = useState(false);
   const isAdmin = user?.role === "admin";
@@ -156,14 +159,38 @@ export const TopHeader: React.FC<TopHeaderProps> = () => {
 
       {/* 2. Right: Quick Actions + Avatar Menu */}
       <div className="flex items-center gap-2 shrink-0">
-        {/* Nút Thử thách 60 giây (Quick Drill) */}
+        {/* Nút Thử thách 60 giây (Quick Drill) - Nhấp nháy & Animation nếu hôm nay chưa làm để giữ chuỗi */}
         <button
           onClick={() => openModal("QUICK_DRILL")}
-          className="flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-xl bg-[#FFF9EE] border border-[#FDECD2] text-xs font-bold text-[#E68A00] hover:bg-[#FDF3D5] transition-all cursor-pointer shadow-2xs"
-          title="Thử thách ôn tập nhanh 60 giây"
+          className={cn(
+            "relative flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-xl text-xs font-bold transition-all cursor-pointer shadow-2xs",
+            isDrillDoneToday
+              ? "bg-[#F0FDF4] border border-[#DCFCE7] text-emerald-700 hover:bg-[#DCFCE7]"
+              : "bg-gradient-to-r from-amber-50 via-orange-50 to-amber-100 border border-amber-300 text-amber-800 hover:border-amber-400 animate-drill-pulse"
+          )}
+          title={
+            isDrillDoneToday
+              ? "Đã hoàn thành thử thách 60s hôm nay • Chuỗi rèn luyện an toàn!"
+              : "Hôm nay bạn chưa làm thử thách 60s! Bấm để hoàn thành và giữ chuỗi"
+          }
         >
-          <Zap className="w-3.5 h-3.5 fill-[#E68A00]" />
-          <span className="hidden md:inline">Thử Thách</span>
+          {/* Beacon nhấp nháy phát sáng nếu hôm nay chưa làm */}
+          {!isDrillDoneToday && (
+            <span className="absolute -top-1 -right-1 flex h-2.5 w-2.5 pointer-events-none">
+              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-amber-400 opacity-75" />
+              <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-amber-500 border border-white" />
+            </span>
+          )}
+
+          {isDrillDoneToday ? (
+            <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
+          ) : (
+            <Zap className="w-3.5 h-3.5 fill-amber-500 text-amber-600 shrink-0 animate-bounce" />
+          )}
+
+          <span className="hidden md:inline">
+            {isDrillDoneToday ? "Đã Giữ Chuỗi" : "Thử Thách 60s"}
+          </span>
         </button>
 
         {/* Thanh EXP & Cấp độ người dùng */}
