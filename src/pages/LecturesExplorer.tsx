@@ -633,6 +633,7 @@ export const LecturesExplorer: React.FC = () => {
                   <tr className="bg-[#F8FAFD] border-b border-[#E8EEF8] text-[11px] font-black uppercase tracking-wider text-slate-500">
                     <th className="py-3.5 px-4 w-12">STT</th>
                     <th className="py-3.5 px-4">Tiêu đề bài giảng & Khái niệm cốt lõi</th>
+                    <th className="py-3.5 px-4 w-28">Mức độ</th>
                     <th className="py-3.5 px-4 w-36">Trạng thái</th>
                     <th className="py-3.5 px-4 w-28 text-center">Điểm Clarity</th>
                     <th className="py-3.5 px-4 w-44 text-right">Hành động</th>

@@ -63,6 +63,38 @@ export const LectureRow: React.FC<LectureRowProps> = ({
     }
   };
 
+  // Render Difficulty Badge (Mức độ bài học: Cơ Bản, Trung Bình, Nâng Cao, Chuyên Sâu)
+  const renderDifficultyBadge = () => {
+    const level = lecture.difficultyLevel || 1;
+    switch (level) {
+      case 1:
+        return (
+          <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-emerald-50 text-emerald-700 border border-emerald-200">
+            Cơ bản
+          </span>
+        );
+      case 2:
+        return (
+          <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-blue-50 text-blue-700 border border-blue-200">
+            Trung bình
+          </span>
+        );
+      case 3:
+        return (
+          <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-amber-50 text-amber-700 border border-amber-200">
+            Nâng cao
+          </span>
+        );
+      case 4:
+      default:
+        return (
+          <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-rose-50 text-rose-700 border border-rose-200">
+            Chuyên sâu
+          </span>
+        );
+    }
+  };
+
   // Helper để tạo URL query giữ đúng nguồn gốc môn học
   const buildStageParams = (extraParams?: Record<string, string>) => {
     const params = new URLSearchParams({
@@ -125,7 +157,12 @@ export const LectureRow: React.FC<LectureRowProps> = ({
         </div>
       </td>
 
-      {/* 3. Trạng thái học */}
+      {/* 3. Mức độ (Độ khó bài học: Cơ Bản, Trung Bình, Nâng Cao) */}
+      <td className="py-4 px-4 whitespace-nowrap">
+        {renderDifficultyBadge()}
+      </td>
+
+      {/* 4. Trạng thái học */}
       <td className="py-4 px-4 whitespace-nowrap">
         {renderStatusBadge()}
       </td>
