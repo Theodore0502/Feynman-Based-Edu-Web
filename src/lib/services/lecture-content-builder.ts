@@ -371,6 +371,158 @@ const CONCEPT_KNOWLEDGE_BASE: Record<string, { plainMeaning: string; analogy: st
     plainMeaning: "Toán tử kiểm tra dữ liệu JSONB bên trái có chứa toàn bộ cặp key-value chỉ định ở bên phải hay không.",
     analogy: "Bộ lọc kiểm tra giỏ hàng: kiểm tra xem giỏ hàng có chứa 'áo thun màu đỏ' hay không.",
   },
+
+  // =========================================================================
+  // TOÁN CAO CẤP & TOÁN RỜI RẠC (LINEAR ALGEBRA, CALCULUS & DISCRETE MATH)
+  // =========================================================================
+  "ma trận (matrix)": {
+    plainMeaning: "Bảng số liệu hình chữ nhật gồm các hàng và cột biểu diễn hệ phương trình, phép biến đổi không gian hoặc dữ liệu nhiều chiều.",
+    analogy: "Bảng tính Excel với các hàng và cột: mỗi ô chứa một con số đại diện cho một thuộc tính như điểm số hoặc tọa độ pixel ảnh.",
+  },
+  "phép nhân ma trận": {
+    plainMeaning: "Phép toán kết hợp hàng của ma trận thứ nhất với cột của ma trận thứ hai theo tích vô hướng để tạo ra ma trận mới đại diện cho biến đổi không gian liên tiếp.",
+    analogy: "Dây chuyền sản xuất: nguyên liệu đi qua khâu thứ nhất rồi tiếp tục qua khâu thứ hai để ra sản phẩm hoàn chỉnh.",
+  },
+  "ma trận chuyển vị (transpose)": {
+    plainMeaning: "Phép toán đổi chỗ hàng thành cột và cột thành hàng trong ma trận.",
+    analogy: "Xoay ngang màn hình điện thoại: dòng chữ đang xếp dọc chuyển thành xếp ngang.",
+  },
+  "định thức (determinant)": {
+    plainMeaning: "Một giá trị vô hướng tính từ ma trận vuông biểu thị hệ số phóng đại diện tích hoặc thể tích và cho biết ma trận có nghịch đảo được hay không.",
+    analogy: "Hệ số co giãn của tấm bạt cao su khi kéo: nếu định thức bằng 0, tấm bạt bị bẹp dúm thành một đường thẳng và không thể mở rộng trở lại.",
+  },
+  "ma trận nghịch đảo (inverse matrix)": {
+    plainMeaning: "Ma trận A⁻¹ mà khi nhân với ma trận ban đầu A sẽ tạo ra ma trận đơn vị I (ma trận giữ nguyên mọi thứ).",
+    analogy: "Nút Undo (Ctrl+Z): hoàn tác chính xác mọi thao tác vừa biến đổi để đưa mọi thứ về trạng thái ban đầu.",
+  },
+  "phép khử gauss-jordan": {
+    plainMeaning: "Thuật toán biến đổi hàng sơ cấp từng bước để đưa ma trận về dạng bậc thang rút gọn, từ đó tìm nghiệm hệ phương trình tuyến tính.",
+    analogy: "Giải mê cung bằng cách loại trừ dần các ngõ cụt cho đến khi chỉ còn một con đường duy nhất dẫn đến đích.",
+  },
+  "vector không gian": {
+    plainMeaning: "Một phần tử có cả hướng và độ lớn trong không gian n chiều, hoặc một danh sách các con số có thứ tự.",
+    analogy: "Mũi tên chỉ đường trên bản đồ: vừa cho biết hướng đi (đông tây nam bắc) vừa cho biết khoảng cách cần đi (5km).",
+  },
+  "độc lập tuyến tính": {
+    plainMeaning: "Tập hợp các vector mà không có bất kỳ vector nào có thể biểu diễn được bằng tổ hợp tuyến tính của các vector còn lại (không ai bị dư thừa).",
+    analogy: "Nhóm làm việc gồm các chuyên gia độc lập: mỗi người giỏi một lĩnh vực riêng biệt, không ai có thể làm thay việc của người khác.",
+  },
+  "cơ sở & số chiều (basis & dimension)": {
+    plainMeaning: "Cơ sở là tập vector độc lập tuyến tính tối thiểu đủ để tạo ra toàn bộ không gian; số lượng vector trong cơ sở chính là số chiều của không gian.",
+    analogy: "Hệ trục tọa độ 3D (dài, rộng, cao): bạn chỉ cần đúng 3 chiều này là định vị được mọi vật thể trong phòng.",
+  },
+  "trị riêng (eigenvalues)": {
+    plainMeaning: "Hệ số tỉ lệ co giãn độ dài của vector riêng khi bị biến đổi bởi một ma trận mà không bị đổi hướng.",
+    analogy: "Tấm kính lúp chỉ phóng to kích thước của chú kiến lên 3 lần mà không làm chú kiến bị quay vòng sang hướng khác.",
+  },
+  "vector riêng (eigenvectors)": {
+    plainMeaning: "Vector đặc biệt mà phương hướng của nó giữ nguyên không đổi sau khi bị ma trận tác động biến đổi không gian.",
+    analogy: "Trục quay của Trái Đất: khi cả quả địa cầu tự quay, chỉ duy nhất trục Bắc - Nam giữ nguyên hướng cố định.",
+  },
+  "giới hạn hàm số (limit)": {
+    plainMeaning: "Giá trị mà hàm số tiến dần tới khi biến số đầu vào tiệm cận đến một điểm nào đó.",
+    analogy: "Bạn bước từng bước chậm dần về phía cánh cửa: khoảng cách đến cửa ngày càng nhỏ đến mức gần như chạm vào cửa.",
+  },
+  "đạo hàm riêng (partial derivative)": {
+    plainMeaning: "Tốc độ thay đổi của hàm nhiều biến theo một biến duy nhất khi tất cả các biến số khác được giữ cố định.",
+    analogy: "Đo độ dốc quả đồi khi bạn chỉ bước thẳng về hướng Đông mà không rẽ sang hướng Bắc.",
+  },
+  "vector gradient": {
+    plainMeaning: "Vector chứa tất cả các đạo hàm riêng, luôn chỉ theo hướng dốc tăng nhanh nhất của hàm số.",
+    analogy: "Chiếc la bàn chỉ hướng đỉnh núi: nó luôn chỉ về sườn dốc dựng đứng nhất để leo lên đỉnh nhanh nhất.",
+  },
+  "quy tắc chuỗi (chain rule)": {
+    plainMeaning: "Quy tắc tính đạo hàm của hàm hợp bằng tích các đạo hàm thành phần, nền tảng của thuật toán Backpropagation trong mạng neural AI.",
+    analogy: "Chuỗi bánh răng đồng hồ: bánh răng A quay làm quay bánh răng B, bánh răng B quay làm quay kim đồng hồ C.",
+  },
+  "gradient descent": {
+    plainMeaning: "Thuật toán tối ưu hóa lặp lại từng bước ngược hướng gradient để tìm điểm thấp nhất (cực tiểu sai số) của hàm mất mát.",
+    analogy: "Người leo núi đi xuống thung lũng trong màn sương mù dày đặc: cứ mỗi bước chân, anh ta thăm dò và bước theo hướng dốc xuống sâu nhất.",
+  },
+  "tốc độ học (learning rate)": {
+    plainMeaning: "Độ dài bước nhảy ở mỗi vòng lặp khi cập nhật trọng số trong thuật toán Gradient Descent.",
+    analogy: "Đo độ dài sải chân khi dò đường: bước quá dài dễ vấp ngã hoặc trượt qua đáy thung lũng, bước quá ngắn thì đi rất lâu mới tới đích.",
+  },
+  "tích phân xác định": {
+    plainMeaning: "Tổng tích lũy vô hạn các phần tử cực nhỏ dưới đường cong hàm số giữa hai cận giới hạn.",
+    analogy: "Hứng nước mưa vào thùng: tổng lượng nước trong thùng là tích lũy của vô số hạt mưa nhỏ rơi xuống theo thời gian.",
+  },
+  "mệnh đề chân trị": {
+    plainMeaning: "Một câu khẳng định dứt khoát chỉ có thể nhận một trong hai giá trị chân lý: Đúng (True) hoặc Sai (False).",
+    analogy: "Công tắc đèn: chỉ có 2 trạng thái rõ ràng là Bật hoặc Tắt, không có trạng thái mập mờ ở giữa.",
+  },
+  "phép kéo theo (p → q)": {
+    plainMeaning: "Phép toán logic chỉ sai khi mệnh đề tiền đề P đúng nhưng mệnh đề kết luận Q lại sai.",
+    analogy: "Lời hứa: 'Nếu trời mưa (P) thì tôi mang ô (Q)'. Bạn chỉ thất hứa khi trời mưa mà bạn lại không mang ô.",
+  },
+  "vị từ p(x)": {
+    plainMeaning: "Một khẳng định có chứa biến số x, câu này chỉ trở thành mệnh đề đúng hoặc sai khi x nhận một giá trị cụ thể.",
+    analogy: "Chiếc áo có size: câu 'Chiếc áo này vừa với người x' sẽ đúng hoặc sai tùy thuộc vào người mặc thử x là ai.",
+  },
+  "lượng từ với mọi (∀)": {
+    plainMeaning: "Ký hiệu logic khẳng định tính chất đúng cho tất cả mọi phần tử thuộc tập hợp.",
+    analogy: "Quy định lớp học: 'Mọi học sinh trong lớp đều phải đeo khăn quàng đỏ'.",
+  },
+  "lượng từ tồn tại (∃)": {
+    plainMeaning: "Ký hiệu logic khẳng định có ít nhất một phần tử trong tập hợp thỏa mãn tính chất.",
+    analogy: "Thông báo tìm kiếm: 'Có ít nhất một bạn trong lớp có chìa khóa phòng học'.",
+  },
+  "tích descartes (cartesian product)": {
+    plainMeaning: "Tập hợp tất cả các cặp có thứ tự (a, b) trong đó a thuộc tập A và b thuộc tập B.",
+    analogy: "Phối đồ: tập hợp gồm 3 chiếc áo và 2 chiếc quần sẽ tạo ra 3 × 2 = 6 bộ trang phục kết hợp khác nhau.",
+  },
+  "quan hệ tương đương & lớp tương đương": {
+    plainMeaning: "Quan hệ thỏa mãn cả ba tính chất phản xạ, đối xứng và bắc cầu, giúp phân chia một tập hợp lớn thành các nhóm riêng biệt không chồng chéo.",
+    analogy: "Phân loại học sinh theo năm sinh: các bạn sinh cùng năm 2005 thuộc chung một nhóm lớp tương đương.",
+  },
+  "quan hệ thứ tự bộ phận (poset)": {
+    plainMeaning: "Quan hệ thỏa mãn tính phản xạ, phản đối xứng và bắc cầu, xác định thứ tự trước sau giữa một số phần tử trong tập hợp.",
+    analogy: "Cây thư mục trên máy tính hoặc sơ đồ môn học tiên quyết: bạn phải học 'Nhập môn lập trình' trước khi học 'Cấu trúc dữ liệu'.",
+  },
+  "đơn ánh (injective)": {
+    plainMeaning: "Ánh xạ mà hai phần tử khác nhau ở tập nguồn luôn cho ra hai kết quả khác nhau ở tập đích (không bị trùng lặp).",
+    analogy: "Mỗi công dân có một số thẻ căn cước duy nhất: không bao giờ có chuyện 2 người khác nhau lại chung một số thẻ.",
+  },
+  "toàn ánh (surjective)": {
+    plainMeaning: "Ánh xạ mà mọi phần tử ở tập đích đều là ảnh của ít nhất một phần tử ở tập nguồn (không có phần tử đích nào bị bỏ trống).",
+    analogy: "Rạp chiếu phim kín chỗ: mỗi ghế trong rạp đều có ít nhất một khán giả ngồi xem.",
+  },
+  "song ánh & hàm ngược (bijection)": {
+    plainMeaning: "Ánh xạ vừa là đơn ánh vừa là toàn ánh, tạo nên sự tương ứng 1-1 hoàn hảo giữa hai tập hợp và cho phép đảo ngược quá trình không mất mát.",
+    analogy: "Cặp chìa khóa và ổ khóa chính chủ: một chìa chỉ mở đúng một ổ, và một ổ chỉ vừa vặn đúng một chìa.",
+  },
+  "nguyên lý lồng chim dirichlet": {
+    plainMeaning: "Nếu nhốt k + 1 con chim bồ câu vào k cái lồng thì chắc chắn có ít nhất một cái lồng chứa từ 2 con chim trở lên.",
+    analogy: "Phòng có 13 người thì chắc chắn có ít nhất 2 người sinh cùng một tháng (vì chỉ có 12 tháng trong năm).",
+  },
+  "hệ thức truy hồi tuyến tính": {
+    plainMeaning: "Phương trình biểu diễn phần tử thứ n qua các phần tử đứng trước nó theo dạng tổ hợp tuyến tính.",
+    analogy: "Dãy Fibonacci: số tiền tiết kiệm tháng này bằng tổng số tiền của hai tháng liền trước cộng lại.",
+  },
+  "bìa karnaugh (k-map)": {
+    plainMeaning: "Bảng đồ họa trực quan dùng mã Gray để nhóm các số 1 liền kề nhằm tối thiểu hóa biểu thức hàm Boole về dạng mạch gọn nhất.",
+    analogy: "Trò chơi ghép hình tetris: gom các khối ô vuông kề nhau thành những mảng lớn để dọn bàn nhanh nhất.",
+  },
+  "ma trận kề & danh sách kề": {
+    plainMeaning: "Hai cấu trúc dữ liệu kinh điển để lưu đồ thị: ma trận kề tra cứu cạnh trong O(1) nhưng tốn O(V²) bộ nhớ, danh sách kề tối ưu cho đồ thị thưa O(V+E).",
+    analogy: "Ma trận kề giống bảng kẻ ô kiểm tra mọi người có quen nhau không; danh sách kề giống cuốn danh bạ chỉ lưu những người bạn thân của từng người.",
+  },
+  "đường đi & chu trình euler": {
+    plainMeaning: "Đường đi qua mọi cạnh của đồ thị đúng một lần; tồn tại khi và chỉ khi đồ thị liên thông và mọi đỉnh đều có bậc chẵn (hoặc đúng 2 đỉnh bậc lẻ).",
+    analogy: "Trò chơi vẽ hình bằng một nét liền không nhấc bút khỏi mặt giấy và không đồ lại bất kỳ đoạn thẳng nào hai lần.",
+  },
+  "thuật toán kruskal (disjoint set)": {
+    plainMeaning: "Thuật toán tham lam tìm cây khung nhỏ nhất bằng cách sắp xếp tất cả các cạnh theo trọng số tăng dần rồi lần lượt thêm cạnh nếu không tạo chu trình.",
+    analogy: "Công ty viễn thông nối cáp mạng: luôn chọn đoạn dây rẻ tiền nhất để nối hai cột điện chưa thông nhau cho đến khi cả mạng lưới được kết nối.",
+  },
+  "sắc số đồ thị (chromatic number)": {
+    plainMeaning: "Số lượng màu tối thiểu cần dùng để tô màu các đỉnh của đồ thị sao cho hai đỉnh kề nhau không bao giờ cùng màu.",
+    analogy: "Xếp lịch thi học kỳ: các môn học có chung sinh viên thi không được xếp cùng một ca thi (màu đại diện cho ca thi).",
+  },
+  "dfa (deterministic finite automaton)": {
+    plainMeaning: "Máy trạng thái hữu hạn đơn định: tại mỗi trạng thái khi đọc một ký tự đầu vào, nó chuyển sang duy nhất một trạng thái tiếp theo xác định.",
+    analogy: "Máy bán nước tự động: từ trạng thái 'chờ', bạn nhét đúng đồng 10 nghìn thì máy chuyển sang trạng thái 'nhả lon nước', hành vi hoàn toàn đoán trước được.",
+  },
 };
 
 /**
