@@ -15,6 +15,7 @@ import { persist } from "zustand/middleware";
 import { supabase } from "@/lib/supabase";
 import { UserProfile, UserRole } from "../types/auth.types";
 import { useGamificationStore } from "./useGamificationStore";
+import { AuditLogService } from "@/lib/services/audit-log-service";
 
 export interface AuthResponse {
   success: boolean;
@@ -278,6 +279,23 @@ export const useAuthStore = create<AuthState>()(
             targetEntry.profile.streakCount ?? 0,
             targetEntry.profile.masteryPoints ?? 0
           );
+
+          AuditLogService.logAction({
+            action: "USER_LOGIN",
+            category: "AUTH",
+            component: "AuthAndOnboarding",
+            userId: targetEntry.profile.id,
+            userEmail: targetEntry.profile.email,
+            userRole: targetEntry.profile.role,
+            userName: targetEntry.profile.fullName || targetEntry.profile.displayName,
+            status: "SUCCESS",
+            details: {
+              method: "PRECONFIGURED_DEMO",
+              username: targetEntry.profile.username,
+              role: targetEntry.profile.role,
+            },
+          });
+
           return { success: true };
         }
 
@@ -620,6 +638,7 @@ export const useAuthStore = create<AuthState>()(
       },
 
       logout: async () => {
+        const currentUser = get().user;
         try {
           await supabase.auth.signOut();
         } catch (e) {
@@ -628,6 +647,19 @@ export const useAuthStore = create<AuthState>()(
         if (typeof window !== "undefined") {
           localStorage.removeItem("theodore_persistent_sessions");
         }
+        AuditLogService.logAction({
+          action: "USER_LOGOUT",
+          category: "AUTH",
+          component: "AppSidebar",
+          userId: currentUser?.id,
+          userEmail: currentUser?.email,
+          userRole: currentUser?.role || "guest",
+          userName: currentUser?.fullName || currentUser?.displayName,
+          status: "SUCCESS",
+          details: {
+            previousRole: currentUser?.role,
+          },
+        });
         set({
           user: null,
           isAuthenticated: false,
@@ -645,6 +677,17 @@ export const useAuthStore = create<AuthState>()(
             loginError: null,
           });
           useGamificationStore.getState().resetForUser(p.streakCount ?? 0, p.masteryPoints ?? 0);
+          AuditLogService.logAction({
+            action: "SWITCH_ROLE",
+            category: "AUTH",
+            component: "RoleGuard",
+            userId: p.id,
+            userEmail: p.email,
+            userRole: p.role,
+            userName: p.fullName || p.displayName,
+            status: "SUCCESS",
+            details: { newRole: "admin" },
+          });
         } else if (newRole === "curator") {
           const p = PRECONFIGURED_USERS.curator123.profile;
           set({
@@ -653,6 +696,17 @@ export const useAuthStore = create<AuthState>()(
             loginError: null,
           });
           useGamificationStore.getState().resetForUser(p.streakCount ?? 0, p.masteryPoints ?? 0);
+          AuditLogService.logAction({
+            action: "SWITCH_ROLE",
+            category: "AUTH",
+            component: "RoleGuard",
+            userId: p.id,
+            userEmail: p.email,
+            userRole: p.role,
+            userName: p.fullName || p.displayName,
+            status: "SUCCESS",
+            details: { newRole: "curator" },
+          });
         } else {
           const p = PRECONFIGURED_USERS.learn123.profile;
           set({
@@ -661,6 +715,17 @@ export const useAuthStore = create<AuthState>()(
             loginError: null,
           });
           useGamificationStore.getState().resetForUser(p.streakCount ?? 0, p.masteryPoints ?? 0);
+          AuditLogService.logAction({
+            action: "SWITCH_ROLE",
+            category: "AUTH",
+            component: "RoleGuard",
+            userId: p.id,
+            userEmail: p.email,
+            userRole: p.role,
+            userName: p.fullName || p.displayName,
+            status: "SUCCESS",
+            details: { newRole: "learner" },
+          });
         }
       },
 

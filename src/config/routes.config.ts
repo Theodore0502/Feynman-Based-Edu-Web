@@ -30,6 +30,7 @@ export const APP_ROUTES = {
   CURATOR_VALIDATION: "/curator/validation",
 
   // Tuyến đường Quản trị viên (Admin Moderator)
+  ADMIN_LOGS: "/admin/logs",
   ADMIN_RUBRICS: "/admin/rubrics",
   ADMIN_AUDITS: "/admin/audits",
   ADMIN_CURRICULUM: "/admin/curriculum",
@@ -63,9 +64,10 @@ export const CURATOR_NAVIGATION: NavItem[] = [
 ];
 
 export const ADMIN_NAVIGATION: NavItem[] = [
+  { label: "Nhật Ký & Telemetry", href: APP_ROUTES.ADMIN_LOGS, icon: "FileText" },
   { label: "Thẩm Định Tri Thức", href: APP_ROUTES.CURATOR_VALIDATION, icon: "FileCheck" },
   { label: "Cấu Hình Rubric", href: APP_ROUTES.ADMIN_RUBRICS, icon: "Sliders" },
-  { label: "Kiểm Duyệt Phản Biện", href: APP_ROUTES.ADMIN_AUDITS, icon: "ShieldAlert" },
+  { label: "Kiểm Duyệt Phản Biện", href: "/admin/audits?tab=appeals", icon: "ShieldAlert" },
   { label: "Quản Lý Kho Tri Thức", href: APP_ROUTES.ADMIN_CURRICULUM, icon: "FileText" },
   { label: "Cài Đặt AI", href: APP_ROUTES.ADMIN_AI_CONFIG, icon: "Bot" },
   { label: "Về Trang Học Tập", href: APP_ROUTES.DASHBOARD, icon: "ArrowLeft" },

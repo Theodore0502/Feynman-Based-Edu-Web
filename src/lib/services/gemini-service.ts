@@ -155,6 +155,8 @@ export async function callGeminiRestWithMetrics(
       model: modelName,
       durationMs,
       tokens: { prompt: promptTokens, candidates: candidatesTokens, total: totalTokens },
+      prompt,
+      response: text,
       promptPreview: prompt.slice(0, 160) + (prompt.length > 160 ? "..." : ""),
       responsePreview: text.slice(0, 160) + (text.length > 160 ? "..." : ""),
     });
@@ -176,6 +178,7 @@ export async function callGeminiRestWithMetrics(
       model: modelName,
       durationMs,
       tokens: { prompt: 0, candidates: 0, total: 0 },
+      prompt,
       promptPreview: prompt.slice(0, 160) + (prompt.length > 160 ? "..." : ""),
       error: finalErr,
     });

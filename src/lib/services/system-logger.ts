@@ -292,14 +292,44 @@ export const SystemLogger = {
     model: string;
     durationMs: number;
     tokens: { prompt: number; candidates: number; total: number };
+    prompt?: string;
+    response?: string;
     promptPreview?: string;
     responsePreview?: string;
     isFallback?: boolean;
     error?: any;
   }): SystemLogEntry {
     const isError = Boolean(data.error);
-    const durationSeconds = (data.durationMs / 1000).toFixed(2);
+    const durationSeconds = Number((data.durationMs / 1000).toFixed(2));
     const msg = `${data.action} | Model: ${data.model} | ${data.tokens.total} tokens (${durationSeconds}s)`;
+
+    // Ghi nhận trực tiếp vào AuditLogService với category AI_TELEMETRY và toàn bộ token in/out, prompt, output
+    try {
+      AuditLogService.logAction({
+        action: data.action,
+        category: "AI_TELEMETRY",
+        component: "GEMINI_LLM_SERVICE",
+        status: isError ? "FAILED" : "SUCCESS",
+        tokenIn: data.tokens.prompt,
+        tokenOut: data.tokens.candidates,
+        totalTokens: data.tokens.total,
+        durationMs: data.durationMs,
+        durationSeconds,
+        model: data.model,
+        prompt: data.prompt || data.promptPreview,
+        output: data.response || data.responsePreview,
+        errorSnippet: data.error ? (data.error.message || String(data.error)) : undefined,
+        details: {
+          model: data.model,
+          tokens: data.tokens,
+          durationMs: data.durationMs,
+          prompt: data.prompt || data.promptPreview,
+          output: data.response || data.responsePreview,
+          error: data.error ? { message: data.error.message } : undefined,
+        },
+        skipConsole: true,
+      });
+    } catch {}
 
     if (isError) {
       return this.error("GEMINI_LLM_SERVICE", data.action, msg, data.error, data, data.durationMs);

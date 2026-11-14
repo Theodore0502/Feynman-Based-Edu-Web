@@ -1,28 +1,21 @@
 /**
  * File: src/pages/admin/AdminAuditCenter.tsx
- * Mục đích: Trung Tâm Kiểm Duyệt Báo Cáo Phản Biện (Admin Audit Center) thiết kế dạng Master-Detail công thái học:
- *   - Danh sách khiếu nại bên trái (Master List), Bàn làm việc & So sánh đối chiếu bên phải (Inspection Desk).
- *   - Xử lý chấp thuận / bác bỏ tức thời 1-click không cần cuộn trang lên xuống.
+ * Mục đích: Trung Tâm Kiểm Toán & Giám Sát Hệ Thống Dành Cho Ban Quản Trị (Admin Audit & Telemetry Suite):
+ *   - Tab 1 (Mặc định): Bảng Nhật Ký & Đo Lường Hệ Thống (System Logs Table) - Kiểm tra Token In/Out, Thời gian xử lý, Prompts, Outputs, Cụm đặc thù.
+ *   - Tab 2: Bàn Kiểm Duyệt Phản Biện & Khiếu Nại Học Viên (Master-Detail Appeals Inspection Desk).
  */
 
 import React, { useState } from "react";
+import { useSearchParams } from "react-router-dom";
 import { toast } from "sonner";
 import {
   ShieldAlert,
   CheckCircle2,
   XCircle,
-  Clock,
   User,
-  MessageSquare,
-  Sparkles,
-  ArrowRight,
-  Filter,
-  Check,
-  ChevronRight,
-  Send,
-  Zap,
 } from "lucide-react";
 import { AuditReportItem } from "@/types/auth.types";
+import { AdminSystemLogsTable } from "@/components/admin/AdminSystemLogsTable";
 
 const INITIAL_AUDITS: AuditReportItem[] = [
   {
@@ -71,17 +64,18 @@ const INITIAL_AUDITS: AuditReportItem[] = [
 ];
 
 export const AdminAuditCenter: React.FC = () => {
+  const [searchParams, setSearchParams] = useSearchParams();
+  const currentTab = searchParams.get("tab") === "appeals" ? "APPEALS" : "LOGS";
+
   const [reports, setReports] = useState<AuditReportItem[]>(INITIAL_AUDITS);
-  const [activeTab, setActiveTab] = useState<"ALL" | "PENDING" | "RESOLVED">("PENDING");
-  const [selectedReportId, setSelectedReportId] = useState<string>(
-    INITIAL_AUDITS[0].id
-  );
+  const [appealFilterTab, setAppealFilterTab] = useState<"ALL" | "PENDING" | "RESOLVED">("PENDING");
+  const [selectedReportId, setSelectedReportId] = useState<string>(INITIAL_AUDITS[0].id);
 
   const pendingCount = reports.filter((r) => r.status === "PENDING").length;
 
   const filteredReports = reports.filter((r) => {
-    if (activeTab === "ALL") return true;
-    return r.status === activeTab;
+    if (appealFilterTab === "ALL") return true;
+    return r.status === appealFilterTab;
   });
 
   const selectedReport =
@@ -113,7 +107,6 @@ export const AdminAuditCenter: React.FC = () => {
       });
     }
 
-    // Tự động chuyển sang khiếu nại chờ xử lý tiếp theo nếu còn
     const remainingPending = reports.filter(
       (r) => r.id !== id && r.status === "PENDING"
     );
@@ -124,234 +117,292 @@ export const AdminAuditCenter: React.FC = () => {
 
   return (
     <div className="space-y-4 w-full">
-      {/* 1. Compact Header Bar */}
-      <div className="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200/80 shadow-xs flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-        <div className="flex items-center gap-3">
-          <div className="w-10 h-10 rounded-xl bg-rose-50 text-rose-600 flex items-center justify-center shrink-0 border border-rose-200">
-            <ShieldAlert className="w-5 h-5" />
-          </div>
-          <div>
-            <div className="flex items-center gap-2">
-              <h1 className="text-base sm:text-lg font-black text-slate-800 tracking-tight">
-                Kiểm Duyệt Phản Biện & Khiếu Nại (Audit Desk)
-              </h1>
-              {pendingCount > 0 && (
-                <span className="px-2 py-0.5 rounded-full text-[10px] font-black bg-rose-100 text-rose-700 animate-pulse">
-                  {pendingCount} chờ xử lý
-                </span>
-              )}
-            </div>
-            <p className="text-xs text-slate-500">
-              Đối chiếu giải thích của học viên với phản hồi của AI để can thiệp bù điểm công bằng.
-            </p>
-          </div>
-        </div>
-
-        {/* Tab Filters */}
-        <div className="flex items-center gap-1.5 bg-slate-100 p-1 rounded-xl text-xs font-bold text-slate-600 self-start sm:self-auto">
+      {/* 1. Master Suite Navigation Bar */}
+      <div className="bg-white rounded-2xl p-2 border border-slate-200/90 shadow-2xs flex items-center justify-between gap-2">
+        <div className="flex items-center gap-1.5">
           <button
-            onClick={() => setActiveTab("PENDING")}
-            className={`px-3 py-1.5 rounded-lg transition-all cursor-pointer flex items-center gap-1.5 ${
-              activeTab === "PENDING"
-                ? "bg-white text-purple-700 shadow-xs"
-                : "hover:text-slate-900"
+            type="button"
+            onClick={() => setSearchParams({ tab: "logs" })}
+            className={`px-4 py-2 rounded-xl text-xs font-black transition-all cursor-pointer flex items-center gap-2 ${
+              currentTab === "LOGS"
+                ? "bg-purple-700 text-white shadow-xs"
+                : "text-slate-600 hover:text-slate-900 hover:bg-slate-100"
             }`}
           >
-            <span>Chờ Xử Lý</span>
-            <span className="px-1.5 py-0.2 rounded-full text-[10px] bg-rose-100 text-rose-700 font-black">
-              {reports.filter((r) => r.status === "PENDING").length}
+            <span>BẢNG NHẬT KÝ & TELEMETRY HỆ THỐNG</span>
+            <span className={`px-2 py-0.5 rounded-full text-[10px] font-black ${
+              currentTab === "LOGS" ? "bg-white text-purple-900" : "bg-purple-100 text-purple-800"
+            }`}>
+              TOÀN SÀN
             </span>
           </button>
+
           <button
-            onClick={() => setActiveTab("RESOLVED")}
-            className={`px-3 py-1.5 rounded-lg transition-all cursor-pointer ${
-              activeTab === "RESOLVED"
-                ? "bg-white text-purple-700 shadow-xs"
-                : "hover:text-slate-900"
+            type="button"
+            onClick={() => setSearchParams({ tab: "appeals" })}
+            className={`px-4 py-2 rounded-xl text-xs font-black transition-all cursor-pointer flex items-center gap-2 ${
+              currentTab === "APPEALS"
+                ? "bg-purple-700 text-white shadow-xs"
+                : "text-slate-600 hover:text-slate-900 hover:bg-slate-100"
             }`}
           >
-            Đã Xong ({reports.filter((r) => r.status === "RESOLVED").length})
+            <span>KIỂM DUYỆT PHẢN BIỆN & KHIẾU NẠI</span>
+            {pendingCount > 0 && (
+              <span className={`px-2 py-0.5 rounded-full text-[10px] font-black ${
+                currentTab === "APPEALS" ? "bg-rose-500 text-white" : "bg-rose-100 text-rose-700"
+              }`}>
+                {pendingCount} chờ
+              </span>
+            )}
           </button>
-          <button
-            onClick={() => setActiveTab("ALL")}
-            className={`px-3 py-1.5 rounded-lg transition-all cursor-pointer ${
-              activeTab === "ALL"
-                ? "bg-white text-purple-700 shadow-xs"
-                : "hover:text-slate-900"
-            }`}
-          >
-            Tất Cả ({reports.length})
-          </button>
+        </div>
+
+        <div className="hidden sm:flex items-center gap-2 pr-3 text-xs text-slate-500">
+          <span className="font-semibold">Chế độ Quản trị:</span>
+          <span className="font-bold text-purple-700">Administrator Moderator</span>
         </div>
       </div>
 
-      {/* 3. Master-Detail 2-Column Layout */}
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-4">
-        {/* Left Column: Ticket Inbox List (4 cols) */}
-        <div className="lg:col-span-4 space-y-2 max-h-[620px] overflow-y-auto pr-1 scrollbar-thin">
-          {filteredReports.length > 0 ? (
-            filteredReports.map((report) => {
-              const isSelected = selectedReport?.id === report.id;
-              const isPending = report.status === "PENDING";
-
-              return (
-                <div
-                  key={report.id}
-                  onClick={() => setSelectedReportId(report.id)}
-                  className={`p-4 rounded-2xl border transition-all cursor-pointer relative ${
-                    isSelected
-                      ? "bg-purple-50/90 border-[#7286D3] ring-2 ring-[#7286D3]/20 shadow-xs"
-                      : "bg-white border-slate-200/80 hover:border-slate-300 hover:bg-slate-50/50 shadow-2xs"
-                  }`}
-                >
-                  <div className="flex items-start justify-between gap-2 mb-1.5">
-                    <span className="text-[10px] font-black uppercase tracking-wider px-2 py-0.5 rounded-md bg-white border border-slate-200 text-slate-700 truncate max-w-[170px]">
-                      {report.topicTitle}
+      {/* 2. Render Selected View */}
+      {currentTab === "LOGS" ? (
+        /* TAB 1: BẢNG NHẬT KÝ & TELEMETRY TOÀN SÀN */
+        <AdminSystemLogsTable />
+      ) : (
+        /* TAB 2: BÀN LÀM VIỆC KIỂM DUYỆT KHIẾU NẠI */
+        <div className="space-y-4 w-full">
+          {/* Header Bar */}
+          <div className="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200/80 shadow-xs flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div className="flex items-center gap-3">
+              <div className="w-10 h-10 rounded-xl bg-rose-50 text-rose-600 flex items-center justify-center shrink-0 border border-rose-200">
+                <ShieldAlert className="w-5 h-5" />
+              </div>
+              <div>
+                <div className="flex items-center gap-2">
+                  <h2 className="text-base sm:text-lg font-black text-slate-800 tracking-tight">
+                    Kiểm Duyệt Phản Biện & Khiếu Nại (Audit Desk)
+                  </h2>
+                  {pendingCount > 0 && (
+                    <span className="px-2 py-0.5 rounded-full text-[10px] font-black bg-rose-100 text-rose-700 animate-pulse">
+                      {pendingCount} chờ xử lý
                     </span>
+                  )}
+                </div>
+                <p className="text-xs text-slate-500">
+                  Đối chiếu giải thích của học viên với phản hồi của AI để can thiệp bù điểm công bằng.
+                </p>
+              </div>
+            </div>
 
-                    <span
-                      className={`text-[10px] font-bold px-2 py-0.5 rounded-full ${
-                        isPending
-                          ? "bg-amber-100 text-amber-800"
-                          : "bg-emerald-100 text-emerald-800"
+            {/* Tab Filters */}
+            <div className="flex items-center gap-1.5 bg-slate-100 p-1 rounded-xl text-xs font-bold text-slate-600 self-start sm:self-auto">
+              <button
+                type="button"
+                onClick={() => setAppealFilterTab("PENDING")}
+                className={`px-3 py-1.5 rounded-lg transition-all cursor-pointer flex items-center gap-1.5 ${
+                  appealFilterTab === "PENDING"
+                    ? "bg-white text-purple-700 shadow-xs"
+                    : "hover:text-slate-900"
+                }`}
+              >
+                <span>Chờ Xử Lý</span>
+                <span className="px-1.5 py-0.2 rounded-full text-[10px] bg-rose-100 text-rose-700 font-black">
+                  {reports.filter((r) => r.status === "PENDING").length}
+                </span>
+              </button>
+              <button
+                type="button"
+                onClick={() => setAppealFilterTab("RESOLVED")}
+                className={`px-3 py-1.5 rounded-lg transition-all cursor-pointer ${
+                  appealFilterTab === "RESOLVED"
+                    ? "bg-white text-purple-700 shadow-xs"
+                    : "hover:text-slate-900"
+                }`}
+              >
+                Đã Xong ({reports.filter((r) => r.status === "RESOLVED").length})
+              </button>
+              <button
+                type="button"
+                onClick={() => setAppealFilterTab("ALL")}
+                className={`px-3 py-1.5 rounded-lg transition-all cursor-pointer ${
+                  appealFilterTab === "ALL"
+                    ? "bg-white text-purple-700 shadow-xs"
+                    : "hover:text-slate-900"
+                }`}
+              >
+                Tất Cả ({reports.length})
+              </button>
+            </div>
+          </div>
+
+          {/* Master-Detail 2-Column Layout */}
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-4">
+            {/* Left Column: Ticket Inbox List (4 cols) */}
+            <div className="lg:col-span-4 space-y-2 max-h-[620px] overflow-y-auto pr-1 scrollbar-thin">
+              {filteredReports.length > 0 ? (
+                filteredReports.map((report) => {
+                  const isSelected = selectedReport?.id === report.id;
+                  const isPending = report.status === "PENDING";
+
+                  return (
+                    <div
+                      key={report.id}
+                      onClick={() => setSelectedReportId(report.id)}
+                      className={`p-4 rounded-2xl border transition-all cursor-pointer relative ${
+                        isSelected
+                          ? "bg-purple-50/90 border-[#7286D3] ring-2 ring-[#7286D3]/20 shadow-xs"
+                          : "bg-white border-slate-200/80 hover:border-slate-300 hover:bg-slate-50/50 shadow-2xs"
                       }`}
                     >
-                      {isPending ? "Chờ duyệt" : "Đã xong"}
-                    </span>
-                  </div>
+                      <div className="flex items-start justify-between gap-2 mb-1.5">
+                        <span className="text-[10px] font-black uppercase tracking-wider px-2 py-0.5 rounded-md bg-white border border-slate-200 text-slate-700 truncate max-w-[170px]">
+                          {report.topicTitle}
+                        </span>
 
-                  <div className="flex items-center justify-between text-xs font-bold text-slate-800 mb-1">
-                    <span className="truncate">{report.studentName}</span>
-                    <span className="text-[10px] font-normal text-slate-400">
-                      {report.createdAt}
-                    </span>
-                  </div>
+                        <span
+                          className={`text-[10px] font-bold px-2 py-0.5 rounded-full ${
+                            isPending
+                              ? "bg-amber-100 text-amber-800"
+                              : "bg-emerald-100 text-emerald-800"
+                          }`}
+                        >
+                          {isPending ? "Chờ duyệt" : "Đã xong"}
+                        </span>
+                      </div>
 
-                  <p className="text-[11px] text-slate-500 line-clamp-2 leading-relaxed">
-                    {report.studentComplaint}
-                  </p>
+                      <div className="flex items-center justify-between text-xs font-bold text-slate-800 mb-1">
+                        <span className="truncate">{report.studentName}</span>
+                        <span className="text-[10px] font-normal text-slate-400">
+                          {report.createdAt}
+                        </span>
+                      </div>
+
+                      <p className="text-[11px] text-slate-500 line-clamp-2 leading-relaxed">
+                        {report.studentComplaint}
+                      </p>
+                    </div>
+                  );
+                })
+              ) : (
+                <div className="p-8 text-center bg-white rounded-3xl border border-slate-200/80 text-xs text-slate-400 font-bold">
+                  Không có khiếu nại nào trong mục này.
                 </div>
-              );
-            })
-          ) : (
-            <div className="p-8 text-center bg-white rounded-3xl border border-slate-200/80 text-xs text-slate-400 font-bold">
-              Không có khiếu nại nào trong mục này.
+              )}
             </div>
-          )}
-        </div>
 
-        {/* Right Column: Inspection & Fast Decision Desk (8 cols) */}
-        <div className="lg:col-span-8 bg-white rounded-3xl p-5 sm:p-6 border border-slate-200/80 shadow-xs flex flex-col justify-between space-y-4 min-h-[500px]">
-          {selectedReport ? (
-            <>
-              <div className="space-y-4">
-                {/* Header Ticket Info */}
-                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-3 border-b border-slate-100">
-                  <div>
-                    <span className="text-[10px] font-bold text-purple-600 uppercase tracking-wider block">
-                      Phiếu Khiếu Nại #{selectedReport.id}
-                    </span>
-                    <h2 className="text-base sm:text-lg font-black text-slate-800">
-                      {selectedReport.topicTitle}
-                    </h2>
+            {/* Right Column: Inspection & Fast Decision Desk (8 cols) */}
+            <div className="lg:col-span-8 bg-white rounded-3xl p-5 sm:p-6 border border-slate-200/80 shadow-xs flex flex-col justify-between space-y-4 min-h-[500px]">
+              {selectedReport ? (
+                <>
+                  <div className="space-y-4">
+                    {/* Header Ticket Info */}
+                    <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-3 border-b border-slate-100">
+                      <div>
+                        <span className="text-[10px] font-bold text-purple-600 uppercase tracking-wider block">
+                          Phiếu Khiếu Nại #{selectedReport.id}
+                        </span>
+                        <h3 className="text-base sm:text-lg font-black text-slate-800">
+                          {selectedReport.topicTitle}
+                        </h3>
+                      </div>
+
+                      <div className="flex items-center gap-2 text-xs text-slate-500">
+                        <span className="flex items-center gap-1 font-semibold text-slate-700">
+                          <User className="w-3.5 h-3.5 text-purple-600" />
+                          {selectedReport.studentName}
+                        </span>
+                        <span>•</span>
+                        <span>{selectedReport.createdAt}</span>
+                      </div>
+                    </div>
+
+                    {/* 3 Comparative Panels */}
+                    <div className="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs">
+                      {/* Panel 1: Học viên giải thích */}
+                      <div className="p-4 rounded-2xl bg-blue-50/60 border border-blue-100 space-y-2">
+                        <span className="text-[10px] font-black uppercase tracking-wider text-blue-700 block">
+                          1. Học viên giải thích
+                        </span>
+                        <p className="text-slate-800 italic leading-relaxed text-[11px]">
+                          "{selectedReport.studentExplanationSnippet}"
+                        </p>
+                      </div>
+
+                      {/* Panel 2: AI bắt bẻ */}
+                      <div className="p-4 rounded-2xl bg-rose-50/60 border border-rose-100 space-y-2">
+                        <span className="text-[10px] font-black uppercase tracking-wider text-rose-700 block">
+                          2. Khán giả AI bắt bẻ
+                        </span>
+                        <p className="text-slate-800 leading-relaxed text-[11px]">
+                          {selectedReport.aiFeedbackSnippet}
+                        </p>
+                      </div>
+
+                      {/* Panel 3: Khiếu nại từ học viên */}
+                      <div className="p-4 rounded-2xl bg-amber-50/60 border border-amber-100 space-y-2">
+                        <span className="text-[10px] font-black uppercase tracking-wider text-amber-700 block">
+                          3. Ý kiến học viên
+                        </span>
+                        <p className="text-slate-800 leading-relaxed text-[11px]">
+                          {selectedReport.studentComplaint}
+                        </p>
+                      </div>
+                    </div>
+
+                    {/* Admin Notes if resolved */}
+                    {selectedReport.adminNotes && (
+                      <div className="p-3.5 rounded-2xl bg-slate-50 border border-slate-200 text-xs text-slate-700 flex items-center gap-2">
+                        <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
+                        <span>
+                          <strong>Quyết định của Admin:</strong> {selectedReport.adminNotes}
+                        </span>
+                      </div>
+                    )}
                   </div>
 
-                  <div className="flex items-center gap-2 text-xs text-slate-500">
-                    <span className="flex items-center gap-1 font-semibold text-slate-700">
-                      <User className="w-3.5 h-3.5 text-purple-600" />
-                      {selectedReport.studentName}
+                  {/* Action Bar */}
+                  <div className="pt-3 border-t border-slate-100 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                    <span className="text-xs text-slate-400">
+                      {selectedReport.status === "PENDING"
+                        ? "Nhấp vào 1 trong 2 quyết định bên phải để hoàn tất hồ sơ."
+                        : "Hồ sơ khiếu nại này đã được đóng."}
                     </span>
-                    <span>•</span>
-                    <span>{selectedReport.createdAt}</span>
+
+                    {selectedReport.status === "PENDING" ? (
+                      <div className="flex items-center gap-2 self-end sm:self-auto">
+                        <button
+                          type="button"
+                          onClick={() => handleResolve(selectedReport.id, "REJECTED")}
+                          className="px-4 py-2 rounded-xl border border-rose-200 text-rose-600 hover:bg-rose-50 text-xs font-bold flex items-center gap-1.5 transition-all cursor-pointer"
+                        >
+                          <XCircle className="w-3.5 h-3.5" />
+                          <span>Bác Bỏ</span>
+                        </button>
+
+                        <button
+                          type="button"
+                          onClick={() => handleResolve(selectedReport.id, "RESOLVED")}
+                          className="px-5 py-2 rounded-xl bg-purple-600 hover:bg-purple-700 text-white text-xs font-bold flex items-center gap-1.5 shadow-sm transition-all cursor-pointer"
+                        >
+                          <CheckCircle2 className="w-3.5 h-3.5" />
+                          <span>Chấp Thuận (+15 Điểm)</span>
+                        </button>
+                      </div>
+                    ) : (
+                      <span className="text-xs font-bold text-emerald-600 bg-emerald-50 px-3 py-1 rounded-xl">
+                        ✓ Đã giải quyết xong
+                      </span>
+                    )}
                   </div>
+                </>
+              ) : (
+                <div className="flex-1 flex items-center justify-center text-xs text-slate-400 font-bold">
+                  Chọn một khiếu nại ở danh sách bên trái để kiểm duyệt.
                 </div>
-
-                {/* 3 Comparative Panels (Side-by-side on tablet/desktop) */}
-                <div className="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs">
-                  {/* Panel 1: Học viên giải thích */}
-                  <div className="p-4 rounded-2xl bg-blue-50/60 border border-blue-100 space-y-2">
-                    <span className="text-[10px] font-black uppercase tracking-wider text-blue-700 block">
-                      1. Học viên giải thích
-                    </span>
-                    <p className="text-slate-800 italic leading-relaxed text-[11px]">
-                      "{selectedReport.studentExplanationSnippet}"
-                    </p>
-                  </div>
-
-                  {/* Panel 2: AI bắt bẻ */}
-                  <div className="p-4 rounded-2xl bg-rose-50/60 border border-rose-100 space-y-2">
-                    <span className="text-[10px] font-black uppercase tracking-wider text-rose-700 block">
-                      2. Khán giả AI bắt bẻ
-                    </span>
-                    <p className="text-slate-800 leading-relaxed text-[11px]">
-                      {selectedReport.aiFeedbackSnippet}
-                    </p>
-                  </div>
-
-                  {/* Panel 3: Khiếu nại từ học viên */}
-                  <div className="p-4 rounded-2xl bg-amber-50/60 border border-amber-100 space-y-2">
-                    <span className="text-[10px] font-black uppercase tracking-wider text-amber-700 block">
-                      3. Ý kiến học viên
-                    </span>
-                    <p className="text-slate-800 leading-relaxed text-[11px]">
-                      {selectedReport.studentComplaint}
-                    </p>
-                  </div>
-                </div>
-
-                {/* Admin Notes if resolved */}
-                {selectedReport.adminNotes && (
-                  <div className="p-3.5 rounded-2xl bg-slate-50 border border-slate-200 text-xs text-slate-700 flex items-center gap-2">
-                    <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                    <span>
-                      <strong>Quyết định của Admin:</strong> {selectedReport.adminNotes}
-                    </span>
-                  </div>
-                )}
-              </div>
-
-              {/* Action Bar (1-Click Decision) */}
-              <div className="pt-3 border-t border-slate-100 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-                <span className="text-xs text-slate-400">
-                  {selectedReport.status === "PENDING"
-                    ? "Nhấp vào 1 trong 2 quyết định bên phải để hoàn tất hồ sơ."
-                    : "Hồ sơ khiếu nại này đã được đóng."}
-                </span>
-
-                {selectedReport.status === "PENDING" ? (
-                  <div className="flex items-center gap-2 self-end sm:self-auto">
-                    <button
-                      type="button"
-                      onClick={() => handleResolve(selectedReport.id, "REJECTED")}
-                      className="px-4 py-2 rounded-xl border border-rose-200 text-rose-600 hover:bg-rose-50 text-xs font-bold flex items-center gap-1.5 transition-all cursor-pointer"
-                    >
-                      <XCircle className="w-3.5 h-3.5" />
-                      <span>Bác Bỏ</span>
-                    </button>
-
-                    <button
-                      type="button"
-                      onClick={() => handleResolve(selectedReport.id, "RESOLVED")}
-                      className="px-5 py-2 rounded-xl bg-purple-600 hover:bg-purple-700 text-white text-xs font-bold flex items-center gap-1.5 shadow-sm transition-all cursor-pointer"
-                    >
-                      <CheckCircle2 className="w-3.5 h-3.5" />
-                      <span>Chấp Thuận (+15 Điểm)</span>
-                    </button>
-                  </div>
-                ) : (
-                  <span className="text-xs font-bold text-emerald-600 bg-emerald-50 px-3 py-1 rounded-xl">
-                    ✓ Đã giải quyết xong
-                  </span>
-                )}
-              </div>
-            </>
-          ) : (
-            <div className="flex-1 flex items-center justify-center text-xs text-slate-400 font-bold">
-              Chọn một khiếu nại ở danh sách bên trái để kiểm duyệt.
+              )}
             </div>
-          )}
+          </div>
         </div>
-      </div>
+      )}
     </div>
   );
 };

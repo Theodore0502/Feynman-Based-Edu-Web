@@ -1,12 +1,13 @@
 -- ==============================================================================
 -- File: supabase/migrations/20261114_create_audit_logs.sql
--- Purpose: Hệ thống Nhật ký Kiểm toán & Hoạt động Toàn sàn (Audit & Activity Logs)
+-- Purpose: Hệ thống Nhật ký Kiểm toán & AI Telemetry Toàn Sàn (Audit & Telemetry Logs)
 -- Phân hệ: Theo dõi mọi hành vi người dùng (Learner, Curator, Admin, Guest/Anonymous)
 -- Đặc điểm:
---   1. Ghi nhận thời gian chuẩn GMT+7 (Asia/Ho_Chi_Minh) và UTC timestamp có múi giờ.
---   2. Hỗ trợ bất kỳ tài khoản nào: Người học, Kiểm định viên, Quản trị viên, Khách vãng lai.
---   3. Tự động đánh chỉ mục tối ưu truy vấn thời gian thực theo thời gian, user_id, action, category.
---   4. Kích hoạt Row-Level Security (RLS) với chính sách cho phép ghi tự do và tra cứu an toàn.
+--   1. Ghi nhận chi tiết: Token In (Prompt), Token Out (Output), Thời gian xử lý, Prompts, Outputs.
+--   2. Ghi nhận thời gian chuẩn GMT+7 (Asia/Ho_Chi_Minh) và UTC timestamp có múi giờ.
+--   3. Hỗ trợ bất kỳ tài khoản nào: Người học, Kiểm định viên, Quản trị viên, Khách vãng lai.
+--   4. Tự động đánh chỉ mục tối ưu truy vấn thời gian thực theo thời gian, user_id, action, category.
+--   5. Kích hoạt Row-Level Security (RLS) với chính sách cho phép ghi tự do và tra cứu an toàn.
 -- ==============================================================================
 
 CREATE TABLE IF NOT EXISTS public.audit_logs (
@@ -19,13 +20,23 @@ CREATE TABLE IF NOT EXISTS public.audit_logs (
     user_name TEXT,
     
     -- Phân loại Hành động & Vị trí trên Web
-    action TEXT NOT NULL,                     -- Ví dụ: PAGE_VIEW, BUTTON_CLICK, UPLOAD_MATERIAL, FEYNMAN_TURN, LOGIN, LOGOUT
-    category TEXT NOT NULL DEFAULT 'UI_INTERACTION', -- NAVIGATION, UI_INTERACTION, LEARNING, CURATION, AUTH, SYSTEM, ERROR
+    action TEXT NOT NULL,                     -- Ví dụ: PAGE_VIEW, BUTTON_CLICK, UPLOAD_MATERIAL, FAST_DOCUMENT_SCAN, FEYNMAN_TURN, LOGIN, LOGOUT
+    category TEXT NOT NULL DEFAULT 'UI_INTERACTION', -- AI_TELEMETRY, CURATION, LEARNING, AUTH, UI_INTERACTION, NAVIGATION, ERROR, SYSTEM
     path TEXT,                                -- URL path (ví dụ: /materials/upload, /stage, /topics)
     component TEXT,                           -- Tên Component phát sinh hành động
     
+    -- Đo Lường AI Telemetry & LLM (Token In / Token Out / Thời Gian / Prompts / Outputs)
+    token_in INTEGER DEFAULT 0,               -- Prompt tokens gửi đến mô hình LLM
+    token_out INTEGER DEFAULT 0,              -- Completion tokens do mô hình LLM sinh ra
+    total_tokens INTEGER DEFAULT 0,           -- Tổng số tokens tiêu thụ
+    duration_ms INTEGER DEFAULT 0,            -- Thời gian phản hồi / xử lý (milliseconds)
+    model TEXT,                               -- Tên mô hình AI (gemini-3.1-flash-lite, etc.)
+    prompt TEXT,                              -- Toàn văn Prompt gửi đi
+    output TEXT,                              -- Toàn văn Output nhận về / response payload
+    error_snippet TEXT,                       -- Tóm tắt lỗi nếu có
+    
     -- Chi tiết Dữ liệu & Trạng thái
-    details JSONB NOT NULL DEFAULT '{}'::jsonb, -- Dữ liệu payload bổ sung (thông số, tên tệp, điểm số, lỗi...)
+    details JSONB NOT NULL DEFAULT '{}'::jsonb, -- Dữ liệu payload bổ sung
     status TEXT NOT NULL DEFAULT 'SUCCESS',    -- SUCCESS, FAILED, WARNING, PENDING
     
     -- Môi trường & Thiết bị Client
@@ -45,6 +56,8 @@ CREATE INDEX IF NOT EXISTS idx_audit_logs_user_id ON public.audit_logs(user_id);
 CREATE INDEX IF NOT EXISTS idx_audit_logs_action ON public.audit_logs(action);
 CREATE INDEX IF NOT EXISTS idx_audit_logs_category ON public.audit_logs(category);
 CREATE INDEX IF NOT EXISTS idx_audit_logs_user_role ON public.audit_logs(user_role);
+CREATE INDEX IF NOT EXISTS idx_audit_logs_status ON public.audit_logs(status);
+CREATE INDEX IF NOT EXISTS idx_audit_logs_total_tokens ON public.audit_logs(total_tokens);
 
 -- ==============================================================================
 -- CHÍNH SÁCH BẢO MẬT HÀNG (ROW-LEVEL SECURITY - RLS)
@@ -88,4 +101,3 @@ CREATE TRIGGER trg_set_audit_log_gmt7_time
     BEFORE INSERT ON public.audit_logs
     FOR EACH ROW
     EXECUTE FUNCTION public.set_audit_log_gmt7_time();
-

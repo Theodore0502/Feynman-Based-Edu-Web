@@ -91,6 +91,14 @@ export function App() {
           }
         />
         <Route
+          path="/admin/logs"
+          element={
+            <RoleGuard allowedRoles={["admin"]}>
+              <AdminAuditCenter />
+            </RoleGuard>
+          }
+        />
+        <Route
           path="/admin/curriculum"
           element={
             <RoleGuard allowedRoles={["admin"]}>
