@@ -90,12 +90,11 @@ export const AppSidebar: React.FC = () => {
           </div>
           <span
             className={cn(
-              "text-2xl text-slate-800 transition-all select-none pt-0.5 pl-1.5 leading-none whitespace-nowrap overflow-hidden group-hover:text-[#5066A1]",
+              "text-xl font-black tracking-tight text-slate-800 transition-all select-none pl-2 leading-none whitespace-nowrap overflow-hidden group-hover:text-[#5066A1]",
               isCollapsed
                 ? "opacity-0 max-w-0 -translate-x-3 pointer-events-none duration-100 delay-0"
                 : "opacity-100 max-w-[120px] translate-x-0 delay-150 duration-200"
             )}
-            style={{ fontFamily: "'Nahla Script', cursive, sans-serif" }}
           >
             Elis
           </span>
@@ -124,7 +123,7 @@ export const AppSidebar: React.FC = () => {
                 <ChevronLeft className="w-3.5 h-3.5 text-slate-400 group-hover:text-[#7286D3] transition-transform group-hover:-translate-x-0.5" />
                 <span
                   className={cn(
-                    "text-[10px] font-bold uppercase tracking-wider text-slate-400 group-hover:text-[#5066A1] whitespace-nowrap overflow-hidden transition-all ease-out",
+                    "text-[10px] font-semibold uppercase tracking-wider text-slate-400 group-hover:text-[#5066A1] whitespace-nowrap overflow-hidden transition-all ease-out",
                     isCollapsed
                       ? "opacity-0 max-w-0 pointer-events-none duration-100 delay-0"
                       : "opacity-100 max-w-[80px] delay-150 duration-200"
@@ -154,9 +153,9 @@ export const AppSidebar: React.FC = () => {
                 to={item.href}
                 title={isCollapsed ? item.label : undefined}
                 className={cn(
-                  "flex items-center w-full h-9 rounded-xl text-xs font-semibold transition-all relative group overflow-hidden whitespace-nowrap",
+                  "flex items-center w-full h-9 rounded-xl text-xs font-medium transition-all relative group overflow-hidden whitespace-nowrap",
                   isActive
-                    ? "bg-[#EEF2FC] text-[#5066A1] shadow-2xs font-extrabold"
+                    ? "bg-[#EEF2FC] text-[#5066A1] shadow-2xs font-semibold"
                     : "text-slate-600 hover:bg-slate-50 hover:text-slate-900"
                 )}
               >
@@ -197,7 +196,7 @@ export const AppSidebar: React.FC = () => {
               {!isCollapsed ? (
                 <div
                   className={cn(
-                    "px-2 pb-0.5 text-[10px] font-black uppercase tracking-wider text-indigo-600 transition-all overflow-hidden whitespace-nowrap",
+                    "px-2 pb-0.5 text-[10px] font-bold uppercase tracking-wider text-indigo-600 transition-all overflow-hidden whitespace-nowrap",
                     isCollapsed
                       ? "opacity-0 max-h-0 pointer-events-none duration-100 delay-0"
                       : "opacity-100 max-h-8 delay-150 duration-200"
@@ -218,9 +217,9 @@ export const AppSidebar: React.FC = () => {
                     to={item.href}
                     title={isCollapsed ? item.label : undefined}
                     className={cn(
-                      "flex items-center w-full h-9 rounded-xl text-xs font-semibold transition-all relative group overflow-hidden whitespace-nowrap",
+                      "flex items-center w-full h-9 rounded-xl text-xs font-medium transition-all relative group overflow-hidden whitespace-nowrap",
                       isActive
-                        ? "bg-indigo-100/70 text-indigo-800 shadow-2xs font-extrabold"
+                        ? "bg-indigo-100/70 text-indigo-800 shadow-2xs font-semibold"
                         : "text-slate-600 hover:bg-indigo-50/50 hover:text-indigo-900"
                     )}
                   >
@@ -262,7 +261,7 @@ export const AppSidebar: React.FC = () => {
               {!isCollapsed ? (
                 <div
                   className={cn(
-                    "px-2 pb-0.5 text-[10px] font-black uppercase tracking-wider text-purple-600 transition-all overflow-hidden whitespace-nowrap",
+                    "px-2 pb-0.5 text-[10px] font-bold uppercase tracking-wider text-purple-600 transition-all overflow-hidden whitespace-nowrap",
                     isCollapsed
                       ? "opacity-0 max-h-0 pointer-events-none duration-100 delay-0"
                       : "opacity-100 max-h-8 delay-150 duration-200"
@@ -283,9 +282,9 @@ export const AppSidebar: React.FC = () => {
                     to={item.href}
                     title={isCollapsed ? item.label : undefined}
                     className={cn(
-                      "flex items-center w-full h-9 rounded-xl text-xs font-semibold transition-all relative group overflow-hidden whitespace-nowrap",
+                      "flex items-center w-full h-9 rounded-xl text-xs font-medium transition-all relative group overflow-hidden whitespace-nowrap",
                       isActive
-                        ? "bg-purple-100/70 text-purple-800 shadow-2xs font-extrabold"
+                        ? "bg-purple-100/70 text-purple-800 shadow-2xs font-semibold"
                         : "text-slate-600 hover:bg-purple-50/50 hover:text-purple-900"
                     )}
                   >
@@ -327,7 +326,7 @@ export const AppSidebar: React.FC = () => {
           <button
             onClick={() => openModal("VOICE_CALIBRATION")}
             title={isCollapsed ? "Kiểm Tra Giọng Nói" : undefined}
-            className="w-full flex items-center h-9 rounded-xl text-xs font-semibold text-slate-600 hover:bg-[#EEF2FC] hover:text-[#5066A1] transition-all cursor-pointer relative group overflow-hidden whitespace-nowrap"
+            className="w-full flex items-center h-9 rounded-xl text-xs font-medium text-slate-600 hover:bg-[#EEF2FC] hover:text-[#5066A1] transition-all cursor-pointer relative group overflow-hidden whitespace-nowrap"
           >
             <div className="w-8 h-8 flex items-center justify-center shrink-0">
               <Volume2 className="w-4 h-4 text-[#7286D3] shrink-0" />
@@ -352,7 +351,7 @@ export const AppSidebar: React.FC = () => {
           <button
             onClick={() => openModal("HELP_FEEDBACK")}
             title={isCollapsed ? "Trợ Giúp & Phím Tắt" : undefined}
-            className="w-full flex items-center h-9 rounded-xl text-xs font-semibold text-slate-400 hover:bg-slate-50 hover:text-slate-600 transition-all cursor-pointer relative group overflow-hidden whitespace-nowrap"
+            className="w-full flex items-center h-9 rounded-xl text-xs font-medium text-slate-400 hover:bg-slate-50 hover:text-slate-600 transition-all cursor-pointer relative group overflow-hidden whitespace-nowrap"
           >
             <div className="w-8 h-8 flex items-center justify-center shrink-0">
               <HelpCircle className="w-4 h-4 shrink-0" />
