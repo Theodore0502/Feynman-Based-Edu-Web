@@ -74,26 +74,26 @@ export const AppSidebar: React.FC = () => {
   return (
     <aside
       className={cn(
-        "bg-white/90 backdrop-blur-md border-r border-[#E8EEF8] flex flex-col justify-between shrink-0 h-screen sticky top-0 overflow-y-auto overflow-x-hidden scrollbar-none z-30 transition-all duration-300 ease-out px-3 py-6",
-        isCollapsed ? "w-[68px]" : "w-64"
+        "bg-white/90 backdrop-blur-md border-r border-[#E8EEF8] flex flex-col justify-between shrink-0 h-screen sticky top-0 overflow-y-auto overflow-x-hidden scrollbar-none z-30 transition-all duration-300 ease-out px-2 py-4",
+        isCollapsed ? "w-[58px]" : "w-[208px]"
       )}
     >
       {/* Brand Logo & Name */}
       <div>
         <Link
           to="/about"
-          className="flex items-center justify-center w-full h-12 mb-6 group transition-all overflow-hidden whitespace-nowrap"
+          className="flex items-center justify-center w-full h-10 mb-4 group transition-all overflow-hidden whitespace-nowrap"
           title="Khám phá triết lý học tập"
         >
-          <div className="w-11 h-11 flex items-center justify-center shrink-0 transition-transform duration-300 group-hover:scale-105">
-            <ElisOwlMascot className="w-9 h-9 drop-shadow-xs" />
+          <div className="w-9 h-9 flex items-center justify-center shrink-0 transition-transform duration-300 group-hover:scale-105">
+            <ElisOwlMascot className="w-7 h-7 drop-shadow-xs" />
           </div>
           <span
             className={cn(
-              "text-3xl text-slate-800 transition-all select-none pt-1 pl-2 leading-none whitespace-nowrap overflow-hidden group-hover:text-[#5066A1]",
+              "text-2xl text-slate-800 transition-all select-none pt-0.5 pl-1.5 leading-none whitespace-nowrap overflow-hidden group-hover:text-[#5066A1]",
               isCollapsed
                 ? "opacity-0 max-w-0 -translate-x-3 pointer-events-none duration-100 delay-0"
-                : "opacity-100 max-w-[140px] translate-x-0 delay-150 duration-200"
+                : "opacity-100 max-w-[120px] translate-x-0 delay-150 duration-200"
             )}
             style={{ fontFamily: "'Nahla Script', cursive, sans-serif" }}
           >
@@ -102,7 +102,7 @@ export const AppSidebar: React.FC = () => {
         </Link>
 
         {/* Navigation Items */}
-        <nav className="space-y-1.5">
+        <nav className="space-y-1">
           {LEARNER_NAVIGATION.map((item) => {
             const Icon = ICON_MAP[item.icon] || LayoutDashboard;
             const isActive =
@@ -115,14 +115,14 @@ export const AppSidebar: React.FC = () => {
                 to={item.href}
                 title={isCollapsed ? item.label : undefined}
                 className={cn(
-                  "flex items-center w-full h-11 rounded-2xl text-xs font-bold transition-all relative group overflow-hidden whitespace-nowrap",
+                  "flex items-center w-full h-9 rounded-xl text-xs font-semibold transition-all relative group overflow-hidden whitespace-nowrap",
                   isActive
                     ? "bg-[#EEF2FC] text-[#5066A1] shadow-2xs font-extrabold"
                     : "text-slate-600 hover:bg-slate-50 hover:text-slate-900"
                 )}
               >
                 {/* Fixed Icon slot: exact same size and location in both collapsed & expanded */}
-                <div className="w-11 h-11 flex items-center justify-center shrink-0">
+                <div className="w-8 h-8 flex items-center justify-center shrink-0">
                   <Icon
                     className={cn(
                       "w-4 h-4 shrink-0 transition-colors",
@@ -133,10 +133,10 @@ export const AppSidebar: React.FC = () => {
 
                 <span
                   className={cn(
-                    "whitespace-nowrap overflow-hidden text-ellipsis transition-all ease-out pl-0.5 pr-2",
+                    "whitespace-nowrap overflow-hidden text-ellipsis transition-all ease-out pl-1 pr-1",
                     isCollapsed
                       ? "opacity-0 max-w-0 -translate-x-3 pointer-events-none duration-100 delay-0"
-                      : "opacity-100 max-w-[200px] translate-x-0 delay-150 duration-200"
+                      : "opacity-100 max-w-[160px] translate-x-0 delay-150 duration-200"
                   )}
                 >
                   {item.label}
@@ -154,11 +154,11 @@ export const AppSidebar: React.FC = () => {
 
           {/* Curator / Submitter Section (For Curator role) */}
           {isCurator && !isAdmin && (
-            <div className="pt-4 space-y-1.5">
+            <div className="pt-3 space-y-1">
               {!isCollapsed ? (
                 <div
                   className={cn(
-                    "px-3 pb-1 text-[10px] font-black uppercase tracking-wider text-indigo-600 transition-all overflow-hidden whitespace-nowrap",
+                    "px-2 pb-0.5 text-[10px] font-black uppercase tracking-wider text-indigo-600 transition-all overflow-hidden whitespace-nowrap",
                     isCollapsed
                       ? "opacity-0 max-h-0 pointer-events-none duration-100 delay-0"
                       : "opacity-100 max-h-8 delay-150 duration-200"
@@ -167,7 +167,7 @@ export const AppSidebar: React.FC = () => {
                   <span>Thẩm Định Tri Thức</span>
                 </div>
               ) : (
-                <div className="w-full border-t border-indigo-100 my-2" />
+                <div className="w-full border-t border-indigo-100 my-1.5" />
               )}
               {CURATOR_NAVIGATION.filter((i) => i.href !== "/dashboard").map((item) => {
                 const Icon = ICON_MAP[item.icon] || FileCheck;
@@ -179,13 +179,13 @@ export const AppSidebar: React.FC = () => {
                     to={item.href}
                     title={isCollapsed ? item.label : undefined}
                     className={cn(
-                      "flex items-center w-full h-11 rounded-2xl text-xs font-bold transition-all relative group overflow-hidden whitespace-nowrap",
+                      "flex items-center w-full h-9 rounded-xl text-xs font-semibold transition-all relative group overflow-hidden whitespace-nowrap",
                       isActive
                         ? "bg-indigo-100/70 text-indigo-800 shadow-2xs font-extrabold"
                         : "text-slate-600 hover:bg-indigo-50/50 hover:text-indigo-900"
                     )}
                   >
-                    <div className="w-11 h-11 flex items-center justify-center shrink-0">
+                    <div className="w-8 h-8 flex items-center justify-center shrink-0">
                       <Icon
                         className={cn(
                           "w-4 h-4 shrink-0 transition-colors",
@@ -196,10 +196,10 @@ export const AppSidebar: React.FC = () => {
 
                     <span
                       className={cn(
-                        "whitespace-nowrap overflow-hidden text-ellipsis transition-all ease-out pl-0.5 pr-2",
+                        "whitespace-nowrap overflow-hidden text-ellipsis transition-all ease-out pl-1 pr-1",
                         isCollapsed
                           ? "opacity-0 max-w-0 -translate-x-3 pointer-events-none duration-100 delay-0"
-                          : "opacity-100 max-w-[200px] translate-x-0 delay-150 duration-200"
+                          : "opacity-100 max-w-[160px] translate-x-0 delay-150 duration-200"
                       )}
                     >
                       {item.label}
@@ -219,11 +219,11 @@ export const AppSidebar: React.FC = () => {
 
           {/* Admin Moderator Section (Only visible for Admin, inherits all Curator features + System Config) */}
           {isAdmin && (
-            <div className="pt-4 space-y-1.5">
+            <div className="pt-3 space-y-1">
               {!isCollapsed ? (
                 <div
                   className={cn(
-                    "px-3 pb-1 text-[10px] font-black uppercase tracking-wider text-purple-600 transition-all overflow-hidden whitespace-nowrap",
+                    "px-2 pb-0.5 text-[10px] font-black uppercase tracking-wider text-purple-600 transition-all overflow-hidden whitespace-nowrap",
                     isCollapsed
                       ? "opacity-0 max-h-0 pointer-events-none duration-100 delay-0"
                       : "opacity-100 max-h-8 delay-150 duration-200"
@@ -232,7 +232,7 @@ export const AppSidebar: React.FC = () => {
                   <span>Quản Trị Kiểm Chuẩn</span>
                 </div>
               ) : (
-                <div className="w-full border-t border-purple-100 my-2" />
+                <div className="w-full border-t border-purple-100 my-1.5" />
               )}
               {ADMIN_NAVIGATION.filter((i) => i.href !== "/dashboard").map((item) => {
                 const Icon = ICON_MAP[item.icon] || Sliders;
@@ -244,13 +244,13 @@ export const AppSidebar: React.FC = () => {
                     to={item.href}
                     title={isCollapsed ? item.label : undefined}
                     className={cn(
-                      "flex items-center w-full h-11 rounded-2xl text-xs font-bold transition-all relative group overflow-hidden whitespace-nowrap",
+                      "flex items-center w-full h-9 rounded-xl text-xs font-semibold transition-all relative group overflow-hidden whitespace-nowrap",
                       isActive
                         ? "bg-purple-100/70 text-purple-800 shadow-2xs font-extrabold"
                         : "text-slate-600 hover:bg-purple-50/50 hover:text-purple-900"
                     )}
                   >
-                    <div className="w-11 h-11 flex items-center justify-center shrink-0">
+                    <div className="w-8 h-8 flex items-center justify-center shrink-0">
                       <Icon
                         className={cn(
                           "w-4 h-4 shrink-0 transition-colors",
@@ -261,10 +261,10 @@ export const AppSidebar: React.FC = () => {
 
                     <span
                       className={cn(
-                        "whitespace-nowrap overflow-hidden text-ellipsis transition-all ease-out pl-0.5 pr-2",
+                        "whitespace-nowrap overflow-hidden text-ellipsis transition-all ease-out pl-1 pr-1",
                         isCollapsed
                           ? "opacity-0 max-w-0 -translate-x-3 pointer-events-none duration-100 delay-0"
-                          : "opacity-100 max-w-[200px] translate-x-0 delay-150 duration-200"
+                          : "opacity-100 max-w-[160px] translate-x-0 delay-150 duration-200"
                       )}
                     >
                       {item.label}
@@ -287,7 +287,7 @@ export const AppSidebar: React.FC = () => {
       {/* Footer System Status & Calibration Button with Toggle on the Divider Line */}
       <div className="pt-2">
         {/* Đường line phân chia với Nút Thu gọn / Phóng to */}
-        <div className="relative my-3 flex items-center justify-center">
+        <div className="relative my-2.5 flex items-center justify-center">
           <div className="absolute inset-0 flex items-center">
             <div className="w-full border-t border-[#E8EEF8]" />
           </div>
@@ -296,8 +296,8 @@ export const AppSidebar: React.FC = () => {
             className={cn(
               "relative z-10 bg-white hover:bg-[#EEF2FC] border border-[#E8EEF8] hover:border-[#8299E0] text-slate-500 hover:text-[#5066A1] shadow-2xs transition-all duration-300 cursor-pointer group flex items-center justify-center overflow-hidden",
               isCollapsed
-                ? "w-7 h-7 rounded-full"
-                : "px-3 py-1 rounded-full gap-1.5"
+                ? "w-6 h-6 rounded-full"
+                : "px-2.5 py-0.5 rounded-full gap-1"
             )}
             title={isCollapsed ? "Phóng to thanh điều hướng" : "Thu gọn thanh điều hướng"}
             aria-label={isCollapsed ? "Phóng to thanh điều hướng" : "Thu gọn thanh điều hướng"}
@@ -323,21 +323,21 @@ export const AppSidebar: React.FC = () => {
         </div>
 
         {/* Action Buttons */}
-        <div className="space-y-1.5 pt-1">
+        <div className="space-y-1 pt-0.5">
           <button
             onClick={() => openModal("VOICE_CALIBRATION")}
             title={isCollapsed ? "Kiểm Tra Giọng Nói" : undefined}
-            className="w-full flex items-center h-11 rounded-2xl text-xs font-bold text-slate-600 hover:bg-[#EEF2FC] hover:text-[#5066A1] transition-all cursor-pointer relative group overflow-hidden whitespace-nowrap"
+            className="w-full flex items-center h-9 rounded-xl text-xs font-semibold text-slate-600 hover:bg-[#EEF2FC] hover:text-[#5066A1] transition-all cursor-pointer relative group overflow-hidden whitespace-nowrap"
           >
-            <div className="w-11 h-11 flex items-center justify-center shrink-0">
+            <div className="w-8 h-8 flex items-center justify-center shrink-0">
               <Volume2 className="w-4 h-4 text-[#7286D3] shrink-0" />
             </div>
             <span
               className={cn(
-                "whitespace-nowrap overflow-hidden transition-all ease-out pl-0.5",
+                "whitespace-nowrap overflow-hidden transition-all ease-out pl-1 pr-1",
                 isCollapsed
                   ? "opacity-0 max-w-0 -translate-x-3 pointer-events-none duration-100 delay-0"
-                  : "opacity-100 max-w-[180px] translate-x-0 delay-150 duration-200"
+                  : "opacity-100 max-w-[160px] translate-x-0 delay-150 duration-200"
               )}
             >
               Kiểm Tra Giọng Nói
@@ -352,17 +352,17 @@ export const AppSidebar: React.FC = () => {
           <button
             onClick={() => openModal("HELP_FEEDBACK")}
             title={isCollapsed ? "Trợ Giúp & Phím Tắt" : undefined}
-            className="w-full flex items-center h-11 rounded-2xl text-xs font-bold text-slate-400 hover:bg-slate-50 hover:text-slate-600 transition-all cursor-pointer relative group overflow-hidden whitespace-nowrap"
+            className="w-full flex items-center h-9 rounded-xl text-xs font-semibold text-slate-400 hover:bg-slate-50 hover:text-slate-600 transition-all cursor-pointer relative group overflow-hidden whitespace-nowrap"
           >
-            <div className="w-11 h-11 flex items-center justify-center shrink-0">
+            <div className="w-8 h-8 flex items-center justify-center shrink-0">
               <HelpCircle className="w-4 h-4 shrink-0" />
             </div>
             <span
               className={cn(
-                "whitespace-nowrap overflow-hidden transition-all ease-out pl-0.5",
+                "whitespace-nowrap overflow-hidden transition-all ease-out pl-1 pr-1",
                 isCollapsed
                   ? "opacity-0 max-w-0 -translate-x-3 pointer-events-none duration-100 delay-0"
-                  : "opacity-100 max-w-[180px] translate-x-0 delay-150 duration-200"
+                  : "opacity-100 max-w-[160px] translate-x-0 delay-150 duration-200"
               )}
             >
               Trợ Giúp & Phím Tắt
