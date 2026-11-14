@@ -2,7 +2,7 @@
  * File: src/pages/FeynmanStageLiveRoom.tsx
  * Mục đích: [Trang 5] The Feynman Stage (Live Room) - Nơi người học thực hành giảng giải theo thời gian thực cho AI Persona bằng giọng nói hoặc văn bản, đồng bộ trực tiếp với Supabase.
  * Thành phần chính:
- *   - FeynmanStageLiveRoom: Tích hợp ChatTranscript, VoiceRecorderButton, RealtimeAnalyzerPanel, LogicFlowMiniMap và SupabaseService.
+ *   - FeynmanStageLiveRoom: Tích hợp ChatTranscript, VoiceRecorderButton, RealtimeAnalyzerPanel và SupabaseService.
  * Props/Inputs: Không có.
  */
 
@@ -11,7 +11,6 @@ import { useParams, useNavigate, useSearchParams, Link } from "react-router-dom"
 import { getPersonaById, DEFAULT_PERSONAS } from "@/config/personas.config";
 import { ChatTranscript } from "@/components/stage/ChatTranscript";
 import { RealtimeAnalyzerPanel } from "@/components/stage/RealtimeAnalyzerPanel";
-import { LogicFlowMiniMap } from "@/components/stage/LogicFlowMiniMap";
 import { VoiceRecorderButton } from "@/components/shared/VoiceRecorderButton";
 import { useSpeechToText } from "@/hooks/useSpeechToText";
 import { SupabaseService } from "@/lib/services/supabase-service";
@@ -290,9 +289,6 @@ export const FeynmanStageLiveRoom: React.FC = () => {
           </button>
         </div>
       </div>
-
-      {/* Logic Flow Minimap */}
-      <LogicFlowMiniMap currentStep={Math.min(3, Math.floor(messages.length / 2))} />
 
       {/* Main Live Room: Left Transcript + Right Realtime Analyzer */}
       <div className="flex flex-col lg:flex-row gap-5 min-h-[560px]">
