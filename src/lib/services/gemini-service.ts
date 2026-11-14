@@ -128,6 +128,73 @@ export interface QuickDrillEvaluationResult {
   metrics?: GeminiCallMetrics;
 }
 
+/**
+ * Tạo câu trả lời Fallback chuẩn mực theo đúng Persona, bảo toàn 100% lăng kính và đại từ xưng hô
+ */
+export function buildPersonaFallbackReply(
+  persona: PersonaDefinition,
+  userMessage: string,
+  topic: string
+): string {
+  const lowerMsg = (userMessage || "").toLowerCase();
+  const isStuck =
+    lowerMsg.includes("không biết") ||
+    lowerMsg.includes("chưa biết") ||
+    lowerMsg.includes("chưa rõ") ||
+    lowerMsg.includes("quên mất") ||
+    lowerMsg.includes("bó tay") ||
+    lowerMsg.includes("chịu");
+
+  const hasAnalogy =
+    lowerMsg.includes("như") ||
+    lowerMsg.includes("giống") ||
+    lowerMsg.includes("ví dụ") ||
+    lowerMsg.includes("coi như") ||
+    lowerMsg.includes("tương tự");
+
+  if (persona.id === "non_tech") {
+    // Chị Mai: 29 tuổi, HR. BẮT BUỘC xưng "mình" - gọi "bạn"
+    if (isStuck) {
+      return `Không sao đâu bạn, lúc mới tiếp cận chủ đề "${topic}" thì bên nhân sự tụi mình cũng thấy bỡ ngỡ lắm! Bạn cứ thử hình dung đơn giản nó giống như một bước trong quy trình làm việc nhóm hay phân công công việc xem sao?`;
+    }
+    if (hasAnalogy) {
+      return `À, mình hiểu góc nhìn này của bạn rồi! Ví von với công việc như vậy nghe trực quan hơn hẳn. Nhưng mà nếu áp dụng vào thực tế thì khâu này ai sẽ là người giám sát hoặc kiểm tra kết quả vậy bạn?`;
+    }
+    return `Mình hiểu ý bạn rồi, nhưng nếu giải thích cho một người làm văn phòng như mình thì điểm này tương đương với quy trình hay công việc gì trong thực tế công sở vậy bạn?`;
+  }
+
+  if (persona.id === "investor") {
+    // Thầy Tuấn: 45 tuổi, Giảng viên IT & KTS Hệ thống. Xưng "tôi" - gọi "bạn"
+    if (isStuck) {
+      return `Chưa rõ thì cứ thẳng thắn thừa nhận, như vậy tốt hơn là nói bừa. Trong kỹ thuật, nếu không nắm được cơ chế bên dưới của "${topic}" thì khi hệ thống gặp tải cao hoặc sự cố, bạn sẽ xử lý thế nào? Hãy thử suy nghĩ từ góc độ luồng dữ liệu xem!`;
+    }
+    if (hasAnalogy) {
+      return `Ví dụ trực quan đấy, nhưng đó mới là phần ngọn. Bản chất kỹ thuật tầng sâu (under the hood) ở đây là gì? Khi dữ liệu chạy qua thì phần cứng và bộ nhớ thực thi nó như thế nào?`;
+    }
+    return `Đó là lý thuyết trong sách. Trong thực tế khi hệ thống phải chịu tải lớn thì điểm nghẽn cổ chai (bottleneck) của "${topic}" nằm ở đâu và bạn tối ưu nó bằng kỹ thuật gì? Đi thẳng vào giải pháp xem nào!`;
+  }
+
+  if (persona.id === "farmer") {
+    // Bác Năm: 58 tuổi, nông dân Nam Bộ. Xưng "bác/Bác Năm" - gọi "cháu"
+    if (isStuck) {
+      return `Hà hà, kẹt chỗ nào thì từ từ mình gỡ chỗ nấy cháu ơi, có gì đâu mà ngại! Coi như đám ruộng gặp bờ cỏ hay con mương bị nghẽn nước, cháu tính cách khai thông nó làm sao?`;
+    }
+    if (hasAnalogy) {
+      return `Ờ nghe cháu nói ví như vậy là bác thấy ưng cái bụng rồi đó nghen! Nhưng mà rồi tới lúc thu hoạch hay gặp mùa mưa bão thì cái này nó vận hành ra sao hả cháu?`;
+    }
+    return `Trời đất, nghe lạ tai quá cháu ơi! Bác Năm làm ruộng chỉ rành con kênh với bờ vùng, cháu thử ví von cái "${topic}" này giống như tưới tiêu hay gieo mạ cho bác dễ hiểu coi!`;
+  }
+
+  // Mặc định: Bé Bắp (child_10yo) - Xưng "con" - gọi "chú"
+  if (isStuck) {
+    return `Dạ không sao đâu chú ơi, con đi học cũng hay bí bài tập toán lắm nè! Hay chú ví von nó như một trò chơi xếp hình Lego hoặc siêu nhân đi chú!`;
+  }
+  if (hasAnalogy) {
+    return `Oa, con thích ví dụ này của chú lắm! Nhưng mà trong trò chơi đó thì cái "${topic}" này giống như nhân vật hay món đồ chơi nào vậy chú?`;
+  }
+  return `Dạ chú ơi, chú nói từ đó con chưa tưởng tượng ra được. Chú có thể ví dụ như một trò chơi hay món đồ chơi con hay chơi được không chú?`;
+}
+
 export async function callGeminiRestWithMetrics(
   prompt: string,
   jsonMode: boolean = false
@@ -175,7 +242,10 @@ export async function callGeminiRestWithMetrics(
     }
 
     const resData = await res.json();
-    const text = resData?.candidates?.[0]?.content?.parts?.[0]?.text;
+    const parts = resData?.candidates?.[0]?.content?.parts || [];
+    // Tìm phần text thực tế (bỏ qua thinking part nếu có)
+    const textPart = parts.find((p: any) => p.text && !p.thought) || parts[parts.length - 1];
+    const text = textPart?.text || "";
     if (!text) {
       throw new Error(`Gemini không trả về nội dung [${durationMs}ms]`);
     }
@@ -407,9 +477,7 @@ export const GeminiCurriculumService = {
       };
     } catch (e: any) {
       SystemLogger.error("GEMINI_LLM_SERVICE", "PERSONA_CHAT", `Lỗi gọi Gemini cho Persona: ${e.message}`, e);
-      const fallbackReply = persona.id.includes("child")
-        ? `Ủa chú ơi, con nghe chú nói nhưng con chưa tưởng tượng ra được. Chú ví von cái đó với một thứ gì quen thuộc ngoài đời được không ạ?`
-        : `Mình hiểu ý bạn rồi, nhưng điểm mấu chốt làm sao để cơ chế này hoạt động an toàn trong thực tế vậy bạn?`;
+      const fallbackReply = buildPersonaFallbackReply(persona, userMessage, topic);
 
       return {
         reply: fallbackReply,
@@ -462,11 +530,20 @@ export const GeminiCurriculumService = {
 
     try {
       const res = await callGeminiRestWithMetrics(prompt, true);
-      const clean = res.text.replace(/^```json\s*/i, "").replace(/\s*```$/, "").trim();
+      let clean = res.text.trim();
+      const jsonMatch = clean.match(/```(?:json)?\s*([\s\S]*?)\s*```/i);
+      if (jsonMatch) {
+        clean = jsonMatch[1].trim();
+      }
+      const firstBrace = clean.indexOf("{");
+      const lastBrace = clean.lastIndexOf("}");
+      if (firstBrace !== -1 && lastBrace !== -1 && lastBrace > firstBrace) {
+        clean = clean.slice(firstBrace, lastBrace + 1);
+      }
       const parsed = JSON.parse(clean);
 
       const result: LiveTrialTurnResult = {
-        personaReply: parsed.personaReply || "Dạ chú ơi, con nghe chú nói nhưng chú có thể ví von cái đó với đồ chơi Lego được không ạ?",
+        personaReply: parsed.personaReply || buildPersonaFallbackReply(persona, userMessage, topic),
         currentClarityScore: typeof parsed.currentClarityScore === "number" ? parsed.currentClarityScore : 80,
         isMastered: parsed.isMastered === true,
         masterySummary: parsed.masterySummary || undefined,
@@ -493,16 +570,14 @@ export const GeminiCurriculumService = {
       return result;
     } catch (e: any) {
       SystemLogger.error("GEMINI_LLM_SERVICE", "LIVE_TRIAL_TURN", `Fallback Live Trial: ${e.message}`, e);
-      const hasAnalogy = userMessage.toLowerCase().includes("lego") || userMessage.toLowerCase().includes("như") || userMessage.toLowerCase().includes("giống");
-
-      const fallbackReply = hasAnalogy
-        ? "Oa, con thích xếp hình Lego lắm chú ơi! Nhưng mà khi con xếp lâu đài thì mấy viên gạch dính vào nhau, còn bài học thì mấy viên gạch đó là gì vậy chú?"
-        : "Dạ chú ơi, chú nói từ đó con chưa hiểu lắm ạ. Chú có thể ví dụ như một trò chơi hay món đồ chơi con hay chơi được không chú?";
+      const fallbackReply = buildPersonaFallbackReply(persona, userMessage, topic);
+      const lower = (userMessage || "").toLowerCase();
+      const hasAnalogy = lower.includes("như") || lower.includes("giống") || lower.includes("ví dụ") || lower.includes("coi như");
 
       const fallbackResult: LiveTrialTurnResult = {
         personaReply: fallbackReply,
-        currentClarityScore: hasAnalogy ? 90 : 65,
-        detectedAnalogy: hasAnalogy ? "So sánh với trò chơi xếp hình Lego" : null,
+        currentClarityScore: hasAnalogy ? 85 : 65,
+        detectedAnalogy: hasAnalogy ? "Liên hệ thực tế đời thường" : null,
         jargonDetected: [],
         logicGaps: [],
         metrics: {
@@ -697,9 +772,9 @@ export const GeminiCurriculumService = {
       } else if (input.personaId === "farmer") {
         fallbackReaction = passed ? "Ờ nghe cháu nói vậy là bác ưng cái bụng rồi đó nghen!" : "Gì mà nghe rắc rối như mớ bòng bong vậy mậy?";
       } else if (input.personaId === "non_tech") {
-        fallbackReaction = passed ? "À em hiểu rồi, giải thích vậy nghe nhẹ đầu hẳn!" : "Nghe hơi chuyên ngành xíu, chị vẫn còn thấy mông lung nè.";
+        fallbackReaction = passed ? "À mình hiểu rồi, giải thích thực tế vậy nghe nhẹ đầu hẳn!" : "Nghe hơi chuyên ngành một xíu, mình vẫn còn thấy mông lung nè bạn.";
       } else {
-        fallbackReaction = passed ? "Được, ngắn gọn, đi thẳng vào vấn đề!" : "Giải thích lòng vòng quá, chưa rõ cơ chế thực tế.";
+        fallbackReaction = passed ? "Được, nắm chắc bản chất, đi thẳng vào vấn đề!" : "Giải thích chưa tới bản chất cơ chế bên dưới, cần xem lại kỹ thuật tối ưu.";
       }
 
       return {

@@ -116,9 +116,14 @@ export const FeynmanLiveTrialModule: React.FC = () => {
   // Ref khung cuộn tin nhắn nội bộ (tránh tuyệt đối việc cuộn dịch chuyển toàn bộ trang window)
   const chatMessagesContainerRef = useRef<HTMLDivElement>(null);
 
+  const baseSpeechInputRef = useRef("");
+
   // Web Speech-to-Text hook
-  const { isListening, toggleListening, isSupported } = useSpeechToText((transcript) => {
-    setInputText((prev) => (prev ? `${prev} ${transcript}` : transcript));
+  const { isListening, toggleListening, isSupported, stopListening } = useSpeechToText((transcript) => {
+    const base = baseSpeechInputRef.current;
+    const clean = transcript.trim();
+    if (!clean) return;
+    setInputText(base ? `${base} ${clean}` : clean);
   });
 
   // Web Speech-to-Speech (TTS) hook
@@ -136,6 +141,7 @@ export const FeynmanLiveTrialModule: React.FC = () => {
   const handleToggleListening = () => {
     if (!isListening) {
       stopSpeech();
+      baseSpeechInputRef.current = inputText.trim();
     }
     toggleListening();
   };
@@ -195,7 +201,11 @@ export const FeynmanLiveTrialModule: React.FC = () => {
     const rawContent = (textToSend || inputText).trim();
     if (!rawContent || isAiThinking) return;
 
+    if (isListening) {
+      stopListening();
+    }
     setInputText("");
+    baseSpeechInputRef.current = "";
 
     const turnStartTime = Date.now();
     const now = new Date().toLocaleTimeString("vi-VN", { hour: "2-digit", minute: "2-digit" });

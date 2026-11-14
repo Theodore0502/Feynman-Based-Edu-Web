@@ -1,7 +1,7 @@
 /**
  * File: src/data/persona-drill-questions.data.ts
  * Purpose: Bộ dữ liệu 400 câu hỏi chuẩn hóa cho Thử Thách 60 Giây (Quick Drill Flashcards)
- * Phân bổ: 100 câu x 4 Personas (Bé Bắp, Chị Mai, Bác Năm, Shark Tuấn).
+ * Phân bổ: 100 câu x 4 Personas (Bé Bắp, Chị Mai, Bác Năm, Thầy Tuấn).
  * Mỗi câu hỏi gắn liền với:
  *   - Lăng kính & văn phong đặc thù của nhân vật
  *   - Tiêu chí đánh giá: Gợi ý ẩn dụ bắt buộc & Bẫy thuật ngữ cấm (Banned Jargons)
@@ -6248,7 +6248,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_001",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Công nghệ Blockchain",
     "question": "Đừng nói thuật ngữ sổ cái phân tán hay mật mã học rườm rà. Trong 1 câu, Blockchain giải quyết bài toán niềm tin và chi phí trung gian thế nào?",
     "criteria": {
@@ -6260,7 +6260,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Smart contract",
         "Băm mật mã"
       ],
-      "rubricGuide": "Giải thích đúng bản chất bằng lăng kính của Shark Tuấn (Nhà đầu tư), tuyệt đối không dùng các từ cấm [Sổ cái phân tán DLT, Consensus, Proof of Work, Smart contract, Băm mật mã], sử dụng phép ẩn dụ trực quan."
+      "rubricGuide": "Giải thích đúng bản chất bằng lăng kính của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Sổ cái phân tán DLT, Consensus, Proof of Work, Smart contract, Băm mật mã], sử dụng phép ẩn dụ trực quan."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
@@ -6270,7 +6270,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_002",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Mô hình LLM sinh văn bản",
     "question": "Các bạn startup AI suốt ngày khoe mô hình ngôn ngữ lớn. Về bản chất, nó có tư duy thật sự hay chỉ là cỗ máy đoán từ tiếp theo?",
     "criteria": {
@@ -6282,7 +6282,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Transformer",
         "Hallucination"
       ],
-      "rubricGuide": "Giải thích đúng bản chất bằng lăng kính của Shark Tuấn (Nhà đầu tư), tuyệt đối không dùng các từ cấm [Large Language Model, Next-token prediction, Attention mechanism, Transformer, Hallucination], sử dụng phép ẩn dụ trực quan."
+      "rubricGuide": "Giải thích đúng bản chất bằng lăng kính của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Large Language Model, Next-token prediction, Attention mechanism, Transformer, Hallucination], sử dụng phép ẩn dụ trực quan."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
@@ -6292,7 +6292,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_003",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Vector Search & Embedding",
     "question": "Tại sao các bạn đòi đầu tư hàng triệu đô vào cơ sở dữ liệu Vector? Nó khác gì việc tìm kiếm từ khóa thông thường trong MySQL?",
     "criteria": {
@@ -6303,7 +6303,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Khoảng cách Cosine",
         "High-dimensional"
       ],
-      "rubricGuide": "Giải thích đúng bản chất bằng lăng kính của Shark Tuấn (Nhà đầu tư), tuyệt đối không dùng các từ cấm [Vector Database, Embedding space, Khoảng cách Cosine, High-dimensional], sử dụng phép ẩn dụ trực quan."
+      "rubricGuide": "Giải thích đúng bản chất bằng lăng kính của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Vector Database, Embedding space, Khoảng cách Cosine, High-dimensional], sử dụng phép ẩn dụ trực quan."
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
@@ -6313,7 +6313,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_004",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Điện toán lượng tử (Quantum)",
     "question": "Điện toán lượng tử sẽ phá vỡ toàn bộ hệ thống mã hóa ngân hàng hiện nay ra sao? Đừng nói về chồng chập lượng tử, hãy nói cơ chế thực tế.",
     "criteria": {
@@ -6324,7 +6324,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Rối lượng tử Entanglement",
         "Thuật toán Shor"
       ],
-      "rubricGuide": "Giải thích đúng bản chất bằng lăng kính của Shark Tuấn (Nhà đầu tư), tuyệt đối không dùng các từ cấm [Qubit, Chồng chập Superposition, Rối lượng tử Entanglement, Thuật toán Shor], sử dụng phép ẩn dụ trực quan."
+      "rubricGuide": "Giải thích đúng bản chất bằng lăng kính của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Qubit, Chồng chập Superposition, Rối lượng tử Entanglement, Thuật toán Shor], sử dụng phép ẩn dụ trực quan."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
@@ -6334,7 +6334,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_005",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Zero Trust Security",
     "question": "Các công ty an ninh mạng bán giải pháp 'Zero Trust'. Mô hình này khác gì mô hình bảo mật tường lửa truyền thống?",
     "criteria": {
@@ -6345,7 +6345,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Micro-segmentation",
         "Identity Federation"
       ],
-      "rubricGuide": "Giải thích đúng bản chất bằng lăng kính của Shark Tuấn (Nhà đầu tư), tuyệt đối không dùng các từ cấm [Zero Trust Architecture, Least Privilege, Micro-segmentation, Identity Federation], sử dụng phép ẩn dụ trực quan."
+      "rubricGuide": "Giải thích đúng bản chất bằng lăng kính của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Zero Trust Architecture, Least Privilege, Micro-segmentation, Identity Federation], sử dụng phép ẩn dụ trực quan."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
@@ -6355,7 +6355,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_006",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Lãi suất kép (Compound Interest)",
     "question": "Tại sao Einstein gọi lãi suất kép là kỳ quan thứ 8? Cơ chế nhân đôi tài sản theo thời gian vận hành như thế nào?",
     "criteria": {
@@ -6366,7 +6366,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Quy tắc 72",
         "Giá trị tương lai FV"
       ],
-      "rubricGuide": "Giải thích đúng bản chất bằng lăng kính của Shark Tuấn (Nhà đầu tư), tuyệt đối không dùng các từ cấm [Compound interest, Lũy thừa, Quy tắc 72, Giá trị tương lai FV], sử dụng phép ẩn dụ trực quan."
+      "rubricGuide": "Giải thích đúng bản chất bằng lăng kính của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Compound interest, Lũy thừa, Quy tắc 72, Giá trị tương lai FV], sử dụng phép ẩn dụ trực quan."
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
@@ -6376,7 +6376,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_007",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Lạm phát (Inflation)",
     "question": "Chính phủ in thêm tiền thì tại sao bát phở của người dân lại tăng giá? Cơ chế pha loãng giá trị tiền tệ nằm ở đâu?",
     "criteria": {
@@ -6387,7 +6387,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Sức mua Purchasing power",
         "Chỉ số CPI"
       ],
-      "rubricGuide": "Giải thích đúng bản chất bằng lăng kính của Shark Tuấn (Nhà đầu tư), tuyệt đối không dùng các từ cấm [Lạm phát tiền tệ, Cung tiền M2, Sức mua Purchasing power, Chỉ số CPI], sử dụng phép ẩn dụ trực quan."
+      "rubricGuide": "Giải thích đúng bản chất bằng lăng kính của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Lạm phát tiền tệ, Cung tiền M2, Sức mua Purchasing power, Chỉ số CPI], sử dụng phép ẩn dụ trực quan."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
@@ -6397,7 +6397,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_008",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Hiệu ứng mạng lưới (Network Effect)",
     "question": "Startup của bạn tuyên bố có Network Effect. Tại sao càng nhiều người dùng thì rào cản phòng thủ kinh doanh lại càng vững chắc?",
     "criteria": {
@@ -6408,7 +6408,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Switching costs",
         "Moat kinh doanh"
       ],
-      "rubricGuide": "Giải thích đúng bản chất bằng lăng kính của Shark Tuấn (Nhà đầu tư), tuyệt đối không dùng các từ cấm [Network effects, Metcalfe's Law, Switching costs, Moat kinh doanh], sử dụng phép ẩn dụ trực quan."
+      "rubricGuide": "Giải thích đúng bản chất bằng lăng kính của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Network effects, Metcalfe's Law, Switching costs, Moat kinh doanh], sử dụng phép ẩn dụ trực quan."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
@@ -6418,7 +6418,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_009",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Đòn bẩy tài chính (Leverage)",
     "question": "Dùng đòn bẩy tài chính để khuếch đại lợi nhuận thì rủi ro cháy tài khoản diễn ra theo cơ chế đòn bẩy ngược như thế nào?",
     "criteria": {
@@ -6429,7 +6429,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Hệ số nợ D/E",
         "Thanh lý tài sản"
       ],
-      "rubricGuide": "Giải thích đúng bản chất bằng lăng kính của Shark Tuấn (Nhà đầu tư), tuyệt đối không dùng các từ cấm [Financial leverage, Margin call, Hệ số nợ D/E, Thanh lý tài sản], sử dụng phép ẩn dụ trực quan."
+      "rubricGuide": "Giải thích đúng bản chất bằng lăng kính của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Financial leverage, Margin call, Hệ số nợ D/E, Thanh lý tài sản], sử dụng phép ẩn dụ trực quan."
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
@@ -6439,7 +6439,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_010",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Bong bóng tài sản (Asset Bubble)",
     "question": "Lịch sử từ hoa Tulip đến Dot-com hay Crypto: cơ chế tâm lý bầy đàn thổi phồng quả bóng định giá đến lúc nổ tung là gì?",
     "criteria": {
@@ -6450,7 +6450,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Đầu cơ bong bóng",
         "Thanh khoản bốc hơi"
       ],
-      "rubricGuide": "Giải thích đúng bản chất bằng lăng kính của Shark Tuấn (Nhà đầu tư), tuyệt đối không dùng các từ cấm [Greater Fool Theory, FOMO, Đầu cơ bong bóng, Thanh khoản bốc hơi], sử dụng phép ẩn dụ trực quan."
+      "rubricGuide": "Giải thích đúng bản chất bằng lăng kính của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Greater Fool Theory, FOMO, Đầu cơ bong bóng, Thanh khoản bốc hơi], sử dụng phép ẩn dụ trực quan."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
@@ -6460,7 +6460,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_011",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Định giá P/E và dòng tiền DCF",
     "question": "Một startup AI doanh thu 0 đồng nhưng định giá 100 triệu USD. Cơ chế chiết khấu dòng tiền tương lai về hiện tại giải thích mức giá này thế nào?",
     "criteria": {
@@ -6471,7 +6471,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Bội số P/E",
         "Giá trị hiện tại ròng NPV"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
@@ -6481,7 +6481,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_012",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Quy luật hiệu suất giảm dần",
     "question": "Đổ thêm gấp đôi ngân sách quảng cáo nhưng lượng khách mới chỉ tăng 10%. Quy luật hiệu suất biên giảm dần vận hành ra sao?",
     "criteria": {
@@ -6491,7 +6491,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Năng suất biên Marginal product",
         "Tối ưu hóa nguồn lực"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
@@ -6501,7 +6501,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_013",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Kinh tế theo quy mô (Economies of Scale)",
     "question": "Tại sao một nhà máy sản xuất 1 triệu xe điện lại có giá thành rẻ hơn gấp 3 lần xưởng sản xuất 1000 xe?",
     "criteria": {
@@ -6511,7 +6511,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Chi phí cố định Fixed cost",
         "Chi phí biến đổi Variable cost"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
@@ -6521,7 +6521,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_014",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Bảo hiểm rủi ro (Hedging)",
     "question": "Các quỹ đầu tư dùng hợp đồng tương lai để phòng hộ rủi ro tỷ giá. Cơ chế mua bảo hiểm tài chính này vận hành thế nào?",
     "criteria": {
@@ -6532,7 +6532,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Quyền chọn Options",
         "Futures"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
@@ -6542,7 +6542,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_015",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Khủng hoảng thanh khoản (Liquidity Crunch)",
     "question": "Một công ty có nhiều đất đai tài sản nhưng tại sao vẫn phá sản trong 24 giờ vì khủng hoảng thanh khoản?",
     "criteria": {
@@ -6553,7 +6553,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Khả năng thanh toán tức thời",
         "Bank run"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
@@ -6563,7 +6563,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_016",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Độc quyền tự nhiên (Natural Monopoly)",
     "question": "Tại sao mạng lưới đường ống cấp nước sinh hoạt hay lưới điện quốc gia lại luôn dẫn đến độc quyền tự nhiên?",
     "criteria": {
@@ -6573,7 +6573,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Rào cản gia nhập thị trường",
         "Chi phí hạ tầng khổng lồ"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
@@ -6583,7 +6583,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_017",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Mô hình kinh doanh Freemium",
     "question": "Cho người dùng xài miễn phí 95% tính năng, làm sao 5% khách hàng trả phí có thể nuôi sống cả bộ máy nghìn nhân sự?",
     "criteria": {
@@ -6594,7 +6594,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Customer Acquisition Cost CAC",
         "LTV"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
@@ -6604,7 +6604,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_018",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Chi phí cơ hội (Opportunity Cost)",
     "question": "Khi quyết định rót 5 triệu USD vào dự án này, chi phí cơ hội thực sự mà quỹ đầu tư phải đánh đổi là gì?",
     "criteria": {
@@ -6615,7 +6615,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Hurdle rate",
         "Discount rate"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
@@ -6625,7 +6625,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_019",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Định giá P/E và dòng tiền DCF",
     "question": "Một startup AI doanh thu 0 đồng nhưng định giá 100 triệu USD. Cơ chế chiết khấu dòng tiền tương lai về hiện tại giải thích mức giá này thế nào?",
     "criteria": {
@@ -6636,7 +6636,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Bội số P/E",
         "Giá trị hiện tại ròng NPV"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
@@ -6646,7 +6646,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_020",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Quy luật hiệu suất giảm dần",
     "question": "Đổ thêm gấp đôi ngân sách quảng cáo nhưng lượng khách mới chỉ tăng 10%. Quy luật hiệu suất biên giảm dần vận hành ra sao?",
     "criteria": {
@@ -6656,7 +6656,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Năng suất biên Marginal product",
         "Tối ưu hóa nguồn lực"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
@@ -6666,7 +6666,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_021",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Kinh tế theo quy mô (Economies of Scale)",
     "question": "Tại sao một nhà máy sản xuất 1 triệu xe điện lại có giá thành rẻ hơn gấp 3 lần xưởng sản xuất 1000 xe?",
     "criteria": {
@@ -6676,7 +6676,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Chi phí cố định Fixed cost",
         "Chi phí biến đổi Variable cost"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
@@ -6686,7 +6686,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_022",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Bảo hiểm rủi ro (Hedging)",
     "question": "Các quỹ đầu tư dùng hợp đồng tương lai để phòng hộ rủi ro tỷ giá. Cơ chế mua bảo hiểm tài chính này vận hành thế nào?",
     "criteria": {
@@ -6697,7 +6697,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Quyền chọn Options",
         "Futures"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
@@ -6707,7 +6707,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_023",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Khủng hoảng thanh khoản (Liquidity Crunch)",
     "question": "Một công ty có nhiều đất đai tài sản nhưng tại sao vẫn phá sản trong 24 giờ vì khủng hoảng thanh khoản?",
     "criteria": {
@@ -6718,7 +6718,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Khả năng thanh toán tức thời",
         "Bank run"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
@@ -6728,7 +6728,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_024",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Độc quyền tự nhiên (Natural Monopoly)",
     "question": "Tại sao mạng lưới đường ống cấp nước sinh hoạt hay lưới điện quốc gia lại luôn dẫn đến độc quyền tự nhiên?",
     "criteria": {
@@ -6738,7 +6738,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Rào cản gia nhập thị trường",
         "Chi phí hạ tầng khổng lồ"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
@@ -6748,7 +6748,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_025",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Mô hình kinh doanh Freemium",
     "question": "Cho người dùng xài miễn phí 95% tính năng, làm sao 5% khách hàng trả phí có thể nuôi sống cả bộ máy nghìn nhân sự?",
     "criteria": {
@@ -6759,7 +6759,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Customer Acquisition Cost CAC",
         "LTV"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
@@ -6769,7 +6769,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_026",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Chi phí cơ hội (Opportunity Cost)",
     "question": "Khi quyết định rót 5 triệu USD vào dự án này, chi phí cơ hội thực sự mà quỹ đầu tư phải đánh đổi là gì?",
     "criteria": {
@@ -6780,7 +6780,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Hurdle rate",
         "Discount rate"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
@@ -6790,7 +6790,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_027",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Định giá P/E và dòng tiền DCF",
     "question": "Một startup AI doanh thu 0 đồng nhưng định giá 100 triệu USD. Cơ chế chiết khấu dòng tiền tương lai về hiện tại giải thích mức giá này thế nào?",
     "criteria": {
@@ -6801,7 +6801,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Bội số P/E",
         "Giá trị hiện tại ròng NPV"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
@@ -6811,7 +6811,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_028",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Quy luật hiệu suất giảm dần",
     "question": "Đổ thêm gấp đôi ngân sách quảng cáo nhưng lượng khách mới chỉ tăng 10%. Quy luật hiệu suất biên giảm dần vận hành ra sao?",
     "criteria": {
@@ -6821,7 +6821,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Năng suất biên Marginal product",
         "Tối ưu hóa nguồn lực"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
@@ -6831,7 +6831,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_029",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Kinh tế theo quy mô (Economies of Scale)",
     "question": "Tại sao một nhà máy sản xuất 1 triệu xe điện lại có giá thành rẻ hơn gấp 3 lần xưởng sản xuất 1000 xe?",
     "criteria": {
@@ -6841,7 +6841,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Chi phí cố định Fixed cost",
         "Chi phí biến đổi Variable cost"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
@@ -6851,7 +6851,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_030",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Bảo hiểm rủi ro (Hedging)",
     "question": "Các quỹ đầu tư dùng hợp đồng tương lai để phòng hộ rủi ro tỷ giá. Cơ chế mua bảo hiểm tài chính này vận hành thế nào?",
     "criteria": {
@@ -6862,7 +6862,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Quyền chọn Options",
         "Futures"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
@@ -6872,7 +6872,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_031",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Khủng hoảng thanh khoản (Liquidity Crunch)",
     "question": "Một công ty có nhiều đất đai tài sản nhưng tại sao vẫn phá sản trong 24 giờ vì khủng hoảng thanh khoản?",
     "criteria": {
@@ -6883,7 +6883,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Khả năng thanh toán tức thời",
         "Bank run"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
@@ -6893,7 +6893,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_032",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Độc quyền tự nhiên (Natural Monopoly)",
     "question": "Tại sao mạng lưới đường ống cấp nước sinh hoạt hay lưới điện quốc gia lại luôn dẫn đến độc quyền tự nhiên?",
     "criteria": {
@@ -6903,7 +6903,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Rào cản gia nhập thị trường",
         "Chi phí hạ tầng khổng lồ"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
@@ -6913,7 +6913,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_033",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Mô hình kinh doanh Freemium",
     "question": "Cho người dùng xài miễn phí 95% tính năng, làm sao 5% khách hàng trả phí có thể nuôi sống cả bộ máy nghìn nhân sự?",
     "criteria": {
@@ -6924,7 +6924,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Customer Acquisition Cost CAC",
         "LTV"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
@@ -6934,7 +6934,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_034",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Chi phí cơ hội (Opportunity Cost)",
     "question": "Khi quyết định rót 5 triệu USD vào dự án này, chi phí cơ hội thực sự mà quỹ đầu tư phải đánh đổi là gì?",
     "criteria": {
@@ -6945,7 +6945,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Hurdle rate",
         "Discount rate"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
@@ -6955,7 +6955,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_035",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Định giá P/E và dòng tiền DCF",
     "question": "Một startup AI doanh thu 0 đồng nhưng định giá 100 triệu USD. Cơ chế chiết khấu dòng tiền tương lai về hiện tại giải thích mức giá này thế nào?",
     "criteria": {
@@ -6966,7 +6966,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Bội số P/E",
         "Giá trị hiện tại ròng NPV"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
@@ -6976,7 +6976,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_036",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Quy luật hiệu suất giảm dần",
     "question": "Đổ thêm gấp đôi ngân sách quảng cáo nhưng lượng khách mới chỉ tăng 10%. Quy luật hiệu suất biên giảm dần vận hành ra sao?",
     "criteria": {
@@ -6986,7 +6986,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Năng suất biên Marginal product",
         "Tối ưu hóa nguồn lực"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
@@ -6996,7 +6996,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_037",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Kinh tế theo quy mô (Economies of Scale)",
     "question": "Tại sao một nhà máy sản xuất 1 triệu xe điện lại có giá thành rẻ hơn gấp 3 lần xưởng sản xuất 1000 xe?",
     "criteria": {
@@ -7006,7 +7006,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Chi phí cố định Fixed cost",
         "Chi phí biến đổi Variable cost"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
@@ -7016,7 +7016,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_038",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Bảo hiểm rủi ro (Hedging)",
     "question": "Các quỹ đầu tư dùng hợp đồng tương lai để phòng hộ rủi ro tỷ giá. Cơ chế mua bảo hiểm tài chính này vận hành thế nào?",
     "criteria": {
@@ -7027,7 +7027,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Quyền chọn Options",
         "Futures"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
@@ -7037,7 +7037,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_039",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Khủng hoảng thanh khoản (Liquidity Crunch)",
     "question": "Một công ty có nhiều đất đai tài sản nhưng tại sao vẫn phá sản trong 24 giờ vì khủng hoảng thanh khoản?",
     "criteria": {
@@ -7048,7 +7048,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Khả năng thanh toán tức thời",
         "Bank run"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
@@ -7058,7 +7058,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_040",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Độc quyền tự nhiên (Natural Monopoly)",
     "question": "Tại sao mạng lưới đường ống cấp nước sinh hoạt hay lưới điện quốc gia lại luôn dẫn đến độc quyền tự nhiên?",
     "criteria": {
@@ -7068,7 +7068,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Rào cản gia nhập thị trường",
         "Chi phí hạ tầng khổng lồ"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
@@ -7078,7 +7078,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_041",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Mô hình kinh doanh Freemium",
     "question": "Cho người dùng xài miễn phí 95% tính năng, làm sao 5% khách hàng trả phí có thể nuôi sống cả bộ máy nghìn nhân sự?",
     "criteria": {
@@ -7089,7 +7089,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Customer Acquisition Cost CAC",
         "LTV"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
@@ -7099,7 +7099,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_042",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Chi phí cơ hội (Opportunity Cost)",
     "question": "Khi quyết định rót 5 triệu USD vào dự án này, chi phí cơ hội thực sự mà quỹ đầu tư phải đánh đổi là gì?",
     "criteria": {
@@ -7110,7 +7110,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Hurdle rate",
         "Discount rate"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
@@ -7120,7 +7120,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_043",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Định giá P/E và dòng tiền DCF",
     "question": "Một startup AI doanh thu 0 đồng nhưng định giá 100 triệu USD. Cơ chế chiết khấu dòng tiền tương lai về hiện tại giải thích mức giá này thế nào?",
     "criteria": {
@@ -7131,7 +7131,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Bội số P/E",
         "Giá trị hiện tại ròng NPV"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
@@ -7141,7 +7141,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_044",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Quy luật hiệu suất giảm dần",
     "question": "Đổ thêm gấp đôi ngân sách quảng cáo nhưng lượng khách mới chỉ tăng 10%. Quy luật hiệu suất biên giảm dần vận hành ra sao?",
     "criteria": {
@@ -7151,7 +7151,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Năng suất biên Marginal product",
         "Tối ưu hóa nguồn lực"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
@@ -7161,7 +7161,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_045",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Kinh tế theo quy mô (Economies of Scale)",
     "question": "Tại sao một nhà máy sản xuất 1 triệu xe điện lại có giá thành rẻ hơn gấp 3 lần xưởng sản xuất 1000 xe?",
     "criteria": {
@@ -7171,7 +7171,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Chi phí cố định Fixed cost",
         "Chi phí biến đổi Variable cost"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
@@ -7181,7 +7181,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_046",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Bảo hiểm rủi ro (Hedging)",
     "question": "Các quỹ đầu tư dùng hợp đồng tương lai để phòng hộ rủi ro tỷ giá. Cơ chế mua bảo hiểm tài chính này vận hành thế nào?",
     "criteria": {
@@ -7192,7 +7192,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Quyền chọn Options",
         "Futures"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
@@ -7202,7 +7202,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_047",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Khủng hoảng thanh khoản (Liquidity Crunch)",
     "question": "Một công ty có nhiều đất đai tài sản nhưng tại sao vẫn phá sản trong 24 giờ vì khủng hoảng thanh khoản?",
     "criteria": {
@@ -7213,7 +7213,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Khả năng thanh toán tức thời",
         "Bank run"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
@@ -7223,7 +7223,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_048",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Độc quyền tự nhiên (Natural Monopoly)",
     "question": "Tại sao mạng lưới đường ống cấp nước sinh hoạt hay lưới điện quốc gia lại luôn dẫn đến độc quyền tự nhiên?",
     "criteria": {
@@ -7233,7 +7233,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Rào cản gia nhập thị trường",
         "Chi phí hạ tầng khổng lồ"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
@@ -7243,7 +7243,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_049",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Mô hình kinh doanh Freemium",
     "question": "Cho người dùng xài miễn phí 95% tính năng, làm sao 5% khách hàng trả phí có thể nuôi sống cả bộ máy nghìn nhân sự?",
     "criteria": {
@@ -7254,7 +7254,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Customer Acquisition Cost CAC",
         "LTV"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
@@ -7264,7 +7264,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_050",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Chi phí cơ hội (Opportunity Cost)",
     "question": "Khi quyết định rót 5 triệu USD vào dự án này, chi phí cơ hội thực sự mà quỹ đầu tư phải đánh đổi là gì?",
     "criteria": {
@@ -7275,7 +7275,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Hurdle rate",
         "Discount rate"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
@@ -7285,7 +7285,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_051",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Định giá P/E và dòng tiền DCF",
     "question": "Một startup AI doanh thu 0 đồng nhưng định giá 100 triệu USD. Cơ chế chiết khấu dòng tiền tương lai về hiện tại giải thích mức giá này thế nào?",
     "criteria": {
@@ -7296,7 +7296,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Bội số P/E",
         "Giá trị hiện tại ròng NPV"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
@@ -7306,7 +7306,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_052",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Quy luật hiệu suất giảm dần",
     "question": "Đổ thêm gấp đôi ngân sách quảng cáo nhưng lượng khách mới chỉ tăng 10%. Quy luật hiệu suất biên giảm dần vận hành ra sao?",
     "criteria": {
@@ -7316,7 +7316,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Năng suất biên Marginal product",
         "Tối ưu hóa nguồn lực"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
@@ -7326,7 +7326,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_053",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Kinh tế theo quy mô (Economies of Scale)",
     "question": "Tại sao một nhà máy sản xuất 1 triệu xe điện lại có giá thành rẻ hơn gấp 3 lần xưởng sản xuất 1000 xe?",
     "criteria": {
@@ -7336,7 +7336,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Chi phí cố định Fixed cost",
         "Chi phí biến đổi Variable cost"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
@@ -7346,7 +7346,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_054",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Bảo hiểm rủi ro (Hedging)",
     "question": "Các quỹ đầu tư dùng hợp đồng tương lai để phòng hộ rủi ro tỷ giá. Cơ chế mua bảo hiểm tài chính này vận hành thế nào?",
     "criteria": {
@@ -7357,7 +7357,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Quyền chọn Options",
         "Futures"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
@@ -7367,7 +7367,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_055",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Khủng hoảng thanh khoản (Liquidity Crunch)",
     "question": "Một công ty có nhiều đất đai tài sản nhưng tại sao vẫn phá sản trong 24 giờ vì khủng hoảng thanh khoản?",
     "criteria": {
@@ -7378,7 +7378,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Khả năng thanh toán tức thời",
         "Bank run"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
@@ -7388,7 +7388,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_056",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Độc quyền tự nhiên (Natural Monopoly)",
     "question": "Tại sao mạng lưới đường ống cấp nước sinh hoạt hay lưới điện quốc gia lại luôn dẫn đến độc quyền tự nhiên?",
     "criteria": {
@@ -7398,7 +7398,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Rào cản gia nhập thị trường",
         "Chi phí hạ tầng khổng lồ"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
@@ -7408,7 +7408,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_057",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Mô hình kinh doanh Freemium",
     "question": "Cho người dùng xài miễn phí 95% tính năng, làm sao 5% khách hàng trả phí có thể nuôi sống cả bộ máy nghìn nhân sự?",
     "criteria": {
@@ -7419,7 +7419,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Customer Acquisition Cost CAC",
         "LTV"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
@@ -7429,7 +7429,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_058",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Chi phí cơ hội (Opportunity Cost)",
     "question": "Khi quyết định rót 5 triệu USD vào dự án này, chi phí cơ hội thực sự mà quỹ đầu tư phải đánh đổi là gì?",
     "criteria": {
@@ -7440,7 +7440,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Hurdle rate",
         "Discount rate"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
@@ -7450,7 +7450,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_059",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Định giá P/E và dòng tiền DCF",
     "question": "Một startup AI doanh thu 0 đồng nhưng định giá 100 triệu USD. Cơ chế chiết khấu dòng tiền tương lai về hiện tại giải thích mức giá này thế nào?",
     "criteria": {
@@ -7461,7 +7461,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Bội số P/E",
         "Giá trị hiện tại ròng NPV"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
@@ -7471,7 +7471,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_060",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Quy luật hiệu suất giảm dần",
     "question": "Đổ thêm gấp đôi ngân sách quảng cáo nhưng lượng khách mới chỉ tăng 10%. Quy luật hiệu suất biên giảm dần vận hành ra sao?",
     "criteria": {
@@ -7481,7 +7481,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Năng suất biên Marginal product",
         "Tối ưu hóa nguồn lực"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
@@ -7491,7 +7491,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_061",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Kinh tế theo quy mô (Economies of Scale)",
     "question": "Tại sao một nhà máy sản xuất 1 triệu xe điện lại có giá thành rẻ hơn gấp 3 lần xưởng sản xuất 1000 xe?",
     "criteria": {
@@ -7501,7 +7501,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Chi phí cố định Fixed cost",
         "Chi phí biến đổi Variable cost"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
@@ -7511,7 +7511,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_062",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Bảo hiểm rủi ro (Hedging)",
     "question": "Các quỹ đầu tư dùng hợp đồng tương lai để phòng hộ rủi ro tỷ giá. Cơ chế mua bảo hiểm tài chính này vận hành thế nào?",
     "criteria": {
@@ -7522,7 +7522,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Quyền chọn Options",
         "Futures"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
@@ -7532,7 +7532,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_063",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Khủng hoảng thanh khoản (Liquidity Crunch)",
     "question": "Một công ty có nhiều đất đai tài sản nhưng tại sao vẫn phá sản trong 24 giờ vì khủng hoảng thanh khoản?",
     "criteria": {
@@ -7543,7 +7543,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Khả năng thanh toán tức thời",
         "Bank run"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
@@ -7553,7 +7553,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_064",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Độc quyền tự nhiên (Natural Monopoly)",
     "question": "Tại sao mạng lưới đường ống cấp nước sinh hoạt hay lưới điện quốc gia lại luôn dẫn đến độc quyền tự nhiên?",
     "criteria": {
@@ -7563,7 +7563,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Rào cản gia nhập thị trường",
         "Chi phí hạ tầng khổng lồ"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
@@ -7573,7 +7573,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_065",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Mô hình kinh doanh Freemium",
     "question": "Cho người dùng xài miễn phí 95% tính năng, làm sao 5% khách hàng trả phí có thể nuôi sống cả bộ máy nghìn nhân sự?",
     "criteria": {
@@ -7584,7 +7584,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Customer Acquisition Cost CAC",
         "LTV"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
@@ -7594,7 +7594,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_066",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Chi phí cơ hội (Opportunity Cost)",
     "question": "Khi quyết định rót 5 triệu USD vào dự án này, chi phí cơ hội thực sự mà quỹ đầu tư phải đánh đổi là gì?",
     "criteria": {
@@ -7605,7 +7605,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Hurdle rate",
         "Discount rate"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
@@ -7615,7 +7615,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_067",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Định giá P/E và dòng tiền DCF",
     "question": "Một startup AI doanh thu 0 đồng nhưng định giá 100 triệu USD. Cơ chế chiết khấu dòng tiền tương lai về hiện tại giải thích mức giá này thế nào?",
     "criteria": {
@@ -7626,7 +7626,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Bội số P/E",
         "Giá trị hiện tại ròng NPV"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
@@ -7636,7 +7636,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_068",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Quy luật hiệu suất giảm dần",
     "question": "Đổ thêm gấp đôi ngân sách quảng cáo nhưng lượng khách mới chỉ tăng 10%. Quy luật hiệu suất biên giảm dần vận hành ra sao?",
     "criteria": {
@@ -7646,7 +7646,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Năng suất biên Marginal product",
         "Tối ưu hóa nguồn lực"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
@@ -7656,7 +7656,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_069",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Kinh tế theo quy mô (Economies of Scale)",
     "question": "Tại sao một nhà máy sản xuất 1 triệu xe điện lại có giá thành rẻ hơn gấp 3 lần xưởng sản xuất 1000 xe?",
     "criteria": {
@@ -7666,7 +7666,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Chi phí cố định Fixed cost",
         "Chi phí biến đổi Variable cost"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
@@ -7676,7 +7676,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_070",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Bảo hiểm rủi ro (Hedging)",
     "question": "Các quỹ đầu tư dùng hợp đồng tương lai để phòng hộ rủi ro tỷ giá. Cơ chế mua bảo hiểm tài chính này vận hành thế nào?",
     "criteria": {
@@ -7687,7 +7687,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Quyền chọn Options",
         "Futures"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
@@ -7697,7 +7697,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_071",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Khủng hoảng thanh khoản (Liquidity Crunch)",
     "question": "Một công ty có nhiều đất đai tài sản nhưng tại sao vẫn phá sản trong 24 giờ vì khủng hoảng thanh khoản?",
     "criteria": {
@@ -7708,7 +7708,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Khả năng thanh toán tức thời",
         "Bank run"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
@@ -7718,7 +7718,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_072",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Độc quyền tự nhiên (Natural Monopoly)",
     "question": "Tại sao mạng lưới đường ống cấp nước sinh hoạt hay lưới điện quốc gia lại luôn dẫn đến độc quyền tự nhiên?",
     "criteria": {
@@ -7728,7 +7728,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Rào cản gia nhập thị trường",
         "Chi phí hạ tầng khổng lồ"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
@@ -7738,7 +7738,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_073",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Mô hình kinh doanh Freemium",
     "question": "Cho người dùng xài miễn phí 95% tính năng, làm sao 5% khách hàng trả phí có thể nuôi sống cả bộ máy nghìn nhân sự?",
     "criteria": {
@@ -7749,7 +7749,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Customer Acquisition Cost CAC",
         "LTV"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
@@ -7759,7 +7759,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_074",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Chi phí cơ hội (Opportunity Cost)",
     "question": "Khi quyết định rót 5 triệu USD vào dự án này, chi phí cơ hội thực sự mà quỹ đầu tư phải đánh đổi là gì?",
     "criteria": {
@@ -7770,7 +7770,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Hurdle rate",
         "Discount rate"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
@@ -7780,7 +7780,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_075",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Định giá P/E và dòng tiền DCF",
     "question": "Một startup AI doanh thu 0 đồng nhưng định giá 100 triệu USD. Cơ chế chiết khấu dòng tiền tương lai về hiện tại giải thích mức giá này thế nào?",
     "criteria": {
@@ -7791,7 +7791,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Bội số P/E",
         "Giá trị hiện tại ròng NPV"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
@@ -7801,7 +7801,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_076",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Quy luật hiệu suất giảm dần",
     "question": "Đổ thêm gấp đôi ngân sách quảng cáo nhưng lượng khách mới chỉ tăng 10%. Quy luật hiệu suất biên giảm dần vận hành ra sao?",
     "criteria": {
@@ -7811,7 +7811,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Năng suất biên Marginal product",
         "Tối ưu hóa nguồn lực"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
@@ -7821,7 +7821,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_077",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Kinh tế theo quy mô (Economies of Scale)",
     "question": "Tại sao một nhà máy sản xuất 1 triệu xe điện lại có giá thành rẻ hơn gấp 3 lần xưởng sản xuất 1000 xe?",
     "criteria": {
@@ -7831,7 +7831,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Chi phí cố định Fixed cost",
         "Chi phí biến đổi Variable cost"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
@@ -7841,7 +7841,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_078",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Bảo hiểm rủi ro (Hedging)",
     "question": "Các quỹ đầu tư dùng hợp đồng tương lai để phòng hộ rủi ro tỷ giá. Cơ chế mua bảo hiểm tài chính này vận hành thế nào?",
     "criteria": {
@@ -7852,7 +7852,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Quyền chọn Options",
         "Futures"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
@@ -7862,7 +7862,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_079",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Khủng hoảng thanh khoản (Liquidity Crunch)",
     "question": "Một công ty có nhiều đất đai tài sản nhưng tại sao vẫn phá sản trong 24 giờ vì khủng hoảng thanh khoản?",
     "criteria": {
@@ -7873,7 +7873,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Khả năng thanh toán tức thời",
         "Bank run"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
@@ -7883,7 +7883,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_080",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Độc quyền tự nhiên (Natural Monopoly)",
     "question": "Tại sao mạng lưới đường ống cấp nước sinh hoạt hay lưới điện quốc gia lại luôn dẫn đến độc quyền tự nhiên?",
     "criteria": {
@@ -7893,7 +7893,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Rào cản gia nhập thị trường",
         "Chi phí hạ tầng khổng lồ"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
@@ -7903,7 +7903,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_081",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Mô hình kinh doanh Freemium",
     "question": "Cho người dùng xài miễn phí 95% tính năng, làm sao 5% khách hàng trả phí có thể nuôi sống cả bộ máy nghìn nhân sự?",
     "criteria": {
@@ -7914,7 +7914,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Customer Acquisition Cost CAC",
         "LTV"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
@@ -7924,7 +7924,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_082",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Chi phí cơ hội (Opportunity Cost)",
     "question": "Khi quyết định rót 5 triệu USD vào dự án này, chi phí cơ hội thực sự mà quỹ đầu tư phải đánh đổi là gì?",
     "criteria": {
@@ -7935,7 +7935,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Hurdle rate",
         "Discount rate"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
@@ -7945,7 +7945,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_083",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Định giá P/E và dòng tiền DCF",
     "question": "Một startup AI doanh thu 0 đồng nhưng định giá 100 triệu USD. Cơ chế chiết khấu dòng tiền tương lai về hiện tại giải thích mức giá này thế nào?",
     "criteria": {
@@ -7956,7 +7956,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Bội số P/E",
         "Giá trị hiện tại ròng NPV"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
@@ -7966,7 +7966,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_084",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Quy luật hiệu suất giảm dần",
     "question": "Đổ thêm gấp đôi ngân sách quảng cáo nhưng lượng khách mới chỉ tăng 10%. Quy luật hiệu suất biên giảm dần vận hành ra sao?",
     "criteria": {
@@ -7976,7 +7976,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Năng suất biên Marginal product",
         "Tối ưu hóa nguồn lực"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
@@ -7986,7 +7986,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_085",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Kinh tế theo quy mô (Economies of Scale)",
     "question": "Tại sao một nhà máy sản xuất 1 triệu xe điện lại có giá thành rẻ hơn gấp 3 lần xưởng sản xuất 1000 xe?",
     "criteria": {
@@ -7996,7 +7996,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Chi phí cố định Fixed cost",
         "Chi phí biến đổi Variable cost"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
@@ -8006,7 +8006,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_086",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Bảo hiểm rủi ro (Hedging)",
     "question": "Các quỹ đầu tư dùng hợp đồng tương lai để phòng hộ rủi ro tỷ giá. Cơ chế mua bảo hiểm tài chính này vận hành thế nào?",
     "criteria": {
@@ -8017,7 +8017,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Quyền chọn Options",
         "Futures"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
@@ -8027,7 +8027,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_087",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Khủng hoảng thanh khoản (Liquidity Crunch)",
     "question": "Một công ty có nhiều đất đai tài sản nhưng tại sao vẫn phá sản trong 24 giờ vì khủng hoảng thanh khoản?",
     "criteria": {
@@ -8038,7 +8038,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Khả năng thanh toán tức thời",
         "Bank run"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
@@ -8048,7 +8048,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_088",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Độc quyền tự nhiên (Natural Monopoly)",
     "question": "Tại sao mạng lưới đường ống cấp nước sinh hoạt hay lưới điện quốc gia lại luôn dẫn đến độc quyền tự nhiên?",
     "criteria": {
@@ -8058,7 +8058,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Rào cản gia nhập thị trường",
         "Chi phí hạ tầng khổng lồ"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
@@ -8068,7 +8068,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_089",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Mô hình kinh doanh Freemium",
     "question": "Cho người dùng xài miễn phí 95% tính năng, làm sao 5% khách hàng trả phí có thể nuôi sống cả bộ máy nghìn nhân sự?",
     "criteria": {
@@ -8079,7 +8079,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Customer Acquisition Cost CAC",
         "LTV"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
@@ -8089,7 +8089,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_090",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Chi phí cơ hội (Opportunity Cost)",
     "question": "Khi quyết định rót 5 triệu USD vào dự án này, chi phí cơ hội thực sự mà quỹ đầu tư phải đánh đổi là gì?",
     "criteria": {
@@ -8100,7 +8100,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Hurdle rate",
         "Discount rate"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
@@ -8110,7 +8110,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_091",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Định giá P/E và dòng tiền DCF",
     "question": "Một startup AI doanh thu 0 đồng nhưng định giá 100 triệu USD. Cơ chế chiết khấu dòng tiền tương lai về hiện tại giải thích mức giá này thế nào?",
     "criteria": {
@@ -8121,7 +8121,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Bội số P/E",
         "Giá trị hiện tại ròng NPV"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
@@ -8131,7 +8131,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_092",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Quy luật hiệu suất giảm dần",
     "question": "Đổ thêm gấp đôi ngân sách quảng cáo nhưng lượng khách mới chỉ tăng 10%. Quy luật hiệu suất biên giảm dần vận hành ra sao?",
     "criteria": {
@@ -8141,7 +8141,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Năng suất biên Marginal product",
         "Tối ưu hóa nguồn lực"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
@@ -8151,7 +8151,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_093",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Kinh tế theo quy mô (Economies of Scale)",
     "question": "Tại sao một nhà máy sản xuất 1 triệu xe điện lại có giá thành rẻ hơn gấp 3 lần xưởng sản xuất 1000 xe?",
     "criteria": {
@@ -8161,7 +8161,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Chi phí cố định Fixed cost",
         "Chi phí biến đổi Variable cost"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
@@ -8171,7 +8171,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_094",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Bảo hiểm rủi ro (Hedging)",
     "question": "Các quỹ đầu tư dùng hợp đồng tương lai để phòng hộ rủi ro tỷ giá. Cơ chế mua bảo hiểm tài chính này vận hành thế nào?",
     "criteria": {
@@ -8182,7 +8182,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Quyền chọn Options",
         "Futures"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
@@ -8192,7 +8192,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_095",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Khủng hoảng thanh khoản (Liquidity Crunch)",
     "question": "Một công ty có nhiều đất đai tài sản nhưng tại sao vẫn phá sản trong 24 giờ vì khủng hoảng thanh khoản?",
     "criteria": {
@@ -8203,7 +8203,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Khả năng thanh toán tức thời",
         "Bank run"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
@@ -8213,7 +8213,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_096",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Độc quyền tự nhiên (Natural Monopoly)",
     "question": "Tại sao mạng lưới đường ống cấp nước sinh hoạt hay lưới điện quốc gia lại luôn dẫn đến độc quyền tự nhiên?",
     "criteria": {
@@ -8223,7 +8223,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Rào cản gia nhập thị trường",
         "Chi phí hạ tầng khổng lồ"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
@@ -8233,7 +8233,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_097",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Mô hình kinh doanh Freemium",
     "question": "Cho người dùng xài miễn phí 95% tính năng, làm sao 5% khách hàng trả phí có thể nuôi sống cả bộ máy nghìn nhân sự?",
     "criteria": {
@@ -8244,7 +8244,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Customer Acquisition Cost CAC",
         "LTV"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
@@ -8254,7 +8254,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_098",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Chi phí cơ hội (Opportunity Cost)",
     "question": "Khi quyết định rót 5 triệu USD vào dự án này, chi phí cơ hội thực sự mà quỹ đầu tư phải đánh đổi là gì?",
     "criteria": {
@@ -8265,7 +8265,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Hurdle rate",
         "Discount rate"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
@@ -8275,7 +8275,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_099",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Định giá P/E và dòng tiền DCF",
     "question": "Một startup AI doanh thu 0 đồng nhưng định giá 100 triệu USD. Cơ chế chiết khấu dòng tiền tương lai về hiện tại giải thích mức giá này thế nào?",
     "criteria": {
@@ -8286,7 +8286,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Bội số P/E",
         "Giá trị hiện tại ròng NPV"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
@@ -8296,7 +8296,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
   {
     "id": "investor_100",
     "personaId": "investor",
-    "personaName": "Shark Tuấn (Nhà đầu tư)",
+    "personaName": "Thầy Tuấn (Giảng viên IT)",
     "topic": "Quy luật hiệu suất giảm dần",
     "question": "Đổ thêm gấp đôi ngân sách quảng cáo nhưng lượng khách mới chỉ tăng 10%. Quy luật hiệu suất biên giảm dần vận hành ra sao?",
     "criteria": {
@@ -8306,7 +8306,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
         "Năng suất biên Marginal product",
         "Tối ưu hóa nguồn lực"
       ],
-      "rubricGuide": "Giải thích cho Shark Tuấn (Nhà đầu tư) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,

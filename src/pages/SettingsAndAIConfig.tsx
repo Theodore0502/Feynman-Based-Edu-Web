@@ -311,8 +311,8 @@ export const SettingsAndAIConfig: React.FC = () => {
                 className="p-3 rounded-2xl border border-amber-200 bg-amber-50/60 hover:bg-amber-50 text-left transition-colors cursor-pointer flex items-center justify-between"
               >
                 <div>
-                  <span className="text-xs font-extrabold text-amber-800 block">Shark Tuấn (Nhà đầu tư)</span>
-                  <span className="text-[10px] text-amber-600">Cao độ: 0.92x • Tốc độ: 1.12x (Sắc sảo, dứt khoát)</span>
+                  <span className="text-xs font-extrabold text-amber-800 block">Thầy Tuấn (Giảng viên IT)</span>
+                  <span className="text-[10px] text-amber-600">Cao độ: 0.92x • Tốc độ: 1.12x (Sắc sảo, chuẩn mực kỹ sư)</span>
                 </div>
                 <div className="w-8 h-8 rounded-xl bg-white shadow-2xs flex items-center justify-center text-amber-700">
                   {isSpeaking ? <Square className="w-4 h-4 fill-amber-600" /> : <Play className="w-4 h-4 fill-amber-600" />}

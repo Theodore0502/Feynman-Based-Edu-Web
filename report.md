@@ -8,7 +8,7 @@ BÁO CÁO THỰC TẬP TỐT NGHIỆP
 
 ĐỀ TÀI: NGHIÊN CỨU VÀ XÂY DỰNG HỆ THỐNG CHATBOT HỎI ĐÁP ĐA TÀI LIỆU DỰA TRÊN RAG
 
-Giảng viên hướng dẫn	: (IN HOA)
+Giảng viên hướng dẫn	: TS. LÊ HOÀN
 Sinh viên thực hiện	: ĐÀO DUY QUYỀN
 Mã sinh viên	: 22810310231
 Ngành	: CÔNG NGHỆ THÔNG TIN
@@ -17,12 +17,11 @@ Lớp	: D17CNPM4
 Khóa	: 2022-2027
 	
 
-Hà Nội, tháng ….. năm …..
+Hà Nội, tháng 11 năm 2026
 	
 	
-	
-[ĐIỀN: Chèn bản in Quyết định của nhà trường cử đi thực tập (trang đầu) + 01 tờ danh sách có tên mình (tô sáng tên)]
- 
+  
+  
 ĐỀ CƯƠNG THỰC TẬP TỐT NGHIỆP.
 1. Tên đề tài: Nghiên cứu và xây dựng hệ thống chatbot hỏi đáp đa tài liệu dựa trên RAG.
 2. Sinh viên thực hiện:
@@ -30,9 +29,9 @@ Hà Nội, tháng ….. năm …..
 		Số điện thoại: 0868491865		Email: quyenne3704@gmail.com
 		Vị trí thực tập: 
 3. Giảng viên hướng dẫn:
-		Họ và tên: [ĐIỀN]			Học vị: [ĐIỀN]
-		Số điện thoại: [ĐIỀN]		Email: [ĐIỀN]
-		Đơn vị công tác: Khoa Công nghệ thông tin, Trường đại học Điện lực.
+		Họ và tên: Lê Hoàn			Học vị: Tiến Sĩ
+		Số điện thoại: 0918301081		Email: hoanle@epu.edu.vn
+		Đơn vị công tác: Khoa Điện Toán và Công Nghệ Số Năng Lượng, Trường Đại Học Điện lực.
 4. Mô tả tóm tắt đề tài 
 Đề tài nghiên cứu kỹ thuật Retrieval-Augmented Generation (RAG) và áp dụng để xây dựng hệ thống chatbot hỏi đáp đa tài liệu (Streamlit, LangChain, ChromaDB, Groq). Hệ thống cho phép người dùng tải lên các tệp PDF, DOCX, PPTX, CSV, XLSX, TXT và đặt câu hỏi bằng ngôn ngữ tự nhiên; câu trả lời được sinh dựa trên nội dung tài liệu, kèm trích dẫn nguồn. Các thành phần chính gồm: truy xuất đa ngôn ngữ hỗ trợ tiếng Việt (multilingual-e5 kết hợp BM25), xếp hạng lại bằng cross-encoder hợp nhất với thứ hạng lai, ghi nhớ hội thoại, mô tả hình ảnh trong PDF bằng mô hình thị giác - ngôn ngữ, prompt chống ảo giác, lưu chỉ mục bền vững. Điểm mở rộng của đề tài so với RAG thông thường: (1) chế độ Agent, trong đó LLM tự chọn công cụ - tra cứu tài liệu, truy vấn bảng dữ liệu, máy tính - để trả lời các câu hỏi cần tổng hợp và tính toán; (2) phát hiện mâu thuẫn giữa các tài liệu, cả sau từng câu trả lời lẫn khi rà soát toàn bộ kho tài liệu; (3) module đánh giá định lượng gồm so sánh 6 cấu hình truy xuất (ablation) và so sánh RAG cơ bản với Agent theo từng nhóm câu hỏi.
 5. Nội dung báo cáo thực tập:
@@ -101,67 +100,67 @@ CHƯƠNG 1: ĐẶT VẤN ĐỀ VÀ TỔNG QUAN GIẢI PHÁP	2
 1.2. Phát biểu bài toán	2
 1.2.1. Mô tả bài toán	2
 1.2.2. Yêu cầu chức năng	3
-1.2.3. Yêu cầu phi chức năng	4
+1.2.3. Yêu cầu phi chức năng	3
 1.3. Mục tiêu, đối tượng và phạm vi nghiên cứu	4
 1.4. Các hướng tiếp cận	4
 1.5. Tổng quan giải pháp đề xuất	5
 1.6. Kết luận chương 1	5
-CHƯƠNG 2: CƠ SỞ LÝ THUYẾT VÀ GIẢI PHÁP KỸ THUẬT	7
-2.1. Mô hình ngôn ngữ lớn	7
-2.1.1. Khái niệm và kiến trúc Transformer	7
-2.1.2. Hạn chế của LLM khi trả lời câu hỏi về tài liệu riêng	7
-2.2. Kỹ thuật Retrieval-Augmented Generation	7
-2.2.1. Khái niệm	7
-2.2.2. Quy trình hoạt động	7
-2.2.3. Chia đoạn văn bản	8
-2.3. Biểu diễn văn bản bằng vector và tìm kiếm ngữ nghĩa	8
-2.3.1. Embedding văn bản	8
-2.3.2. Mô hình embedding đa ngôn ngữ multilingual-e5	8
-2.3.3. Cơ sở dữ liệu vector ChromaDB	9
-2.4. Tìm kiếm từ khóa với thuật toán BM25	9
-2.5. Truy xuất lai và xếp hạng lại	9
-2.5.1. Truy xuất lai (hybrid retrieval)	9
-2.5.2. Bi-encoder và cross-encoder	9
-2.6. Hội thoại nhiều lượt và viết lại câu hỏi	10
-2.7. RAG đa phương thức với mô hình thị giác - ngôn ngữ	10
-2.8. Agent và cơ chế gọi công cụ	10
-2.8.1. Hạn chế của RAG một lượt truy xuất	10
-2.8.2. Gọi công cụ (tool calling) và vòng lặp agent	11
-2.8.3. Kiểm soát hành vi của agent	11
-2.9. Phát hiện mâu thuẫn giữa các tài liệu	11
-2.10. Đánh giá hệ thống RAG	12
-2.11. Các công nghệ sử dụng	12
-2.12. Kết luận chương 2	13
-CHƯƠNG 3: TRIỂN KHAI VÀ ĐÁNH GIÁ HỆ THỐNG	14
-3.1. Các vấn đề kỹ thuật cần giải quyết	14
-3.2. Thiết kế hệ thống	15
-3.2.1. Kiến trúc tổng quan	15
-3.2.2 Biểu đồ use-case	16
-3.2.3. Quy trình lập chỉ mục	18
-3.2.4. Quy trình truy vấn	18
-3.2.5. Quy trình rà soát mâu thuẫn	19
-3.2.6. Cấu trúc mã nguồn	20
-3.3. Cài đặt các thành phần chính	21
-3.3.1. Bộ nạp tài liệu đa định dạng	21
-3.3.2. Mô tả ảnh bằng mô hình thị giác	21
-3.3.3. Bộ truy xuất lai và xếp hạng lại	21
-3.3.4. Chuỗi RAG có nhớ hội thoại	22
-3.3.5. Agent gọi công cụ	22
-3.3.6. Phát hiện mâu thuẫn	24
-3.3.7. Lưu trữ chỉ mục bền vững	24
-3.3.8. Module đánh giá	24
-3.3.9. Các tham số cấu hình	25
-3.4. Môi trường cài đặt và hướng dẫn sử dụng	26
-3.5. Demo kết quả	26
-3.6. Đánh giá thực nghiệm	34
-3.6.1. Bộ dữ liệu và kịch bản thử nghiệm	34
-3.6.2. So sánh RAG cơ bản và Agent	35
-3.6.3. Đánh giá vai trò của các thành phần truy xuất	37
-3.6.4. Đánh giá chức năng phát hiện mâu thuẫn	38
-3.6.5. Nhận xét	38
-3.7. Kết luận chương 3	39
-KẾT LUẬN	40
-TÀI LIỆU THAM KHẢO	42
+CHƯƠNG 2: CƠ SỞ LÝ THUYẾT VÀ GIẢI PHÁP KỸ THUẬT	6
+2.1. Mô hình ngôn ngữ lớn	6
+2.1.1. Khái niệm và kiến trúc Transformer	6
+2.1.2. Hạn chế của LLM khi trả lời câu hỏi về tài liệu riêng	6
+2.2. Kỹ thuật Retrieval-Augmented Generation	6
+2.2.1. Khái niệm	6
+2.2.2. Quy trình hoạt động	6
+2.2.3. Chia đoạn văn bản	7
+2.3. Biểu diễn văn bản bằng vector và tìm kiếm ngữ nghĩa	7
+2.3.1. Embedding văn bản	7
+2.3.2. Mô hình embedding đa ngôn ngữ multilingual-e5	7
+2.3.3. Cơ sở dữ liệu vector ChromaDB	7
+2.4. Tìm kiếm từ khóa với thuật toán BM25	8
+2.5. Truy xuất lai và xếp hạng lại	8
+2.5.1. Truy xuất lai (hybrid retrieval)	8
+2.5.2. Bi-encoder và cross-encoder	8
+2.6. Hội thoại nhiều lượt và viết lại câu hỏi	9
+2.7. RAG đa phương thức với mô hình thị giác - ngôn ngữ	9
+2.8. Agent và cơ chế gọi công cụ	9
+2.8.1. Hạn chế của RAG một lượt truy xuất	9
+2.8.2. Gọi công cụ (tool calling) và vòng lặp agent	9
+2.8.3. Kiểm soát hành vi của agent	10
+2.9. Phát hiện mâu thuẫn giữa các tài liệu	10
+2.10. Đánh giá hệ thống RAG	10
+2.11. Các công nghệ sử dụng	11
+2.12. Kết luận chương 2	12
+CHƯƠNG 3: TRIỂN KHAI VÀ ĐÁNH GIÁ HỆ THỐNG	13
+3.1. Các vấn đề kỹ thuật cần giải quyết	13
+3.2. Thiết kế hệ thống	14
+3.2.1. Kiến trúc tổng quan	14
+3.2.2 Biểu đồ use-case	15
+3.2.3. Quy trình lập chỉ mục	16
+3.2.4. Quy trình truy vấn	17
+3.2.5. Quy trình rà soát mâu thuẫn	18
+3.2.6. Cấu trúc mã nguồn	19
+3.3. Cài đặt các thành phần chính	20
+3.3.1. Bộ nạp tài liệu đa định dạng	20
+3.3.2. Mô tả ảnh bằng mô hình thị giác	20
+3.3.3. Bộ truy xuất lai và xếp hạng lại	20
+3.3.4. Chuỗi RAG có nhớ hội thoại	21
+3.3.5. Agent gọi công cụ	21
+3.3.6. Phát hiện mâu thuẫn	23
+3.3.7. Lưu trữ chỉ mục bền vững	23
+3.3.8. Module đánh giá	23
+3.3.9. Các tham số cấu hình	23
+3.4. Môi trường cài đặt và hướng dẫn sử dụng	25
+3.5. Demo kết quả	25
+3.6. Đánh giá thực nghiệm	33
+3.6.1. Bộ dữ liệu và kịch bản thử nghiệm	33
+3.6.2. So sánh RAG cơ bản và Agent	34
+3.6.3. Đánh giá vai trò của các thành phần truy xuất	35
+3.6.4. Đánh giá chức năng phát hiện mâu thuẫn	37
+3.6.5. Nhận xét	37
+3.7. Kết luận chương 3	38
+KẾT LUẬN	39
+TÀI LIỆU THAM KHẢO	40
 
 DANH MỤC TỪ VIẾT TẮT
 Từ viết tắt	Tiếng Anh	Nghĩa tiếng Việt
@@ -184,23 +183,23 @@ JSON	JavaScript Object Notation	Định dạng dữ liệu JSON
 KPI	Key Performance Indicator	Chỉ số đánh giá hiệu quả công việc
 AST	Abstract Syntax Tree	Cây cú pháp trừu tượng
 DANH MỤC HÌNH ẢNH
-Hình 2.1. Quy trình tổng quát của một hệ thống RAG	8
-Hình 2.2. So sánh bi-encoder và cross-encoder	10
-Hình 3.2. Biểu đồ use-case của hệ thống	16
-Hình 3.3. Quy trình lập chỉ mục tài liệu	18
-Hình 3.4. Quy trình xử lý câu hỏi	18
-Hình 3.5. Quy trình xử lý câu hỏi ở chế độ Agent	19
-Hình 3.6. Biểu đồ tuần tự của chức năng hỏi đáp (chế độ RAG cơ bản)	19
-Hình 3.7. Quy trình rà soát mâu thuẫn trên toàn bộ kho tài liệu	20
-Hình 3.8. Giao diện hệ thống sau khi tải lên bộ tài liệu thử nghiệm	27
-Hình 3.9. Hỏi đáp kèm trích dẫn nguồn và đoạn văn gốc	28
-Hình 3.10. Câu hỏi nối tiếp trong hội thoại nhiều lượt	29
-Hình 3.11. Trả lời câu hỏi dựa trên nội dung biểu đồ trong PDF	30
-Hình 3.12. RAG cơ bản và Agent với câu hỏi tổng hợp trên bảng dữ liệu	31
-Hình 3.13. Agent áp dụng quy định để tính kết quả, và từ chối trả lời ngoài phạm vi tài liệu	32
-Hình 3.14. Cảnh báo khi các nguồn mâu thuẫn nhau	33
-Hình 3.15. Trang rà soát mâu thuẫn trên toàn bộ kho tài liệu	34
-Hình 3.16. So sánh các cấu hình truy xuất (Hit@1 và MRR@4)	37
+Hình 2.1. Quy trình tổng quát của một hệ thống RAG	7
+Hình 2.2. So sánh bi-encoder và cross-encoder	9
+Hình 3.2. Biểu đồ use-case của hệ thống	15
+Hình 3.3. Quy trình lập chỉ mục tài liệu	17
+Hình 3.4. Quy trình xử lý câu hỏi	17
+Hình 3.5. Quy trình xử lý câu hỏi ở chế độ Agent	18
+Hình 3.6. Biểu đồ tuần tự của chức năng hỏi đáp (chế độ RAG cơ bản)	18
+Hình 3.7. Quy trình rà soát mâu thuẫn trên toàn bộ kho tài liệu	18
+Hình 3.8. Giao diện hệ thống sau khi tải lên bộ tài liệu thử nghiệm	26
+Hình 3.9. Hỏi đáp kèm trích dẫn nguồn và đoạn văn gốc	27
+Hình 3.10. Câu hỏi nối tiếp trong hội thoại nhiều lượt	28
+Hình 3.11. Trả lời câu hỏi dựa trên nội dung biểu đồ trong PDF	29
+Hình 3.12. RAG cơ bản và Agent với câu hỏi tổng hợp trên bảng dữ liệu	30
+Hình 3.13. Agent áp dụng quy định để tính kết quả, và từ chối trả lời ngoài phạm vi tài liệu	31
+Hình 3.14. Cảnh báo khi các nguồn mâu thuẫn nhau	32
+Hình 3.15. Trang rà soát mâu thuẫn trên toàn bộ kho tài liệu	33
+Hình 3.16. So sánh các cấu hình truy xuất (Hit@1 và MRR@4)	36
 
 DANH MỤC BẢNG BIỂU
 Bảng 1.1. Các yêu cầu chức năng của hệ thống	3
@@ -209,20 +208,20 @@ Bảng 2.1. Các công nghệ và thư viện sử dụng	11
 Bảng 3.1. Các vấn đề kỹ thuật và giải pháp của hệ thống	13
 Bảng 3.2. Đặc tả use-case “Đặt câu hỏi”	16
 Bảng 3.3. Cấu trúc mã nguồn của hệ thống	19
-Bảng 3.4. Các công cụ của agent	22
-Bảng 3.5. Các tham số cấu hình chính của hệ thống	24
+Bảng 3.4. Các công cụ của agent	21
+Bảng 3.5. Các tham số cấu hình chính của hệ thống	23
 Bảng 3.6. Bộ tài liệu thử nghiệm	25
-Bảng 3.7. Các nhóm câu hỏi trong bộ kiểm thử	33
+Bảng 3.7. Các nhóm câu hỏi trong bộ kiểm thử	34
 Bảng 3.8. Kết quả tổng thể của hai chế độ trả lời	34
-Bảng 3.9. Độ chính xác câu trả lời theo nhóm câu hỏi	34
-Bảng 3.10. So sánh các cấu hình truy xuất	35
-Bảng 3.11. Hiệu quả của bước hợp nhất trên phiên bản dữ liệu trước (15 đoạn)	36
+Bảng 3.9. Độ chính xác câu trả lời theo nhóm câu hỏi	35
+Bảng 3.10. So sánh các cấu hình truy xuất	36
+Bảng 3.11. Hiệu quả của bước hợp nhất trên phiên bản dữ liệu trước (15 đoạn)	37
 
 LỜI CẢM ƠN
-Trong quá trình thực tập tốt nghiệp và hoàn thành báo cáo này, em đã nhận được rất nhiều sự quan tâm, giúp đỡ của thầy cô, gia đình và bạn bè. Em xin bày tỏ lòng biết ơn sâu sắc tới [ĐIỀN: học vị, họ tên GVHD], giảng viên Khoa Công nghệ Thông tin, Trường Đại học Điện lực, người đã tận tình hướng dẫn, định hướng và góp ý cho em trong suốt quá trình thực hiện đề tài. Em xin chân thành cảm ơn [ĐIỀN: tên đơn vị thực tập] và [ĐIỀN: họ tên cán bộ hướng dẫn tại đơn vị] đã tạo điều kiện, hỗ trợ em trong thời gian thực tập. Em cũng xin cảm ơn các thầy cô Khoa Công nghệ Thông tin đã truyền đạt cho em những kiến thức nền tảng trong suốt những năm học tập tại trường.
-Xin chân thành cảm ơn các anh, các chị và các bạn học lớp [ĐIỀN] Trường Đại học Điện lực đã luôn động viên, giúp đỡ và nhiệt tình chia sẻ với em những kinh nghiệm học tập, công tác trong suốt khoá học.
+Trong quá trình thực tập tốt nghiệp và hoàn thành báo cáo này, em đã nhận được rất nhiều sự quan tâm, giúp đỡ của thầy cô, gia đình và bạn bè. Em xin bày tỏ lòng biết ơn sâu sắc tới thầy Lê Hoàn, giảng viên Khoa Công nghệ Thông tin, Trường Đại học Điện lực, người đã tận tình hướng dẫn, định hướng và góp ý cho em trong suốt quá trình thực hiện đề tài. Em xin chân thành cảm ơn Công ty Cổ Phần Công Nghệ Nhật Thiên và anh Nguyễn Tiến Minh đã tạo điều kiện, hỗ trợ em trong thời gian thực tập. Em cũng xin cảm ơn các thầy cô Khoa Công nghệ Thông tin đã truyền đạt cho em những kiến thức nền tảng trong suốt những năm học tập tại trường.
+Xin chân thành cảm ơn các anh, các chị và các bạn học lớp D17CNPM4 Trường Đại học Điện lực đã luôn động viên, giúp đỡ và nhiệt tình chia sẻ với em những kinh nghiệm học tập, công tác trong suốt khoá học.
 Và lời cuối cùng, em xin bày tỏ lòng chân thành và biết ơn tới cha mẹ, anh chị, những người trong gia đình và bạn bè đã luôn ở bên cạnh em những lúc khó khăn nhất, giúp em vượt qua khó khăn trong học tập cũng như trong cuộc sống.
-	Hà Nội, ngày [ĐIỀN] tháng [ĐIỀN] năm 2026
+	Hà Nội,ngày 15 tháng 11 năm 2026
 Sinh viên thực hiện
 
 
@@ -662,7 +661,6 @@ Kết quả đạt được
 Qua đề tài, em nắm được quy trình xây dựng một ứng dụng LLM hoàn chỉnh, từ xử lý dữ liệu, truy xuất, sinh câu trả lời tới đánh giá thực nghiệm.
 Hạn chế
 - Dữ liệu thử nghiệm nhỏ (32 câu hỏi, 5 tài liệu, 1 mâu thuẫn được cài sẵn).
-- Phụ thuộc Groq: gói miễn phí giới hạn 200.000 token/ngày; dữ liệu được gửi tới dịch vụ bên ngoài.
 - Chưa hỗ trợ PDF quét và bảng phức tạp trong PDF; LLM chấm điểm có thể bỏ sót lỗi.
 - Phát hiện mâu thuẫn phụ thuộc LLM và chỉ kiểm tra các cặp đoạn gần nhau nhất.
 - Agent chậm hơn RAG cơ bản; truy vấn bảng trên bộ nhớ chưa phù hợp dữ liệu lớn.

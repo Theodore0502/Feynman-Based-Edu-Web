@@ -6,7 +6,7 @@
  * Props/Inputs: Không có.
  */
 
-import React, { useState } from "react";
+import React, { useState, useRef } from "react";
 import { useParams, useNavigate, useSearchParams, Link } from "react-router-dom";
 import { getPersonaById, DEFAULT_PERSONAS } from "@/config/personas.config";
 import { ChatTranscript } from "@/components/stage/ChatTranscript";
@@ -79,14 +79,22 @@ export const FeynmanStageLiveRoom: React.FC = () => {
     }
   };
 
-  const { isListening, toggleListening, isSupported } = useSpeechToText((text) =>
-    setInput((prev) => (prev ? `${prev} ${text}` : text))
-  );
+  const baseSpeechInputRef = useRef("");
+
+  const { isListening, toggleListening, isSupported, stopListening } = useSpeechToText((text) => {
+    const base = baseSpeechInputRef.current;
+    const clean = text.trim();
+    if (!clean) return;
+    setInput(base ? `${base} ${clean}` : clean);
+  });
 
   // Khi bắt đầu nói qua micro, dừng ngay lập tức âm thanh TTS để tránh xung đột
   const handleToggleListening = () => {
     if (isSpeaking) {
       stop();
+    }
+    if (!isListening) {
+      baseSpeechInputRef.current = input.trim();
     }
     toggleListening();
   };
@@ -95,8 +103,12 @@ export const FeynmanStageLiveRoom: React.FC = () => {
     if (e) e.preventDefault();
     if (!input.trim() || isStreaming) return;
 
+    if (isListening) {
+      stopListening();
+    }
     const userText = input.trim();
     setInput("");
+    baseSpeechInputRef.current = "";
     setIsStreaming(true);
 
     // Ghi nhận bài giảng đang học (IN_PROGRESS) cho user hiện tại trong JSON state

@@ -248,15 +248,15 @@ export const AboutPage: React.FC = () => {
           <div className="p-4 rounded-2xl bg-[#F8FAFD] border border-[#E2EAFD] space-y-2 text-center">
             <img
               src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80"
-              alt="Shark Tuấn"
-              className="w-16 h-16 rounded-2xl object-cover mx-auto ring-2 ring-[#F8C471]"
+              alt="Thầy Tuấn"
+              className="w-16 h-16 rounded-2xl object-cover mx-auto ring-2 ring-[#F59E0B]"
             />
-            <h4 className="text-sm font-extrabold text-slate-800">Shark Tuấn (42 tuổi)</h4>
+            <h4 className="text-sm font-extrabold text-slate-800">Thầy Tuấn (45 tuổi)</h4>
             <span className="inline-block text-[10px] font-bold px-2 py-0.5 rounded-full bg-amber-50 text-amber-700 border border-amber-200">
-              Phản Biện Sắc Bén
+              Boss Cuối - Giảng Viên IT
             </span>
             <p className="text-xs text-slate-500 line-clamp-3">
-              Nhà đầu tư thực tế, ghét nghe thuật ngữ tung hỏa mù, vặn vẹo thẳng vào lỗ hổng logic.
+              Chuyên gia hệ thống 20 năm kinh nghiệm, hỏi thẳng bản chất cơ chế bên dưới và kỹ thuật tối ưu thực chiến.
             </p>
           </div>
         </div>

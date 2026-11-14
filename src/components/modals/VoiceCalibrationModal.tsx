@@ -12,7 +12,7 @@ import { useSpeechToText } from "@/hooks/useSpeechToText";
 export const VoiceCalibrationModal: React.FC = () => {
   const { activeModal, closeModal } = useModalStore();
   const [testText, setTestText] = useState("");
-  const { isListening, toggleListening, isSupported } = useSpeechToText((text) => setTestText(text));
+  const { isListening, toggleListening, isSupported, stopListening } = useSpeechToText((text) => setTestText(text));
 
   // Trạng thái Web Audio API VU Meter
   const [volumeLevel, setVolumeLevel] = useState<number>(0); // 0 - 100
@@ -28,6 +28,7 @@ export const VoiceCalibrationModal: React.FC = () => {
   useEffect(() => {
     if (!isOpen) {
       stopAudioMonitoring();
+      if (isListening) stopListening();
       return;
     }
 
@@ -35,8 +36,9 @@ export const VoiceCalibrationModal: React.FC = () => {
 
     return () => {
       stopAudioMonitoring();
+      if (isListening) stopListening();
     };
-  }, [isOpen]);
+  }, [isOpen, isListening, stopListening]);
 
   const startAudioMonitoring = async () => {
     try {

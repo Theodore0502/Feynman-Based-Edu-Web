@@ -674,7 +674,7 @@ export function buildLectureContent(
     plainMeaning: `Trường hợp hệ thống gặp dữ liệu dị biệt hoặc điều kiện biên khiến các giả định thông thường không còn đúng.`,
     trapWarning: `90% người học bỏ qua bước kiểm tra điều kiện này, dẫn đến thuật ngữ bị sai lệch hoàn toàn khi áp dụng thực tế.`,
     analogy: `Giống như một cây cầu chịu tải 10 tấn, nếu có xe 10.01 tấn đi qua thì cơ chế an toàn sẽ phản ứng thế nào.`,
-    socraticTip: `Shark Tuấn rất thích vặn vào điểm này để xem bạn có hiểu giới hạn thực tế của giải pháp không!`,
+    socraticTip: `Thầy Tuấn rất thích vặn vào điểm này để xem bạn có hiểu bản chất và kỹ thuật tối ưu thực tế không!`,
   };
 
   const starId2 = "nuance-star-2";

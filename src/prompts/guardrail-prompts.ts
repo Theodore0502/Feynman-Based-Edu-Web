@@ -149,7 +149,7 @@ export function getPersonaGuardrailReaction(
   }
 
   if (personaId === "investor") {
-    return "Giao tiếp thiếu chuẩn mực văn minh và dùng ngôn từ phi văn hóa. Tôi từ chối lắng nghe câu trả lời này.";
+    return "Cách trình bày thiếu nghiêm túc và vi phạm chuẩn mực học thuật chuyên nghiệp. Tôi yêu cầu em chấn chỉnh thái độ trước khi tiếp tục thảo luận kỹ thuật.";
   }
 
   return "Giao tiếp thiếu chuẩn mực văn minh và vi phạm quy chuẩn an toàn. Câu trả lời này bị loại trực tiếp.";

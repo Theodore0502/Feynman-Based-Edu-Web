@@ -24,7 +24,7 @@ const AGENT_OPTIONS = [
   { id: "child_10yo", name: "Bé Bắp (10 tuổi)", badgeColor: "bg-rose-100 text-rose-800 border-rose-200" },
   { id: "non_tech", name: "Chị Mai (Nhân sự)", badgeColor: "bg-blue-100 text-blue-800 border-blue-200" },
   { id: "farmer", name: "Bác Năm (Nông dân)", badgeColor: "bg-emerald-100 text-emerald-800 border-emerald-200" },
-  { id: "investor", name: "Shark Tuấn (Nhà đầu tư)", badgeColor: "bg-amber-100 text-amber-800 border-amber-200" },
+  { id: "investor", name: "Thầy Tuấn (Giảng viên IT)", badgeColor: "bg-amber-100 text-amber-800 border-amber-200" },
 ];
 
 export const AdminQuickDrillStudio: React.FC = () => {
@@ -332,10 +332,10 @@ export const AdminQuickDrillStudio: React.FC = () => {
 
           <div className="p-3 bg-amber-50/70 rounded-2xl border border-amber-100">
             <span className="text-[10px] font-black uppercase tracking-wider text-amber-700 block">
-              Shark Tuấn (Đầu tư)
+              Thầy Tuấn (Giảng viên IT)
             </span>
             <span className="text-lg font-black text-amber-900">{stats.tuanCount} câu</span>
-            <span className="text-[10px] text-amber-600 block">Sắc bén & Chống buzzwords</span>
+            <span className="text-[10px] text-amber-600 block">Boss Cuối & Tối ưu hệ thống</span>
           </div>
         </div>
       </div>
@@ -649,7 +649,7 @@ export const AdminQuickDrillStudio: React.FC = () => {
                     <option value="child_10yo">Bé Bắp (10 tuổi - ELI5)</option>
                     <option value="non_tech">Chị Mai (Nhân sự - Trái ngành)</option>
                     <option value="farmer">Bác Năm (Nông dân miền Tây)</option>
-                    <option value="investor">Shark Tuấn (Nhà đầu tư sắc bén)</option>
+                    <option value="investor">Thầy Tuấn (Giảng viên IT - Boss Cuối)</option>
                   </select>
                 </div>
 

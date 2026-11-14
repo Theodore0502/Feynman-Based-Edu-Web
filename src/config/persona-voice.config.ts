@@ -1,7 +1,7 @@
 /**
  * File: src/config/persona-voice.config.ts
  * Purpose: Cấu hình thông số âm thanh (Voice Profile: pitch, rate, lang) cho từng Persona AI.
- * Hỗ trợ tạo sự khác biệt rõ rệt về âm sắc giữa các nhân vật (Bé Bắp, Chị Mai, Bác Năm, Shark Tuấn).
+ * Hỗ trợ tạo sự khác biệt rõ rệt về âm sắc giữa các nhân vật (Bé Bắp, Chị Mai, Bác Năm, Thầy Tuấn).
  */
 
 export interface PersonaVoiceProfile {
@@ -43,7 +43,7 @@ export const DEFAULT_PERSONA_VOICES: Record<string, PersonaVoiceProfile> = {
     gender: "male",
   },
 
-  // 4. Shark Tuấn (42 tuổi): Giọng nam dứt khoát, điềm tĩnh, tốc độ hơi nhanh, sắc bén
+  // 4. Thầy Tuấn (45 tuổi): Giảng viên IT lão luyện, giọng nam dứt khoát, điềm đạm, chuẩn mực kỹ sư
   investor: {
     pitch: 0.92,
     rate: 1.12,

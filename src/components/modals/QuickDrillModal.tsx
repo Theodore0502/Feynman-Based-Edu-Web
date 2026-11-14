@@ -2,7 +2,7 @@
  * File: src/components/modals/QuickDrillModal.tsx
  * Mục đích: Popup Thử Thách 60 Giây (Quick Drill Flashcards) kết nối trực tiếp với Ngân hàng 400 câu hỏi.
  * Thành phần chính:
- *   - Lựa chọn 4 Persona AI (Bé Bắp, Chị Mai, Bác Năm, Shark Tuấn).
+ *   - Lựa chọn 4 Persona AI (Bé Bắp, Chị Mai, Bác Năm, Thầy Tuấn).
  *   - Lấy ngẫu nhiên câu hỏi từ ngân hàng 100 câu của Persona đó.
  *   - Đếm ngược theo thời gian khởi tạo được Admin cấu hình (30s, 45s, 60s, 90s).
  *   - Kiểm tra bẫy thuật ngữ cấm (Jargon detection) và chấm điểm phản xạ bình dân hóa.

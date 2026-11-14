@@ -1,7 +1,7 @@
 /**
  * File: src/pages/StageSetup.tsx
  * Mục đích: Giao diện Trang Luyện Tập (/stage/new) - Thiết kế Layout 1:1 Khớp Height Màn Hình:
- *   - BÊN TRÁI (50%): Chat đối thoại thời gian thực với Khán Giả AI (Bé Bắp, Chị Mai, Bác Năm, Shark Tuấn)
+ *   - BÊN TRÁI (50%): Chat đối thoại thời gian thực với Khán Giả AI (Bé Bắp, Chị Mai, Bác Năm, Thầy Tuấn)
  *     kèm tính năng Chat văn bản + Voice thu âm cố định dưới đáy (không cần scroll).
  *   - BÊN PHẢI (50%): Nội dung kiến thức nguyên bản (Raw Knowledge) với Tiêu đề bài học cố định ở trên,
  *     chỉ có vùng nội dung cuộn độc lập.
@@ -13,7 +13,7 @@ import React, { useState, useEffect, useMemo, useRef } from "react";
 import { useNavigate, useSearchParams, Link } from "react-router-dom";
 import { getAllPersonas, type PersonaDefinition } from "@/config/personas.config";
 import { SupabaseService } from "@/lib/services/supabase-service";
-import { GeminiCurriculumService } from "@/lib/services/gemini-service";
+import { GeminiCurriculumService, buildPersonaFallbackReply } from "@/lib/services/gemini-service";
 import { useSpeechToText } from "@/hooks/useSpeechToText";
 import { VoiceRecorderButton } from "@/components/shared/VoiceRecorderButton";
 import { useAuthStore } from "@/hooks/useAuthStore";
@@ -78,11 +78,24 @@ export const StageSetup: React.FC = () => {
   const messagesEndRef = useRef<HTMLDivElement>(null);
 
   // Hook nhận diện giọng nói (Voice to text)
-  const { isListening, toggleListening, isSupported } = useSpeechToText(
+  const baseSpeechInputRef = useRef("");
+
+  const { isListening, toggleListening, isSupported, stopListening } = useSpeechToText(
     (spokenText) => {
-      setInputValue((prev) => (prev ? `${prev} ${spokenText}` : spokenText));
+      const base = baseSpeechInputRef.current;
+      const clean = spokenText.trim();
+      if (!clean) return;
+      setInputValue(base ? `${base} ${clean}` : clean);
     }
   );
+
+  const handleToggleListening = () => {
+    if (!isListening) {
+      // Khi chuẩn bị ghi âm, lưu lại nội dung đang có trong input để nối tiếp (không bị lặp từ)
+      baseSpeechInputRef.current = inputValue.trim();
+    }
+    toggleListening();
+  };
 
   // State Thanh Tra Thuật Ngữ Cố Định Ở Đáy (Docked Inspector Bar)
   const [hoveredAnnotationId, setHoveredAnnotationId] = useState<string | null>(null);
@@ -115,7 +128,7 @@ export const StageSetup: React.FC = () => {
     } else if (currentPersona.id === "farmer") {
       greeting = `Bác Năm chào cháu nghe! Cả đời bác gắn bó với ruộng đồng sông nước miền Tây, nghe người ta nói về "${lectureData.topic.title}" lạ tai quá. Cháu giảng giải mộc mạc xem nó giống gieo mạ hay dẫn nước vô ruộng thế nào cho bác hiểu với nghen!`;
     } else if (currentPersona.id === "investor") {
-      greeting = `Chào bạn, tôi là Tuấn. Tôi muốn nghe bạn trình bày về "${lectureData.topic.title}". Hãy đi thẳng vào bản chất cốt lõi và cơ chế vận hành thực tế. Cắt bớt buzzword đi, giải thích ngắn gọn xem nào!`;
+      greeting = `Chào bạn, tôi là Thầy Tuấn. Tôi sẽ đóng vai trò phản biện bạn về bài học "${lectureData.topic.title}". Tôi không cần bạn đọc lại định nghĩa sách vở. Hãy giải thích thẳng vào bản chất cơ chế vận hành bên dưới, và trong thực tế khi gặp bài toán tải cao thì kỹ thuật tối ưu ở đây là gì? Trình bày ngắn gọn, mạch lạc xem nào!`;
     } else {
       greeting = `Chào bạn! Mình đang lắng nghe bạn giảng giải về "${lectureData.topic.title}". Hãy giải thích thật đơn giản theo phương pháp Feynman nhé!`;
     }
@@ -142,8 +155,12 @@ export const StageSetup: React.FC = () => {
     if (e) e.preventDefault();
     if (!inputValue.trim() || isSending || !currentPersona) return;
 
+    if (isListening) {
+      stopListening();
+    }
     const userText = inputValue.trim();
     setInputValue("");
+    baseSpeechInputRef.current = "";
 
     const userMsg: PracticeChatMessage = {
       id: `user-${Date.now()}`,
@@ -202,11 +219,12 @@ export const StageSetup: React.FC = () => {
       });
     } catch (err: any) {
       console.warn("Lỗi đối thoại AI Practice:", err);
-      // Fallback câu hỏi Socratic nhẹ nhàng
-      const fallbackReply =
-        currentPersona.id === "child_10yo"
-          ? "Dạ chú ơi, chú nói từ đó con chưa tưởng tượng ra được. Chú ví dụ như một món đồ chơi hay cái bánh được không chú?"
-          : "Mình hiểu ý bạn rồi, nhưng cơ chế thực tế này diễn ra như thế nào trong đời sống vậy bạn?";
+      // Fallback câu hỏi Socratic chuẩn xác theo đúng Persona
+      const fallbackReply = buildPersonaFallbackReply(
+        currentPersona,
+        userText,
+        lectureData.topic.title
+      );
 
       setMessages((prev) => [
         ...prev,
@@ -327,7 +345,7 @@ export const StageSetup: React.FC = () => {
               </div>
             </div>
 
-            {/* Persona Switcher Pills (Bé Bắp, Chị Mai, Bác Năm, Shark Tuấn) */}
+            {/* Persona Switcher Pills (Bé Bắp, Chị Mai, Bác Năm, Thầy Tuấn) */}
             <div className="flex items-center gap-1.5 overflow-x-auto pb-0.5 scrollbar-none pt-0.5">
               <span className="text-[11px] font-bold text-slate-400 shrink-0 mr-1">
                 Đổi người nghe:
@@ -429,7 +447,7 @@ export const StageSetup: React.FC = () => {
             {/* Nút thu âm giọng nói trực tiếp */}
             <VoiceRecorderButton
               isListening={isListening}
-              onToggle={toggleListening}
+              onToggle={handleToggleListening}
               isSupported={isSupported}
             />
 
