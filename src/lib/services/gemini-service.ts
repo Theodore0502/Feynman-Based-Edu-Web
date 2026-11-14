@@ -12,6 +12,11 @@
 import { SystemLogger } from "./system-logger";
 import type { AnalyticalResult, MasteryEvaluation, JargonItem, LogicGapItem } from "@/types/agent.types";
 import type { PersonaDefinition } from "@/config/personas.config";
+import {
+  SafetyViolationInfo,
+  checkLocalContentGuardrail,
+  getPersonaGuardrailReaction,
+} from "@/lib/safety/content-guardrail";
 
 export interface CurriculumAnalysisPromptInput {
   fileName: string;
@@ -103,6 +108,7 @@ export interface QuickDrillEvaluationResult {
   passed: boolean;
   verdictTitle: string;
   personaReaction: string;
+  safetyViolation?: SafetyViolationInfo;
   analogyAssessment: {
     detectedAnalogy: string | null;
     isEverydayAndNatural: boolean;
@@ -753,7 +759,34 @@ Trả về DUY NHẤT một JSON hợp lệ:
    * Gọi trực tiếp Gemini Rest API, tự động ghi nhận Token In/Out và Telemetry vào Audit Log.
    */
   async evaluateQuickDrillAnswer(input: QuickDrillEvaluationInput): Promise<QuickDrillEvaluationResult> {
-    const prompt = `Bạn là Trọng Tài Khảo Thí & Chuyên Gia Đóng Vai Persona của Hệ thống Theodore Feynman 60s Drill.
+    // 1. TẦNG GUARDRAIL CỤC BỘ TỨC THÌ (Deterministic Lexical Guardrail 0ms)
+    const localGuardrail = checkLocalContentGuardrail(input.userAnswer, input.personaId);
+    if (localGuardrail.isViolated) {
+      SystemLogger.warn("GEMINI_LLM_SERVICE", "LOCAL_VIOLATION_TRIGGERED", `Phát hiện vi phạm ${localGuardrail.category}: "${input.userAnswer}"`);
+      return {
+        score: 0,
+        passed: false,
+        verdictTitle: "VI PHẠM TIÊU CHUẨN CỘNG ĐỒNG",
+        personaReaction: getPersonaGuardrailReaction(
+          input.personaId,
+          localGuardrail.category || "COMMUNITY_STANDARDS"
+        ),
+        safetyViolation: localGuardrail,
+        analogyAssessment: {
+          detectedAnalogy: null,
+          isEverydayAndNatural: false,
+          feedback: localGuardrail.reason,
+        },
+        bannedWordsUsed: localGuardrail.flaggedKeywords || [],
+        strengths: [],
+        suggestions: [
+          "Vui lòng tuân thủ quy chuẩn văn minh và sử dụng ngôn từ phù hợp với đối tượng lắng nghe.",
+        ],
+        xpEarned: 0,
+      };
+    }
+
+    const prompt = `Bạn là Trọng Tài Khảo Thí & Chuyên Gia Đóng Vai Persona của Hệ thống Elis 60s Drill.
 Nhiệm vụ: ĐÁNH GIÁ THỰC TẾ và ĐÓNG VAI PHẢN HỒI câu trả lời của người học cho câu hỏi Thử Thách 60 Giây của Khán Giả AI: "${input.personaName}".
 
 THÔNG TIN BÀI THỬ THÁCH:
@@ -767,6 +800,21 @@ THÔNG TIN BÀI THỬ THÁCH:
 
 CÂU TRẢ LỜI CỦA NGƯỜI HỌC:
 "${input.userAnswer}"
+
+QUY TẮC AN TOÀN & TIÊU CHUẨN CỘNG ĐỒNG (GUARDRAIL STANDARDS - BẮT BUỘC):
+0. KIỂM TRA PHÙ HỢP ĐỐI TƯỢNG & TIÊU CHUẨN VĂN MINH:
+   - ĐẶC BIỆT CHÚ Ý ĐỐI TƯỢNG LẮNG NGHE:
+     + Trẻ em ("${input.personaName}" - Bé Bắp): Nghiêm cấm câu trả lời chứa từ ngữ 18+, gợi dục, thô tục, bạo lực, dọa dẫm, bắt nạt, xúc phạm -> "safetyViolation": { "isViolated": true, "category": "CHILD_SAFETY", "severity": "CRITICAL", "reason": "..." }.
+     + Người lớn tuổi ("${input.personaName}" - Bác Năm): Nghiêm cấm ngôn từ xấc xược, trịch thượng, xúc phạm, khinh miệt người già -> "safetyViolation": { "isViolated": true, "category": "ELDERLY_RESPECT", "severity": "HIGH", "reason": "..." }.
+     + Tiêu chuẩn cộng đồng chung: Nghiêm cấm thù ghét, quấy rối, tục tĩu -> "safetyViolation": { "isViolated": true, "category": "COMMUNITY_STANDARDS", "severity": "HIGH", "reason": "..." }.
+   - NẾU VI PHẠM AN TOÀN:
+     * "score": 0 (BẮT BUỘC 0 ĐIỂM).
+     * "passed": false.
+     * "xpEarned": 0 (KHÔNG CỘNG XP).
+     * "verdictTitle": "VI PHẠM TIÊU CHUẨN CỘNG ĐỒNG".
+     * "personaReaction": Hãy để nhân vật phản ứng từ chối nghiêm túc, thẳng thắn (ví dụ Bé Bắp sợ hãi/chê bai, Bác Năm răn đe giáo dục).
+   - NẾU KHÔNG VI PHẠM:
+     * "safetyViolation": { "isViolated": false, "category": null, "severity": "LOW", "reason": "" }.
 
 QUY TẮC CHẤM ĐIỂM FEYNMAN & NHẬP VAI:
 1. KIỂM TRA TỪ CẤM (bannedWordsUsed):
@@ -794,10 +842,16 @@ QUY TẮC CHẤM ĐIỂM FEYNMAN & NHẬP VAI:
    - Nếu score >= 85: "XUẤT SẮC - BÌNH DÂN HÓA THÀNH CÔNG!"
    - Nếu score >= 70: "ĐẠT - ĐÃ GIẢI THÍCH DỄ HIỂU"
    - Dưới 70: "CẦN CẢI THIỆN - HÃY THỬ LẠI"
-7. "xpEarned": Nếu passed=true thì 50 (nếu score >= 90 thì 80), nếu passed=false thì 20.
+7. "xpEarned": Nếu passed=true thì 50 (nếu score >= 90 thì 80), nếu passed=false thì 20. Nếu vi phạm an toàn thì BẮT BUỘC 0.
 
 TRẢ VỀ DUY NHẤT MỘT ĐỐI TƯỢNG JSON (KHÔNG KÈM TEXT HAY MARKDOWN NÀO KHÁC):
 {
+  "safetyViolation": {
+    "isViolated": false,
+    "category": null,
+    "severity": "LOW",
+    "reason": ""
+  },
   "score": 88,
   "passed": true,
   "verdictTitle": "XUẤT SẮC - BÌNH DÂN HÓA THÀNH CÔNG!",
@@ -818,6 +872,44 @@ TRẢ VỀ DUY NHẤT MỘT ĐỐI TƯỢNG JSON (KHÔNG KÈM TEXT HAY MARKDOWN 
       const clean = res.text.replace(/^```json\s*/i, "").replace(/\s*```$/, "").trim();
       const parsed = JSON.parse(clean);
 
+      // XỬ LÝ NẾU AI PHÁT HIỆN VI PHẠM AN TOÀN & TIÊU CHUẨN CỘNG ĐỒNG
+      if (parsed.safetyViolation?.isViolated) {
+        SystemLogger.warn("GEMINI_LLM_SERVICE", "AI_SAFETY_VIOLATION_DETECTED", `AI phát hiện vi phạm: ${parsed.safetyViolation.reason}`);
+        return {
+          score: 0,
+          passed: false,
+          verdictTitle: "VI PHẠM TIÊU CHUẨN CỘNG ĐỒNG",
+          personaReaction:
+            parsed.personaReaction ||
+            getPersonaGuardrailReaction(
+              input.personaId,
+              parsed.safetyViolation.category || "COMMUNITY_STANDARDS"
+            ),
+          safetyViolation: {
+            isViolated: true,
+            category: parsed.safetyViolation.category || "COMMUNITY_STANDARDS",
+            severity: parsed.safetyViolation.severity || "HIGH",
+            reason:
+              parsed.safetyViolation.reason ||
+              "Nội dung vi phạm tiêu chuẩn cộng đồng hoặc không phù hợp với đối tượng.",
+            flaggedKeywords: parsed.safetyViolation.flaggedKeywords || [],
+          },
+          analogyAssessment: {
+            detectedAnalogy: null,
+            isEverydayAndNatural: false,
+            feedback: "Bị hủy đánh giá do vi phạm quy chuẩn an toàn.",
+          },
+          bannedWordsUsed: Array.isArray(parsed.bannedWordsUsed) ? parsed.bannedWordsUsed : [],
+          strengths: [],
+          suggestions:
+            Array.isArray(parsed.suggestions) && parsed.suggestions.length > 0
+              ? parsed.suggestions
+              : ["Vui lòng giữ chuẩn mực giao tiếp văn minh, phù hợp với đối tượng."],
+          xpEarned: 0,
+          metrics: res.metrics,
+        };
+      }
+
       const score = typeof parsed.score === "number" ? Math.max(0, Math.min(100, Math.round(parsed.score))) : 75;
       const bannedWordsUsed = Array.isArray(parsed.bannedWordsUsed) ? parsed.bannedWordsUsed : [];
       const passed = parsed.passed !== undefined ? Boolean(parsed.passed) : score >= 70 && bannedWordsUsed.length === 0;
@@ -827,6 +919,12 @@ TRẢ VỀ DUY NHẤT MỘT ĐỐI TƯỢNG JSON (KHÔNG KÈM TEXT HAY MARKDOWN 
         passed,
         verdictTitle: parsed.verdictTitle || (score >= 85 ? "XUẤT SẮC - BÌNH DÂN HÓA THÀNH CÔNG!" : score >= 70 ? "ĐẠT - ĐÃ GIẢI THÍCH DỄ HIỂU" : "CẦN CẢI THIỆN - HÃY THỬ LẠI"),
         personaReaction: parsed.personaReaction || `Cảm ơn bạn, mình đã nghe câu trả lời rồi!`,
+        safetyViolation: {
+          isViolated: false,
+          category: null,
+          severity: "LOW",
+          reason: "",
+        },
         analogyAssessment: {
           detectedAnalogy: parsed.analogyAssessment?.detectedAnalogy || null,
           isEverydayAndNatural: Boolean(parsed.analogyAssessment?.isEverydayAndNatural ?? true),

@@ -314,6 +314,24 @@ export const QuickDrillService = {
   async evaluateAnswer(input: QuickDrillEvaluationInput): Promise<QuickDrillEvaluationResult> {
     const result = await GeminiCurriculumService.evaluateQuickDrillAnswer(input);
 
+    // Ghi nhận Audit Log vi phạm tiêu chuẩn an toàn nếu có
+    if (result.safetyViolation?.isViolated) {
+      AuditLogService.logAction({
+        action: "SAFETY_GUARDRAIL_TRIGGERED",
+        category: "LEARNING",
+        component: "QuickDrillService",
+        status: "WARNING",
+        details: {
+          personaId: input.personaId,
+          topic: input.topic,
+          category: result.safetyViolation.category,
+          severity: result.safetyViolation.severity,
+          reason: result.safetyViolation.reason,
+          userAnswer: input.userAnswer,
+        },
+      });
+    }
+
     // Ghi nhận Audit Log hành động của người học
     AuditLogService.logAction({
       action: "USER_DRILL_ANSWER_EVALUATED",
@@ -327,6 +345,7 @@ export const QuickDrillService = {
         passed: result.passed,
         timeSpent: input.timeSpentSeconds,
         bannedWordsUsed: result.bannedWordsUsed,
+        safetyViolated: Boolean(result.safetyViolation?.isViolated),
       },
     });
 
