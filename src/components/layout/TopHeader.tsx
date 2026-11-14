@@ -40,7 +40,8 @@ export const TopHeader: React.FC<TopHeaderProps> = () => {
 
   const { openModal } = useModalStore();
   const { user, switchRole, logout } = useAuthStore();
-  const { streakCount, currentLevel } = useGamificationStore();
+  const { streakCount, currentLevel, totalXp, getLevelDetails } = useGamificationStore();
+  const levelInfo = getLevelDetails();
 
   const [showUserMenu, setShowUserMenu] = useState(false);
   const isAdmin = user?.role === "admin";
@@ -159,11 +160,26 @@ export const TopHeader: React.FC<TopHeaderProps> = () => {
         <button
           onClick={() => openModal("QUICK_DRILL")}
           className="flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-xl bg-[#FFF9EE] border border-[#FDECD2] text-xs font-bold text-[#E68A00] hover:bg-[#FDF3D5] transition-all cursor-pointer shadow-2xs"
-          title="Thử thách ôn tập nhanh 60 giây (SM-2)"
+          title="Thử thách ôn tập nhanh 60 giây"
         >
           <Zap className="w-3.5 h-3.5 fill-[#E68A00]" />
           <span className="hidden md:inline">Thử Thách</span>
         </button>
+
+        {/* Thanh EXP & Cấp độ người dùng */}
+        <div
+          className="hidden lg:flex items-center gap-2 px-2.5 py-1.5 rounded-xl bg-slate-50 border border-slate-200/80 text-xs shadow-2xs cursor-default"
+          title={`Cấp ${levelInfo.level}: ${levelInfo.title} • ${totalXp}/${levelInfo.nextLevelXp} XP (${levelInfo.progressPercent}%)`}
+        >
+          <span className="font-black text-purple-700 text-[11px] shrink-0">Lv.{levelInfo.level}</span>
+          <div className="w-16 h-1.5 bg-slate-200 rounded-full overflow-hidden shrink-0">
+            <div
+              className="h-full bg-linear-to-r from-purple-500 via-indigo-500 to-amber-500 rounded-full transition-all duration-500"
+              style={{ width: `${levelInfo.progressPercent}%` }}
+            />
+          </div>
+          <span className="text-[10px] font-bold text-slate-500 shrink-0">{totalXp} XP</span>
+        </div>
 
         {/* Huy hiệu ngọn lửa Streak */}
         <div

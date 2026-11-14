@@ -42,6 +42,8 @@ import { toast } from "sonner";
 
 export const QuickDrillModal: React.FC = () => {
   const { activeModal, closeModal } = useModalStore();
+  const { totalXp, getLevelDetails } = useGamificationStore();
+  const levelInfo = getLevelDetails();
 
   const [selectedPersonaId, setSelectedPersonaId] = useState<string>("child_10yo");
   const [currentQuestion, setCurrentQuestion] = useState<PersonaDrillQuestion | null>(null);
@@ -516,7 +518,7 @@ export const QuickDrillModal: React.FC = () => {
                 <div className="flex items-center gap-2">
                   <span className="w-2.5 h-2.5 rounded-full bg-purple-600 animate-pulse" />
                   <h4 className="text-xs font-black uppercase text-slate-800 tracking-wider">
-                    Thẩm Định Phản Xạ Feynman
+                    Thẩm Định Phản Xạ
                   </h4>
                 </div>
                 <button
@@ -559,6 +561,24 @@ export const QuickDrillModal: React.FC = () => {
                     <span className="text-xs font-bold text-slate-600">
                       Tốc độ: {timeSpent}s / {totalTime}s
                     </span>
+                  </div>
+                </div>
+
+                {/* Level & EXP Progress Bar */}
+                <div className="p-3.5 rounded-2xl bg-white border border-slate-200/90 shadow-2xs space-y-2">
+                  <div className="flex items-center justify-between text-xs">
+                    <span className="font-bold text-slate-800">
+                      Cấp {levelInfo.level}: <span className="text-purple-700">{levelInfo.title}</span>
+                    </span>
+                    <span className="text-[11px] font-bold text-slate-500">
+                      {totalXp} / {levelInfo.nextLevelXp} XP ({levelInfo.progressPercent}%)
+                    </span>
+                  </div>
+                  <div className="w-full h-2 bg-slate-100 rounded-full overflow-hidden">
+                    <div
+                      className="h-full bg-linear-to-r from-purple-500 via-indigo-500 to-amber-500 rounded-full transition-all duration-700"
+                      style={{ width: `${levelInfo.progressPercent}%` }}
+                    />
                   </div>
                 </div>
 
