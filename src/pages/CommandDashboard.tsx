@@ -169,14 +169,14 @@ export const CommandDashboard: React.FC = () => {
       <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
         <div className="p-5 rounded-2xl bg-white border border-[#E8EEF8] shadow-subtle hover:border-[#8299E0]/40 transition-all flex flex-col justify-between">
           <div className="flex items-center justify-between">
-            <span className="text-xs font-semibold uppercase tracking-wider text-slate-400">Phiên Đã Giảng</span>
+            <span className="text-xs font-semibold uppercase tracking-wider text-slate-400">Số Lần Luyện Tập</span>
             <span className="px-2 py-0.5 rounded-full text-[10px] font-semibold bg-[#EEF2FC] text-[#5066A1]">
-              Học tập
+              Luyện tập
             </span>
           </div>
           <div className="mt-3">
             <div className="text-3xl font-black text-slate-800 tracking-tight">{sessions.length}</div>
-            <p className="mt-1 text-xs text-slate-400 font-medium">Phiên rèn luyện phản xạ hoàn tất</p>
+            <p className="mt-1 text-xs text-slate-400 font-medium">Lượt thực hành phản xạ hoàn tất</p>
           </div>
         </div>
 
