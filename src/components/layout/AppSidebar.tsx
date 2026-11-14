@@ -74,15 +74,15 @@ export const AppSidebar: React.FC = () => {
   return (
     <aside
       className={cn(
-        "bg-white/90 backdrop-blur-md border-r border-[#E8EEF8] flex flex-col justify-between shrink-0 h-screen sticky top-0 overflow-y-auto overflow-x-hidden scrollbar-none z-30 transition-all duration-300 ease-out px-2 py-4",
+        "bg-white/90 backdrop-blur-md border-r border-[#E8EEF8] flex flex-col shrink-0 h-screen sticky top-0 overflow-hidden z-30 transition-all duration-300 ease-out px-2 py-3.5",
         isCollapsed ? "w-[58px]" : "w-[208px]"
       )}
     >
-      {/* Brand Logo & Name */}
-      <div>
+      {/* 1. KHỐI CỐ ĐỊNH TRÊN CÙNG: Logo & Tên thương hiệu + Nút Thu gọn / Phóng to (Không bao giờ cuộn) */}
+      <div className="shrink-0 pb-1">
         <Link
           to="/about"
-          className="flex items-center justify-center w-full h-10 mb-4 group transition-all overflow-hidden whitespace-nowrap"
+          className="flex items-center justify-center w-full h-10 group transition-all overflow-hidden whitespace-nowrap"
           title="Khám phá triết lý học tập"
         >
           <div className="w-9 h-9 flex items-center justify-center shrink-0 transition-transform duration-300 group-hover:scale-105">
@@ -101,6 +101,45 @@ export const AppSidebar: React.FC = () => {
           </span>
         </Link>
 
+        {/* Nút Thu gọn / Phóng to đặt ngay dưới Logo và chữ */}
+        <div className="relative my-2 flex items-center justify-center">
+          <div className="absolute inset-0 flex items-center">
+            <div className="w-full border-t border-[#E8EEF8]" />
+          </div>
+          <button
+            onClick={toggleCollapse}
+            className={cn(
+              "relative z-10 bg-white hover:bg-[#EEF2FC] border border-[#E8EEF8] hover:border-[#8299E0] text-slate-500 hover:text-[#5066A1] shadow-2xs transition-all duration-300 cursor-pointer group flex items-center justify-center overflow-hidden",
+              isCollapsed
+                ? "w-6 h-6 rounded-full"
+                : "px-2.5 py-0.5 rounded-full gap-1"
+            )}
+            title={isCollapsed ? "Phóng to thanh điều hướng" : "Thu gọn thanh điều hướng"}
+            aria-label={isCollapsed ? "Phóng to thanh điều hướng" : "Thu gọn thanh điều hướng"}
+          >
+            {isCollapsed ? (
+              <ChevronRight className="w-3.5 h-3.5 text-slate-400 group-hover:text-[#7286D3] transition-transform group-hover:translate-x-0.5" />
+            ) : (
+              <>
+                <ChevronLeft className="w-3.5 h-3.5 text-slate-400 group-hover:text-[#7286D3] transition-transform group-hover:-translate-x-0.5" />
+                <span
+                  className={cn(
+                    "text-[10px] font-bold uppercase tracking-wider text-slate-400 group-hover:text-[#5066A1] whitespace-nowrap overflow-hidden transition-all ease-out",
+                    isCollapsed
+                      ? "opacity-0 max-w-0 pointer-events-none duration-100 delay-0"
+                      : "opacity-100 max-w-[80px] delay-150 duration-200"
+                  )}
+                >
+                  Thu gọn
+                </span>
+              </>
+            )}
+          </button>
+        </div>
+      </div>
+
+      {/* 2. KHỐI CUỘN ĐỘC LẬP: Các dòng menu và nút thao tác khác cuộn mượt mà */}
+      <div className="flex-1 overflow-y-auto overflow-x-hidden scrollbar-thin pr-0.5 space-y-3">
         {/* Navigation Items */}
         <nav className="space-y-1">
           {LEARNER_NAVIGATION.map((item) => {
@@ -282,48 +321,9 @@ export const AppSidebar: React.FC = () => {
             </div>
           )}
         </nav>
-      </div>
 
-      {/* Footer System Status & Calibration Button with Toggle on the Divider Line */}
-      <div className="pt-2">
-        {/* Đường line phân chia với Nút Thu gọn / Phóng to */}
-        <div className="relative my-2.5 flex items-center justify-center">
-          <div className="absolute inset-0 flex items-center">
-            <div className="w-full border-t border-[#E8EEF8]" />
-          </div>
-          <button
-            onClick={toggleCollapse}
-            className={cn(
-              "relative z-10 bg-white hover:bg-[#EEF2FC] border border-[#E8EEF8] hover:border-[#8299E0] text-slate-500 hover:text-[#5066A1] shadow-2xs transition-all duration-300 cursor-pointer group flex items-center justify-center overflow-hidden",
-              isCollapsed
-                ? "w-6 h-6 rounded-full"
-                : "px-2.5 py-0.5 rounded-full gap-1"
-            )}
-            title={isCollapsed ? "Phóng to thanh điều hướng" : "Thu gọn thanh điều hướng"}
-            aria-label={isCollapsed ? "Phóng to thanh điều hướng" : "Thu gọn thanh điều hướng"}
-          >
-            {isCollapsed ? (
-              <ChevronRight className="w-3.5 h-3.5 text-slate-400 group-hover:text-[#7286D3] transition-transform group-hover:translate-x-0.5" />
-            ) : (
-              <>
-                <ChevronLeft className="w-3.5 h-3.5 text-slate-400 group-hover:text-[#7286D3] transition-transform group-hover:-translate-x-0.5" />
-                <span
-                  className={cn(
-                    "text-[10px] font-bold uppercase tracking-wider text-slate-400 group-hover:text-[#5066A1] whitespace-nowrap overflow-hidden transition-all ease-out",
-                    isCollapsed
-                      ? "opacity-0 max-w-0 pointer-events-none duration-100 delay-0"
-                      : "opacity-100 max-w-[80px] delay-150 duration-200"
-                  )}
-                >
-                  Thu gọn
-                </span>
-              </>
-            )}
-          </button>
-        </div>
-
-        {/* Action Buttons */}
-        <div className="space-y-1 pt-0.5">
+        {/* Action Buttons ở cuối danh sách cuộn */}
+        <div className="pt-2 border-t border-slate-100 space-y-1">
           <button
             onClick={() => openModal("VOICE_CALIBRATION")}
             title={isCollapsed ? "Kiểm Tra Giọng Nói" : undefined}
