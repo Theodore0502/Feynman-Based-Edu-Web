@@ -1,16 +1,17 @@
 /**
  * File: src/pages/StageSetup.tsx
- * Mục đích: Giao diện Trang Luyện Tập (/stage/new) - Thiết kế Layout 1:1 Side-by-Side:
- *   - Breadcrumb chứa đầy đủ Tên Ngành > Tên Môn > Tên Bài Học.
- *   - Cột Trái (50%): Kiến thức nguyên bản (Raw Knowledge) với các từ khóa, từ bẫy, nội dung khó có dấu (*).
- *   - Cột Phải (50%): Chú thích & Tóm tắt gọn (Chỉ mở thẻ giải thích chi tiết khi click vào từ highlight).
- *   - Khối Khởi động Luyện tập: Chọn Khán giả AI (Bé Bắp, Chị Mai, Bác Năm, Shark Tuấn) & Bắt đầu lên Giảng Đài Socrates.
+ * Mục đích: Giao diện Trang Luyện Tập (/stage/new) - Thiết kế Layout 1:1:
+ *   - BÊN TRÁI (50%): Chat đối thoại thời gian thực với Khán Giả AI (Bé Bắp, Chị Mai, Bác Năm, Shark Tuấn).
+ *   - BÊN PHẢI (50%): Nội dung kiến thức nguyên bản (Raw Knowledge) với các từ khóa, từ bẫy, điểm khó (*).
+ *   - CƠ CHẾ POPUP HOVER: Di chuột vào từ highlight ở bên phải sẽ nổi popup chú thích Feynman, di chuột ra ngoài thì tự biến mất.
+ *   - Breadcrumb đầu trang có đầy đủ Tên Ngành > Tên Môn > Tên Bài Học.
  */
 
-import React, { useState, useEffect, useMemo } from "react";
+import React, { useState, useEffect, useMemo, useRef } from "react";
 import { useNavigate, useSearchParams, Link } from "react-router-dom";
 import { getAllPersonas, type PersonaDefinition } from "@/config/personas.config";
 import { SupabaseService } from "@/lib/services/supabase-service";
+import { GeminiCurriculumService } from "@/lib/services/gemini-service";
 import {
   buildLectureContent,
   type LectureAnnotation,
@@ -29,7 +30,31 @@ import {
   Compass,
   CheckCircle2,
   ArrowLeft,
+  Send,
+  RotateCcw,
+  Maximize2,
+  ShieldAlert,
+  Flame,
+  Award,
 } from "lucide-react";
+
+interface PracticeChatMessage {
+  id: string;
+  role: "assistant" | "user";
+  content: string;
+  createdAt: string;
+  clarityScore?: number;
+  detectedAnalogy?: string | null;
+  jargonDetected?: Array<{ term: string; isExplainedSimply: boolean; reason: string }>;
+  isMastered?: boolean;
+}
+
+interface HoveredAnnotationState {
+  annotation: LectureAnnotation;
+  x: number;
+  y: number;
+  showAbove: boolean;
+}
 
 export const StageSetup: React.FC = () => {
   const navigate = useNavigate();
@@ -45,48 +70,165 @@ export const StageSetup: React.FC = () => {
     return buildLectureContent(topicQuery, domainQuery, subjectQuery);
   }, [topicQuery, domainQuery, subjectQuery]);
 
-  // State quản lý từ/nội dung highlight đang được click chọn
-  const [selectedAnnotationId, setSelectedAnnotationId] = useState<string | null>(null);
-
-  // State cấu hình phiên luyện tập
+  // State cấu hình Persona
   const [availablePersonas, setAvailablePersonas] = useState<PersonaDefinition[]>([]);
   const [selectedPersonaId, setSelectedPersonaId] = useState<string>("child_10yo");
-  const [difficulty, setDifficulty] = useState<"EASY" | "MEDIUM" | "HARD">("MEDIUM");
-  const [isSubmitting, setIsSubmitting] = useState(false);
+
+  // State Chat đối thoại bên trái
+  const [messages, setMessages] = useState<PracticeChatMessage[]>([]);
+  const [inputValue, setInputValue] = useState("");
+  const [isSending, setIsSending] = useState(false);
+  const [clarityScore, setClarityScore] = useState<number | null>(null);
+  const [isMastered, setIsMastered] = useState(false);
+  const messagesEndRef = useRef<HTMLDivElement>(null);
+
+  // State Popup Hover Chú Thích bên phải
+  const [hoveredAnnotation, setHoveredAnnotation] = useState<HoveredAnnotationState | null>(null);
 
   // Nạp danh sách Persona AI
   useEffect(() => {
     const list = getAllPersonas();
     setAvailablePersonas(list);
-    if (list.length > 0 && !selectedPersonaId) {
-      setSelectedPersonaId(list[0].id);
-    }
   }, []);
 
-  // Lấy dữ liệu chú thích đang active
-  const activeAnnotation: LectureAnnotation | null = useMemo(() => {
-    if (!selectedAnnotationId) return null;
-    return lectureData.annotations[selectedAnnotationId] || null;
-  }, [selectedAnnotationId, lectureData]);
+  const currentPersona = useMemo(() => {
+    return availablePersonas.find((p) => p.id === selectedPersonaId) || availablePersonas[0];
+  }, [availablePersonas, selectedPersonaId]);
 
-  // Handler khi click vào một từ/cụm từ highlight
-  const handleTokenClick = (annotationId?: string) => {
-    if (!annotationId) return;
-    if (selectedAnnotationId === annotationId) {
-      // Toggle nếu click lại vào từ đang chọn
-      setSelectedAnnotationId(null);
+  // Sinh lời chào ban đầu của Persona khi đổi nhân vật hoặc khi load bài
+  useEffect(() => {
+    if (!currentPersona) return;
+
+    let greeting = "";
+    if (currentPersona.id === "child_10yo") {
+      greeting = `Dạ chú/cô ơi! Con là Bé Bắp, năm nay con 10 tuổi học lớp 4. Chú giảng giải cho con về "${lectureData.topic.title}" với ạ! Con chỉ biết đồ chơi Lego với truyện tranh thôi, chú đừng dùng từ khó nghe chú!`;
+    } else if (currentPersona.id === "non_tech") {
+      greeting = `Chào bạn, mình là Mai làm ở phòng Nhân sự. Mình rất tò mò muốn hiểu về "${lectureData.topic.title}" nhưng mình hoàn toàn trái ngành và sợ từ ngữ kỹ thuật lắm. Bạn giải thích cơ chế bằng ví dụ văn phòng hay thực tế dễ hiểu giúp mình nhé!`;
+    } else if (currentPersona.id === "farmer") {
+      greeting = `Bác Năm chào cháu nghe! Cả đời bác gắn bó với ruộng đồng sông nước miền Tây, nghe người ta nói về "${lectureData.topic.title}" lạ tai quá. Cháu giảng giải mộc mạc xem nó giống gieo mạ hay dẫn nước vô ruộng thế nào cho bác hiểu với nghen!`;
+    } else if (currentPersona.id === "investor") {
+      greeting = `Chào bạn, tôi là Tuấn. Tôi muốn nghe bạn trình bày về "${lectureData.topic.title}". Hãy đi thẳng vào bản chất cốt lõi và cơ chế vận hành thực tế. Cắt bớt buzzword đi, giải thích ngắn gọn xem nào!`;
     } else {
-      setSelectedAnnotationId(annotationId);
+      greeting = `Chào bạn! Mình đang lắng nghe bạn giảng giải về "${lectureData.topic.title}". Hãy giải thích thật đơn giản theo phương pháp Feynman nhé!`;
+    }
+
+    setMessages([
+      {
+        id: `greeting-${Date.now()}`,
+        role: "assistant",
+        content: greeting,
+        createdAt: new Date().toISOString(),
+      },
+    ]);
+    setClarityScore(null);
+    setIsMastered(false);
+  }, [selectedPersonaId, lectureData.topic.title, currentPersona]);
+
+  // Cuộn mượt xuống đáy hộp chat khi có tin nhắn mới
+  useEffect(() => {
+    messagesEndRef.current?.scrollIntoView({ behavior: "smooth" });
+  }, [messages, isSending]);
+
+  // Handler gửi tin nhắn giải thích tới AI
+  const handleSendMessage = async (e?: React.FormEvent) => {
+    if (e) e.preventDefault();
+    if (!inputValue.trim() || isSending || !currentPersona) return;
+
+    const userText = inputValue.trim();
+    setInputValue("");
+
+    const userMsg: PracticeChatMessage = {
+      id: `user-${Date.now()}`,
+      role: "user",
+      content: userText,
+      createdAt: new Date().toISOString(),
+    };
+
+    const nextMessages = [...messages, userMsg];
+    setMessages(nextMessages);
+    setIsSending(true);
+
+    try {
+      const chatHistory = nextMessages.map((m) => ({
+        role: m.role,
+        content: m.content,
+      }));
+
+      // Gọi API Gemini 1-lệnh thống nhất
+      const result = await GeminiCurriculumService.executeLiveTrialTurn({
+        topic: lectureData.topic.title,
+        persona: currentPersona,
+        chatHistory,
+        userMessage: userText,
+      });
+
+      const assistantMsg: PracticeChatMessage = {
+        id: `ai-${Date.now()}`,
+        role: "assistant",
+        content: result.personaReply,
+        createdAt: new Date().toISOString(),
+        clarityScore: result.currentClarityScore,
+        detectedAnalogy: result.detectedAnalogy,
+        jargonDetected: result.jargonDetected,
+        isMastered: result.isMastered,
+      };
+
+      setMessages((prev) => [...prev, assistantMsg]);
+      setClarityScore(result.currentClarityScore);
+      if (result.isMastered) {
+        setIsMastered(true);
+      }
+    } catch (err: any) {
+      console.warn("Lỗi đối thoại AI Practice:", err);
+      // Fallback câu hỏi Socratic nhẹ nhàng
+      const fallbackReply =
+        currentPersona.id === "child_10yo"
+          ? "Dạ chú ơi, chú nói từ đó con chưa tưởng tượng ra được. Chú ví dụ như một món đồ chơi hay cái bánh được không chú?"
+          : "Mình hiểu ý bạn rồi, nhưng cơ chế thực tế này diễn ra như thế nào trong đời sống vậy bạn?";
+
+      setMessages((prev) => [
+        ...prev,
+        {
+          id: `ai-fallback-${Date.now()}`,
+          role: "assistant",
+          content: fallbackReply,
+          createdAt: new Date().toISOString(),
+          clarityScore: 75,
+        },
+      ]);
+    } finally {
+      setIsSending(false);
     }
   };
 
-  // Handler bắt đầu phiên luyện tập trên Giảng Đài Live
-  const handleStartPractice = async () => {
-    setIsSubmitting(true);
+  // Handler rê chuột vào từ highlight (Mouse Enter -> Show Popup)
+  const handleTokenMouseEnter = (e: React.MouseEvent<HTMLSpanElement>, annotationId?: string) => {
+    if (!annotationId) return;
+    const ann = lectureData.annotations[annotationId];
+    if (!ann) return;
+
+    const rect = e.currentTarget.getBoundingClientRect();
+    const showAbove = rect.bottom + 290 > window.innerHeight;
+
+    setHoveredAnnotation({
+      annotation: ann,
+      x: Math.min(Math.max(rect.left + rect.width / 2, 190), window.innerWidth - 200),
+      y: showAbove ? rect.top - 10 : rect.bottom + 10,
+      showAbove,
+    });
+  };
+
+  // Handler rê chuột ra ngoài (Mouse Leave -> Hide Popup)
+  const handleTokenMouseLeave = () => {
+    setHoveredAnnotation(null);
+  };
+
+  // Chuyển sang chế độ toàn màn hình trên Giảng Đài Live
+  const handleOpenFullScreenLiveStage = async () => {
     const sessionParams = new URLSearchParams({
       topic: lectureData.topic.title,
       persona: selectedPersonaId,
-      diff: difficulty,
+      diff: "MEDIUM",
     });
     if (lectureData.domainSlug) sessionParams.set("domain", lectureData.domainSlug);
     if (lectureData.subjectSlug) sessionParams.set("subject", lectureData.subjectSlug);
@@ -95,24 +237,19 @@ export const StageSetup: React.FC = () => {
       const createdSession = await SupabaseService.createSession(
         lectureData.topic.title,
         selectedPersonaId,
-        difficulty
+        "MEDIUM"
       );
       navigate(`/stage/${createdSession.id}?${sessionParams.toString()}`);
     } catch (err) {
-      console.error("Create session error fallback:", err);
       const fallbackId = `ses_${Date.now()}`;
       navigate(`/stage/${fallbackId}?${sessionParams.toString()}`);
-    } finally {
-      setIsSubmitting(false);
     }
   };
 
-  const selectedPersona = availablePersonas.find((p) => p.id === selectedPersonaId) || availablePersonas[0];
-
   return (
-    <div className="w-full space-y-6 pb-16 font-sans">
+    <div className="w-full space-y-5 pb-16 font-sans">
       {/* ========================================================================= */}
-      {/* 1. BREADCRUMB ĐẦU TRANG CÓ TÊN BÀI HỌC VÀ NÚT CHUYỂN BÀI                   */}
+      {/* 1. BREADCRUMB ĐẦU TRANG CÓ TÊN BÀI HỌC VÀ NÚT ĐỔI BÀI                    */}
       {/* ========================================================================= */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-white p-3.5 sm:p-4 rounded-2xl border border-[#E8EEF8] shadow-xs">
         <nav className="flex items-center gap-1.5 text-xs text-slate-500 overflow-x-auto scrollbar-none py-0.5">
@@ -170,409 +307,354 @@ export const StageSetup: React.FC = () => {
       </div>
 
       {/* ========================================================================= */}
-      {/* 2. TIÊU ĐỀ BÀI HỌC & METADATA BANNER                                      */}
+      {/* 2. LAYOUT 1:1: BÊN TRÁI CHAT VỚI AI - BÊN PHẢI NỘI DUNG KIẾN THỨC         */}
       {/* ========================================================================= */}
-      <div className="relative overflow-hidden rounded-3xl bg-gradient-to-r from-[#EEF2FC] via-[#F6F4FD] to-[#FFF5F5] border border-[#E2EAFD] p-5 sm:p-6 shadow-xs">
-        <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 relative z-10">
-          <div className="space-y-2">
-            <div className="flex flex-wrap items-center gap-2">
-              <span className="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-[#7286D3] text-white">
-                {lectureData.subjectName}
-              </span>
-              <span className="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-white/90 text-slate-700 border border-slate-200">
-                Độ khó: {lectureData.topic.difficultyLevel <= 2 ? "Cơ bản" : lectureData.topic.difficultyLevel === 3 ? "Trung cấp" : "Nâng cao"}
-              </span>
-              <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-white/80 text-slate-600 border border-slate-200">
-                <Clock className="w-3 h-3 text-slate-400" />
-                ~{lectureData.topic.estimatedReadingMinutes || 10} phút đọc
-              </span>
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 items-stretch">
+        {/* --------------------------------------------------------------------- */}
+        {/* CỘT BÊN TRÁI (50%): CHAT ĐỐI THOẠI LUYỆN TẬP VỚI KHÁN GIẢ AI          */}
+        {/* --------------------------------------------------------------------- */}
+        <div className="bg-white rounded-3xl border border-[#E8EEF8] shadow-subtle flex flex-col h-[740px] overflow-hidden">
+          {/* Header Khán giả AI & Đổi Persona */}
+          <div className="p-4 sm:p-5 border-b border-slate-100 bg-[#F8FAFD] space-y-3 shrink-0">
+            <div className="flex items-center justify-between gap-3">
+              <div className="flex items-center gap-3 min-w-0">
+                <div className="relative shrink-0">
+                  <img
+                    src={currentPersona?.avatar}
+                    alt={currentPersona?.name}
+                    className="w-11 h-11 rounded-2xl object-cover border-2 border-white shadow-xs"
+                  />
+                  <span className="absolute -bottom-0.5 -right-0.5 w-3.5 h-3.5 rounded-full bg-emerald-500 border-2 border-white" />
+                </div>
+                <div className="min-w-0">
+                  <div className="flex items-center gap-2">
+                    <h2 className="text-sm font-bold text-slate-800 truncate">
+                      {currentPersona?.name}
+                    </h2>
+                    <span className="text-[10px] px-2 py-0.5 rounded-full font-bold bg-[#7286D3] text-white">
+                      {currentPersona?.badgeText || currentPersona?.title}
+                    </span>
+                  </div>
+                  <p className="text-[11px] text-slate-500 truncate mt-0.5">
+                    {currentPersona?.worldview}
+                  </p>
+                </div>
+              </div>
+
+              {/* Action Buttons */}
+              <div className="flex items-center gap-1.5 shrink-0">
+                {clarityScore !== null && (
+                  <span className="text-xs font-mono font-bold px-2 py-1 rounded-xl bg-emerald-50 text-emerald-700 border border-emerald-200">
+                    {clarityScore}/100 XP
+                  </span>
+                )}
+                <button
+                  onClick={handleOpenFullScreenLiveStage}
+                  className="p-2 rounded-xl text-slate-500 hover:text-[#5066A1] hover:bg-white border border-transparent hover:border-slate-200 transition-all cursor-pointer"
+                  title="Mở rộng Giảng Đài toàn màn hình"
+                >
+                  <Maximize2 className="w-4 h-4" />
+                </button>
+              </div>
             </div>
 
-            <h1 className="text-xl sm:text-2xl lg:text-3xl font-black text-slate-800 tracking-tight leading-snug">
-              {lectureData.topic.title}
-            </h1>
-
-            <p className="text-xs sm:text-sm text-slate-600 leading-relaxed max-w-3xl">
-              Nghiên cứu kiến thức nguyên bản ở cột bên trái và bấm vào các từ được highlight để mở chú thích bóc tách, bẫy thuật ngữ và ví von đời thường trước khi lên bục giảng.
-            </p>
+            {/* Persona Switcher Pills (Bé Bắp, Chị Mai, Bác Năm, Shark Tuấn) */}
+            <div className="flex items-center gap-1.5 overflow-x-auto pb-0.5 scrollbar-none pt-1">
+              <span className="text-[11px] font-bold text-slate-400 shrink-0 mr-1">
+                Đổi người nghe:
+              </span>
+              {availablePersonas.map((p) => {
+                const isActive = selectedPersonaId === p.id;
+                return (
+                  <button
+                    key={p.id}
+                    onClick={() => setSelectedPersonaId(p.id)}
+                    className={`px-2.5 py-1 rounded-xl text-xs font-semibold transition-all shrink-0 cursor-pointer flex items-center gap-1.5 ${
+                      isActive
+                        ? "bg-[#7286D3] text-white shadow-xs font-bold"
+                        : "bg-white text-slate-600 hover:bg-slate-100 border border-slate-200/80"
+                    }`}
+                  >
+                    <span>{p.id === "child_10yo" ? "👦" : p.id === "non_tech" ? "👩" : p.id === "farmer" ? "👨‍🌾" : "🦈"}</span>
+                    <span>{p.name}</span>
+                  </button>
+                );
+              })}
+            </div>
           </div>
 
-          {/* Quick CTA to scroll down or directly launch */}
-          <div className="flex items-center gap-3 shrink-0 pt-2 md:pt-0">
+          {/* Vùng Tin Nhắn Chat Cuộn Mượt */}
+          <div className="flex-1 p-4 sm:p-5 overflow-y-auto space-y-4 bg-gradient-to-b from-white to-[#F8FAFD]/50">
+            {messages.map((msg) => {
+              const isUser = msg.role === "user";
+              return (
+                <div
+                  key={msg.id}
+                  className={`flex gap-3 ${isUser ? "justify-end" : "justify-start"}`}
+                >
+                  {!isUser && (
+                    <img
+                      src={currentPersona?.avatar}
+                      alt={currentPersona?.name}
+                      className="w-8 h-8 rounded-xl object-cover shrink-0 mt-0.5 border border-white shadow-xs"
+                    />
+                  )}
+
+                  <div className={`space-y-1.5 max-w-[85%] sm:max-w-[78%]`}>
+                    <div
+                      className={`p-3.5 sm:p-4 rounded-2xl text-xs sm:text-sm leading-relaxed ${
+                        isUser
+                          ? "bg-[#7286D3] text-white rounded-tr-none shadow-xs"
+                          : "bg-white text-slate-800 rounded-tl-none border border-[#E8EEF8] shadow-xs"
+                      }`}
+                    >
+                      {msg.content}
+                    </div>
+
+                    {/* Metadata nếu AI phát hiện ví von hoặc từ cấm */}
+                    {!isUser && msg.detectedAnalogy && (
+                      <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-emerald-50 text-emerald-800 text-[11px] font-medium border border-emerald-200/80">
+                        <Lightbulb className="w-3 h-3 text-emerald-600 shrink-0" />
+                        <span>Ghi nhận ví von: "{msg.detectedAnalogy}"</span>
+                      </div>
+                    )}
+                  </div>
+                </div>
+              );
+            })}
+
+            {/* Indicator khi AI đang suy nghĩ */}
+            {isSending && (
+              <div className="flex items-center gap-3">
+                <img
+                  src={currentPersona?.avatar}
+                  alt={currentPersona?.name}
+                  className="w-8 h-8 rounded-xl object-cover shrink-0 border border-white shadow-xs animate-pulse"
+                />
+                <div className="bg-white border border-[#E8EEF8] p-3 rounded-2xl rounded-tl-none text-xs text-slate-500 flex items-center gap-2 shadow-xs">
+                  <span className="w-2 h-2 rounded-full bg-[#7286D3] animate-ping" />
+                  <span>{currentPersona?.name} đang lắng nghe và suy ngẫm...</span>
+                </div>
+              </div>
+            )}
+
+            {/* Banner thấu suốt khi hoàn thành */}
+            {isMastered && (
+              <div className="p-4 rounded-2xl bg-gradient-to-r from-emerald-500 to-teal-600 text-white text-center space-y-1.5 shadow-subtle animate-in zoom-in-95 duration-300">
+                <Award className="w-6 h-6 mx-auto text-amber-300" />
+                <h4 className="text-sm font-black">XUẤT SẮC! BẠN ĐÃ GIẢNG GIẢI THẤU SUỐT!</h4>
+                <p className="text-xs text-emerald-100">
+                  {currentPersona?.name} đã hoàn toàn hiểu bản chất của chủ đề "{lectureData.topic.title}".
+                </p>
+              </div>
+            )}
+
+            <div ref={messagesEndRef} />
+          </div>
+
+          {/* Khung Nhập Lời Giảng Giải */}
+          <form
+            onSubmit={handleSendMessage}
+            className="p-3.5 sm:p-4 bg-white border-t border-slate-100 flex items-center gap-2 shrink-0"
+          >
+            <input
+              type="text"
+              value={inputValue}
+              onChange={(e) => setInputValue(e.target.value)}
+              disabled={isSending}
+              placeholder={`Nhắn tin giải thích cho ${currentPersona?.name}... (Enter để gửi)`}
+              className="flex-1 px-4 py-2.5 rounded-2xl bg-[#F8FAFD] border border-[#E2EAFD] text-xs sm:text-sm text-slate-800 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-[#7286D3]"
+            />
+
             <button
-              onClick={handleStartPractice}
-              disabled={isSubmitting}
-              className="px-5 py-2.5 rounded-2xl bg-[#7286D3] hover:bg-[#5066A1] text-white text-xs sm:text-sm font-bold shadow-xs hover:shadow-subtle transition-all cursor-pointer inline-flex items-center gap-2"
+              type="submit"
+              disabled={!inputValue.trim() || isSending}
+              className="p-2.5 sm:px-4 sm:py-2.5 rounded-2xl bg-[#7286D3] hover:bg-[#5066A1] disabled:opacity-50 text-white text-xs font-bold shadow-xs transition-all cursor-pointer inline-flex items-center gap-1.5 shrink-0"
             >
-              <Sparkles className="w-4 h-4" />
-              <span>{isSubmitting ? "Đang khởi tạo..." : "Luyện tập ngay"}</span>
+              <Send className="w-4 h-4" />
+              <span className="hidden sm:inline">Gửi</span>
             </button>
-          </div>
+          </form>
         </div>
-      </div>
 
-      {/* ========================================================================= */}
-      {/* 3. LAYOUT CHIA 1:1 (SIDE-BY-SIDE: RAW KNOWLEDGE vs CHÚ THÍCH FEYNMAN)    */}
-      {/* ========================================================================= */}
-      <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 items-start">
         {/* --------------------------------------------------------------------- */}
-        {/* CỘT TRÁI (50%): KIẾN THỨC RAW & CÁC TỪ KHÓA, TỪ BẪY, ĐIỂM KHÓ (*)     */}
+        {/* CỘT BÊN PHẢI (50%): NỘI DUNG KIẾN THỨC RAW & POPUP HOVER CHÚ THÍCH     */}
         {/* --------------------------------------------------------------------- */}
-        <div className="bg-white rounded-3xl border border-[#E8EEF8] shadow-subtle p-5 sm:p-6 space-y-6">
-          {/* Header Cột Trái */}
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between pb-4 border-b border-slate-100 gap-2">
+        <div className="bg-white rounded-3xl border border-[#E8EEF8] shadow-subtle p-5 sm:p-6 flex flex-col h-[740px] overflow-hidden">
+          {/* Header Cột Phải */}
+          <div className="pb-4 border-b border-slate-100 flex items-center justify-between gap-3 shrink-0">
             <div className="flex items-center gap-2.5">
               <div className="w-9 h-9 rounded-xl bg-[#EEF2FC] text-[#5066A1] flex items-center justify-center shrink-0">
                 <FileText className="w-4 h-4" />
               </div>
               <div>
                 <h2 className="text-base font-black text-slate-800">
-                  Kiến Thức Nguyên Bản (Raw Content)
+                  Kiến Thức Bài Học (Raw Knowledge)
                 </h2>
                 <p className="text-[11px] text-slate-500">
-                  Nhấp vào từ được highlight để mở chú thích bóc tách ở cột bên phải
+                  Di chuột (hover) vào từ highlight để xem popup chú thích Feynman tức thì
                 </p>
               </div>
             </div>
 
-            {/* Thống kê nhanh */}
-            <span className="text-[11px] font-bold px-2.5 py-1 rounded-xl bg-slate-100 text-slate-600 self-start sm:self-auto">
-              {lectureData.annotationList.length} điểm chú thích
+            <span className="text-[11px] font-bold px-2.5 py-1 rounded-xl bg-slate-100 text-slate-600 shrink-0">
+              ~{lectureData.topic.estimatedReadingMinutes || 10} phút đọc
             </span>
           </div>
 
-          {/* Legend / Bảng chú giải màu sắc */}
-          <div className="flex flex-wrap items-center gap-2 p-2.5 rounded-2xl bg-[#F8FAFD] border border-[#E8EEF8] text-[11px]">
-            <span className="font-bold text-slate-600 mr-1">Phân loại:</span>
-            <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-lg bg-blue-50 text-blue-700 border border-blue-200/80 font-medium">
-              🔑 Khái niệm cốt lõi
-            </span>
-            <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-lg bg-rose-50 text-rose-700 border border-rose-200/80 font-medium">
-              🚨 Bẫy thuật ngữ
-            </span>
-            <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-lg bg-amber-50 text-amber-800 border border-amber-200/80 font-medium">
-              ⚠️ Điểm khó & ngộ nhận (*)
-            </span>
-          </div>
-
-          {/* Văn bản Raw bài học chia thành các Section */}
-          <div className="space-y-6 text-sm text-slate-700 leading-relaxed">
-            {lectureData.sections.map((sec, secIdx) => (
-              <div key={secIdx} className="space-y-2">
-                <h3 className="text-xs font-black uppercase tracking-wider text-slate-500">
-                  {sec.heading}
-                </h3>
-                <p className="leading-relaxed bg-white rounded-xl p-3 border border-slate-100/80 hover:border-slate-200 transition-colors">
-                  {sec.tokens.map((token, tokIdx) => {
-                    if (!token.annotationId) {
-                      return <span key={tokIdx}>{token.text}</span>;
-                    }
-
-                    const isSelected = selectedAnnotationId === token.annotationId;
-                    const type = token.type;
-
-                    // Style tương ứng theo từng loại
-                    let colorClasses = "bg-blue-50 text-blue-700 border-blue-200/80 hover:bg-blue-100";
-                    if (type === "JARGON_TRAP") {
-                      colorClasses = "bg-rose-50 text-rose-700 border-rose-200/80 hover:bg-rose-100";
-                    } else if (type === "DIFFICULT_NUANCE" || token.hasStar) {
-                      colorClasses = "bg-amber-50 text-amber-800 border-amber-200/80 hover:bg-amber-100";
-                    }
-
-                    return (
-                      <span
-                        key={tokIdx}
-                        onClick={() => handleTokenClick(token.annotationId)}
-                        title="Bấm để mở chú thích bóc tách ở cột bên phải"
-                        className={`inline-flex items-center mx-1 my-0.5 px-2 py-0.5 rounded-lg border text-xs font-semibold cursor-pointer transition-all select-none ${colorClasses} ${
-                          isSelected
-                            ? "ring-2 ring-[#7286D3] ring-offset-1 font-bold shadow-xs scale-105"
-                            : "hover:shadow-2xs"
-                        }`}
-                      >
-                        {token.text}
-                      </span>
-                    );
-                  })}
-                </p>
+          {/* Vùng Nội Dung Kiến Thức Cuộn Được */}
+          <div className="flex-1 overflow-y-auto space-y-5 pt-3 pr-1">
+            {/* Thẻ Tóm tắt bản chất Ground Truth nhanh */}
+            <div className="p-3.5 rounded-2xl bg-gradient-to-r from-[#EEF2FC]/70 via-[#F6F4FD]/70 to-[#FFF5F5]/70 border border-[#E2EAFD] space-y-1">
+              <div className="flex items-center gap-1.5 text-xs font-bold text-[#5066A1]">
+                <GraduationCap className="w-3.5 h-3.5" />
+                <span>BẢN CHẤT CỐT LÕI (FEYNMAN GROUND TRUTH)</span>
               </div>
-            ))}
-          </div>
-
-          {/* Footer Cột Trái */}
-          <div className="pt-2 border-t border-slate-100 flex items-center justify-between text-xs text-slate-500">
-            <span className="flex items-center gap-1.5">
-              <Lightbulb className="w-3.5 h-3.5 text-amber-500" />
-              <span>Gợi ý: Click trực tiếp vào từ để xem bản chất đời thường</span>
-            </span>
-            <span className="font-mono text-[11px] text-slate-400">
-              Trích xuất từ Cây Tri Thức
-            </span>
-          </div>
-        </div>
-
-        {/* --------------------------------------------------------------------- */}
-        {/* CỘT PHẢI (50%): CHÚ THÍCH / TÓM TẮT GỌN (CHỈ HIỂN THỊ KHI CLICK TỪ)   */}
-        {/* --------------------------------------------------------------------- */}
-        <div className="bg-white rounded-3xl border border-[#E8EEF8] shadow-subtle p-5 sm:p-6 space-y-6 lg:sticky lg:top-20">
-          {/* Header Cột Phải */}
-          <div className="flex items-center justify-between pb-4 border-b border-slate-100">
-            <div className="flex items-center gap-2.5">
-              <div className="w-9 h-9 rounded-xl bg-purple-50 text-[#7286D3] flex items-center justify-center shrink-0">
-                <Sparkles className="w-4 h-4" />
-              </div>
-              <div>
-                <h2 className="text-base font-black text-slate-800">
-                  Chú Thích & Bóc Tách Feynman
-                </h2>
-                <p className="text-[11px] text-slate-500">
-                  {selectedAnnotationId
-                    ? "Đang hiển thị chú thích chi tiết cho từ được chọn"
-                    : "Tóm tắt tổng quan bài học (Chọn từ ở cột trái để xem chi tiết)"}
-                </p>
-              </div>
+              <p className="text-xs text-slate-700 font-medium leading-relaxed">
+                {lectureData.groundTruthSummary}
+              </p>
             </div>
 
-            {selectedAnnotationId && (
-              <button
-                onClick={() => setSelectedAnnotationId(null)}
-                className="px-2.5 py-1 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-600 text-xs font-semibold transition-all inline-flex items-center gap-1 cursor-pointer"
-                title="Đóng chú thích và trở về tóm tắt chung"
-              >
-                <X className="w-3 h-3" />
-                <span>Đóng</span>
-              </button>
-            )}
-          </div>
-
-          {/* TRƯỜNG HỢP 1: NGƯỜI DÙNG ĐÃ CLICK VÀO TỪ HIGHLIGHT -> MỞ THẺ CHÚ THÍCH */}
-          {activeAnnotation ? (
-            <div className="space-y-4 animate-in fade-in duration-200">
-              {/* Thẻ Header Chú Thích */}
-              <div
-                className={`p-4 rounded-2xl border ${
-                  activeAnnotation.type === "JARGON_TRAP"
-                    ? "bg-rose-50/70 border-rose-200 text-rose-900"
-                    : activeAnnotation.type === "DIFFICULT_NUANCE"
-                    ? "bg-amber-50/70 border-amber-200 text-amber-900"
-                    : "bg-blue-50/70 border-blue-200 text-blue-900"
-                }`}
-              >
-                <div className="flex items-center justify-between gap-2">
-                  <span className="text-[11px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-md bg-white/90 shadow-2xs">
-                    {activeAnnotation.badgeLabel}
-                  </span>
-                  {activeAnnotation.hasStar && (
-                    <span className="text-xs font-extrabold text-amber-700 bg-amber-100 px-2 py-0.5 rounded-full">
-                      Dấu sao quan trọng (*)
-                    </span>
-                  )}
-                </div>
-                <h3 className="text-lg font-black text-slate-900 mt-2">
-                  "{activeAnnotation.term}"
-                </h3>
-              </div>
-
-              {/* 1. Bản chất đời thường (ELI5) */}
-              <div className="p-4 rounded-2xl bg-[#F8FAFD] border border-[#E2EAFD] space-y-1.5">
-                <span className="text-xs font-bold text-slate-700 flex items-center gap-1.5">
-                  <BookOpen className="w-3.5 h-3.5 text-[#5066A1]" />
-                  Bản chất đời thường (ELI5):
-                </span>
-                <p className="text-xs sm:text-sm text-slate-800 font-medium leading-relaxed">
-                  {activeAnnotation.plainMeaning}
-                </p>
-              </div>
-
-              {/* 2. Cảnh báo bẫy ngộ nhận (Trap Warning) */}
-              <div className="p-4 rounded-2xl bg-rose-50/50 border border-rose-100 space-y-1.5">
-                <span className="text-xs font-bold text-rose-800 flex items-center gap-1.5">
-                  <AlertTriangle className="w-3.5 h-3.5 text-rose-600" />
-                  Cảnh báo bẫy ngộ nhận / Lạm dụng thuật ngữ:
-                </span>
-                <p className="text-xs sm:text-sm text-rose-900 leading-relaxed">
-                  {activeAnnotation.trapWarning}
-                </p>
-              </div>
-
-              {/* 3. Phép ví von đời thường (Recommended Analogy) */}
-              <div className="p-4 rounded-2xl bg-emerald-50/50 border border-emerald-100 space-y-1.5">
-                <span className="text-xs font-bold text-emerald-800 flex items-center gap-1.5">
-                  <Lightbulb className="w-3.5 h-3.5 text-emerald-600" />
-                  Hình ảnh ví von đời thường trực quan:
-                </span>
-                <p className="text-xs sm:text-sm text-emerald-950 font-medium leading-relaxed italic">
-                  "{activeAnnotation.analogy}"
-                </p>
-              </div>
-
-              {/* 4. Mẹo phản xạ khi lên Giảng Đài Socrates */}
-              <div className="p-4 rounded-2xl bg-purple-50/50 border border-purple-100 space-y-1.5">
-                <span className="text-xs font-bold text-purple-800 flex items-center gap-1.5">
-                  <Sparkles className="w-3.5 h-3.5 text-[#7286D3]" />
-                  Mẹo phản xạ khi đối thoại với Khán Giả AI:
-                </span>
-                <p className="text-xs text-purple-900 leading-relaxed">
-                  {activeAnnotation.socraticTip}
-                </p>
-              </div>
+            {/* Legend chú giải màu sắc */}
+            <div className="flex flex-wrap items-center gap-2 p-2 rounded-xl bg-[#F8FAFD] border border-slate-100 text-[10px]">
+              <span className="font-bold text-slate-500">Rê chuột xem chú thích:</span>
+              <span className="px-2 py-0.5 rounded-md bg-blue-50 text-blue-700 border border-blue-200 font-medium">
+                🔑 Khái niệm cốt lõi
+              </span>
+              <span className="px-2 py-0.5 rounded-md bg-rose-50 text-rose-700 border border-rose-200 font-medium">
+                🚨 Bẫy thuật ngữ
+              </span>
+              <span className="px-2 py-0.5 rounded-md bg-amber-50 text-amber-800 border border-amber-200 font-medium">
+                ⚠️ Điểm khó (*)
+              </span>
             </div>
-          ) : (
-            /* TRƯỜNG HỢP 2: KHI CHƯA CLICK VÀO TỪ NÀO -> TÓM TẮT GỌN VÀ HƯỚNG DẪN */
-            <div className="space-y-4">
-              {/* Thẻ Tóm tắt bản chất Ground Truth */}
-              <div className="p-4 rounded-2xl bg-gradient-to-br from-[#EEF2FC]/70 to-[#F6F4FD]/70 border border-[#E2EAFD] space-y-2">
-                <div className="flex items-center gap-2">
-                  <GraduationCap className="w-4 h-4 text-[#5066A1]" />
-                  <span className="text-xs font-bold text-[#5066A1] uppercase tracking-wider">
-                    Tóm Tắt Bản Chất Bài Học (Ground Truth)
-                  </span>
+
+            {/* Các phân đoạn văn bản Raw */}
+            <div className="space-y-4 text-xs sm:text-sm text-slate-700 leading-relaxed">
+              {lectureData.sections.map((sec, secIdx) => (
+                <div key={secIdx} className="space-y-1.5">
+                  <h3 className="text-[11px] font-black uppercase tracking-wider text-slate-500">
+                    {sec.heading}
+                  </h3>
+                  <div className="p-3.5 rounded-2xl bg-[#FCFDFF] border border-slate-100 leading-relaxed text-slate-700">
+                    {sec.tokens.map((token, tokIdx) => {
+                      if (!token.annotationId) {
+                        return <span key={tokIdx}>{token.text}</span>;
+                      }
+
+                      const type = token.type;
+                      let colorClasses = "bg-blue-50 text-blue-700 border-blue-200 hover:bg-blue-100";
+                      if (type === "JARGON_TRAP") {
+                        colorClasses = "bg-rose-50 text-rose-700 border-rose-200 hover:bg-rose-100";
+                      } else if (type === "DIFFICULT_NUANCE" || token.hasStar) {
+                        colorClasses = "bg-amber-50 text-amber-800 border-amber-200 hover:bg-amber-100";
+                      }
+
+                      return (
+                        <span
+                          key={tokIdx}
+                          onMouseEnter={(e) => handleTokenMouseEnter(e, token.annotationId)}
+                          onMouseLeave={handleTokenMouseLeave}
+                          className={`inline-flex items-center mx-1 my-0.5 px-2 py-0.5 rounded-lg border text-xs font-semibold cursor-help transition-all select-none ${colorClasses} hover:shadow-2xs hover:scale-105`}
+                        >
+                          {token.text}
+                        </span>
+                      );
+                    })}
+                  </div>
                 </div>
-                <p className="text-xs sm:text-sm text-slate-800 font-medium leading-relaxed">
-                  {lectureData.groundTruthSummary}
-                </p>
-              </div>
-
-              {/* Hộp hướng dẫn trực quan */}
-              <div className="p-5 rounded-2xl border border-dashed border-slate-200 bg-slate-50/50 text-center space-y-2">
-                <div className="w-10 h-10 rounded-full bg-white text-slate-400 mx-auto flex items-center justify-center shadow-2xs border border-slate-100">
-                  <Lightbulb className="w-5 h-5 text-amber-500" />
-                </div>
-                <h4 className="text-xs sm:text-sm font-bold text-slate-800">
-                  Chưa chọn từ khóa nào để chú thích
-                </h4>
-                <p className="text-xs text-slate-500 max-w-sm mx-auto leading-relaxed">
-                  Hãy nhấp chuột vào bất kỳ từ khóa 🔑, từ bẫy 🚨 hoặc điểm khó (*) ở cột bên trái để mở chú thích bóc tách theo Kỹ thuật Feynman.
-                </p>
-              </div>
-
-              {/* Danh mục từ khóa nhanh (Quick Chip Directory) */}
-              <div className="space-y-2 pt-1">
-                <span className="text-xs font-bold text-slate-700 block">
-                  Danh mục các điểm chú thích có trong bài:
-                </span>
-                <div className="flex flex-wrap gap-1.5 max-h-48 overflow-y-auto pr-1">
-                  {lectureData.annotationList.map((ann) => (
-                    <button
-                      key={ann.id}
-                      onClick={() => handleTokenClick(ann.id)}
-                      className={`px-2.5 py-1 rounded-xl text-xs font-semibold border transition-all cursor-pointer flex items-center gap-1.5 ${
-                        ann.type === "JARGON_TRAP"
-                          ? "bg-rose-50 text-rose-700 border-rose-200 hover:bg-rose-100"
-                          : ann.type === "DIFFICULT_NUANCE"
-                          ? "bg-amber-50 text-amber-800 border-amber-200 hover:bg-amber-100"
-                          : "bg-blue-50 text-blue-700 border-blue-200 hover:bg-blue-100"
-                      }`}
-                    >
-                      <span>
-                        {ann.type === "JARGON_TRAP" ? "🚨" : ann.type === "DIFFICULT_NUANCE" ? "⚠️" : "🔑"}
-                      </span>
-                      <span className="truncate max-w-[180px]">{ann.term}</span>
-                    </button>
-                  ))}
-                </div>
-              </div>
-            </div>
-          )}
-        </div>
-      </div>
-
-      {/* ========================================================================= */}
-      {/* 4. KHỐI KHỞI ĐỘNG LUYỆN TẬP VỚI KHÁN GIẢ AI (BOTTOM LAUNCH BAR)             */}
-      {/* ========================================================================= */}
-      <div className="bg-white rounded-3xl border border-[#E8EEF8] shadow-subtle p-5 sm:p-6 space-y-5">
-        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-3 border-b border-slate-100">
-          <div>
-            <h3 className="text-base font-black text-slate-800 flex items-center gap-2">
-              <Compass className="w-4 h-4 text-[#5066A1]" />
-              Chọn Khán GiẢ AI Lắng Nghe
-            </h3>
-            <p className="text-xs text-slate-500">
-              Mỗi nhân vật có một lăng kính nhận thức và phong cách hỏi vặn Socrates khác nhau
-            </p>
-          </div>
-
-          <div className="flex items-center gap-2">
-            <span className="text-xs font-bold text-slate-600">Độ khó:</span>
-            <div className="flex items-center gap-1 p-1 bg-slate-100 rounded-xl">
-              {(["EASY", "MEDIUM", "HARD"] as const).map((diff) => (
-                <button
-                  key={diff}
-                  type="button"
-                  onClick={() => setDifficulty(diff)}
-                  className={`px-2.5 py-1 rounded-lg text-xs font-bold transition-all cursor-pointer ${
-                    difficulty === diff
-                      ? "bg-white text-slate-800 shadow-2xs"
-                      : "text-slate-500 hover:text-slate-800"
-                  }`}
-                >
-                  {diff === "EASY" ? "Cơ bản" : diff === "MEDIUM" ? "Tiêu chuẩn" : "Gắt gao"}
-                </button>
               ))}
             </div>
           </div>
-        </div>
 
-        {/* Danh sách 4 Persona Card rút gọn */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
-          {availablePersonas.map((persona) => {
-            const isSelected = selectedPersonaId === persona.id;
-            return (
-              <div
-                key={persona.id}
-                onClick={() => setSelectedPersonaId(persona.id)}
-                className={`p-3.5 rounded-2xl border transition-all cursor-pointer flex items-center gap-3 ${
-                  isSelected
-                    ? "bg-[#F0F4FC] border-[#7286D3] ring-2 ring-[#7286D3]/20 shadow-xs"
-                    : "bg-white border-slate-200/80 hover:bg-slate-50"
-                }`}
-              >
-                <img
-                  src={persona.avatar}
-                  alt={persona.name}
-                  className="w-12 h-12 rounded-xl object-cover shrink-0 border border-white shadow-xs"
-                />
-                <div className="min-w-0 flex-1">
-                  <div className="flex items-center justify-between gap-1">
-                    <h4 className="text-xs font-bold text-slate-800 truncate">
-                      {persona.name}
-                    </h4>
-                    {isSelected && (
-                      <CheckCircle2 className="w-4 h-4 text-[#7286D3] shrink-0" />
-                    )}
-                  </div>
-                  <p className="text-[11px] text-slate-500 truncate">
-                    {persona.title}
-                  </p>
-                  <span className="text-[10px] text-slate-400 font-medium">
-                    {persona.age}
-                  </span>
-                </div>
-              </div>
-            );
-          })}
-        </div>
-
-        {/* Nút hành động Bắt đầu Lên Giảng Đài */}
-        <div className="pt-2 flex flex-col sm:flex-row items-center justify-between gap-3 bg-[#F8FAFD] p-4 rounded-2xl border border-[#E8EEF8]">
-          <div className="text-xs text-slate-600 text-center sm:text-left">
-            <span>Sẵn sàng giảng giải chủ đề </span>
-            <strong className="text-slate-800 font-bold">"{lectureData.topic.title}"</strong>
-            <span> cho </span>
-            <strong className="text-[#5066A1] font-bold">{selectedPersona.name}</strong>
-            <span> ({selectedPersona.title})</span>
+          {/* Footer Cột Phải */}
+          <div className="pt-3 border-t border-slate-100 flex items-center justify-between text-xs text-slate-500 shrink-0">
+            <span className="flex items-center gap-1.5 text-[11px]">
+              <Lightbulb className="w-3.5 h-3.5 text-amber-500" />
+              <span>Di chuột vào từ để xem popup giải thích & ẩn dụ</span>
+            </span>
+            <span className="font-mono text-[11px] text-slate-400">
+              {lectureData.annotationList.length} chú thích
+            </span>
           </div>
-
-          <button
-            onClick={handleStartPractice}
-            disabled={isSubmitting}
-            className="w-full sm:w-auto px-8 py-3 rounded-2xl bg-[#7286D3] hover:bg-[#5066A1] text-white text-sm font-bold shadow-xs hover:shadow-subtle transition-all cursor-pointer inline-flex items-center justify-center gap-2 shrink-0"
-          >
-            <span>{isSubmitting ? "Đang chuẩn bị phòng học..." : "Bắt Đầu Luyện Tập Với AI (Lên Giảng Đài)"}</span>
-            <ArrowRight className="w-4 h-4" />
-          </button>
         </div>
       </div>
+
+      {/* ========================================================================= */}
+      {/* 3. POPUP HOVER NỔI TRÊN MÀN HÌNH (FLOATING POPOVER CARD KHI RÊ CHUỘT)     */}
+      {/* ========================================================================= */}
+      {hoveredAnnotation && (
+        <div
+          style={{
+            position: "fixed",
+            top: `${hoveredAnnotation.y}px`,
+            left: `${hoveredAnnotation.x}px`,
+            transform: hoveredAnnotation.showAbove
+              ? "translate(-50%, -100%)"
+              : "translate(-50%, 0)",
+            zIndex: 9999,
+          }}
+          className="w-[320px] sm:w-[360px] bg-white rounded-2xl shadow-xl border border-slate-200/90 p-4 space-y-3 pointer-events-none transition-all animate-in fade-in zoom-in-95 duration-150 backdrop-blur-md"
+        >
+          {/* Header Popup */}
+          <div
+            className={`p-2.5 rounded-xl border ${
+              hoveredAnnotation.annotation.type === "JARGON_TRAP"
+                ? "bg-rose-50/80 border-rose-200 text-rose-900"
+                : hoveredAnnotation.annotation.type === "DIFFICULT_NUANCE"
+                ? "bg-amber-50/80 border-amber-200 text-amber-900"
+                : "bg-blue-50/80 border-blue-200 text-blue-900"
+            }`}
+          >
+            <div className="flex items-center justify-between gap-1">
+              <span className="text-[10px] font-bold uppercase tracking-wider px-1.5 py-0.5 rounded bg-white shadow-2xs">
+                {hoveredAnnotation.annotation.badgeLabel}
+              </span>
+              {hoveredAnnotation.annotation.hasStar && (
+                <span className="text-[10px] font-bold text-amber-700 bg-amber-100 px-1.5 py-0.5 rounded">
+                  Lưu ý (*)
+                </span>
+              )}
+            </div>
+            <h4 className="text-xs sm:text-sm font-black text-slate-900 mt-1.5 truncate">
+              "{hoveredAnnotation.annotation.term}"
+            </h4>
+          </div>
+
+          {/* 1. Bản chất đời thường (ELI5) */}
+          <div className="space-y-1">
+            <span className="text-[11px] font-bold text-slate-700 flex items-center gap-1">
+              <BookOpen className="w-3 h-3 text-[#5066A1]" />
+              Bản chất đời thường:
+            </span>
+            <p className="text-xs text-slate-800 leading-relaxed">
+              {hoveredAnnotation.annotation.plainMeaning}
+            </p>
+          </div>
+
+          {/* 2. Cảnh báo bẫy ngộ nhận */}
+          <div className="space-y-1">
+            <span className="text-[11px] font-bold text-rose-700 flex items-center gap-1">
+              <AlertTriangle className="w-3 h-3 text-rose-500" />
+              Cảnh báo bẫy thuật ngữ:
+            </span>
+            <p className="text-xs text-rose-900 leading-relaxed">
+              {hoveredAnnotation.annotation.trapWarning}
+            </p>
+          </div>
+
+          {/* 3. Phép ví von đời thường */}
+          <div className="space-y-1 bg-emerald-50/60 p-2.5 rounded-xl border border-emerald-100">
+            <span className="text-[11px] font-bold text-emerald-800 flex items-center gap-1">
+              <Lightbulb className="w-3 h-3 text-emerald-600" />
+              Ví von trực quan:
+            </span>
+            <p className="text-xs text-emerald-950 font-medium italic leading-relaxed">
+              "{hoveredAnnotation.annotation.analogy}"
+            </p>
+          </div>
+        </div>
+      )}
     </div>
   );
 };
