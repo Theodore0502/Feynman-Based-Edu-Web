@@ -27,6 +27,13 @@ import {
   Send,
   Maximize2,
   Award,
+  Lightbulb,
+  Pin,
+  X,
+  ChevronDown,
+  ChevronUp,
+  BookOpen,
+  Sparkles,
 } from "lucide-react";
 
 interface PracticeChatMessage {
@@ -77,8 +84,14 @@ export const StageSetup: React.FC = () => {
     }
   );
 
-  // State Thẻ Chú Thích Ghim Nổi (Giải pháp 2: Pinned Floating Card ở góc dưới phải)
-  const [hoveredAnnotation, setHoveredAnnotation] = useState<LectureAnnotation | null>(null);
+  // State Thanh Tra Thuật Ngữ Cố Định Ở Đáy (Docked Inspector Bar)
+  const [hoveredAnnotationId, setHoveredAnnotationId] = useState<string | null>(null);
+  const [pinnedAnnotationId, setPinnedAnnotationId] = useState<string | null>(null);
+  const [isInspectorCollapsed, setIsInspectorCollapsed] = useState<boolean>(false);
+
+  // Thuật ngữ đang hiển thị: ưu tiên từ đang hover, nếu không hover thì hiển thị từ đã ghim
+  const activeAnnotationId = hoveredAnnotationId || pinnedAnnotationId;
+  const activeAnnotation = activeAnnotationId ? lectureData.annotations[activeAnnotationId] : null;
 
   // Nạp danh sách Persona AI
   useEffect(() => {
@@ -210,18 +223,30 @@ export const StageSetup: React.FC = () => {
     }
   };
 
-  // Handler rê chuột vào từ highlight (Mouse Enter -> Kích hoạt Thẻ Ghim ở góc dưới phải)
+  // Handler rê chuột vào từ highlight (Xem nhanh ở thanh tra đáy)
   const handleTokenMouseEnter = (annotationId?: string) => {
     if (!annotationId) return;
-    const ann = lectureData.annotations[annotationId];
-    if (ann) {
-      setHoveredAnnotation(ann);
+    setHoveredAnnotationId(annotationId);
+  };
+
+  // Handler rê chuột ra ngoài
+  const handleTokenMouseLeave = () => {
+    setHoveredAnnotationId(null);
+  };
+
+  // Handler click vào từ để ghim cố định / bỏ ghim
+  const handleTokenClick = (annotationId?: string) => {
+    if (!annotationId) return;
+    if (pinnedAnnotationId === annotationId) {
+      setPinnedAnnotationId(null);
+    } else {
+      setPinnedAnnotationId(annotationId);
+      setIsInspectorCollapsed(false);
     }
   };
 
-  // Handler rê chuột ra ngoài (Mouse Leave -> Tắt Thẻ Ghim)
-  const handleTokenMouseLeave = () => {
-    setHoveredAnnotation(null);
+  const handleUnpin = () => {
+    setPinnedAnnotationId(null);
   };
 
   // Chuyển sang chế độ toàn màn hình trên Giảng Đài Live
@@ -467,13 +492,13 @@ export const StageSetup: React.FC = () => {
             <div className="flex items-center justify-between text-[11px] text-slate-500 pt-0.5">
               <span>Thời lượng đọc: ~{lectureData.topic.estimatedReadingMinutes || 10} phút</span>
               <span className="italic text-slate-400">
-                Di chuột vào từ được đóng khung để xem giải thích ở góc phải
+                Rê chuột hoặc bấm vào từ đóng khung để tra cứu ở thanh công cụ chân trang (không che chữ)
               </span>
             </div>
           </div>
 
-          {/* Vùng Nội Dung Bài Học Cuộn Độc Lập (flex-1 min-h-0 overflow-y-auto pb-36) */}
-          <div className="flex-1 min-h-0 overflow-y-auto p-4 sm:p-6 space-y-5 pb-36">
+          {/* Vùng Nội Dung Bài Học Cuộn Độc Lập (flex-1 min-h-0 overflow-y-auto, không bị che khuất) */}
+          <div className="flex-1 min-h-0 overflow-y-auto p-4 sm:p-6 space-y-5">
             {/* Thẻ Tóm tắt bản chất Ground Truth */}
             <div className="p-3.5 rounded-2xl bg-[#EEF2FC]/70 border border-[#E2EAFD] space-y-1">
               <div className="text-xs font-bold text-[#5066A1] uppercase tracking-wider">
@@ -497,15 +522,29 @@ export const StageSetup: React.FC = () => {
                         return <span key={tokIdx}>{token.text}</span>;
                       }
 
+                      const isHovered = hoveredAnnotationId === token.annotationId;
+                      const isPinned = pinnedAnnotationId === token.annotationId;
+                      const isActive = isHovered || isPinned;
+
                       return (
-                        <span
+                        <button
+                          type="button"
                           key={tokIdx}
+                          onClick={() => handleTokenClick(token.annotationId)}
                           onMouseEnter={() => handleTokenMouseEnter(token.annotationId)}
                           onMouseLeave={handleTokenMouseLeave}
-                          className="inline-block mx-0.5 my-0.5 px-2 py-0.5 rounded-md bg-[#EEF2FC] hover:bg-[#DCE6FA] text-[#334D8F] font-semibold text-xs border border-[#C8D7F7] cursor-pointer transition-colors shadow-2xs hover:border-[#7286D3]"
+                          className={`inline-block mx-0.5 my-0.5 px-2 py-0.5 rounded-md font-semibold text-xs border cursor-pointer transition-all ${
+                            isPinned
+                              ? "bg-amber-100 text-amber-900 border-amber-300 ring-2 ring-amber-300 shadow-xs"
+                              : isActive
+                              ? "bg-[#DCE6FA] text-[#243A73] border-[#7286D3] ring-2 ring-[#7286D3]/40 shadow-xs"
+                              : "bg-[#EEF2FC] hover:bg-[#DCE6FA] text-[#334D8F] border-[#C8D7F7] shadow-2xs hover:border-[#7286D3]"
+                          }`}
+                          title="Click để ghim xem lâu, rê chuột để xem nhanh"
                         >
                           {token.text}
-                        </span>
+                          {isPinned && <span className="ml-1 text-[10px]">📌</span>}
+                        </button>
                       );
                     })}
                   </div>
@@ -515,46 +554,119 @@ export const StageSetup: React.FC = () => {
           </div>
 
           {/* ========================================================================= */}
-          {/* GIẢI PHÁP 2: THẺ GHIM NỔI CỐ ĐỊNH Ở GÓC DƯỚI BÊN PHẢI (PINNED FLOATING CARD) */}
-          {/* Không bám theo chuột, không che khuất dòng chữ bạn đang đọc              */}
+          {/* NGĂN CHÚ THÍCH CỐ ĐỊNH Ở CHÂN CỘT (DOCKED INSPECTOR PANEL)               */}
+          {/* 100% không bao giờ che chữ: Nằm độc lập ở đáy cột, ngoài vùng cuộn đọc  */}
           {/* ========================================================================= */}
-          {hoveredAnnotation && (
-            <div className="absolute bottom-4 right-4 z-30 w-[310px] sm:w-[350px] bg-white/95 backdrop-blur-md rounded-2xl shadow-xl border border-slate-200/90 p-4 space-y-2.5 pointer-events-none transition-all duration-200 animate-in fade-in slide-in-from-bottom-2">
-              {/* Header: Thuật ngữ & Tên thuật ngữ */}
-              <div className="pb-2 border-b border-slate-100 flex items-center justify-between gap-2">
-                <span className="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-md bg-[#EEF2FC] text-[#5066A1]">
-                  Thuật ngữ
-                </span>
-                <span className="text-[10px] text-slate-400 italic">Chú thích tự động</span>
-              </div>
-
-              <div>
-                <h4 className="text-sm font-bold text-slate-900 leading-snug">
-                  "{hoveredAnnotation.term}"
-                </h4>
-              </div>
-
-              {/* Phần 1: Giải thích khái niệm, ý nghĩa của thuật ngữ hoặc cụm từ đó */}
-              <div className="space-y-1">
-                <div className="text-[11px] font-bold text-slate-600 uppercase tracking-wider">
-                  Khái niệm & Ý nghĩa:
+          <div className="shrink-0 border-t border-slate-200/90 bg-[#F8FAFD] transition-all duration-200">
+            {isInspectorCollapsed ? (
+              // Trạng thái thu gọn mỏng
+              <div className="px-4 py-2 flex items-center justify-between text-xs text-slate-500">
+                <div className="flex items-center gap-2">
+                  <Sparkles className="w-3.5 h-3.5 text-[#7286D3]" />
+                  <span className="font-medium text-slate-700">
+                    {activeAnnotation ? `Thuật ngữ: "${activeAnnotation.term}"` : "Ngăn tra cứu thuật ngữ (Đang thu gọn)"}
+                  </span>
                 </div>
-                <p className="text-xs text-slate-700 leading-relaxed font-normal">
-                  {hoveredAnnotation.plainMeaning}
-                </p>
+                <button
+                  type="button"
+                  onClick={() => setIsInspectorCollapsed(false)}
+                  className="px-2.5 py-1 rounded-lg text-xs font-semibold text-[#5066A1] hover:bg-white hover:shadow-2xs transition-all flex items-center gap-1 cursor-pointer"
+                >
+                  <span>Mở rộng</span>
+                  <ChevronUp className="w-3.5 h-3.5" />
+                </button>
               </div>
+            ) : activeAnnotation ? (
+              // Có thuật ngữ đang được xem (hover hoặc ghim)
+              <div className="p-3.5 sm:p-4 space-y-2.5 animate-in fade-in duration-150">
+                {/* Thanh tiêu đề của Inspector */}
+                <div className="flex items-center justify-between gap-2 border-b border-slate-200/70 pb-2">
+                  <div className="flex items-center gap-2 min-w-0">
+                    <span className="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-md bg-[#EEF2FC] text-[#5066A1] shrink-0">
+                      Thuật ngữ
+                    </span>
+                    <h4 className="text-xs sm:text-sm font-bold text-slate-900 truncate">
+                      "{activeAnnotation.term}"
+                    </h4>
+                    {pinnedAnnotationId === activeAnnotationId ? (
+                      <span className="inline-flex items-center gap-1 text-[10px] font-bold px-2 py-0.5 rounded-md bg-amber-50 text-amber-700 border border-amber-200/80 shrink-0">
+                        <Pin className="w-2.5 h-2.5" /> Đã ghim
+                      </span>
+                    ) : (
+                      <span className="text-[10px] text-slate-400 italic hidden sm:inline shrink-0">
+                        (Bấm vào từ để ghim cố định khi giải thích)
+                      </span>
+                    )}
+                  </div>
 
-              {/* Phần 2: Gợi ý giải thích đơn giản đời thường */}
-              <div className="space-y-1 bg-slate-50 p-2.5 rounded-xl border border-slate-100">
-                <div className="text-[11px] font-bold text-slate-800">
-                  Gợi ý giải thích đơn giản đời thường:
+                  <div className="flex items-center gap-1.5 shrink-0">
+                    {pinnedAnnotationId && (
+                      <button
+                        type="button"
+                        onClick={handleUnpin}
+                        className="text-[11px] font-medium text-slate-500 hover:text-slate-800 px-2 py-0.5 rounded-md hover:bg-white border border-transparent hover:border-slate-200 transition-all flex items-center gap-1 cursor-pointer"
+                        title="Bỏ ghim"
+                      >
+                        <X className="w-3 h-3" />
+                        <span>Bỏ ghim</span>
+                      </button>
+                    )}
+                    <button
+                      type="button"
+                      onClick={() => setIsInspectorCollapsed(true)}
+                      className="p-1 rounded-md text-slate-400 hover:text-slate-600 hover:bg-white transition-all cursor-pointer"
+                      title="Thu gọn ngăn chú thích"
+                    >
+                      <ChevronDown className="w-4 h-4" />
+                    </button>
+                  </div>
                 </div>
-                <p className="text-xs text-slate-700 leading-relaxed italic">
-                  "{hoveredAnnotation.analogy}"
-                </p>
+
+                {/* Nội dung 2 cột: Khái niệm & Ví von đời thường */}
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-2.5 sm:gap-3 text-xs">
+                  {/* Cột 1: Khái niệm & Ý nghĩa cốt lõi */}
+                  <div className="p-2.5 rounded-xl bg-white border border-slate-200/80 space-y-1">
+                    <div className="text-[10px] font-bold uppercase tracking-wider text-slate-500 flex items-center gap-1">
+                      <BookOpen className="w-3 h-3 text-[#7286D3]" />
+                      <span>Khái niệm & Ý nghĩa cốt lõi</span>
+                    </div>
+                    <p className="text-slate-700 leading-relaxed font-normal text-[11px] sm:text-xs">
+                      {activeAnnotation.plainMeaning}
+                    </p>
+                  </div>
+
+                  {/* Cột 2: Gợi ý ví von đời thường */}
+                  <div className="p-2.5 rounded-xl bg-[#EEF2FC]/70 border border-[#DCE6FA] space-y-1">
+                    <div className="text-[10px] font-bold uppercase tracking-wider text-[#334D8F] flex items-center gap-1">
+                      <Lightbulb className="w-3 h-3 text-amber-500" />
+                      <span>Gợi ý ví von đời thường</span>
+                    </div>
+                    <p className="text-slate-700 leading-relaxed italic text-[11px] sm:text-xs">
+                      "{activeAnnotation.analogy}"
+                    </p>
+                  </div>
+                </div>
               </div>
-            </div>
-          )}
+            ) : (
+              // Trạng thái chờ khi chưa rê chuột vào từ nào
+              <div className="p-3 sm:p-3.5 flex items-center justify-between gap-3 text-xs text-slate-500">
+                <div className="flex items-center gap-2">
+                  <Lightbulb className="w-4 h-4 text-amber-500 shrink-0" />
+                  <span className="leading-snug">
+                    Rê chuột hoặc click vào các <span className="font-semibold text-[#5066A1] bg-[#EEF2FC] px-1.5 py-0.5 rounded border border-[#C8D7F7]/60">thuật ngữ đóng khung</span> bên trên để tra cứu tức thì bản chất & ví von mà <span className="font-semibold text-slate-700">không bị che chữ</span>.
+                  </span>
+                </div>
+                <button
+                  type="button"
+                  onClick={() => setIsInspectorCollapsed(true)}
+                  className="p-1 text-slate-400 hover:text-slate-600 rounded transition-all shrink-0 cursor-pointer"
+                  title="Thu gọn"
+                >
+                  <ChevronDown className="w-3.5 h-3.5" />
+                </button>
+              </div>
+            )}
+          </div>
         </div>
       </div>
     </div>
