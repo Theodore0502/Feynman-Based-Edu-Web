@@ -9,6 +9,7 @@ import { DocumentParser } from "./document-parser";
 import { TaxonomyClassifier } from "./taxonomy-classifier";
 import { callGeminiRestWithMetrics, GeminiCallMetrics } from "./gemini-service";
 import { SystemLogger } from "./system-logger";
+import { buildFastDocumentScannerPrompt } from "@/prompts";
 
 export interface SubjectDistribution {
   subjectId: string;
@@ -158,73 +159,11 @@ export const FastDocumentScanner = {
     const domains = liveTaxonomy.domains;
     const subjects = liveTaxonomy.subjects;
 
-    const domainList = domains
-      .map((d) => `- [${d.id}] "${d.name}" (slug: ${d.slug})`)
-      .join("\n");
-    const subjectList = subjects
-      .map((s) => `- [${s.id}] "${s.name}" (thuộc domainId: ${s.domainId || "Chung"})`)
-      .join("\n");
-
-    const textSnippet = fullText.slice(0, 18000);
-
-    const prompt = `Bạn là Elis AI Curriculum & Educational Document Inspection Agent.
-Nhiệm vụ của bạn là đọc hiểu TOÀN BỘ văn bản tài liệu được tải lên, thẩm định học thuật và bóc tách cấu trúc đa nhãn (Multi-label) chuẩn hóa để đưa vào Cây Tri Thức CSDL Supabase.
-
-DANH SÁCH NHÓM NGÀNH HỢP LỆ (DOMAINS TRÊN SUPABASE):
-${domainList}
-
-DANH SÁCH MÔN HỌC HỢP LỆ (SUBJECTS TRÊN SUPABASE):
-${subjectList}
-
-QUY TẮC THẨM ĐỊNH BẮT BUỘC (TUYỆT ĐỐI TUÂN THỦ):
-1. Đánh giá tính học thuật (isLearningMaterial):
-   - Báo cáo thực tập tốt nghiệp, Khóa luận tốt nghiệp, Đồ án môn học, Chuyên đề kỹ thuật CÓ NỘI DUNG NGHIÊN CỨU/TRIỂN KHAI KỸ THUẬT (ví dụ: Chatbot RAG, Xây dựng phần mềm, Hệ thống AI, Xử lý dữ liệu, Machine Learning...) LÀ TÀI LIỆU HỌC THUẬT HỢP LỆ (isLearningMaterial: true, materialType: "thesis_research").
-   - Chỉ đánh giá isLearningMaterial: false nếu tài liệu là biểu mẫu hành chính thuần túy, phiếu chấm điểm trống, biên bản họp, không chứa kiến thức kỹ thuật/khoa học.
-2. Tiêu đề chuẩn hóa (suggestedTitle):
-   - Trích xuất tiêu đề chính xác của đề tài/bài học có dấu tiếng Việt chuẩn (ví dụ: "Nghiên cứu và Xây dựng Hệ thống Chatbot Hỏi Đáp Đa Tài Liệu Dựa Trên RAG"). Không dùng tên file chung chung.
-3. Đoạn review súc tích (conciseReview):
-   - BẮT BUỘC TỐI ĐA 30 TỪ: Viết một đoạn ngắn gọn tổng quát về nội dung tài liệu, đầy đủ ý chính nhưng không lan man (ví dụ: "Báo cáo nghiên cứu kiến trúc RAG, phương pháp hybrid retrieval và kỹ thuật tích hợp LLM nhằm xây dựng chatbot hỏi đáp văn bản chính xác.").
-4. Danh sách kiến thức cốt lõi (keyKnowledgePoints):
-   - Mảng 4-6 chuỗi liệt kê các kiến thức cốt lõi có trong tệp, ngắn gọn (ví dụ: ["Kiến trúc RAG (Retrieval-Augmented Generation)", "Vector Database & Kỹ thuật Embedding", "Hybrid Search (Keyword + Semantic)", "Mô hình ngôn ngữ lớn (LLM)"]). KHÔNG viết dấu '-' ở đầu chuỗi.
-5. Mục tiêu cần đạt AI đề xuất (suggestedLearningGoal):
-   - Một câu súc tích xác định mục tiêu nắm bắt trọn bộ kiến thức cốt lõi của tài liệu (ví dụ: "Nắm vững toàn diện kiến trúc RAG, cơ chế truy vấn dữ liệu ngữ nghĩa và quy trình triển khai chatbot thông minh.").
-6. Phân loại Đa Nhãn Ngành và Môn học (Multi-label):
-   - relatedDomains: Liệt kê các Nhóm Ngành liên quan (1 - 3 ngành), chỉ định isPrimary cho ngành chính và tỷ lệ phần trăm % (tổng = 100%).
-   - relatedSubjects: Liệt kê các Môn Học liên quan (1 - 4 môn), chỉ định isPrimary cho môn học cốt lõi nhất và tỷ lệ phần trăm % tương ứng (ví dụ: 65% Trí Tuệ Nhân Tạo & Học Máy, 20% Kiến Trúc Phần Mềm, 15% Phát Triển Web & API).
-7. Khái niệm cốt lõi (allowedConcepts) & Bẫy thuật ngữ (allowedJargons):
-   - Bóc tách 5-8 khái niệm cốt lõi thực tế xuất hiện trong văn bản.
-   - Bóc tách 4-6 thuật ngữ chuyên sâu cần giải thích.
-8. Cấu trúc chương mục (detectedChapters):
-   - Trích xuất 3-6 chương mục chính có trong văn bản kèm subjectId của môn học phụ trách chương đó (ví dụ: Chương lý thuyết thuộc AI, Chương triển khai thuộc Phần mềm/Web).
-
-HÃY TRẢ VỀ DUY NHẤT ĐỊNH DẠNG JSON NHƯ SAU (không bọc markdown \`\`\`json hoặc text phụ):
-{
-  "isLearningMaterial": boolean,
-  "materialType": "thesis_research" | "lecture" | "textbook" | "exercise_exam" | "administrative_form" | "general_document",
-  "materialTypeLabel": string,
-  "confidenceScore": number,
-  "conciseReview": string,
-  "keyKnowledgePoints": string[],
-  "suggestedLearningGoal": string,
-  "reasoning": string,
-  "recommendation": string,
-  "suggestedTitle": string,
-  "relatedDomains": [
-    { "domainId": string, "percentage": number, "isPrimary": boolean, "reason": string }
-  ],
-  "relatedSubjects": [
-    { "subjectId": string, "percentage": number, "isPrimary": boolean, "reason": string }
-  ],
-  "summary": string,
-  "allowedConcepts": string[],
-  "allowedJargons": string[],
-  "detectedChapters": [
-    { "heading": string, "subjectId": string, "percentage": number }
-  ]
-}
-
-NỘI DUNG VĂN BẢN TÀI LIỆU:
-${textSnippet}`;
+    const prompt = buildFastDocumentScannerPrompt({
+      domains,
+      subjects,
+      fullText,
+    });
 
     SystemLogger.info(
       "AGENT_EXTRACTION",
