@@ -38,6 +38,7 @@ import {
   ChevronRight,
   UploadCloud,
   FileCheck,
+  Zap,
 } from "lucide-react";
 
 const ICON_MAP: Record<string, React.ElementType> = {
@@ -57,6 +58,7 @@ const ICON_MAP: Record<string, React.ElementType> = {
   ArrowLeft,
   UploadCloud,
   FileCheck,
+  Zap,
 };
 
 export const AppSidebar: React.FC = () => {

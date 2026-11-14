@@ -178,3 +178,4 @@ class AuditLogIndexedDBStorage {
 
 export const AuditLogIndexedDB = new AuditLogIndexedDBStorage();
 export default AuditLogIndexedDB;
+

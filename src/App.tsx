@@ -34,6 +34,7 @@ import AdminRubricStudio from "./pages/admin/AdminRubricStudio";
 import AdminAuditCenter from "./pages/admin/AdminAuditCenter";
 import AdminCurriculumManager from "./pages/admin/AdminCurriculumManager";
 import { AdminAISettings } from "./pages/admin/AdminAISettings";
+import AdminQuickDrillStudio from "./pages/admin/AdminQuickDrillStudio";
 
 export function App() {
   return (
@@ -79,6 +80,14 @@ export function App() {
           element={
             <RoleGuard allowedRoles={["admin"]}>
               <AdminRubricStudio />
+            </RoleGuard>
+          }
+        />
+        <Route
+          path="/admin/quick-drills"
+          element={
+            <RoleGuard allowedRoles={["admin"]}>
+              <AdminQuickDrillStudio />
             </RoleGuard>
           }
         />

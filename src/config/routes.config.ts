@@ -31,6 +31,7 @@ export const APP_ROUTES = {
 
   // Tuyến đường Quản trị viên (Admin Moderator)
   ADMIN_LOGS: "/admin/logs",
+  ADMIN_QUICK_DRILL: "/admin/quick-drills",
   ADMIN_RUBRICS: "/admin/rubrics",
   ADMIN_AUDITS: "/admin/audits",
   ADMIN_CURRICULUM: "/admin/curriculum",
@@ -65,6 +66,7 @@ export const CURATOR_NAVIGATION: NavItem[] = [
 
 export const ADMIN_NAVIGATION: NavItem[] = [
   { label: "Nhật Ký & Telemetry", href: APP_ROUTES.ADMIN_LOGS, icon: "FileText" },
+  { label: "Ngân Hàng 60 Giây", href: APP_ROUTES.ADMIN_QUICK_DRILL, icon: "Zap" },
   { label: "Thẩm Định Tri Thức", href: APP_ROUTES.CURATOR_VALIDATION, icon: "FileCheck" },
   { label: "Cấu Hình Rubric", href: APP_ROUTES.ADMIN_RUBRICS, icon: "Sliders" },
   { label: "Kiểm Duyệt Phản Biện", href: "/admin/audits?tab=appeals", icon: "ShieldAlert" },
