@@ -58,3 +58,4 @@ CREATE POLICY "Allow admin and users to modify drill questions"
     TO public, anon, authenticated
     USING (true)
     WITH CHECK (true);
+

@@ -218,7 +218,7 @@ export const QuickDrillModal: React.FC = () => {
               <div className="text-[11px]">
                 {showHint ? (
                   <div className="p-2.5 rounded-xl bg-purple-50 text-purple-900 border border-purple-200">
-                    <span className="font-bold">Gợi ý ẩn dụ:</span>{" "}
+                    <span className="font-bold">Ý tưởng ví von đời thường:</span>{" "}
                     {currentQuestion.criteria.requiredAnalogy}
                   </div>
                 ) : (
@@ -227,7 +227,7 @@ export const QuickDrillModal: React.FC = () => {
                     onClick={() => setShowHint(true)}
                     className="text-purple-700 font-semibold hover:underline cursor-pointer"
                   >
-                    Xem gợi ý ẩn dụ
+                    Xem ý tưởng ví von
                   </button>
                 )}
               </div>

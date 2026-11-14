@@ -716,13 +716,13 @@ export const AdminQuickDrillStudio: React.FC = () => {
               {/* Row 4: Required Analogy */}
               <div>
                 <label className="block text-[11px] font-bold text-slate-700 mb-1">
-                  Ẩn Dụ Gợi Ý Phù Hợp Nhất (Required / Suggested Analogy):
+                  Ý Tưởng Ví Von Đời Thường (Gợi ý cho học viên & Chuẩn tham chiếu AI):
                 </label>
                 <input
                   type="text"
                   value={formRequiredAnalogy}
                   onChange={(e) => setFormRequiredAnalogy(e.target.value)}
-                  placeholder="Ví dụ: Ngọn hải đăng trên trời chiếu đèn đo khoảng cách..."
+                  placeholder="Ví dụ: Ví như cái sân phơi gom nắng đổi thành điện..."
                   className="w-full p-2.5 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-800 focus:outline-none focus:ring-2 focus:ring-purple-500/20"
                 />
               </div>
@@ -783,3 +783,4 @@ export const AdminQuickDrillStudio: React.FC = () => {
 };
 
 export default AdminQuickDrillStudio;
+

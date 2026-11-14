@@ -46,8 +46,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T02:56:14.929Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-10T03:32:33.456Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_002",
@@ -68,8 +68,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T03:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-10T04:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_003",
@@ -90,8 +90,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-10T04:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-10T05:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_004",
@@ -111,8 +111,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T05:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-10T06:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_005",
@@ -132,8 +132,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T06:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-10T07:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_006",
@@ -153,8 +153,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-10T07:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-10T08:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_007",
@@ -174,8 +174,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T08:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-10T09:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_008",
@@ -195,8 +195,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T09:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-10T10:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_009",
@@ -216,8 +216,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-10T10:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-10T11:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_010",
@@ -237,8 +237,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T11:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-10T12:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_011",
@@ -258,8 +258,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T12:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-10T13:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_012",
@@ -279,8 +279,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-10T13:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-10T14:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_013",
@@ -301,8 +301,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T14:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-10T15:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_014",
@@ -323,8 +323,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T15:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-10T16:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_015",
@@ -345,8 +345,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-10T16:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-10T17:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_016",
@@ -366,8 +366,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T17:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-10T18:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_017",
@@ -388,8 +388,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T18:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-10T19:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_018",
@@ -409,8 +409,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-10T19:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-10T20:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_019",
@@ -430,8 +430,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T20:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-10T21:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_020",
@@ -451,8 +451,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T21:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-10T22:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_021",
@@ -473,8 +473,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-10T22:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-10T23:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_022",
@@ -494,8 +494,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T23:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-11T00:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_023",
@@ -515,8 +515,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T00:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-11T01:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_024",
@@ -536,8 +536,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-11T01:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-11T02:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_025",
@@ -556,8 +556,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T02:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-11T03:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_026",
@@ -577,8 +577,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T03:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-11T04:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_027",
@@ -598,8 +598,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-11T04:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-11T05:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_028",
@@ -619,8 +619,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T05:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-11T06:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_029",
@@ -640,8 +640,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T06:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-11T07:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_030",
@@ -660,8 +660,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-11T07:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-11T08:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_031",
@@ -681,8 +681,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T08:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-11T09:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_032",
@@ -701,8 +701,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T09:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-11T10:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_033",
@@ -721,8 +721,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-11T10:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-11T11:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_034",
@@ -741,8 +741,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T11:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-11T12:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_035",
@@ -761,8 +761,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T12:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-11T13:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_036",
@@ -782,8 +782,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-11T13:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-11T14:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_037",
@@ -802,8 +802,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T14:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-11T15:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_038",
@@ -823,8 +823,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T15:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-11T16:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_039",
@@ -843,8 +843,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-11T16:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-11T17:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_040",
@@ -863,8 +863,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T17:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-11T18:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_041",
@@ -883,8 +883,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T18:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-11T19:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_042",
@@ -903,8 +903,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-11T19:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-11T20:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_043",
@@ -924,8 +924,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T20:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-11T21:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_044",
@@ -944,8 +944,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T21:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-11T22:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_045",
@@ -964,8 +964,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-11T22:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-11T23:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_046",
@@ -984,8 +984,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T23:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-12T00:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_047",
@@ -1004,8 +1004,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T00:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-12T01:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_048",
@@ -1024,8 +1024,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-12T01:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-12T02:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_049",
@@ -1044,8 +1044,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T02:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-12T03:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_050",
@@ -1064,8 +1064,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T03:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-12T04:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_051",
@@ -1085,8 +1085,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T05:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-12T06:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_052",
@@ -1105,8 +1105,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T06:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-12T07:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_053",
@@ -1125,8 +1125,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-12T07:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-12T08:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_054",
@@ -1146,8 +1146,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T08:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-12T09:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_055",
@@ -1166,8 +1166,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T09:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-12T10:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_056",
@@ -1186,8 +1186,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-12T10:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-12T11:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_057",
@@ -1206,8 +1206,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T11:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-12T12:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_058",
@@ -1227,8 +1227,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T12:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-12T13:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_059",
@@ -1248,8 +1248,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-12T13:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-12T14:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_060",
@@ -1268,8 +1268,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T14:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-12T15:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_061",
@@ -1288,8 +1288,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T15:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-12T16:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_062",
@@ -1309,8 +1309,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-12T16:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-12T17:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_063",
@@ -1329,8 +1329,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T17:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-12T18:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_064",
@@ -1349,8 +1349,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T18:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-12T19:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_065",
@@ -1369,8 +1369,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-12T19:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-12T20:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_066",
@@ -1390,8 +1390,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T20:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-12T21:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_067",
@@ -1411,8 +1411,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T21:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-12T22:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_068",
@@ -1431,8 +1431,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-12T22:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-12T23:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_069",
@@ -1451,8 +1451,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T23:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-13T00:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_070",
@@ -1472,8 +1472,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T00:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-13T01:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_071",
@@ -1492,8 +1492,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-13T01:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-13T02:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_072",
@@ -1512,8 +1512,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T02:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-13T03:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_073",
@@ -1532,8 +1532,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T03:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-13T04:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_074",
@@ -1553,8 +1553,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-13T04:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-13T05:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_075",
@@ -1574,8 +1574,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T05:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-13T06:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_076",
@@ -1594,8 +1594,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T06:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-13T07:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_077",
@@ -1614,8 +1614,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-13T07:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-13T08:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_078",
@@ -1635,8 +1635,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T08:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-13T09:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_079",
@@ -1655,8 +1655,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T09:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-13T10:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_080",
@@ -1675,8 +1675,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-13T10:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-13T11:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_081",
@@ -1695,8 +1695,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T11:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-13T12:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_082",
@@ -1716,8 +1716,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T12:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-13T13:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_083",
@@ -1737,8 +1737,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-13T13:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-13T14:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_084",
@@ -1757,8 +1757,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T14:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-13T15:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_085",
@@ -1777,8 +1777,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T15:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-13T16:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_086",
@@ -1798,8 +1798,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-13T16:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-13T17:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_087",
@@ -1818,8 +1818,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T17:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-13T18:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_088",
@@ -1838,8 +1838,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T18:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-13T19:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_089",
@@ -1858,8 +1858,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-13T19:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-13T20:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_090",
@@ -1879,8 +1879,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T20:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-13T21:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_091",
@@ -1900,8 +1900,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T21:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-13T22:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_092",
@@ -1920,8 +1920,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-13T22:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-13T23:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_093",
@@ -1940,8 +1940,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T23:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-14T00:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_094",
@@ -1961,8 +1961,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-14T00:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-14T01:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_095",
@@ -1981,8 +1981,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-14T01:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-14T02:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_096",
@@ -2001,8 +2001,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-14T02:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-14T03:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_097",
@@ -2021,8 +2021,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-14T03:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-14T04:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_098",
@@ -2042,8 +2042,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-14T04:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-14T05:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_099",
@@ -2063,8 +2063,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-14T05:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-14T06:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "child_10yo_100",
@@ -2083,8 +2083,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-14T06:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-14T07:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "non_tech_001",
@@ -2105,8 +2105,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T02:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-10T03:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "non_tech_002",
@@ -2127,8 +2127,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T03:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-10T04:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "non_tech_003",
@@ -2148,8 +2148,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-10T04:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-10T05:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "non_tech_004",
@@ -2170,8 +2170,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T05:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-10T06:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "non_tech_005",
@@ -2191,8 +2191,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T06:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-10T07:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "non_tech_006",
@@ -2212,8 +2212,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-10T07:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-10T08:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "non_tech_007",
@@ -2233,8 +2233,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T08:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-10T09:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "non_tech_008",
@@ -2255,8 +2255,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T09:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-10T10:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "non_tech_009",
@@ -2276,8 +2276,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-10T10:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-10T11:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "non_tech_010",
@@ -2297,8 +2297,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T11:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-10T12:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "non_tech_011",
@@ -2319,8 +2319,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-10T13:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-10T14:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "non_tech_012",
@@ -2340,8 +2340,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T14:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-10T15:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "non_tech_013",
@@ -2362,8 +2362,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T15:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-10T16:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "non_tech_014",
@@ -2383,8 +2383,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-10T16:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-10T17:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "non_tech_015",
@@ -2403,8 +2403,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T17:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-10T18:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "non_tech_016",
@@ -2424,8 +2424,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T18:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-10T19:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "non_tech_017",
@@ -2446,8 +2446,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-10T19:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-10T20:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "non_tech_018",
@@ -2467,8 +2467,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T20:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-10T21:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "non_tech_019",
@@ -2489,8 +2489,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T21:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-10T22:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "non_tech_020",
@@ -2510,8 +2510,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-10T22:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-10T23:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "non_tech_021",
@@ -2532,8 +2532,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T23:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-11T00:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "non_tech_022",
@@ -2553,8 +2553,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T00:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-11T01:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "non_tech_023",
@@ -2573,8 +2573,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-11T01:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-11T02:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "non_tech_024",
@@ -2594,8 +2594,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T02:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-11T03:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "non_tech_025",
@@ -2616,8 +2616,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T03:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-11T04:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "non_tech_026",
@@ -2637,8 +2637,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-11T04:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-11T05:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "non_tech_027",
@@ -2659,8 +2659,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T05:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-11T06:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "non_tech_028",
@@ -2680,8 +2680,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T06:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-11T07:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "non_tech_029",
@@ -2702,8 +2702,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-11T07:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-11T08:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.457Z"
   },
   {
     "id": "non_tech_030",
@@ -2723,8 +2723,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T08:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-11T09:32:33.457Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_031",
@@ -2743,8 +2743,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T09:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-11T10:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_032",
@@ -2764,8 +2764,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-11T10:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-11T11:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_033",
@@ -2786,8 +2786,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T11:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-11T12:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_034",
@@ -2807,8 +2807,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T12:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-11T13:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_035",
@@ -2829,8 +2829,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-11T13:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-11T14:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_036",
@@ -2850,8 +2850,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T14:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-11T15:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_037",
@@ -2872,8 +2872,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T15:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-11T16:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_038",
@@ -2893,8 +2893,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-11T16:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-11T17:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_039",
@@ -2913,8 +2913,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T17:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-11T18:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_040",
@@ -2934,8 +2934,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T18:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-11T19:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_041",
@@ -2956,8 +2956,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-11T19:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-11T20:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_042",
@@ -2977,8 +2977,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T20:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-11T21:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_043",
@@ -2999,8 +2999,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T21:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-11T22:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_044",
@@ -3020,8 +3020,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-11T22:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-11T23:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_045",
@@ -3042,8 +3042,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T23:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-12T00:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_046",
@@ -3063,8 +3063,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T00:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-12T01:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_047",
@@ -3083,8 +3083,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-12T01:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-12T02:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_048",
@@ -3104,8 +3104,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T02:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-12T03:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_049",
@@ -3126,8 +3126,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T03:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-12T04:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_050",
@@ -3147,8 +3147,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-12T04:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-12T05:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_051",
@@ -3169,8 +3169,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T05:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-12T06:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_052",
@@ -3190,8 +3190,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T06:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-12T07:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_053",
@@ -3212,8 +3212,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-12T07:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-12T08:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_054",
@@ -3233,8 +3233,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T08:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-12T09:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_055",
@@ -3253,8 +3253,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T09:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-12T10:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_056",
@@ -3274,8 +3274,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-12T10:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-12T11:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_057",
@@ -3296,8 +3296,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T11:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-12T12:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_058",
@@ -3317,8 +3317,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T12:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-12T13:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_059",
@@ -3339,8 +3339,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-12T13:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-12T14:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_060",
@@ -3360,8 +3360,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T14:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-12T15:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_061",
@@ -3382,8 +3382,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T15:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-12T16:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_062",
@@ -3403,8 +3403,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-12T16:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-12T17:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_063",
@@ -3423,8 +3423,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T17:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-12T18:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_064",
@@ -3444,8 +3444,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T18:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-12T19:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_065",
@@ -3466,8 +3466,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-12T19:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-12T20:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_066",
@@ -3487,8 +3487,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T20:56:14.930Z",
-    "updatedAt": "2026-11-14T06:56:14.930Z"
+    "createdAt": "2026-11-12T21:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_067",
@@ -3509,8 +3509,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T21:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-12T22:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_068",
@@ -3530,8 +3530,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-12T22:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-12T23:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_069",
@@ -3552,8 +3552,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T23:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T00:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_070",
@@ -3573,8 +3573,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T00:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T01:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_071",
@@ -3593,8 +3593,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-13T01:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T02:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_072",
@@ -3614,8 +3614,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T02:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T03:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_073",
@@ -3636,8 +3636,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T03:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T04:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_074",
@@ -3657,8 +3657,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-13T04:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T05:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_075",
@@ -3679,8 +3679,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T05:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T06:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_076",
@@ -3700,8 +3700,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T06:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T07:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_077",
@@ -3722,8 +3722,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-13T07:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T08:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_078",
@@ -3743,8 +3743,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T08:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T09:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_079",
@@ -3763,8 +3763,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T09:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T10:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_080",
@@ -3784,8 +3784,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-13T10:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T11:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_081",
@@ -3806,8 +3806,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T11:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T12:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_082",
@@ -3827,8 +3827,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T12:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T13:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_083",
@@ -3849,8 +3849,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-13T13:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T14:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_084",
@@ -3870,8 +3870,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T14:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T15:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_085",
@@ -3892,8 +3892,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T15:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T16:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_086",
@@ -3913,8 +3913,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-13T16:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T17:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_087",
@@ -3933,8 +3933,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T17:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T18:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_088",
@@ -3954,8 +3954,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T18:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T19:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_089",
@@ -3976,8 +3976,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-13T19:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T20:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_090",
@@ -3997,8 +3997,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T20:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T21:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_091",
@@ -4019,8 +4019,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T21:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T22:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_092",
@@ -4040,8 +4040,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-13T22:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T23:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_093",
@@ -4062,8 +4062,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T23:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-14T00:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_094",
@@ -4083,8 +4083,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-14T00:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-14T01:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_095",
@@ -4103,8 +4103,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-14T01:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-14T02:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_096",
@@ -4124,8 +4124,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-14T02:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-14T03:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_097",
@@ -4146,8 +4146,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-14T03:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-14T04:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_098",
@@ -4167,8 +4167,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-14T04:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-14T05:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_099",
@@ -4189,8 +4189,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-14T05:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-14T06:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "non_tech_100",
@@ -4210,8 +4210,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-14T06:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-14T07:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_001",
@@ -4220,7 +4220,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "topic": "Pin năng lượng mặt trời",
     "question": "Mấy tấm bảng đen kịt gắn trên mái nhà phơi nắng cả ngày mà sinh ra điện chạy máy bơm nước tưới vườn, trong ruột nó có cái gì cháu?",
     "criteria": {
-      "requiredAnalogy": "Chiếc lá cây nhân tạo gom ánh nắng biến thành dòng nước điện",
+      "requiredAnalogy": "Ví như cái sân phơi gom nắng đổi thành điện",
       "bannedJargons": [
         "Tế bào quang điện Photovoltaic",
         "Bán dẫn Silicon",
@@ -4231,8 +4231,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T02:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-10T03:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_002",
@@ -4241,7 +4241,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "topic": "Mạng 5G",
     "question": "Bác nghe đài nói mạng 5G nhanh dữ lắm, nó truyền qua dây cáp dưới mương hay bay trong gió mà xem đờn ca tài tử không giật cháu?",
     "criteria": {
-      "requiredAnalogy": "Tiếng hò ngân vang truyền thật nhanh trên sóng gió",
+      "requiredAnalogy": "Ví như mở rộng lòng kênh cho nhiều ghe xuồng chạy tẹt ga không lo kẹt",
       "bannedJargons": [
         "Sóng milimet",
         "Băng tần 5G",
@@ -4252,8 +4252,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T03:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-10T04:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_003",
@@ -4262,7 +4262,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "topic": "Cảm biến tưới tự động",
     "question": "Cái cọc cắm dưới đất vườn nhà bác sao nó biết khi nào đất khô để tự mở vòi nước tưới rẫy hay vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Đầu ngón tay nếm thử độ ẩm rồi giật dây mở van nước",
+      "requiredAnalogy": "Ví như người thò tay bốc nắm đất thấy khô là bật máy bơm",
       "bannedJargons": [
         "Cảm biến điện dung độ ẩm",
         "Relay đóng ngắt",
@@ -4273,8 +4273,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-10T04:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-10T05:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_004",
@@ -4283,7 +4283,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "topic": "Máy bay Drone phun thuốc",
     "question": "Cái máy bay 4 cánh vo ve trên đầu không có người lái mà phun thuốc sâu đều tăm tắp cả mẫu ruộng, ai lái nó vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Con chuồn chuồn máy bay theo đường ranh vẽ sẵn trên bản đồ",
+      "requiredAnalogy": "Ví như con chuồn chuồn máy bay theo luống vẽ sẵn trên bản đồ",
       "bannedJargons": [
         "Drone RTK",
         "Định vị vệ tinh",
@@ -4294,8 +4294,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T05:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-10T06:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_005",
@@ -4304,7 +4304,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "topic": "Chuyển tiền liên ngân hàng",
     "question": "Bác Năm bán lúa ngoài ruộng, thương lái bấm cái điện thoại cái 'ting' là tiền vô tài khoản bác liền, tiền chạy ngầm kiểu gì?",
     "criteria": {
-      "requiredAnalogy": "Bức điện báo gửi thông tin sổ nợ giữa hai nhà ngân hàng",
+      "requiredAnalogy": "Ví như hai bên ghi lại vào sổ nợ rồi trừ tiền cho nhau",
       "bannedJargons": [
         "Hệ thống thanh toán bù trừ",
         "API ngân hàng",
@@ -4315,8 +4315,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T06:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-10T07:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_006",
@@ -4325,7 +4325,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "topic": "Dự báo thời tiết vệ tinh",
     "question": "Đài truyền hình nhìn đâu trên mây mà biết mai miền Tây có mưa dông hay bão đổ bộ vô để bà con neo xuồng?",
     "criteria": {
-      "requiredAnalogy": "Đứng trên ngọn cây dừa cao nhất ngó đám mây đen từ biển kéo vào",
+      "requiredAnalogy": "Ví như đứng trên ngọn dừa cao ngó mây đen từ biển kéo vào",
       "bannedJargons": [
         "Vệ tinh địa tĩnh",
         "Khí tượng radar",
@@ -4336,8 +4336,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-10T07:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-10T08:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_007",
@@ -4346,7 +4346,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "topic": "Công nghệ ghép cây",
     "question": "Cây bưởi ghép nhánh cam vô mà vẫn sống trổ trái ngọt lịm, hai thân cây hàn gắn với nhau thế nào vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Hai dòng máu thịt bắt tay liền sẹo chuyền nhựa nuôi nhau",
+      "requiredAnalogy": "Ví như hai cành cây quấn chặt vào nhau rồi truyền nước nuôi nhau qua vết sẹo",
       "bannedJargons": [
         "Tầng sinh mô cambium",
         "Mạch gỗ xylem",
@@ -4357,8 +4357,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T08:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-10T09:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_008",
@@ -4367,7 +4367,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "topic": "Hầm Biogas",
     "question": "Ủ phân heo dưới hầm kín mít mà mở van ra lại có lửa xanh nấu cơm thơm phức, khí đó từ đâu chui ra cháu?",
     "criteria": {
-      "requiredAnalogy": "Bụng vi sinh vật tí hon ăn phân thải ra khí đốt",
+      "requiredAnalogy": "Ví như ủ rơm rạ mục bốc lên hơi nóng, gom hơi đó lại dẫn vào bếp",
       "bannedJargons": [
         "Khí Methane CH4",
         "Lên men kỵ khí",
@@ -4378,8 +4378,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T09:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-10T10:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_009",
@@ -4388,7 +4388,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "topic": "Lọc nước RO",
     "question": "Nước mương phù sa đục ngầu lọc qua mấy cái lõi mà thành nước tinh khiết uống ngọt ngay, cái lõi đó lọc kiểu gì?",
     "criteria": {
-      "requiredAnalogy": "Tấm lưới mắt nhỏ hơn cả hạt bụi chỉ cho hạt nước chui lọt",
+      "requiredAnalogy": "Ví như tấm vải mùng cực dày chỉ cho nước trong chảy qua, chặn hết cặn phèn",
       "bannedJargons": [
         "Thẩm thấu ngược Reverse Osmosis",
         "Màng bán thấm",
@@ -4399,8 +4399,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-10T10:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-10T11:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_010",
@@ -4409,7 +4409,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "topic": "Ắc quy xe điện",
     "question": "Bình ắc quy xe máy điện bác Năm chạy không tốn một giọt xăng, sạc điện vô nó cất điện vô đâu trong bình?",
     "criteria": {
-      "requiredAnalogy": "Ngôi nhà tích trữ năng lượng chuyển qua lại giữa hai ngăn",
+      "requiredAnalogy": "Ví như cái lu chứa nước, bơm vào thì đầy, mở vòi thì chảy ra chạy máy",
       "bannedJargons": [
         "Phản ứng hóa học",
         "Điện cực chì axit",
@@ -4420,8 +4420,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T11:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-10T12:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_011",
@@ -4440,8 +4440,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-10T13:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-10T14:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_012",
@@ -4460,8 +4460,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T14:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-10T15:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_013",
@@ -4481,8 +4481,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T15:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-10T16:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_014",
@@ -4501,8 +4501,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-10T16:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-10T17:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_015",
@@ -4521,8 +4521,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T17:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-10T18:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_016",
@@ -4541,8 +4541,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T18:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-10T19:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_017",
@@ -4561,8 +4561,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-10T19:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-10T20:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_018",
@@ -4582,8 +4582,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T20:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-10T21:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_019",
@@ -4602,8 +4602,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T21:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-10T22:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_020",
@@ -4622,8 +4622,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-10T22:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-10T23:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_021",
@@ -4643,8 +4643,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T23:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-11T00:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_022",
@@ -4663,8 +4663,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T00:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-11T01:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_023",
@@ -4683,8 +4683,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-11T01:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-11T02:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_024",
@@ -4703,8 +4703,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T02:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-11T03:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_025",
@@ -4723,8 +4723,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T03:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-11T04:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_026",
@@ -4744,8 +4744,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-11T04:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-11T05:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_027",
@@ -4764,8 +4764,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T05:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-11T06:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_028",
@@ -4784,8 +4784,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T06:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-11T07:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_029",
@@ -4805,8 +4805,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-11T07:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-11T08:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_030",
@@ -4825,8 +4825,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T08:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-11T09:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_031",
@@ -4845,8 +4845,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T09:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-11T10:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_032",
@@ -4865,8 +4865,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-11T10:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-11T11:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_033",
@@ -4885,8 +4885,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T11:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-11T12:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_034",
@@ -4906,8 +4906,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T12:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-11T13:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_035",
@@ -4926,8 +4926,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-11T13:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-11T14:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_036",
@@ -4946,8 +4946,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T14:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-11T15:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_037",
@@ -4967,8 +4967,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T15:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-11T16:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_038",
@@ -4987,8 +4987,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-11T16:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-11T17:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_039",
@@ -5007,8 +5007,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T17:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-11T18:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_040",
@@ -5027,8 +5027,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T18:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-11T19:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_041",
@@ -5047,8 +5047,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-11T19:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-11T20:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_042",
@@ -5068,8 +5068,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T20:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-11T21:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_043",
@@ -5088,8 +5088,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T21:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-11T22:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_044",
@@ -5108,8 +5108,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-11T22:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-11T23:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_045",
@@ -5129,8 +5129,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T23:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-12T00:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_046",
@@ -5149,8 +5149,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T00:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-12T01:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_047",
@@ -5169,8 +5169,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-12T01:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-12T02:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_048",
@@ -5189,8 +5189,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T02:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-12T03:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_049",
@@ -5209,8 +5209,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T03:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-12T04:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_050",
@@ -5230,8 +5230,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-12T04:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-12T05:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_051",
@@ -5250,8 +5250,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T05:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-12T06:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_052",
@@ -5270,8 +5270,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T06:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-12T07:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_053",
@@ -5291,8 +5291,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-12T07:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-12T08:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_054",
@@ -5311,8 +5311,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T08:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-12T09:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_055",
@@ -5331,8 +5331,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T09:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-12T10:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_056",
@@ -5351,8 +5351,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-12T10:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-12T11:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_057",
@@ -5371,8 +5371,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T11:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-12T12:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_058",
@@ -5392,8 +5392,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T12:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-12T13:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_059",
@@ -5412,8 +5412,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-12T13:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-12T14:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_060",
@@ -5432,8 +5432,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T14:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-12T15:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_061",
@@ -5453,8 +5453,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T15:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-12T16:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_062",
@@ -5473,8 +5473,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-12T16:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-12T17:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_063",
@@ -5493,8 +5493,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T17:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-12T18:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_064",
@@ -5513,8 +5513,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T18:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-12T19:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_065",
@@ -5533,8 +5533,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-12T19:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-12T20:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_066",
@@ -5554,8 +5554,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T20:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-12T21:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_067",
@@ -5574,8 +5574,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T21:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-12T22:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_068",
@@ -5594,8 +5594,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-12T22:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-12T23:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_069",
@@ -5615,8 +5615,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T23:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T00:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_070",
@@ -5635,8 +5635,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T00:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T01:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_071",
@@ -5655,8 +5655,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-13T01:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T02:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_072",
@@ -5675,8 +5675,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T02:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T03:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_073",
@@ -5695,8 +5695,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T03:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T04:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_074",
@@ -5716,8 +5716,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-13T04:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T05:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_075",
@@ -5736,8 +5736,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T05:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T06:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_076",
@@ -5756,8 +5756,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T06:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T07:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_077",
@@ -5777,8 +5777,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-13T07:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T08:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_078",
@@ -5797,8 +5797,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T08:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T09:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_079",
@@ -5817,8 +5817,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T09:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T10:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_080",
@@ -5837,8 +5837,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-13T10:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T11:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_081",
@@ -5857,8 +5857,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T11:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T12:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_082",
@@ -5878,8 +5878,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T12:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T13:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_083",
@@ -5898,8 +5898,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-13T13:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T14:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_084",
@@ -5918,8 +5918,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T14:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T15:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_085",
@@ -5939,8 +5939,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T15:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T16:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_086",
@@ -5959,8 +5959,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-13T16:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T17:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_087",
@@ -5979,8 +5979,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T17:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T18:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_088",
@@ -5999,8 +5999,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T18:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T19:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_089",
@@ -6019,8 +6019,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-13T19:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T20:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_090",
@@ -6040,8 +6040,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T20:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T21:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_091",
@@ -6060,8 +6060,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T21:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T22:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_092",
@@ -6080,8 +6080,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-13T22:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T23:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_093",
@@ -6101,8 +6101,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T23:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-14T00:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_094",
@@ -6121,8 +6121,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-14T00:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-14T01:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_095",
@@ -6141,8 +6141,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-14T01:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-14T02:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_096",
@@ -6161,8 +6161,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-14T02:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-14T03:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_097",
@@ -6181,8 +6181,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-14T03:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-14T04:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_098",
@@ -6202,8 +6202,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-14T04:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-14T05:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_099",
@@ -6222,8 +6222,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-14T05:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-14T06:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "farmer_100",
@@ -6242,8 +6242,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-14T06:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-14T07:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_001",
@@ -6264,8 +6264,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T02:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-10T03:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_002",
@@ -6286,8 +6286,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T03:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-10T04:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_003",
@@ -6307,8 +6307,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-10T04:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-10T05:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_004",
@@ -6328,8 +6328,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T05:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-10T06:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_005",
@@ -6349,8 +6349,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T06:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-10T07:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_006",
@@ -6370,8 +6370,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-10T07:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-10T08:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_007",
@@ -6391,8 +6391,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T08:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-10T09:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_008",
@@ -6412,8 +6412,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T09:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-10T10:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_009",
@@ -6433,8 +6433,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-10T10:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-10T11:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_010",
@@ -6454,8 +6454,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T11:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-10T12:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_011",
@@ -6475,8 +6475,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-10T13:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-10T14:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_012",
@@ -6495,8 +6495,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T14:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-10T15:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_013",
@@ -6515,8 +6515,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T15:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-10T16:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_014",
@@ -6536,8 +6536,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-10T16:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-10T17:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_015",
@@ -6557,8 +6557,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T17:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-10T18:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_016",
@@ -6577,8 +6577,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T18:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-10T19:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_017",
@@ -6598,8 +6598,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-10T19:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-10T20:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_018",
@@ -6619,8 +6619,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T20:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-10T21:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_019",
@@ -6640,8 +6640,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T21:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-10T22:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_020",
@@ -6660,8 +6660,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-10T22:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-10T23:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_021",
@@ -6680,8 +6680,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T23:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-11T00:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_022",
@@ -6701,8 +6701,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T00:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-11T01:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_023",
@@ -6722,8 +6722,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-11T01:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-11T02:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_024",
@@ -6742,8 +6742,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T02:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-11T03:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_025",
@@ -6763,8 +6763,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T03:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-11T04:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_026",
@@ -6784,8 +6784,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-11T04:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-11T05:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_027",
@@ -6805,8 +6805,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T05:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-11T06:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_028",
@@ -6825,8 +6825,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T06:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-11T07:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_029",
@@ -6845,8 +6845,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-11T07:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-11T08:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_030",
@@ -6866,8 +6866,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T08:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-11T09:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_031",
@@ -6887,8 +6887,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T09:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-11T10:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_032",
@@ -6907,8 +6907,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-11T10:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-11T11:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_033",
@@ -6928,8 +6928,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T11:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-11T12:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_034",
@@ -6949,8 +6949,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T12:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-11T13:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_035",
@@ -6970,8 +6970,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-11T13:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-11T14:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_036",
@@ -6990,8 +6990,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T14:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-11T15:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_037",
@@ -7010,8 +7010,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T15:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-11T16:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_038",
@@ -7031,8 +7031,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-11T16:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-11T17:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_039",
@@ -7052,8 +7052,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T17:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-11T18:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_040",
@@ -7072,8 +7072,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T18:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-11T19:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_041",
@@ -7093,8 +7093,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-11T19:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-11T20:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_042",
@@ -7114,8 +7114,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T20:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-11T21:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_043",
@@ -7135,8 +7135,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T21:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-11T22:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_044",
@@ -7155,8 +7155,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-11T22:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-11T23:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_045",
@@ -7175,8 +7175,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T23:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-12T00:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_046",
@@ -7196,8 +7196,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T00:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-12T01:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_047",
@@ -7217,8 +7217,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-12T01:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-12T02:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_048",
@@ -7237,8 +7237,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T02:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-12T03:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_049",
@@ -7258,8 +7258,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T03:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-12T04:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_050",
@@ -7279,8 +7279,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-12T04:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-12T05:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_051",
@@ -7300,8 +7300,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T05:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-12T06:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_052",
@@ -7320,8 +7320,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T06:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-12T07:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_053",
@@ -7340,8 +7340,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-12T07:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-12T08:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_054",
@@ -7361,8 +7361,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T08:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-12T09:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_055",
@@ -7382,8 +7382,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T09:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-12T10:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_056",
@@ -7402,8 +7402,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-12T10:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-12T11:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_057",
@@ -7423,8 +7423,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T11:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-12T12:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_058",
@@ -7444,8 +7444,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T12:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-12T13:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_059",
@@ -7465,8 +7465,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-12T13:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-12T14:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_060",
@@ -7485,8 +7485,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T14:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-12T15:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_061",
@@ -7505,8 +7505,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T15:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-12T16:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_062",
@@ -7526,8 +7526,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-12T16:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-12T17:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_063",
@@ -7547,8 +7547,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T17:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-12T18:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_064",
@@ -7567,8 +7567,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T18:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-12T19:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_065",
@@ -7588,8 +7588,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-12T19:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-12T20:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_066",
@@ -7609,8 +7609,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T20:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-12T21:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_067",
@@ -7630,8 +7630,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T21:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-12T22:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_068",
@@ -7650,8 +7650,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-12T22:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-12T23:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_069",
@@ -7670,8 +7670,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T23:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T00:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_070",
@@ -7691,8 +7691,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T00:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T01:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_071",
@@ -7712,8 +7712,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-13T01:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T02:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_072",
@@ -7732,8 +7732,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T02:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T03:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_073",
@@ -7753,8 +7753,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T03:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T04:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_074",
@@ -7774,8 +7774,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-13T04:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T05:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_075",
@@ -7795,8 +7795,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T05:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T06:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_076",
@@ -7815,8 +7815,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T06:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T07:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_077",
@@ -7835,8 +7835,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-13T07:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T08:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_078",
@@ -7856,8 +7856,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T08:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T09:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_079",
@@ -7877,8 +7877,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T09:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T10:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_080",
@@ -7897,8 +7897,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-13T10:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T11:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.458Z"
   },
   {
     "id": "investor_081",
@@ -7918,8 +7918,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T11:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T12:32:33.458Z",
+    "updatedAt": "2026-11-14T07:32:33.459Z"
   },
   {
     "id": "investor_082",
@@ -7939,8 +7939,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T12:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T13:32:33.459Z",
+    "updatedAt": "2026-11-14T07:32:33.459Z"
   },
   {
     "id": "investor_083",
@@ -7960,8 +7960,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-13T13:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T14:32:33.459Z",
+    "updatedAt": "2026-11-14T07:32:33.459Z"
   },
   {
     "id": "investor_084",
@@ -7980,8 +7980,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T14:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T15:32:33.459Z",
+    "updatedAt": "2026-11-14T07:32:33.459Z"
   },
   {
     "id": "investor_085",
@@ -8000,8 +8000,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T15:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T16:32:33.459Z",
+    "updatedAt": "2026-11-14T07:32:33.459Z"
   },
   {
     "id": "investor_086",
@@ -8021,8 +8021,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-13T16:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T17:32:33.459Z",
+    "updatedAt": "2026-11-14T07:32:33.459Z"
   },
   {
     "id": "investor_087",
@@ -8042,8 +8042,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T17:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T18:32:33.459Z",
+    "updatedAt": "2026-11-14T07:32:33.459Z"
   },
   {
     "id": "investor_088",
@@ -8062,8 +8062,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T18:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T19:32:33.459Z",
+    "updatedAt": "2026-11-14T07:32:33.459Z"
   },
   {
     "id": "investor_089",
@@ -8083,8 +8083,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-13T19:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T20:32:33.459Z",
+    "updatedAt": "2026-11-14T07:32:33.459Z"
   },
   {
     "id": "investor_090",
@@ -8104,8 +8104,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T20:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T21:32:33.459Z",
+    "updatedAt": "2026-11-14T07:32:33.459Z"
   },
   {
     "id": "investor_091",
@@ -8125,8 +8125,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T21:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T22:32:33.459Z",
+    "updatedAt": "2026-11-14T07:32:33.459Z"
   },
   {
     "id": "investor_092",
@@ -8145,8 +8145,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-13T22:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-13T23:32:33.459Z",
+    "updatedAt": "2026-11-14T07:32:33.459Z"
   },
   {
     "id": "investor_093",
@@ -8165,8 +8165,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T23:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-14T00:32:33.459Z",
+    "updatedAt": "2026-11-14T07:32:33.459Z"
   },
   {
     "id": "investor_094",
@@ -8186,8 +8186,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-14T00:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-14T01:32:33.459Z",
+    "updatedAt": "2026-11-14T07:32:33.459Z"
   },
   {
     "id": "investor_095",
@@ -8207,8 +8207,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-14T01:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-14T02:32:33.459Z",
+    "updatedAt": "2026-11-14T07:32:33.459Z"
   },
   {
     "id": "investor_096",
@@ -8227,8 +8227,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-14T02:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-14T03:32:33.459Z",
+    "updatedAt": "2026-11-14T07:32:33.459Z"
   },
   {
     "id": "investor_097",
@@ -8248,8 +8248,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-14T03:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-14T04:32:33.459Z",
+    "updatedAt": "2026-11-14T07:32:33.459Z"
   },
   {
     "id": "investor_098",
@@ -8269,8 +8269,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-14T04:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-14T05:32:33.459Z",
+    "updatedAt": "2026-11-14T07:32:33.459Z"
   },
   {
     "id": "investor_099",
@@ -8290,8 +8290,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-14T05:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-14T06:32:33.459Z",
+    "updatedAt": "2026-11-14T07:32:33.459Z"
   },
   {
     "id": "investor_100",
@@ -8310,8 +8310,8 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-14T06:56:14.931Z",
-    "updatedAt": "2026-11-14T06:56:14.931Z"
+    "createdAt": "2026-11-14T07:32:33.459Z",
+    "updatedAt": "2026-11-14T07:32:33.459Z"
   }
 ];
 

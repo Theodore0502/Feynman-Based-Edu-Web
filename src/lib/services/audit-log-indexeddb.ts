@@ -9,7 +9,7 @@
  * Ghi chú/Phụ thuộc: Tự động fallback an toàn nếu trình duyệt không hỗ trợ IndexedDB hoặc ở Private Mode.
  */
 
-import { AuditLogData } from "./audit-log-service";
+import type { AuditLogData } from "./audit-log-service";
 
 const DB_NAME = "TheodoreAuditDB";
 const DB_VERSION = 1;
