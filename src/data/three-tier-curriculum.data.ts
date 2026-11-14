@@ -22,8 +22,8 @@ export const THREE_TIER_DOMAINS: DomainCategory[] = [
     "orderIndex": 1,
     "subjectCount": 7,
     "totalLectures": 95,
-    "completedLectures": 33,
-    "completionRate": 35,
+    "completedLectures": 0,
+    "completionRate": 0,
     "topicCount": 95
   },
   {
@@ -38,8 +38,8 @@ export const THREE_TIER_DOMAINS: DomainCategory[] = [
     "orderIndex": 2,
     "subjectCount": 7,
     "totalLectures": 97,
-    "completedLectures": 34,
-    "completionRate": 35,
+    "completedLectures": 0,
+    "completionRate": 0,
     "topicCount": 97
   },
   {
@@ -54,8 +54,8 @@ export const THREE_TIER_DOMAINS: DomainCategory[] = [
     "orderIndex": 3,
     "subjectCount": 6,
     "totalLectures": 81,
-    "completedLectures": 34,
-    "completionRate": 42,
+    "completedLectures": 0,
+    "completionRate": 0,
     "topicCount": 81
   },
   {
@@ -70,8 +70,8 @@ export const THREE_TIER_DOMAINS: DomainCategory[] = [
     "orderIndex": 4,
     "subjectCount": 9,
     "totalLectures": 114,
-    "completedLectures": 39,
-    "completionRate": 34,
+    "completedLectures": 0,
+    "completionRate": 0,
     "topicCount": 114
   },
   {
@@ -86,8 +86,8 @@ export const THREE_TIER_DOMAINS: DomainCategory[] = [
     "orderIndex": 5,
     "subjectCount": 8,
     "totalLectures": 103,
-    "completedLectures": 35,
-    "completionRate": 34,
+    "completedLectures": 0,
+    "completionRate": 0,
     "topicCount": 103
   },
   {
@@ -102,8 +102,8 @@ export const THREE_TIER_DOMAINS: DomainCategory[] = [
     "orderIndex": 6,
     "subjectCount": 10,
     "totalLectures": 121,
-    "completedLectures": 41,
-    "completionRate": 34,
+    "completedLectures": 0,
+    "completionRate": 0,
     "topicCount": 121
   },
   {
@@ -118,8 +118,8 @@ export const THREE_TIER_DOMAINS: DomainCategory[] = [
     "orderIndex": 7,
     "subjectCount": 5,
     "totalLectures": 60,
-    "completedLectures": 20,
-    "completionRate": 33,
+    "completedLectures": 0,
+    "completionRate": 0,
     "topicCount": 60
   },
   {
@@ -134,8 +134,8 @@ export const THREE_TIER_DOMAINS: DomainCategory[] = [
     "orderIndex": 8,
     "subjectCount": 4,
     "totalLectures": 51,
-    "completedLectures": 12,
-    "completionRate": 24,
+    "completedLectures": 0,
+    "completionRate": 0,
     "topicCount": 51
   }
 ];
@@ -149,7 +149,7 @@ export const THREE_TIER_SUBJECTS: AcademicSubject[] = [
     "difficultyLevel": 2,
     "orderIndex": 1,
     "topicCount": 15,
-    "completedCount": 10
+    "completedCount": 0
   },
   {
     "id": "sub-dsa",
@@ -159,7 +159,7 @@ export const THREE_TIER_SUBJECTS: AcademicSubject[] = [
     "difficultyLevel": 3,
     "orderIndex": 2,
     "topicCount": 11,
-    "completedCount": 2
+    "completedCount": 0
   },
   {
     "id": "sub-db",
@@ -169,7 +169,7 @@ export const THREE_TIER_SUBJECTS: AcademicSubject[] = [
     "difficultyLevel": 2,
     "orderIndex": 3,
     "topicCount": 15,
-    "completedCount": 5
+    "completedCount": 0
   },
   {
     "id": "sub-networks",
@@ -179,7 +179,7 @@ export const THREE_TIER_SUBJECTS: AcademicSubject[] = [
     "difficultyLevel": 2,
     "orderIndex": 4,
     "topicCount": 14,
-    "completedCount": 5
+    "completedCount": 0
   },
   {
     "id": "sub-microecon",
@@ -189,7 +189,7 @@ export const THREE_TIER_SUBJECTS: AcademicSubject[] = [
     "difficultyLevel": 2,
     "orderIndex": 5,
     "topicCount": 10,
-    "completedCount": 5
+    "completedCount": 0
   },
   {
     "id": "sub-macroecon",
@@ -199,7 +199,7 @@ export const THREE_TIER_SUBJECTS: AcademicSubject[] = [
     "difficultyLevel": 2,
     "orderIndex": 6,
     "topicCount": 13,
-    "completedCount": 4
+    "completedCount": 0
   },
   {
     "id": "sub-acc-principles",
@@ -209,7 +209,7 @@ export const THREE_TIER_SUBJECTS: AcademicSubject[] = [
     "difficultyLevel": 2,
     "orderIndex": 7,
     "topicCount": 13,
-    "completedCount": 3
+    "completedCount": 0
   },
   {
     "id": "sub-basic-marketing",
@@ -219,7 +219,7 @@ export const THREE_TIER_SUBJECTS: AcademicSubject[] = [
     "difficultyLevel": 2,
     "orderIndex": 8,
     "topicCount": 12,
-    "completedCount": 6
+    "completedCount": 0
   },
   {
     "id": "sub-biz-law",
@@ -229,7 +229,7 @@ export const THREE_TIER_SUBJECTS: AcademicSubject[] = [
     "difficultyLevel": 2,
     "orderIndex": 9,
     "topicCount": 12,
-    "completedCount": 6
+    "completedCount": 0
   },
   {
     "id": "sub-service-comm",
@@ -239,7 +239,7 @@ export const THREE_TIER_SUBJECTS: AcademicSubject[] = [
     "difficultyLevel": 2,
     "orderIndex": 10,
     "topicCount": 12,
-    "completedCount": 2
+    "completedCount": 0
   },
   {
     "id": "sub-it-cloud",
@@ -249,7 +249,7 @@ export const THREE_TIER_SUBJECTS: AcademicSubject[] = [
     "difficultyLevel": 3,
     "orderIndex": 11,
     "topicCount": 14,
-    "completedCount": 3
+    "completedCount": 0
   },
   {
     "id": "sub-it-security",
@@ -259,7 +259,7 @@ export const THREE_TIER_SUBJECTS: AcademicSubject[] = [
     "difficultyLevel": 3,
     "orderIndex": 12,
     "topicCount": 13,
-    "completedCount": 4
+    "completedCount": 0
   },
   {
     "id": "sub-it-web",
@@ -269,7 +269,7 @@ export const THREE_TIER_SUBJECTS: AcademicSubject[] = [
     "difficultyLevel": 2,
     "orderIndex": 13,
     "topicCount": 13,
-    "completedCount": 4
+    "completedCount": 0
   },
   {
     "id": "sub-cs-ai-ml",
@@ -279,7 +279,7 @@ export const THREE_TIER_SUBJECTS: AcademicSubject[] = [
     "difficultyLevel": 3,
     "orderIndex": 14,
     "topicCount": 15,
-    "completedCount": 4
+    "completedCount": 0
   },
   {
     "id": "sub-cs-automata",
@@ -289,7 +289,7 @@ export const THREE_TIER_SUBJECTS: AcademicSubject[] = [
     "difficultyLevel": 3,
     "orderIndex": 15,
     "topicCount": 14,
-    "completedCount": 2
+    "completedCount": 0
   },
   {
     "id": "sub-cs-os",
@@ -299,7 +299,7 @@ export const THREE_TIER_SUBJECTS: AcademicSubject[] = [
     "difficultyLevel": 3,
     "orderIndex": 16,
     "topicCount": 13,
-    "completedCount": 6
+    "completedCount": 0
   },
   {
     "id": "sub-se-testing",
@@ -309,7 +309,7 @@ export const THREE_TIER_SUBJECTS: AcademicSubject[] = [
     "difficultyLevel": 2,
     "orderIndex": 17,
     "topicCount": 15,
-    "completedCount": 8
+    "completedCount": 0
   },
   {
     "id": "sub-se-patterns",
@@ -319,7 +319,7 @@ export const THREE_TIER_SUBJECTS: AcademicSubject[] = [
     "difficultyLevel": 3,
     "orderIndex": 18,
     "topicCount": 10,
-    "completedCount": 4
+    "completedCount": 0
   },
   {
     "id": "sub-se-devops",
@@ -329,7 +329,7 @@ export const THREE_TIER_SUBJECTS: AcademicSubject[] = [
     "difficultyLevel": 2,
     "orderIndex": 19,
     "topicCount": 15,
-    "completedCount": 5
+    "completedCount": 0
   },
   {
     "id": "sub-ecom-payments",
@@ -339,7 +339,7 @@ export const THREE_TIER_SUBJECTS: AcademicSubject[] = [
     "difficultyLevel": 3,
     "orderIndex": 20,
     "topicCount": 13,
-    "completedCount": 4
+    "completedCount": 0
   },
   {
     "id": "sub-ecom-digital-mkt",
@@ -349,7 +349,7 @@ export const THREE_TIER_SUBJECTS: AcademicSubject[] = [
     "difficultyLevel": 2,
     "orderIndex": 21,
     "topicCount": 15,
-    "completedCount": 3
+    "completedCount": 0
   },
   {
     "id": "sub-ecom-logistics",
@@ -359,7 +359,7 @@ export const THREE_TIER_SUBJECTS: AcademicSubject[] = [
     "difficultyLevel": 2,
     "orderIndex": 22,
     "topicCount": 11,
-    "completedCount": 3
+    "completedCount": 0
   },
   {
     "id": "sub-acc-financial",
@@ -369,7 +369,7 @@ export const THREE_TIER_SUBJECTS: AcademicSubject[] = [
     "difficultyLevel": 3,
     "orderIndex": 23,
     "topicCount": 12,
-    "completedCount": 4
+    "completedCount": 0
   },
   {
     "id": "sub-acc-managerial",
@@ -379,7 +379,7 @@ export const THREE_TIER_SUBJECTS: AcademicSubject[] = [
     "difficultyLevel": 3,
     "orderIndex": 24,
     "topicCount": 14,
-    "completedCount": 5
+    "completedCount": 0
   },
   {
     "id": "sub-acc-audit",
@@ -389,7 +389,7 @@ export const THREE_TIER_SUBJECTS: AcademicSubject[] = [
     "difficultyLevel": 3,
     "orderIndex": 25,
     "topicCount": 15,
-    "completedCount": 2
+    "completedCount": 0
   },
   {
     "id": "sub-acc-tax",
@@ -399,7 +399,7 @@ export const THREE_TIER_SUBJECTS: AcademicSubject[] = [
     "difficultyLevel": 2,
     "orderIndex": 26,
     "topicCount": 14,
-    "completedCount": 6
+    "completedCount": 0
   },
   {
     "id": "sub-biz-strategy",
@@ -419,7 +419,7 @@ export const THREE_TIER_SUBJECTS: AcademicSubject[] = [
     "difficultyLevel": 3,
     "orderIndex": 28,
     "topicCount": 15,
-    "completedCount": 6
+    "completedCount": 0
   },
   {
     "id": "sub-biz-hrm",
@@ -429,7 +429,7 @@ export const THREE_TIER_SUBJECTS: AcademicSubject[] = [
     "difficultyLevel": 2,
     "orderIndex": 29,
     "topicCount": 10,
-    "completedCount": 4
+    "completedCount": 0
   },
   {
     "id": "sub-biz-startup",
@@ -439,7 +439,7 @@ export const THREE_TIER_SUBJECTS: AcademicSubject[] = [
     "difficultyLevel": 2,
     "orderIndex": 30,
     "topicCount": 12,
-    "completedCount": 5
+    "completedCount": 0
   },
   {
     "id": "sub-tour-guiding",
@@ -449,7 +449,7 @@ export const THREE_TIER_SUBJECTS: AcademicSubject[] = [
     "difficultyLevel": 2,
     "orderIndex": 31,
     "topicCount": 10,
-    "completedCount": 3
+    "completedCount": 0
   },
   {
     "id": "sub-tour-hotel",
@@ -459,7 +459,7 @@ export const THREE_TIER_SUBJECTS: AcademicSubject[] = [
     "difficultyLevel": 2,
     "orderIndex": 32,
     "topicCount": 11,
-    "completedCount": 4
+    "completedCount": 0
   },
   {
     "id": "sub-tour-geography",
@@ -469,7 +469,7 @@ export const THREE_TIER_SUBJECTS: AcademicSubject[] = [
     "difficultyLevel": 2,
     "orderIndex": 33,
     "topicCount": 15,
-    "completedCount": 5
+    "completedCount": 0
   },
   {
     "id": "sub-med-anatomy",
@@ -479,7 +479,7 @@ export const THREE_TIER_SUBJECTS: AcademicSubject[] = [
     "difficultyLevel": 3,
     "orderIndex": 34,
     "topicCount": 10,
-    "completedCount": 3
+    "completedCount": 0
   },
   {
     "id": "sub-med-physiology",
@@ -489,7 +489,7 @@ export const THREE_TIER_SUBJECTS: AcademicSubject[] = [
     "difficultyLevel": 3,
     "orderIndex": 35,
     "topicCount": 14,
-    "completedCount": 5
+    "completedCount": 0
   },
   {
     "id": "sub-med-pharma",
@@ -499,7 +499,7 @@ export const THREE_TIER_SUBJECTS: AcademicSubject[] = [
     "difficultyLevel": 3,
     "orderIndex": 36,
     "topicCount": 13,
-    "completedCount": 2
+    "completedCount": 0
   },
   {
     "id": "sub-med-internal",
@@ -509,7 +509,7 @@ export const THREE_TIER_SUBJECTS: AcademicSubject[] = [
     "difficultyLevel": 3,
     "orderIndex": 37,
     "topicCount": 14,
-    "completedCount": 2
+    "completedCount": 0
   }
 ];
 
@@ -870,9 +870,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Bảng chân trị",
       "Tương đương logic"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 88,
-    "activeSessionId": "ses-top-toan-roi-rac-01"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-toan-roi-rac-02",
@@ -891,9 +891,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phạm vi biến",
       "Phủ định vị từ"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 85,
-    "activeSessionId": "ses-top-toan-roi-rac-02"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-toan-roi-rac-03",
@@ -912,9 +912,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Bước quy nạp",
       "Quy nạp mạnh"
     ],
-    "status": "NEEDS_REVIEW",
-    "highestClarityScore": 49,
-    "activeSessionId": "ses-top-toan-roi-rac-03"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-toan-roi-rac-04",
@@ -933,9 +933,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Bắc cầu",
       "Lớp tương đương"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 92,
-    "activeSessionId": "ses-top-toan-roi-rac-04"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-toan-roi-rac-05",
@@ -955,9 +955,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Toàn ánh",
       "Song ánh"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 94,
-    "activeSessionId": "ses-top-toan-roi-rac-05"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-toan-roi-rac-06",
@@ -976,9 +976,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Bản đồ Karnaugh",
       "Dạng chuẩn tắc"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 93,
-    "activeSessionId": "ses-top-toan-roi-rac-06"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-toan-roi-rac-07",
@@ -1018,9 +1018,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Chu trình Hamilton",
       "Đường đi Euler"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-toan-roi-rac-08"
+    "activeSessionId": null
   },
   {
     "id": "top-toan-roi-rac-09",
@@ -1039,9 +1039,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Thuật toán Kruskal",
       "Thuật toán Prim"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 96,
-    "activeSessionId": "ses-top-toan-roi-rac-09"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-toan-roi-rac-10",
@@ -1060,9 +1060,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Tô màu đồ thị",
       "Sắc số"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 85,
-    "activeSessionId": "ses-top-toan-roi-rac-10"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-toan-roi-rac-11",
@@ -1102,9 +1102,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Chi phí đường đi",
       "Độ phức tạp O(E log V)"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-toan-roi-rac-12"
+    "activeSessionId": null
   },
   {
     "id": "top-toan-roi-rac-13",
@@ -1123,9 +1123,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phân tích tình huống",
       "Ứng dụng thực tiễn"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 88,
-    "activeSessionId": "ses-top-toan-roi-rac-13"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-toan-roi-rac-14",
@@ -1144,9 +1144,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phân tích tình huống",
       "Ứng dụng thực tiễn"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 85,
-    "activeSessionId": "ses-top-toan-roi-rac-14"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-toan-roi-rac-15",
@@ -1165,9 +1165,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phân tích tình huống",
       "Ứng dụng thực tiễn"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 88,
-    "activeSessionId": "ses-top-toan-roi-rac-15"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-cau-truc-du-lieu-giai-thuat-01",
@@ -1186,9 +1186,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Big-Theta",
       "Độ phức tạp tiệm cận"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-cau-truc-du-lieu-giai-thuat-01"
+    "activeSessionId": null
   },
   {
     "id": "top-cau-truc-du-lieu-giai-thuat-02",
@@ -1228,9 +1228,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Call Stack",
       "Biểu thức tiền/hậu tố"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-cau-truc-du-lieu-giai-thuat-03"
+    "activeSessionId": null
   },
   {
     "id": "top-cau-truc-du-lieu-giai-thuat-04",
@@ -1291,9 +1291,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Post-order",
       "Tìm kiếm nhị phân"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 91,
-    "activeSessionId": "ses-top-cau-truc-du-lieu-giai-thuat-06"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-cau-truc-du-lieu-giai-thuat-07",
@@ -1375,9 +1375,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Visited Set",
       "Cây khung BFS"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 87,
-    "activeSessionId": "ses-top-cau-truc-du-lieu-giai-thuat-10"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-cau-truc-du-lieu-giai-thuat-11",
@@ -1417,9 +1417,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Bảng (Table: Row & Column)",
       "Hệ quản trị CSDL quan hệ (RDBMS)"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 88,
-    "activeSessionId": "ses-top-co-so-du-lieu-sql-01"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-co-so-du-lieu-sql-02",
@@ -1438,9 +1438,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "DROP TABLE",
       "TRUNCATE TABLE"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 82,
-    "activeSessionId": "ses-top-co-so-du-lieu-sql-02"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-co-so-du-lieu-sql-03",
@@ -1459,9 +1459,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "DELETE",
       "Mệnh đề WHERE trong DML"
     ],
-    "status": "IN_PROGRESS",
-    "highestClarityScore": 75,
-    "activeSessionId": "ses-top-co-so-du-lieu-sql-03"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-co-so-du-lieu-sql-04",
@@ -1480,9 +1480,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Toán tử so sánh & logic",
       "Toán tử tìm kiếm LIKE & IN"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 90,
-    "activeSessionId": "ses-top-co-so-du-lieu-sql-04"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-co-so-du-lieu-sql-05",
@@ -1501,9 +1501,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Mệnh đề HAVING",
       "Phân biệt WHERE và HAVING"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 85,
-    "activeSessionId": "ses-top-co-so-du-lieu-sql-05"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-co-so-du-lieu-sql-06",
@@ -1522,9 +1522,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "AVG()",
       "MIN() & MAX()"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 92,
-    "activeSessionId": "ses-top-co-so-du-lieu-sql-06"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-co-so-du-lieu-sql-07",
@@ -1544,9 +1544,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "RIGHT JOIN",
       "FULL OUTER JOIN"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 94,
-    "activeSessionId": "ses-top-co-so-du-lieu-sql-07"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-co-so-du-lieu-sql-08",
@@ -1731,9 +1731,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Đóng gói dữ liệu",
       "PDU"
     ],
-    "status": "NEEDS_REVIEW",
-    "highestClarityScore": 63,
-    "activeSessionId": "ses-top-mang-may-tinh-truyen-thong-01"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-mang-may-tinh-truyen-thong-02",
@@ -1773,9 +1773,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "CIDR Prefix",
       "Default Gateway"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 98,
-    "activeSessionId": "ses-top-mang-may-tinh-truyen-thong-03"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-mang-may-tinh-truyen-thong-04",
@@ -1837,9 +1837,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Congestion Avoidance",
       "Fast Retransmit"
     ],
-    "status": "NEEDS_REVIEW",
-    "highestClarityScore": 65,
-    "activeSessionId": "ses-top-mang-may-tinh-truyen-thong-06"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-mang-may-tinh-truyen-thong-07",
@@ -1858,9 +1858,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "VoIP",
       "Video Streaming"
     ],
-    "status": "NEEDS_REVIEW",
-    "highestClarityScore": 61,
-    "activeSessionId": "ses-top-mang-may-tinh-truyen-thong-07"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-mang-may-tinh-truyen-thong-08",
@@ -1900,9 +1900,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "QUIC UDP",
       "Head-of-Line Blocking"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 94,
-    "activeSessionId": "ses-top-mang-may-tinh-truyen-thong-09"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-mang-may-tinh-truyen-thong-10",
@@ -1942,9 +1942,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Autonomous System",
       "Routing Table"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 85,
-    "activeSessionId": "ses-top-mang-may-tinh-truyen-thong-11"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-mang-may-tinh-truyen-thong-12",
@@ -1963,9 +1963,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "NAT Overload (PAT)",
       "DMZ"
     ],
-    "status": "NEEDS_REVIEW",
-    "highestClarityScore": 55,
-    "activeSessionId": "ses-top-mang-may-tinh-truyen-thong-12"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-mang-may-tinh-truyen-thong-13",
@@ -1984,9 +1984,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phân tích tình huống",
       "Ứng dụng thực tiễn"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 94,
-    "activeSessionId": "ses-top-mang-may-tinh-truyen-thong-13"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-mang-may-tinh-truyen-thong-14",
@@ -2005,9 +2005,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phân tích tình huống",
       "Ứng dụng thực tiễn"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 84,
-    "activeSessionId": "ses-top-mang-may-tinh-truyen-thong-14"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-kinh-te-vi-mo-01",
@@ -2026,9 +2026,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Giá cân bằng",
       "Dư thừa và thiếu hụt"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 94,
-    "activeSessionId": "ses-top-kinh-te-vi-mo-01"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-kinh-te-vi-mo-02",
@@ -2047,9 +2047,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Co giãn theo thu nhập",
       "Doanh thu tối đa"
     ],
-    "status": "NEEDS_REVIEW",
-    "highestClarityScore": 63,
-    "activeSessionId": "ses-top-kinh-te-vi-mo-02"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-kinh-te-vi-mo-03",
@@ -2089,9 +2089,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Hiệu quả sản xuất",
       "Tăng trưởng kinh tế"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 90,
-    "activeSessionId": "ses-top-kinh-te-vi-mo-04"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-kinh-te-vi-mo-05",
@@ -2110,9 +2110,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Năng suất cận biên MP",
       "Quy mô tối ưu"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-kinh-te-vi-mo-05"
+    "activeSessionId": null
   },
   {
     "id": "top-kinh-te-vi-mo-06",
@@ -2152,9 +2152,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Điểm hòa vốn",
       "Điểm đóng cửa"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-kinh-te-vi-mo-07"
+    "activeSessionId": null
   },
   {
     "id": "top-kinh-te-vi-mo-08",
@@ -2173,9 +2173,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Sức mạnh độc quyền",
       "Tổn thất xã hội DWL"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 87,
-    "activeSessionId": "ses-top-kinh-te-vi-mo-08"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-kinh-te-vi-mo-09",
@@ -2193,9 +2193,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Quảng cáo thương hiệu",
       "Cân bằng dài hạn lợi nhuận bằng 0"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 86,
-    "activeSessionId": "ses-top-kinh-te-vi-mo-09"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-kinh-te-vi-mo-10",
@@ -2214,9 +2214,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Cấu kết ngầm Cartel",
       "Đường cầu gãy"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 98,
-    "activeSessionId": "ses-top-kinh-te-vi-mo-10"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-kinh-te-vi-mo-macro-01",
@@ -2235,9 +2235,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phương pháp thu nhập",
       "Chỉ số giảm phát GDP"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 94,
-    "activeSessionId": "ses-top-kinh-te-vi-mo-macro-01"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-kinh-te-vi-mo-macro-02",
@@ -2277,9 +2277,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Lực lượng lao động",
       "Đường cong Phillips"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-kinh-te-vi-mo-macro-03"
+    "activeSessionId": null
   },
   {
     "id": "top-kinh-te-vi-mo-macro-04",
@@ -2319,9 +2319,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Thâm hụt ngân sách",
       "Hiệu ứng lấn át Crowding-out"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-kinh-te-vi-mo-macro-05"
+    "activeSessionId": null
   },
   {
     "id": "top-kinh-te-vi-mo-macro-06",
@@ -2361,9 +2361,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Mục tiêu lạm phát",
       "Truyền dẫn chính sách"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-kinh-te-vi-mo-macro-07"
+    "activeSessionId": null
   },
   {
     "id": "top-kinh-te-vi-mo-macro-08",
@@ -2403,9 +2403,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Cân bằng đồng thời",
       "Tác động chính sách tài khóa/tiền tệ"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 84,
-    "activeSessionId": "ses-top-kinh-te-vi-mo-macro-09"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-kinh-te-vi-mo-macro-10",
@@ -2445,9 +2445,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Chính sách nghịch chu kỳ",
       "Rủi ro hệ thống"
     ],
-    "status": "NEEDS_REVIEW",
-    "highestClarityScore": 64,
-    "activeSessionId": "ses-top-kinh-te-vi-mo-macro-11"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-kinh-te-vi-mo-macro-12",
@@ -2466,9 +2466,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phân tích tình huống",
       "Ứng dụng thực tiễn"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 92,
-    "activeSessionId": "ses-top-kinh-te-vi-mo-macro-12"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-kinh-te-vi-mo-macro-13",
@@ -2487,9 +2487,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phân tích tình huống",
       "Ứng dụng thực tiễn"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 85,
-    "activeSessionId": "ses-top-kinh-te-vi-mo-macro-13"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-nguyen-ly-ke-toan-01",
@@ -2528,9 +2528,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Số dư đầu/cuối kỳ",
       "Bảng cân đối số phát sinh"
     ],
-    "status": "NEEDS_REVIEW",
-    "highestClarityScore": 50,
-    "activeSessionId": "ses-top-nguyen-ly-ke-toan-02"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-nguyen-ly-ke-toan-03",
@@ -2549,9 +2549,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phiếu nhập/xuất kho",
       "Kiểm tra tính hợp lệ"
     ],
-    "status": "NEEDS_REVIEW",
-    "highestClarityScore": 64,
-    "activeSessionId": "ses-top-nguyen-ly-ke-toan-03"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-nguyen-ly-ke-toan-04",
@@ -2570,9 +2570,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Chi phí mua hàng",
       "Chiết khấu thương mại"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 95,
-    "activeSessionId": "ses-top-nguyen-ly-ke-toan-04"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-nguyen-ly-ke-toan-05",
@@ -2590,9 +2590,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Bình quân gia quyền",
       "Ảnh hưởng đến lợi nhuận và thuế"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 86,
-    "activeSessionId": "ses-top-nguyen-ly-ke-toan-05"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-nguyen-ly-ke-toan-06",
@@ -2611,9 +2611,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Chi phí bán hàng",
       "Lợi nhuận gộp"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 96,
-    "activeSessionId": "ses-top-nguyen-ly-ke-toan-06"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-nguyen-ly-ke-toan-07",
@@ -2632,9 +2632,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Kinh phí công đoàn",
       "Bảng thanh toán lương"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-nguyen-ly-ke-toan-07"
+    "activeSessionId": null
   },
   {
     "id": "top-nguyen-ly-ke-toan-08",
@@ -2653,9 +2653,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Khấu hao nhanh",
       "Thanh lý tài sản"
     ],
-    "status": "NEEDS_REVIEW",
-    "highestClarityScore": 64,
-    "activeSessionId": "ses-top-nguyen-ly-ke-toan-08"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-nguyen-ly-ke-toan-09",
@@ -2695,9 +2695,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Vốn chủ sở hữu",
       "Tính cân đối"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-nguyen-ly-ke-toan-10"
+    "activeSessionId": null
   },
   {
     "id": "top-nguyen-ly-ke-toan-11",
@@ -2779,9 +2779,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Mô hình phễu Marketing",
       "Sự hài lòng"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 98,
-    "activeSessionId": "ses-top-marketing-can-ban-01"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-marketing-can-ban-02",
@@ -2799,9 +2799,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Nghiên cứu định tính/định lượng",
       "Dữ liệu sơ cấp và thứ cấp"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 85,
-    "activeSessionId": "ses-top-marketing-can-ban-02"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-marketing-can-ban-03",
@@ -2820,9 +2820,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Yếu tố xã hội",
       "Hành vi B2B vs B2C"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 93,
-    "activeSessionId": "ses-top-marketing-can-ban-03"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-marketing-can-ban-04",
@@ -2841,9 +2841,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Tâm lý học",
       "Hành vi mua sắm"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-marketing-can-ban-04"
+    "activeSessionId": null
   },
   {
     "id": "top-marketing-can-ban-05",
@@ -2861,9 +2861,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Marketing phân biệt",
       "Marketing tập trung (Niche)"
     ],
-    "status": "NEEDS_REVIEW",
-    "highestClarityScore": 49,
-    "activeSessionId": "ses-top-marketing-can-ban-05"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-marketing-can-ban-06",
@@ -2882,9 +2882,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Điểm tương đồng POP",
       "Bản đồ định vị"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-marketing-can-ban-06"
+    "activeSessionId": null
   },
   {
     "id": "top-marketing-can-ban-07",
@@ -2902,9 +2902,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Vòng đời sản phẩm PLC",
       "Quản trị danh mục BCG"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 96,
-    "activeSessionId": "ses-top-marketing-can-ban-07"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-marketing-can-ban-08",
@@ -2944,9 +2944,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phân phối độc quyền vs rộng rãi",
       "Omnichannel"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-marketing-can-ban-09"
+    "activeSessionId": null
   },
   {
     "id": "top-marketing-can-ban-10",
@@ -2965,9 +2965,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Khuyến mãi bán hàng",
       "Bán hàng cá nhân"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 85,
-    "activeSessionId": "ses-top-marketing-can-ban-10"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-marketing-can-ban-11",
@@ -2986,9 +2986,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Chất lượng cảm nhận",
       "Lòng trung thành"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 89,
-    "activeSessionId": "ses-top-marketing-can-ban-11"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-marketing-can-ban-12",
@@ -3007,9 +3007,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phân tích tình huống",
       "Ứng dụng thực tiễn"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-marketing-can-ban-12"
+    "activeSessionId": null
   },
   {
     "id": "top-phap-luat-dai-cuong-kinh-te-01",
@@ -3048,9 +3048,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Trách nhiệm hữu hạn vs vô hạn",
       "Cổ đông và thành viên góp vốn"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 87,
-    "activeSessionId": "ses-top-phap-luat-dai-cuong-kinh-te-02"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-phap-luat-dai-cuong-kinh-te-03",
@@ -3131,9 +3131,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Thiệt hại thực tế",
       "Miễn trừ trách nhiệm"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 95,
-    "activeSessionId": "ses-top-phap-luat-dai-cuong-kinh-te-06"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-phap-luat-dai-cuong-kinh-te-07",
@@ -3173,9 +3173,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Bằng độc quyền sáng chế",
       "Xâm phạm quyền SHTT"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 95,
-    "activeSessionId": "ses-top-phap-luat-dai-cuong-kinh-te-08"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-phap-luat-dai-cuong-kinh-te-09",
@@ -3215,9 +3215,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phục hồi kinh doanh",
       "Thanh lý tài sản"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 98,
-    "activeSessionId": "ses-top-phap-luat-dai-cuong-kinh-te-10"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-phap-luat-dai-cuong-kinh-te-11",
@@ -3236,9 +3236,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phân tích tình huống",
       "Ứng dụng thực tiễn"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 96,
-    "activeSessionId": "ses-top-phap-luat-dai-cuong-kinh-te-11"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-phap-luat-dai-cuong-kinh-te-12",
@@ -3257,9 +3257,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phân tích tình huống",
       "Ứng dụng thực tiễn"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 87,
-    "activeSessionId": "ses-top-phap-luat-dai-cuong-kinh-te-12"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-tam-ly-giao-tiep-dich-vu-01",
@@ -3361,9 +3361,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Giải quyết Solve",
       "Cảm ơn Thank"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 88,
-    "activeSessionId": "ses-top-tam-ly-giao-tiep-dich-vu-05"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-tam-ly-giao-tiep-dich-vu-06",
@@ -3382,9 +3382,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Nguyên tắc tương hỗ Cialdini",
       "Kỹ thuật mỏ neo"
     ],
-    "status": "NEEDS_REVIEW",
-    "highestClarityScore": 59,
-    "activeSessionId": "ses-top-tam-ly-giao-tiep-dich-vu-06"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-tam-ly-giao-tiep-dich-vu-07",
@@ -3423,9 +3423,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Khoảng cách quyền lực",
       "Kiêng kỵ văn hóa quốc tế"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-tam-ly-giao-tiep-dich-vu-08"
+    "activeSessionId": null
   },
   {
     "id": "top-tam-ly-giao-tiep-dich-vu-09",
@@ -3444,9 +3444,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Tự điều chỉnh cảm xúc",
       "Chữa lành tâm lý"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 90,
-    "activeSessionId": "ses-top-tam-ly-giao-tiep-dich-vu-09"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-tam-ly-giao-tiep-dich-vu-10",
@@ -3506,9 +3506,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phân tích tình huống",
       "Ứng dụng thực tiễn"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-tam-ly-giao-tiep-dich-vu-12"
+    "activeSessionId": null
   },
   {
     "id": "top-dien-toan-dam-may-cloud-01",
@@ -3611,9 +3611,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Stateless Function",
       "Pay-per-use"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 94,
-    "activeSessionId": "ses-top-dien-toan-dam-may-cloud-05"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-dien-toan-dam-may-cloud-06",
@@ -3653,9 +3653,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Auto Scaling Group",
       "Health Check"
     ],
-    "status": "NEEDS_REVIEW",
-    "highestClarityScore": 60,
-    "activeSessionId": "ses-top-dien-toan-dam-may-cloud-07"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-dien-toan-dam-may-cloud-08",
@@ -3674,9 +3674,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Alarm Notification",
       "Dashboard"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 87,
-    "activeSessionId": "ses-top-dien-toan-dam-may-cloud-08"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-dien-toan-dam-may-cloud-09",
@@ -3716,9 +3716,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Security Group",
       "WAF"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-dien-toan-dam-may-cloud-10"
+    "activeSessionId": null
   },
   {
     "id": "top-dien-toan-dam-may-cloud-11",
@@ -3737,9 +3737,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phân tích tình huống",
       "Ứng dụng thực tiễn"
     ],
-    "status": "NEEDS_REVIEW",
-    "highestClarityScore": 53,
-    "activeSessionId": "ses-top-dien-toan-dam-may-cloud-11"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-dien-toan-dam-may-cloud-12",
@@ -3758,9 +3758,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phân tích tình huống",
       "Ứng dụng thực tiễn"
     ],
-    "status": "NEEDS_REVIEW",
-    "highestClarityScore": 58,
-    "activeSessionId": "ses-top-dien-toan-dam-may-cloud-12"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-dien-toan-dam-may-cloud-13",
@@ -3800,9 +3800,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phân tích tình huống",
       "Ứng dụng thực tiễn"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 84,
-    "activeSessionId": "ses-top-dien-toan-dam-may-cloud-14"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-an-toan-thong-tin-cybersecurity-01",
@@ -3842,9 +3842,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Chữ ký số",
       "Số nguyên tố lớn"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-an-toan-thong-tin-cybersecurity-02"
+    "activeSessionId": null
   },
   {
     "id": "top-an-toan-thong-tin-cybersecurity-03",
@@ -3884,9 +3884,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Blind SQLi",
       "OR 1=1 Attack"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 94,
-    "activeSessionId": "ses-top-an-toan-thong-tin-cybersecurity-04"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-an-toan-thong-tin-cybersecurity-05",
@@ -3947,9 +3947,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Amplification Attack",
       "Cloudflare WAF"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 87,
-    "activeSessionId": "ses-top-an-toan-thong-tin-cybersecurity-07"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-an-toan-thong-tin-cybersecurity-08",
@@ -3968,9 +3968,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Refresh Token",
       "RBAC"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 91,
-    "activeSessionId": "ses-top-an-toan-thong-tin-cybersecurity-08"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-an-toan-thong-tin-cybersecurity-09",
@@ -3989,9 +3989,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Quản lý mật khẩu",
       "2FA / MFA"
     ],
-    "status": "NEEDS_REVIEW",
-    "highestClarityScore": 62,
-    "activeSessionId": "ses-top-an-toan-thong-tin-cybersecurity-09"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-an-toan-thong-tin-cybersecurity-10",
@@ -4052,9 +4052,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phân tích tình huống",
       "Ứng dụng thực tiễn"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 87,
-    "activeSessionId": "ses-top-an-toan-thong-tin-cybersecurity-12"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-an-toan-thong-tin-cybersecurity-13",
@@ -4073,9 +4073,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phân tích tình huống",
       "Ứng dụng thực tiễn"
     ],
-    "status": "NEEDS_REVIEW",
-    "highestClarityScore": 55,
-    "activeSessionId": "ses-top-an-toan-thong-tin-cybersecurity-13"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-lap-trinh-web-fullstack-01",
@@ -4115,9 +4115,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Component Lifecycle",
       "Virtual DOM"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-lap-trinh-web-fullstack-02"
+    "activeSessionId": null
   },
   {
     "id": "top-lap-trinh-web-fullstack-03",
@@ -4136,9 +4136,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "useMemo",
       "useCallback"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 87,
-    "activeSessionId": "ses-top-lap-trinh-web-fullstack-03"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-lap-trinh-web-fullstack-04",
@@ -4157,9 +4157,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Idempotency",
       "JSON Response"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 87,
-    "activeSessionId": "ses-top-lap-trinh-web-fullstack-04"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-lap-trinh-web-fullstack-05",
@@ -4178,9 +4178,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Middleware Pipeline",
       "Router"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-lap-trinh-web-fullstack-05"
+    "activeSessionId": null
   },
   {
     "id": "top-lap-trinh-web-fullstack-06",
@@ -4199,9 +4199,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Auth Guard",
       "Role-based Route"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-lap-trinh-web-fullstack-06"
+    "activeSessionId": null
   },
   {
     "id": "top-lap-trinh-web-fullstack-07",
@@ -4220,9 +4220,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Type-safety",
       "Relation Query"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-lap-trinh-web-fullstack-07"
+    "activeSessionId": null
   },
   {
     "id": "top-lap-trinh-web-fullstack-08",
@@ -4241,9 +4241,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Selectors",
       "Immutability"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-lap-trinh-web-fullstack-08"
+    "activeSessionId": null
   },
   {
     "id": "top-lap-trinh-web-fullstack-09",
@@ -4262,9 +4262,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Static Site Generation SSG",
       "Next.js"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 90,
-    "activeSessionId": "ses-top-lap-trinh-web-fullstack-09"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-lap-trinh-web-fullstack-10",
@@ -4325,9 +4325,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phân tích tình huống",
       "Ứng dụng thực tiễn"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 91,
-    "activeSessionId": "ses-top-lap-trinh-web-fullstack-12"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-lap-trinh-web-fullstack-13",
@@ -4346,9 +4346,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phân tích tình huống",
       "Ứng dụng thực tiễn"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-lap-trinh-web-fullstack-13"
+    "activeSessionId": null
   },
   {
     "id": "top-tri-tue-nhan-tao-machine-learning-01",
@@ -4388,9 +4388,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Hệ số góc và điểm cắt",
       "R-squared"
     ],
-    "status": "NEEDS_REVIEW",
-    "highestClarityScore": 60,
-    "activeSessionId": "ses-top-tri-tue-nhan-tao-machine-learning-02"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-tri-tue-nhan-tao-machine-learning-03",
@@ -4430,9 +4430,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Decision Boundary",
       "Odds Ratio"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 88,
-    "activeSessionId": "ses-top-tri-tue-nhan-tao-machine-learning-04"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-tri-tue-nhan-tao-machine-learning-05",
@@ -4452,9 +4452,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "F1-Score",
       "Đường cong ROC"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 89,
-    "activeSessionId": "ses-top-tri-tue-nhan-tao-machine-learning-05"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-tri-tue-nhan-tao-machine-learning-06",
@@ -4473,9 +4473,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Ensemble Learning",
       "Bagging"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 97,
-    "activeSessionId": "ses-top-tri-tue-nhan-tao-machine-learning-06"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-tri-tue-nhan-tao-machine-learning-07",
@@ -4536,9 +4536,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Lan truyền tiến Feedforward",
       "Lan truyền ngược Backprop"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 85,
-    "activeSessionId": "ses-top-tri-tue-nhan-tao-machine-learning-09"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-tri-tue-nhan-tao-machine-learning-10",
@@ -4600,9 +4600,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phân tích tình huống",
       "Ứng dụng thực tiễn"
     ],
-    "status": "NEEDS_REVIEW",
-    "highestClarityScore": 51,
-    "activeSessionId": "ses-top-tri-tue-nhan-tao-machine-learning-12"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-tri-tue-nhan-tao-machine-learning-13",
@@ -4725,9 +4725,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phương pháp tập con Subset Construction",
       "Ngôn ngữ chính quy"
     ],
-    "status": "NEEDS_REVIEW",
-    "highestClarityScore": 55,
-    "activeSessionId": "ses-top-ly-thuyet-tinh-toan-automata-03"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-ly-thuyet-tinh-toan-automata-04",
@@ -4787,9 +4787,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Quy tắc sinh",
       "Nhập nhằng cú pháp Ambiguity"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-ly-thuyet-tinh-toan-automata-06"
+    "activeSessionId": null
   },
   {
     "id": "top-ly-thuyet-tinh-toan-automata-07",
@@ -4807,9 +4807,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Nhận dạng ngôn ngữ phi ngữ cảnh",
       "Deterministic PDA"
     ],
-    "status": "NEEDS_REVIEW",
-    "highestClarityScore": 58,
-    "activeSessionId": "ses-top-ly-thuyet-tinh-toan-automata-07"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-ly-thuyet-tinh-toan-automata-08",
@@ -4869,9 +4869,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Quy dẫn đa thức",
       "NP-Complete"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 86,
-    "activeSessionId": "ses-top-ly-thuyet-tinh-toan-automata-10"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-ly-thuyet-tinh-toan-automata-11",
@@ -4890,9 +4890,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phân tích tình huống",
       "Ứng dụng thực tiễn"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 96,
-    "activeSessionId": "ses-top-ly-thuyet-tinh-toan-automata-11"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-ly-thuyet-tinh-toan-automata-12",
@@ -4911,9 +4911,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phân tích tình huống",
       "Ứng dụng thực tiễn"
     ],
-    "status": "NEEDS_REVIEW",
-    "highestClarityScore": 56,
-    "activeSessionId": "ses-top-ly-thuyet-tinh-toan-automata-12"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-ly-thuyet-tinh-toan-automata-13",
@@ -4995,9 +4995,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Cache Line",
       "Latency Numbers"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 97,
-    "activeSessionId": "ses-top-kien-truc-may-tinh-he-dieu-hanh-02"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-kien-truc-may-tinh-he-dieu-hanh-03",
@@ -5015,9 +5015,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Process Control Block",
       "Chuyển ngữ cảnh Context Switch"
     ],
-    "status": "NEEDS_REVIEW",
-    "highestClarityScore": 59,
-    "activeSessionId": "ses-top-kien-truc-may-tinh-he-dieu-hanh-03"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-kien-truc-may-tinh-he-dieu-hanh-04",
@@ -5036,9 +5036,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Round Robin",
       "Priority Scheduling"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 93,
-    "activeSessionId": "ses-top-kien-truc-may-tinh-he-dieu-hanh-04"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-kien-truc-may-tinh-he-dieu-hanh-05",
@@ -5057,9 +5057,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Semaphore",
       "Spinlock"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 87,
-    "activeSessionId": "ses-top-kien-truc-may-tinh-he-dieu-hanh-05"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-kien-truc-may-tinh-he-dieu-hanh-06",
@@ -5141,9 +5141,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Directory Entry",
       "Journaling File System"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 87,
-    "activeSessionId": "ses-top-kien-truc-may-tinh-he-dieu-hanh-09"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-kien-truc-may-tinh-he-dieu-hanh-10",
@@ -5162,9 +5162,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "System Call",
       "User Mode vs Kernel Mode"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 94,
-    "activeSessionId": "ses-top-kien-truc-may-tinh-he-dieu-hanh-10"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-kien-truc-may-tinh-he-dieu-hanh-11",
@@ -5183,9 +5183,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phân tích tình huống",
       "Ứng dụng thực tiễn"
     ],
-    "status": "NEEDS_REVIEW",
-    "highestClarityScore": 59,
-    "activeSessionId": "ses-top-kien-truc-may-tinh-he-dieu-hanh-11"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-kien-truc-may-tinh-he-dieu-hanh-12",
@@ -5204,9 +5204,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phân tích tình huống",
       "Ứng dụng thực tiễn"
     ],
-    "status": "NEEDS_REVIEW",
-    "highestClarityScore": 59,
-    "activeSessionId": "ses-top-kien-truc-may-tinh-he-dieu-hanh-12"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-kien-truc-may-tinh-he-dieu-hanh-13",
@@ -5225,9 +5225,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phân tích tình huống",
       "Ứng dụng thực tiễn"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 87,
-    "activeSessionId": "ses-top-kien-truc-may-tinh-he-dieu-hanh-13"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-kiem-thu-chat-luong-phan-mem-01",
@@ -5246,9 +5246,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "E2E Test",
       "V-Model"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 95,
-    "activeSessionId": "ses-top-kiem-thu-chat-luong-phan-mem-01"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-kiem-thu-chat-luong-phan-mem-02",
@@ -5267,9 +5267,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Bảng quyết định",
       "Chuyển trạng thái"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 87,
-    "activeSessionId": "ses-top-kiem-thu-chat-luong-phan-mem-02"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-kiem-thu-chat-luong-phan-mem-03",
@@ -5308,9 +5308,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Mock Object",
       "Stub"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 85,
-    "activeSessionId": "ses-top-kiem-thu-chat-luong-phan-mem-04"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-kiem-thu-chat-luong-phan-mem-05",
@@ -5328,9 +5328,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Thiết kế mô-đun hóa",
       "Tự tin tái cấu trúc"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 86,
-    "activeSessionId": "ses-top-kiem-thu-chat-luong-phan-mem-05"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-kiem-thu-chat-luong-phan-mem-06",
@@ -5369,9 +5369,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Sanity Test",
       "Automated Regression Suite"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 84,
-    "activeSessionId": "ses-top-kiem-thu-chat-luong-phan-mem-07"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-kiem-thu-chat-luong-phan-mem-08",
@@ -5452,9 +5452,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phân tích tình huống",
       "Ứng dụng thực tiễn"
     ],
-    "status": "NEEDS_REVIEW",
-    "highestClarityScore": 58,
-    "activeSessionId": "ses-top-kiem-thu-chat-luong-phan-mem-11"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-kiem-thu-chat-luong-phan-mem-12",
@@ -5473,9 +5473,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phân tích tình huống",
       "Ứng dụng thực tiễn"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 97,
-    "activeSessionId": "ses-top-kiem-thu-chat-luong-phan-mem-12"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-kiem-thu-chat-luong-phan-mem-13",
@@ -5515,9 +5515,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phân tích tình huống",
       "Ứng dụng thực tiễn"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 94,
-    "activeSessionId": "ses-top-kiem-thu-chat-luong-phan-mem-14"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-kiem-thu-chat-luong-phan-mem-15",
@@ -5536,9 +5536,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phân tích tình huống",
       "Ứng dụng thực tiễn"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 93,
-    "activeSessionId": "ses-top-kiem-thu-chat-luong-phan-mem-15"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-kien-truc-mau-thiet-ke-software-01",
@@ -5558,9 +5558,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Interface Segregation",
       "Dependency Inversion"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 96,
-    "activeSessionId": "ses-top-kien-truc-mau-thiet-ke-software-01"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-kien-truc-mau-thiet-ke-software-02",
@@ -5578,9 +5578,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Factory Method",
       "Encapsulation of Object Creation"
     ],
-    "status": "NEEDS_REVIEW",
-    "highestClarityScore": 55,
-    "activeSessionId": "ses-top-kien-truc-mau-thiet-ke-software-02"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-kien-truc-mau-thiet-ke-software-03",
@@ -5598,9 +5598,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Fluent Interface",
       "Abstract Factory Family"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-kien-truc-mau-thiet-ke-software-03"
+    "activeSessionId": null
   },
   {
     "id": "top-kien-truc-mau-thiet-ke-software-04",
@@ -5639,9 +5639,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Protection Proxy",
       "Caching Proxy"
     ],
-    "status": "NEEDS_REVIEW",
-    "highestClarityScore": 49,
-    "activeSessionId": "ses-top-kien-truc-mau-thiet-ke-software-05"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-kien-truc-mau-thiet-ke-software-06",
@@ -5680,9 +5680,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "State Pattern",
       "Loại bỏ khối If-Else lồng nhau"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 87,
-    "activeSessionId": "ses-top-kien-truc-mau-thiet-ke-software-07"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-kien-truc-mau-thiet-ke-software-08",
@@ -5700,9 +5700,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Business Logic Layer",
       "Data Access Layer"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 84,
-    "activeSessionId": "ses-top-kien-truc-mau-thiet-ke-software-08"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-kien-truc-mau-thiet-ke-software-09",
@@ -5742,9 +5742,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Event Bus",
       "Database per Service"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 88,
-    "activeSessionId": "ses-top-kien-truc-mau-thiet-ke-software-10"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-agile-devops-quy-trinh-phan-mem-01",
@@ -5762,9 +5762,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "12 nguyên tắc Agile",
       "Thích ứng thay đổi"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 87,
-    "activeSessionId": "ses-top-agile-devops-quy-trinh-phan-mem-01"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-agile-devops-quy-trinh-phan-mem-02",
@@ -5784,9 +5784,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Daily Scrum",
       "Sprint Retrospective"
     ],
-    "status": "NEEDS_REVIEW",
-    "highestClarityScore": 54,
-    "activeSessionId": "ses-top-agile-devops-quy-trinh-phan-mem-02"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-agile-devops-quy-trinh-phan-mem-03",
@@ -5805,9 +5805,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Lead Time",
       "Cycle Time"
     ],
-    "status": "NEEDS_REVIEW",
-    "highestClarityScore": 52,
-    "activeSessionId": "ses-top-agile-devops-quy-trinh-phan-mem-03"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-agile-devops-quy-trinh-phan-mem-04",
@@ -5826,9 +5826,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Pull Request",
       "Gitflow vs Trunk-based"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 86,
-    "activeSessionId": "ses-top-agile-devops-quy-trinh-phan-mem-04"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-agile-devops-quy-trinh-phan-mem-05",
@@ -5867,9 +5867,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Staging Environment",
       "Production Release"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 95,
-    "activeSessionId": "ses-top-agile-devops-quy-trinh-phan-mem-06"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-agile-devops-quy-trinh-phan-mem-07",
@@ -5888,9 +5888,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Canary Deployment",
       "Rollback Plan"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-agile-devops-quy-trinh-phan-mem-07"
+    "activeSessionId": null
   },
   {
     "id": "top-agile-devops-quy-trinh-phan-mem-08",
@@ -5908,9 +5908,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Ansible",
       "Idempotence"
     ],
-    "status": "NEEDS_REVIEW",
-    "highestClarityScore": 62,
-    "activeSessionId": "ses-top-agile-devops-quy-trinh-phan-mem-08"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-agile-devops-quy-trinh-phan-mem-09",
@@ -5928,9 +5928,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Prometheus Metrics",
       "Distributed Tracing Jaeger"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 90,
-    "activeSessionId": "ses-top-agile-devops-quy-trinh-phan-mem-09"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-agile-devops-quy-trinh-phan-mem-10",
@@ -5949,9 +5949,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Blameless Post-mortem",
       "Automation Mindset"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 85,
-    "activeSessionId": "ses-top-agile-devops-quy-trinh-phan-mem-10"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-agile-devops-quy-trinh-phan-mem-11",
@@ -6012,9 +6012,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phân tích tình huống",
       "Ứng dụng thực tiễn"
     ],
-    "status": "NEEDS_REVIEW",
-    "highestClarityScore": 62,
-    "activeSessionId": "ses-top-agile-devops-quy-trinh-phan-mem-13"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-agile-devops-quy-trinh-phan-mem-14",
@@ -6075,9 +6075,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Chuyển khoản liên ngân hàng",
       "COD"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-thanh-toan-dien-tu-fintech-01"
+    "activeSessionId": null
   },
   {
     "id": "top-thanh-toan-dien-tu-fintech-02",
@@ -6096,9 +6096,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Webhook Callback",
       "Idempotency Key"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 86,
-    "activeSessionId": "ses-top-thanh-toan-dien-tu-fintech-02"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-thanh-toan-dien-tu-fintech-03",
@@ -6157,9 +6157,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Cấu trúc dữ liệu EMVCo",
       "NAPAS 24/7 API"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-thanh-toan-dien-tu-fintech-05"
+    "activeSessionId": null
   },
   {
     "id": "top-thanh-toan-dien-tu-fintech-06",
@@ -6178,9 +6178,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Chuyển tiền P2P",
       "Thanh toán P2M"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-thanh-toan-dien-tu-fintech-06"
+    "activeSessionId": null
   },
   {
     "id": "top-thanh-toan-dien-tu-fintech-07",
@@ -6241,9 +6241,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Stablecoin",
       "Rủi ro biến động"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 92,
-    "activeSessionId": "ses-top-thanh-toan-dien-tu-fintech-09"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-thanh-toan-dien-tu-fintech-10",
@@ -6282,9 +6282,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phân tích tình huống",
       "Ứng dụng thực tiễn"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 92,
-    "activeSessionId": "ses-top-thanh-toan-dien-tu-fintech-11"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-thanh-toan-dien-tu-fintech-12",
@@ -6303,9 +6303,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phân tích tình huống",
       "Ứng dụng thực tiễn"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-thanh-toan-dien-tu-fintech-12"
+    "activeSessionId": null
   },
   {
     "id": "top-thanh-toan-dien-tu-fintech-13",
@@ -6324,9 +6324,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phân tích tình huống",
       "Ứng dụng thực tiễn"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 94,
-    "activeSessionId": "ses-top-thanh-toan-dien-tu-fintech-13"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-digital-marketing-seo-sem-01",
@@ -6345,9 +6345,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Earned Media",
       "Mô hình phễu chuyển đổi"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 84,
-    "activeSessionId": "ses-top-digital-marketing-seo-sem-01"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-digital-marketing-seo-sem-02",
@@ -6366,9 +6366,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Thuật toán RankBrain",
       "Yếu tố xếp hạng"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 97,
-    "activeSessionId": "ses-top-digital-marketing-seo-sem-02"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-digital-marketing-seo-sem-03",
@@ -6471,9 +6471,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Lookalike Audience",
       "Định dạng video ngắn"
     ],
-    "status": "NEEDS_REVIEW",
-    "highestClarityScore": 60,
-    "activeSessionId": "ses-top-digital-marketing-seo-sem-07"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-digital-marketing-seo-sem-08",
@@ -6492,9 +6492,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Ebook / Infographic",
       "Tái sử dụng nội dung"
     ],
-    "status": "NEEDS_REVIEW",
-    "highestClarityScore": 52,
-    "activeSessionId": "ses-top-digital-marketing-seo-sem-08"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-digital-marketing-seo-sem-09",
@@ -6576,9 +6576,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phân tích tình huống",
       "Ứng dụng thực tiễn"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 93,
-    "activeSessionId": "ses-top-digital-marketing-seo-sem-12"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-digital-marketing-seo-sem-13",
@@ -6597,9 +6597,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phân tích tình huống",
       "Ứng dụng thực tiễn"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-digital-marketing-seo-sem-13"
+    "activeSessionId": null
   },
   {
     "id": "top-digital-marketing-seo-sem-14",
@@ -6618,9 +6618,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phân tích tình huống",
       "Ứng dụng thực tiễn"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-digital-marketing-seo-sem-14"
+    "activeSessionId": null
   },
   {
     "id": "top-digital-marketing-seo-sem-15",
@@ -6639,9 +6639,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phân tích tình huống",
       "Ứng dụng thực tiễn"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-digital-marketing-seo-sem-15"
+    "activeSessionId": null
   },
   {
     "id": "top-quan-tri-san-tmdt-supply-chain-01",
@@ -6659,9 +6659,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Mô hình hoa hồng Commission",
       "Thuật toán hiển thị sản phẩm sàn"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 90,
-    "activeSessionId": "ses-top-quan-tri-san-tmdt-supply-chain-01"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-quan-tri-san-tmdt-supply-chain-02",
@@ -6680,9 +6680,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Video livestream bán hàng",
       "Voucher mã giảm giá"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 95,
-    "activeSessionId": "ses-top-quan-tri-san-tmdt-supply-chain-02"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-quan-tri-san-tmdt-supply-chain-03",
@@ -6802,9 +6802,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phân tích xu hướng",
       "Tối ưu tồn kho tự động"
     ],
-    "status": "NEEDS_REVIEW",
-    "highestClarityScore": 62,
-    "activeSessionId": "ses-top-quan-tri-san-tmdt-supply-chain-08"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-quan-tri-san-tmdt-supply-chain-09",
@@ -6822,9 +6822,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Xử lý khiếu nại đánh giá xấu",
       "Tỷ lệ hủy đơn hàng"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 97,
-    "activeSessionId": "ses-top-quan-tri-san-tmdt-supply-chain-09"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-quan-tri-san-tmdt-supply-chain-10",
@@ -6842,9 +6842,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phương tiện giao hàng điện",
       "Tối ưu dấu chân carbon"
     ],
-    "status": "NEEDS_REVIEW",
-    "highestClarityScore": 56,
-    "activeSessionId": "ses-top-quan-tri-san-tmdt-supply-chain-10"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-quan-tri-san-tmdt-supply-chain-11",
@@ -6924,9 +6924,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Nợ thuê tài chính",
       "Chi phí khấu hao và lãi vay"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 85,
-    "activeSessionId": "ses-top-ke-toan-tai-chinh-doanh-nghiep-03"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-ke-toan-tai-chinh-doanh-nghiep-04",
@@ -7005,9 +7005,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Ghi nhận phần chia lãi/lỗ",
       "Cổ tức nhận được"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 88,
-    "activeSessionId": "ses-top-ke-toan-tai-chinh-doanh-nghiep-07"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-ke-toan-tai-chinh-doanh-nghiep-08",
@@ -7025,9 +7025,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Tài sản thuế hoãn lại",
       "Thuế thu nhập hoãn lại phải trả"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-ke-toan-tai-chinh-doanh-nghiep-08"
+    "activeSessionId": null
   },
   {
     "id": "top-ke-toan-tai-chinh-doanh-nghiep-09",
@@ -7045,9 +7045,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Nợ tiềm tàng Contingent Liability",
       "Ước tính giá trị tốt nhất"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-ke-toan-tai-chinh-doanh-nghiep-09"
+    "activeSessionId": null
   },
   {
     "id": "top-ke-toan-tai-chinh-doanh-nghiep-10",
@@ -7065,9 +7065,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Sự kiện phát sinh sau ngày kết thúc kỳ kế toán",
       "Giao dịch với các bên liên quan"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 90,
-    "activeSessionId": "ses-top-ke-toan-tai-chinh-doanh-nghiep-10"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-ke-toan-tai-chinh-doanh-nghiep-11",
@@ -7086,9 +7086,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phân tích tình huống",
       "Ứng dụng thực tiễn"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 93,
-    "activeSessionId": "ses-top-ke-toan-tai-chinh-doanh-nghiep-11"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-ke-toan-tai-chinh-doanh-nghiep-12",
@@ -7127,9 +7127,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Đối tượng sử dụng nội bộ",
       "Tính linh hoạt"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 94,
-    "activeSessionId": "ses-top-ke-toan-quan-tri-chi-phi-01"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-ke-toan-quan-tri-chi-phi-02",
@@ -7147,9 +7147,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Định phí Fixed Cost",
       "Phương pháp cực đại - cực tiểu High-Low"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 84,
-    "activeSessionId": "ses-top-ke-toan-quan-tri-chi-phi-02"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-ke-toan-quan-tri-chi-phi-03",
@@ -7187,9 +7187,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Activity Pool",
       "Loại bỏ méo mó chi phí"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-ke-toan-quan-tri-chi-phi-04"
+    "activeSessionId": null
   },
   {
     "id": "top-ke-toan-quan-tri-chi-phi-05",
@@ -7207,9 +7207,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Biến động lượng sử dụng",
       "Biến động nhân công trực tiếp"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 90,
-    "activeSessionId": "ses-top-ke-toan-quan-tri-chi-phi-05"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-ke-toan-quan-tri-chi-phi-06",
@@ -7268,9 +7268,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Giá dựa trên chi phí",
       "Tối ưu hóa thuế hợp pháp"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-ke-toan-quan-tri-chi-phi-08"
+    "activeSessionId": null
   },
   {
     "id": "top-ke-toan-quan-tri-chi-phi-09",
@@ -7288,9 +7288,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Tự sản xuất hay mua ngoài Make or Buy",
       "Bỏ hay duy trì dòng sản phẩm"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 95,
-    "activeSessionId": "ses-top-ke-toan-quan-tri-chi-phi-09"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-ke-toan-quan-tri-chi-phi-10",
@@ -7330,9 +7330,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phân tích tình huống",
       "Ứng dụng thực tiễn"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 97,
-    "activeSessionId": "ses-top-ke-toan-quan-tri-chi-phi-11"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-ke-toan-quan-tri-chi-phi-12",
@@ -7435,9 +7435,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Bảo mật thông tin",
       "Xung đột lợi ích"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 94,
-    "activeSessionId": "ses-top-kiem-toan-can-ban-chuan-muc-02"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-kiem-toan-can-ban-chuan-muc-03",
@@ -7476,9 +7476,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Hoạt động kiểm soát",
       "Giám sát"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-kiem-toan-can-ban-chuan-muc-04"
+    "activeSessionId": null
   },
   {
     "id": "top-kiem-toan-can-ban-chuan-muc-05",
@@ -7517,9 +7517,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "So sánh xu hướng qua các năm",
       "Thủ tục phân tích cơ bản"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-kiem-toan-can-ban-chuan-muc-06"
+    "activeSessionId": null
   },
   {
     "id": "top-kiem-toan-can-ban-chuan-muc-07",
@@ -7557,9 +7557,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Cắt ngót doanh thu Cut-off",
       "Dự phòng nợ khó đòi"
     ],
-    "status": "NEEDS_REVIEW",
-    "highestClarityScore": 56,
-    "activeSessionId": "ses-top-kiem-toan-can-ban-chuan-muc-08"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-kiem-toan-can-ban-chuan-muc-09",
@@ -7619,9 +7619,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phân tích tình huống",
       "Ứng dụng thực tiễn"
     ],
-    "status": "NEEDS_REVIEW",
-    "highestClarityScore": 50,
-    "activeSessionId": "ses-top-kiem-toan-can-ban-chuan-muc-11"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-kiem-toan-can-ban-chuan-muc-12",
@@ -7661,9 +7661,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phân tích tình huống",
       "Ứng dụng thực tiễn"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-kiem-toan-can-ban-chuan-muc-13"
+    "activeSessionId": null
   },
   {
     "id": "top-kiem-toan-can-ban-chuan-muc-14",
@@ -7682,9 +7682,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phân tích tình huống",
       "Ứng dụng thực tiễn"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 85,
-    "activeSessionId": "ses-top-kiem-toan-can-ban-chuan-muc-14"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-kiem-toan-can-ban-chuan-muc-15",
@@ -7804,9 +7804,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Các khoản chi bị khống chế",
       "Hóa đơn thanh toán không dùng tiền mặt"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 97,
-    "activeSessionId": "ses-top-thue-bao-cao-thue-doanh-nghiep-05"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-thue-bao-cao-thue-doanh-nghiep-06",
@@ -7824,9 +7824,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Thuế suất ưu đãi 10%",
       "Miễn giảm thuế theo địa bàn và ngành nghề"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 90,
-    "activeSessionId": "ses-top-thue-bao-cao-thue-doanh-nghiep-06"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-thue-bao-cao-thue-doanh-nghiep-07",
@@ -7844,9 +7844,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Biểu thuế lũy tiến từng phần",
       "Giảm trừ gia cảnh bản thân và người phụ thuộc"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 84,
-    "activeSessionId": "ses-top-thue-bao-cao-thue-doanh-nghiep-07"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-thue-bao-cao-thue-doanh-nghiep-08",
@@ -7864,9 +7864,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Tự quyết toán thuế",
       "Hoàn thuế TNCN"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 87,
-    "activeSessionId": "ses-top-thue-bao-cao-thue-doanh-nghiep-08"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-thue-bao-cao-thue-doanh-nghiep-09",
@@ -7884,9 +7884,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Thuế TNDN nhà thầu",
       "Phương pháp nộp thuế trực tiếp"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-thue-bao-cao-thue-doanh-nghiep-09"
+    "activeSessionId": null
   },
   {
     "id": "top-thue-bao-cao-thue-doanh-nghiep-10",
@@ -7925,9 +7925,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phân tích tình huống",
       "Ứng dụng thực tiễn"
     ],
-    "status": "NEEDS_REVIEW",
-    "highestClarityScore": 52,
-    "activeSessionId": "ses-top-thue-bao-cao-thue-doanh-nghiep-11"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-thue-bao-cao-thue-doanh-nghiep-12",
@@ -7946,9 +7946,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phân tích tình huống",
       "Ứng dụng thực tiễn"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 91,
-    "activeSessionId": "ses-top-thue-bao-cao-thue-doanh-nghiep-12"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-thue-bao-cao-thue-doanh-nghiep-13",
@@ -7967,9 +7967,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phân tích tình huống",
       "Ứng dụng thực tiễn"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 89,
-    "activeSessionId": "ses-top-thue-bao-cao-thue-doanh-nghiep-13"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-thue-bao-cao-thue-doanh-nghiep-14",
@@ -7988,9 +7988,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phân tích tình huống",
       "Ứng dụng thực tiễn"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-thue-bao-cao-thue-doanh-nghiep-14"
+    "activeSessionId": null
   },
   {
     "id": "top-quan-tri-chien-luoc-kinh-doanh-01",
@@ -8052,9 +8052,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Khó sao chép Inimitability",
       "Tổ chức khai thác Organization"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-quan-tri-chien-luoc-kinh-doanh-03"
+    "activeSessionId": null
   },
   {
     "id": "top-quan-tri-chien-luoc-kinh-doanh-04",
@@ -8175,9 +8175,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Quản trị thay đổi 8 bước Kotter",
       "Giao tiếp chiến lược"
     ],
-    "status": "NEEDS_REVIEW",
-    "highestClarityScore": 55,
-    "activeSessionId": "ses-top-quan-tri-chien-luoc-kinh-doanh-09"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-quan-tri-chien-luoc-kinh-doanh-10",
@@ -8237,9 +8237,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phân tích tình huống",
       "Ứng dụng thực tiễn"
     ],
-    "status": "NEEDS_REVIEW",
-    "highestClarityScore": 53,
-    "activeSessionId": "ses-top-quan-tri-chien-luoc-kinh-doanh-12"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-tai-chinh-doanh-nghiep-dau-tu-01",
@@ -8257,9 +8257,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Quản trị dòng tiền",
       "Đạo đức tài chính"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 89,
-    "activeSessionId": "ses-top-tai-chinh-doanh-nghiep-dau-tu-01"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-tai-chinh-doanh-nghiep-dau-tu-02",
@@ -8278,9 +8278,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Dòng tiền đều Annuity",
       "Chiết khấu dòng tiền DCF"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-tai-chinh-doanh-nghiep-dau-tu-02"
+    "activeSessionId": null
   },
   {
     "id": "top-tai-chinh-doanh-nghiep-dau-tu-03",
@@ -8298,9 +8298,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Tỷ suất chiết khấu",
       "Quy tắc chấp nhận dự án NPV > 0"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 95,
-    "activeSessionId": "ses-top-tai-chinh-doanh-nghiep-dau-tu-03"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-tai-chinh-doanh-nghiep-dau-tu-04",
@@ -8318,9 +8318,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Modified IRR (MIRR)",
       "Thời gian hoàn vốn Payback Period"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 85,
-    "activeSessionId": "ses-top-tai-chinh-doanh-nghiep-dau-tu-04"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-tai-chinh-doanh-nghiep-dau-tu-05",
@@ -8358,9 +8358,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Chi phí vốn cổ phần",
       "Tỷ trọng cấu trúc vốn"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 92,
-    "activeSessionId": "ses-top-tai-chinh-doanh-nghiep-dau-tu-06"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-tai-chinh-doanh-nghiep-dau-tu-07",
@@ -8378,9 +8378,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Lá chắn thuế lãi vay Tax Shield",
       "Chi phí kiệt quệ tài chính"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 96,
-    "activeSessionId": "ses-top-tai-chinh-doanh-nghiep-dau-tu-07"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-tai-chinh-doanh-nghiep-dau-tu-08",
@@ -8399,9 +8399,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Mua lại cổ phiếu Treasury Shares",
       "Hiệu ứng tín hiệu"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-tai-chinh-doanh-nghiep-dau-tu-08"
+    "activeSessionId": null
   },
   {
     "id": "top-tai-chinh-doanh-nghiep-dau-tu-09",
@@ -8483,9 +8483,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phân tích tình huống",
       "Ứng dụng thực tiễn"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-tai-chinh-doanh-nghiep-dau-tu-12"
+    "activeSessionId": null
   },
   {
     "id": "top-tai-chinh-doanh-nghiep-dau-tu-13",
@@ -8504,9 +8504,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phân tích tình huống",
       "Ứng dụng thực tiễn"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 93,
-    "activeSessionId": "ses-top-tai-chinh-doanh-nghiep-dau-tu-13"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-tai-chinh-doanh-nghiep-dau-tu-14",
@@ -8525,9 +8525,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phân tích tình huống",
       "Ứng dụng thực tiễn"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-tai-chinh-doanh-nghiep-dau-tu-14"
+    "activeSessionId": null
   },
   {
     "id": "top-tai-chinh-doanh-nghiep-dau-tu-15",
@@ -8546,9 +8546,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phân tích tình huống",
       "Ứng dụng thực tiễn"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-tai-chinh-doanh-nghiep-dau-tu-15"
+    "activeSessionId": null
   },
   {
     "id": "top-quan-tri-nhan-su-to-chuc-01",
@@ -8566,9 +8566,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "HR Business Partner",
       "Chiến lược nhân tài"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 94,
-    "activeSessionId": "ses-top-quan-tri-nhan-su-to-chuc-01"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-quan-tri-nhan-su-to-chuc-02",
@@ -8668,9 +8668,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Lương theo hiệu quả P3",
       "Phúc lợi nhân viên"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 88,
-    "activeSessionId": "ses-top-quan-tri-nhan-su-to-chuc-06"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-quan-tri-nhan-su-to-chuc-07",
@@ -8708,9 +8708,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Khảo sát mức độ gắn kết eNPS",
       "Môi trường làm việc hạnh phúc"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 85,
-    "activeSessionId": "ses-top-quan-tri-nhan-su-to-chuc-08"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-quan-tri-nhan-su-to-chuc-09",
@@ -8729,9 +8729,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Thỏa ước lao động tập thể",
       "Công đoàn"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 95,
-    "activeSessionId": "ses-top-quan-tri-nhan-su-to-chuc-09"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-quan-tri-nhan-su-to-chuc-10",
@@ -8749,9 +8749,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Ma trận 9 ô 9-Box Grid",
       "Kế hoạch chuyển giao"
     ],
-    "status": "NEEDS_REVIEW",
-    "highestClarityScore": 65,
-    "activeSessionId": "ses-top-quan-tri-nhan-su-to-chuc-10"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-khoi-nghiep-doi-moi-sang-tao-01",
@@ -8769,9 +8769,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Sản phẩm khả thi tối thiểu MVP",
       "Xoay trục Pivot"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 89,
-    "activeSessionId": "ses-top-khoi-nghiep-doi-moi-sang-tao-01"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-khoi-nghiep-doi-moi-sang-tao-02",
@@ -8790,9 +8790,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Đề xuất giá trị",
       "Dòng doanh thu"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 88,
-    "activeSessionId": "ses-top-khoi-nghiep-doi-moi-sang-tao-02"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-khoi-nghiep-doi-moi-sang-tao-03",
@@ -8812,9 +8812,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Tạo mẫu Prototype",
       "Thử nghiệm Test"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 92,
-    "activeSessionId": "ses-top-khoi-nghiep-doi-moi-sang-tao-03"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-khoi-nghiep-doi-moi-sang-tao-04",
@@ -8852,9 +8852,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Hỏi về hành vi trong quá khứ",
       "Lắng nghe nỗi đau thực sự"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-khoi-nghiep-doi-moi-sang-tao-05"
+    "activeSessionId": null
   },
   {
     "id": "top-khoi-nghiep-doi-moi-sang-tao-06",
@@ -8873,9 +8873,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Tỷ lệ LTV/CAC > 3",
       "Payback Period"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 88,
-    "activeSessionId": "ses-top-khoi-nghiep-doi-moi-sang-tao-06"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-khoi-nghiep-doi-moi-sang-tao-07",
@@ -8936,9 +8936,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Pha loãng cổ phần Dilution",
       "Quyền biểu quyết"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 95,
-    "activeSessionId": "ses-top-khoi-nghiep-doi-moi-sang-tao-09"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-khoi-nghiep-doi-moi-sang-tao-10",
@@ -8956,9 +8956,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Thực thi tốc độ cao",
       "Thu hút đồng sáng lập Co-founder"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-khoi-nghiep-doi-moi-sang-tao-10"
+    "activeSessionId": null
   },
   {
     "id": "top-khoi-nghiep-doi-moi-sang-tao-11",
@@ -8977,9 +8977,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phân tích tình huống",
       "Ứng dụng thực tiễn"
     ],
-    "status": "NEEDS_REVIEW",
-    "highestClarityScore": 60,
-    "activeSessionId": "ses-top-khoi-nghiep-doi-moi-sang-tao-11"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-khoi-nghiep-doi-moi-sang-tao-12",
@@ -9019,9 +9019,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Đón khách",
       "Tiễn khách"
     ],
-    "status": "NEEDS_REVIEW",
-    "highestClarityScore": 60,
-    "activeSessionId": "ses-top-nghiep-vu-huong-dan-thiet-ke-tour-01"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-nghiep-vu-huong-dan-thiet-ke-tour-02",
@@ -9040,9 +9040,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Tương tác với khách",
       "Sử dụng micro"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-nghiep-vu-huong-dan-thiet-ke-tour-02"
+    "activeSessionId": null
   },
   {
     "id": "top-nghiep-vu-huong-dan-thiet-ke-tour-03",
@@ -9080,9 +9080,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Chi phí biến đổi ăn ở vé tham quan",
       "Tỷ lệ lợi nhuận kỳ vọng Mark-up"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 96,
-    "activeSessionId": "ses-top-nghiep-vu-huong-dan-thiet-ke-tour-04"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-nghiep-vu-huong-dan-thiet-ke-tour-05",
@@ -9101,9 +9101,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Thiên tai thời tiết xấu",
       "Thất lạc hành lý"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 91,
-    "activeSessionId": "ses-top-nghiep-vu-huong-dan-thiet-ke-tour-05"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-nghiep-vu-huong-dan-thiet-ke-tour-06",
@@ -9142,9 +9142,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Khách Đông Nam Á",
       "Khách nội địa"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 92,
-    "activeSessionId": "ses-top-nghiep-vu-huong-dan-thiet-ke-tour-07"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-nghiep-vu-huong-dan-thiet-ke-tour-08",
@@ -9163,9 +9163,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Hãng vận chuyển xe du lịch",
       "Vé điểm tham quan"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-nghiep-vu-huong-dan-thiet-ke-tour-08"
+    "activeSessionId": null
   },
   {
     "id": "top-nghiep-vu-huong-dan-thiet-ke-tour-09",
@@ -9245,9 +9245,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Quản lý đặt phòng Reservation",
       "Dịch vụ Concierge"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 87,
-    "activeSessionId": "ses-top-quan-tri-khach-san-resort-02"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-quan-tri-khach-san-resort-03",
@@ -9265,9 +9265,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Quản lý tình trạng phòng Room Status",
       "Quản lý hồ sơ khách Guest Profile"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 85,
-    "activeSessionId": "ses-top-quan-tri-khach-san-resort-03"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-quan-tri-khach-san-resort-04",
@@ -9307,9 +9307,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Tổ chức tiệc Banquet",
       "Quản lý chi phí F&B Cost"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-quan-tri-khach-san-resort-05"
+    "activeSessionId": null
   },
   {
     "id": "top-quan-tri-khach-san-resort-06",
@@ -9327,9 +9327,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Giá bán trung bình ADR",
       "Doanh thu trên mỗi phòng sẵn có RevPAR"
     ],
-    "status": "NEEDS_REVIEW",
-    "highestClarityScore": 59,
-    "activeSessionId": "ses-top-quan-tri-khach-san-resort-06"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-quan-tri-khach-san-resort-07",
@@ -9368,9 +9368,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Xử lý khách say xỉn quấy rối",
       "Bảo mật két sắt"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 98,
-    "activeSessionId": "ses-top-quan-tri-khach-san-resort-08"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-quan-tri-khach-san-resort-09",
@@ -9388,9 +9388,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Dịch vụ Spa & Trị liệu",
       "Hoạt động trải nghiệm nội khu"
     ],
-    "status": "NEEDS_REVIEW",
-    "highestClarityScore": 60,
-    "activeSessionId": "ses-top-quan-tri-khach-san-resort-09"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-quan-tri-khach-san-resort-10",
@@ -9408,9 +9408,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Đánh giá chất lượng dịch vụ bí mật Mystery Shopper",
       "Giải quyết khiếu nại khách hàng"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 84,
-    "activeSessionId": "ses-top-quan-tri-khach-san-resort-10"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-quan-tri-khach-san-resort-11",
@@ -9453,9 +9453,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Đông Nam Bộ",
       "Đồng bằng sông Cửu Long"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 97,
-    "activeSessionId": "ses-top-dia-ly-du-lich-tai-nguyen-van-hoa-01"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-dia-ly-du-lich-tai-nguyen-van-hoa-02",
@@ -9474,9 +9474,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Cao nguyên đá Đồng Văn",
       "Vườn quốc gia Cát Tiên"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-dia-ly-du-lich-tai-nguyen-van-hoa-02"
+    "activeSessionId": null
   },
   {
     "id": "top-dia-ly-du-lich-tai-nguyen-van-hoa-03",
@@ -9496,9 +9496,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Côn Đảo",
       "Quy Nhơn"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 97,
-    "activeSessionId": "ses-top-dia-ly-du-lich-tai-nguyen-van-hoa-03"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-dia-ly-du-lich-tai-nguyen-van-hoa-04",
@@ -9518,9 +9518,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Hoàng thành Thăng Long",
       "Tràng An"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-dia-ly-du-lich-tai-nguyen-van-hoa-04"
+    "activeSessionId": null
   },
   {
     "id": "top-dia-ly-du-lich-tai-nguyen-van-hoa-05",
@@ -9539,9 +9539,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Dân ca Quan họ Bắc Ninh",
       "Đờn ca tài tử Nam Bộ"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 94,
-    "activeSessionId": "ses-top-dia-ly-du-lich-tai-nguyen-van-hoa-05"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-dia-ly-du-lich-tai-nguyen-van-hoa-06",
@@ -9560,9 +9560,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Lễ hội Katê của người Chăm",
       "Lễ hội Oóc Om Bóc"
     ],
-    "status": "NEEDS_REVIEW",
-    "highestClarityScore": 59,
-    "activeSessionId": "ses-top-dia-ly-du-lich-tai-nguyen-van-hoa-06"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-dia-ly-du-lich-tai-nguyen-van-hoa-07",
@@ -9601,9 +9601,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phóng khoáng ẩm thực Nam Bộ",
       "Văn hóa cà phê Việt"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 88,
-    "activeSessionId": "ses-top-dia-ly-du-lich-tai-nguyen-van-hoa-08"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-dia-ly-du-lich-tai-nguyen-van-hoa-09",
@@ -9704,9 +9704,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phân tích tình huống",
       "Ứng dụng thực tiễn"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 91,
-    "activeSessionId": "ses-top-dia-ly-du-lich-tai-nguyen-van-hoa-13"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-dia-ly-du-lich-tai-nguyen-van-hoa-14",
@@ -9725,9 +9725,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phân tích tình huống",
       "Ứng dụng thực tiễn"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-dia-ly-du-lich-tai-nguyen-van-hoa-14"
+    "activeSessionId": null
   },
   {
     "id": "top-dia-ly-du-lich-tai-nguyen-van-hoa-15",
@@ -9746,9 +9746,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phân tích tình huống",
       "Ứng dụng thực tiễn"
     ],
-    "status": "NEEDS_REVIEW",
-    "highestClarityScore": 59,
-    "activeSessionId": "ses-top-dia-ly-du-lich-tai-nguyen-van-hoa-15"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-giai-phau-hoc-nguoi-anatomy-01",
@@ -9767,9 +9767,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Mặt phẳng ngang Transverse",
       "Gần/Xa, Trước/Sau, Nông/Sâu"
     ],
-    "status": "NEEDS_REVIEW",
-    "highestClarityScore": 49,
-    "activeSessionId": "ses-top-giai-phau-hoc-nguoi-anatomy-01"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-giai-phau-hoc-nguoi-anatomy-02",
@@ -9830,9 +9830,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Động mạch chủ và tĩnh mạch chủ",
       "Động mạch vành nuôi tim"
     ],
-    "status": "NEEDS_REVIEW",
-    "highestClarityScore": 60,
-    "activeSessionId": "ses-top-giai-phau-hoc-nguoi-anatomy-04"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-giai-phau-hoc-nguoi-anatomy-05",
@@ -9851,9 +9851,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Cây phế quản",
       "Cấu trúc thùy phổi và màng phổi"
     ],
-    "status": "NEEDS_REVIEW",
-    "highestClarityScore": 49,
-    "activeSessionId": "ses-top-giai-phau-hoc-nguoi-anatomy-05"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-giai-phau-hoc-nguoi-anatomy-06",
@@ -9893,9 +9893,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Đài bể thận",
       "Niệu quản và niệu đạo"
     ],
-    "status": "NEEDS_REVIEW",
-    "highestClarityScore": 52,
-    "activeSessionId": "ses-top-giai-phau-hoc-nguoi-anatomy-07"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-giai-phau-hoc-nguoi-anatomy-08",
@@ -9914,9 +9914,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Tủy sống",
       "Hệ thống não thất và màng não"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 98,
-    "activeSessionId": "ses-top-giai-phau-hoc-nguoi-anatomy-08"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-giai-phau-hoc-nguoi-anatomy-09",
@@ -9935,9 +9935,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Dây thần kinh tọa",
       "Hệ thần kinh tự chủ giao cảm/đối giao cảm"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 94,
-    "activeSessionId": "ses-top-giai-phau-hoc-nguoi-anatomy-09"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-giai-phau-hoc-nguoi-anatomy-10",
@@ -9956,9 +9956,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Tuyến thượng thận",
       "Đảo tụy Langerhans"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 91,
-    "activeSessionId": "ses-top-giai-phau-hoc-nguoi-anatomy-10"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-sinh-ly-hoc-y-khoa-01",
@@ -10061,9 +10061,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Khuếch tán khí qua màng phế nang - mao mạch",
       "Đường cong phân ly Oxy-Hemoglobin"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 94,
-    "activeSessionId": "ses-top-sinh-ly-hoc-y-khoa-05"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-sinh-ly-hoc-y-khoa-06",
@@ -10082,9 +10082,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Quai Henle và nhân nồng độ ngược dòng",
       "Tác dụng của hormone ADH và Aldosterone"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 97,
-    "activeSessionId": "ses-top-sinh-ly-hoc-y-khoa-06"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-sinh-ly-hoc-y-khoa-07",
@@ -10103,9 +10103,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Hấp thu glucose và acid amin",
       "Nhu động ruột Peristalsis"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 94,
-    "activeSessionId": "ses-top-sinh-ly-hoc-y-khoa-07"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-sinh-ly-hoc-y-khoa-08",
@@ -10124,9 +10124,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Tế bào alpha và Glucagon",
       "Bệnh đái tháo đường"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 94,
-    "activeSessionId": "ses-top-sinh-ly-hoc-y-khoa-08"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-sinh-ly-hoc-y-khoa-09",
@@ -10145,9 +10145,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Nút tiểu cầu",
       "Con đường đông máu nội sinh và ngoại sinh"
     ],
-    "status": "NEEDS_REVIEW",
-    "highestClarityScore": 50,
-    "activeSessionId": "ses-top-sinh-ly-hoc-y-khoa-09"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-sinh-ly-hoc-y-khoa-10",
@@ -10166,9 +10166,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Tái hấp thu Reuptake",
       "Điện thế sau synapse"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-sinh-ly-hoc-y-khoa-10"
+    "activeSessionId": null
   },
   {
     "id": "top-sinh-ly-hoc-y-khoa-11",
@@ -10229,9 +10229,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phân tích tình huống",
       "Ứng dụng thực tiễn"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-sinh-ly-hoc-y-khoa-13"
+    "activeSessionId": null
   },
   {
     "id": "top-sinh-ly-hoc-y-khoa-14",
@@ -10250,9 +10250,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phân tích tình huống",
       "Ứng dụng thực tiễn"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 87,
-    "activeSessionId": "ses-top-sinh-ly-hoc-y-khoa-14"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-duoc-ly-hoc-lam-sang-01",
@@ -10271,9 +10271,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Chuyển hóa qua gan Cytochrome P450",
       "Đào thải qua thận"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 86,
-    "activeSessionId": "ses-top-duoc-ly-hoc-lam-sang-01"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-duoc-ly-hoc-lam-sang-02",
@@ -10292,9 +10292,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Đường cong liều lượng - đáp ứng",
       "Chỉ số điều trị Therapeutic Index"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 96,
-    "activeSessionId": "ses-top-duoc-ly-hoc-lam-sang-02"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-duoc-ly-hoc-lam-sang-03",
@@ -10355,9 +10355,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Đột biến đích tác dụng",
       "Nguyên tắc sử dụng kháng sinh an toàn"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-duoc-ly-hoc-lam-sang-05"
+    "activeSessionId": null
   },
   {
     "id": "top-duoc-ly-hoc-lam-sang-06",
@@ -10397,9 +10397,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Thuốc chẹn kênh Canxi CCB",
       "Thuốc chẹn beta"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-duoc-ly-hoc-lam-sang-07"
+    "activeSessionId": null
   },
   {
     "id": "top-duoc-ly-hoc-lam-sang-08",
@@ -10458,9 +10458,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Thuốc ức chế tái hấp thu chọn lọc Serotonin (SSRI)",
       "Hội chứng cai nghiện thuốc"
     ],
-    "status": "NEEDS_REVIEW",
-    "highestClarityScore": 57,
-    "activeSessionId": "ses-top-duoc-ly-hoc-lam-sang-10"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-duoc-ly-hoc-lam-sang-11",
@@ -10479,9 +10479,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phân tích tình huống",
       "Ứng dụng thực tiễn"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-duoc-ly-hoc-lam-sang-11"
+    "activeSessionId": null
   },
   {
     "id": "top-duoc-ly-hoc-lam-sang-12",
@@ -10521,9 +10521,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phân tích tình huống",
       "Ứng dụng thực tiễn"
     ],
-    "status": "NEEDS_REVIEW",
-    "highestClarityScore": 53,
-    "activeSessionId": "ses-top-duoc-ly-hoc-lam-sang-13"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-benh-hoc-noi-khoa-01",
@@ -10563,9 +10563,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Điện tâm đồ ECG đoạn ST chênh lên",
       "Men tim Troponin"
     ],
-    "status": "NEEDS_REVIEW",
-    "highestClarityScore": 59,
-    "activeSessionId": "ses-top-benh-hoc-noi-khoa-02"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-benh-hoc-noi-khoa-03",
@@ -10605,9 +10605,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "X-quang ngực thẳng",
       "Thang điểm CURB-65"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 96,
-    "activeSessionId": "ses-top-benh-hoc-noi-khoa-04"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-benh-hoc-noi-khoa-05",
@@ -10626,9 +10626,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Đợt cấp COPD",
       "Cai thuốc lá"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-benh-hoc-noi-khoa-05"
+    "activeSessionId": null
   },
   {
     "id": "top-benh-hoc-noi-khoa-06",
@@ -10689,9 +10689,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Hội chứng ure huyết cao",
       "Chỉ định lọc máu chạy thận nhân tạo"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-benh-hoc-noi-khoa-08"
+    "activeSessionId": null
   },
   {
     "id": "top-benh-hoc-noi-khoa-09",
@@ -10710,9 +10710,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Chụp CT/MRI sọ não",
       "Phục hồi chức năng sau đột quỵ"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-benh-hoc-noi-khoa-09"
+    "activeSessionId": null
   },
   {
     "id": "top-benh-hoc-noi-khoa-10",
@@ -10731,9 +10731,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Kháng sinh sớm giờ đầu",
       "Bù dịch và thuốc vận mạch"
     ],
-    "status": "IN_PROGRESS",
+    "status": "NOT_STARTED",
     "highestClarityScore": null,
-    "activeSessionId": "ses-top-benh-hoc-noi-khoa-10"
+    "activeSessionId": null
   },
   {
     "id": "top-benh-hoc-noi-khoa-11",
@@ -10773,9 +10773,9 @@ export const THREE_TIER_LECTURES: CatalogTopic[] = [
       "Phân tích tình huống",
       "Ứng dụng thực tiễn"
     ],
-    "status": "COMPLETED",
-    "highestClarityScore": 88,
-    "activeSessionId": "ses-top-benh-hoc-noi-khoa-12"
+    "status": "NOT_STARTED",
+    "highestClarityScore": null,
+    "activeSessionId": null
   },
   {
     "id": "top-benh-hoc-noi-khoa-13",
