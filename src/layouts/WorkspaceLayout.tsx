@@ -17,6 +17,8 @@ import { cn } from "@/lib/utils";
 export const WorkspaceLayout: React.FC = () => {
   const location = useLocation();
   const isTopicsPage = location.pathname.startsWith("/topics");
+  const isStageNewPage = location.pathname.startsWith("/stage/new");
+  const isFullScreenPage = isTopicsPage || isStageNewPage;
 
   return (
     <div className="h-screen bg-[#F3F6FA] flex overflow-hidden">
@@ -39,14 +41,14 @@ export const WorkspaceLayout: React.FC = () => {
         <main
           className={cn(
             "flex-1 overflow-y-auto transition-all duration-300 ease-in-out min-w-0",
-            isTopicsPage
-              ? "p-3 sm:p-4 overflow-hidden flex flex-col h-full"
+            isFullScreenPage
+              ? "p-2 sm:px-5 sm:py-2.5 overflow-hidden flex flex-col h-full"
               : "px-4 sm:px-6 lg:px-8 pt-2 pb-8"
           )}
         >
           <PageContainer
             className={cn(
-              isTopicsPage && "max-w-none w-full pb-0 flex-1 flex flex-col space-y-2 min-h-0 h-full"
+              isFullScreenPage && "max-w-none w-full pb-0 flex-1 flex flex-col space-y-0 min-h-0 h-full"
             )}
           >
             <Outlet />
