@@ -83,6 +83,38 @@ export interface LiveTrialTurnResult {
   masterySummary?: string;
 }
 
+export interface QuickDrillEvaluationInput {
+  personaId: string;
+  personaName: string;
+  topic: string;
+  question: string;
+  userAnswer: string;
+  criteria: {
+    requiredAnalogy: string;
+    bannedJargons: string[];
+    rubricGuide: string;
+  };
+  timeSpentSeconds: number;
+  timeLimitSeconds: number;
+}
+
+export interface QuickDrillEvaluationResult {
+  score: number;
+  passed: boolean;
+  verdictTitle: string;
+  personaReaction: string;
+  analogyAssessment: {
+    detectedAnalogy: string | null;
+    isEverydayAndNatural: boolean;
+    feedback: string;
+  };
+  bannedWordsUsed: string[];
+  strengths: string[];
+  suggestions: string[];
+  xpEarned: number;
+  metrics?: GeminiCallMetrics;
+}
+
 export async function callGeminiRestWithMetrics(
   prompt: string,
   jsonMode: boolean = false
@@ -712,6 +744,135 @@ Trả về DUY NHẤT một JSON hợp lệ:
         extractedVaultTerms: [
           { term: topic, plainExplanation: "Đã giải thích dễ hiểu vượt qua kiểm định của người nghe." },
         ],
+      };
+    }
+  },
+
+  /**
+   * Đánh giá và chấm điểm thực tế câu trả lời Thử Thách 60 Giây (Quick Drill Evaluator)
+   * Gọi trực tiếp Gemini Rest API, tự động ghi nhận Token In/Out và Telemetry vào Audit Log.
+   */
+  async evaluateQuickDrillAnswer(input: QuickDrillEvaluationInput): Promise<QuickDrillEvaluationResult> {
+    const prompt = `Bạn là Trọng Tài Khảo Thí & Chuyên Gia Đóng Vai Persona của Hệ thống Theodore Feynman 60s Drill.
+Nhiệm vụ: ĐÁNH GIÁ THỰC TẾ và ĐÓNG VAI PHẢN HỒI câu trả lời của người học cho câu hỏi Thử Thách 60 Giây của Khán Giả AI: "${input.personaName}".
+
+THÔNG TIN BÀI THỬ THÁCH:
+- Khán giả AI: "${input.personaName}" (ID: ${input.personaId})
+- Chủ đề: "${input.topic}"
+- Câu hỏi của khán giả: "${input.question}"
+- Ý tưởng ví von tham chiếu đời thường: "${input.criteria.requiredAnalogy}"
+- Danh sách thuật ngữ cấm tuyệt đối: ${JSON.stringify(input.criteria.bannedJargons)}
+- Hướng dẫn chấm: "${input.criteria.rubricGuide}"
+- Thời gian làm bài: ${input.timeSpentSeconds}s / ${input.timeLimitSeconds}s
+
+CÂU TRẢ LỜI CỦA NGƯỜI HỌC:
+"${input.userAnswer}"
+
+QUY TẮC CHẤM ĐIỂM FEYNMAN & NHẬP VAI:
+1. KIỂM TRA TỪ CẤM (bannedWordsUsed):
+   - Quét nghiêm ngặt xem người học có dùng từ nào trong danh sách từ cấm hoặc biến thể tiếng Anh/không dấu của chúng không.
+   - NẾU DÙNG TỪ CẤM: Điểm tối đa không vượt quá 55/100, "passed": false.
+2. ĐÁNH GIÁ Ý TƯỞNG VÍ VON (analogyAssessment):
+   - "detectedAnalogy": Trích xuất ngắn gọn hình ảnh ví von mà người học đã dùng (hoặc null nếu không có).
+   - "isEverydayAndNatural": Đánh giá xem hình ảnh đó có ĐỜI THƯỜNG, DỄ HÌNH DUNG đối với "${input.personaName}" không (true/false).
+   - "feedback": 1 câu nhận xét ngắn gọn, thực tế về cách ví von.
+3. ĐIỂM SỐ (score: 0 - 100):
+   - 90 - 100: Xuất sắc! Ngôn từ đời thường, ví von cực kỳ sinh động chuẩn xác, không từ cấm, đúng tâm lý nhân vật.
+   - 75 - 89: Đạt! Giải thích sáng rõ, dễ hiểu, không từ cấm.
+   - 60 - 74: Trung bình. Hơi khô hoặc ví von chưa mộc mạc, nhưng không vi phạm từ cấm.
+   - Dưới 60: Vi phạm từ cấm, hoặc giải thích sai bản chất, hoặc dùng từ ngữ hàn lâm máy móc.
+4. PHẢN ỨNG NHẬP VAI CỦA NHÂN VẬT (personaReaction):
+   - Hãy nhập vai "${input.personaName}" nói 1-2 câu TRỰC TIẾP với người học bằng đúng đại từ và giọng điệu của nhân vật:
+     + Bé Bắp (10 tuổi): Xưng Con - Chú/Cô, giọng trẻ thơ reo vui ("Oa con hiểu rồi...", "A giống đồ chơi của con...") hoặc ngơ ngác nếu khó hiểu.
+     + Bác Năm (Nông dân): Xưng Bác - Cháu/Mày, phương ngữ Nam Bộ mộc mạc ("nghen", "đa", "chèn ơi", "ưng cái bụng", "thông suốt rồi").
+     + Chị Mai (Nhân sự): Xưng Em - Chị/Bạn, giọng công sở tự nhiên ("Dạ em hiểu rồi...", "À ra là vậy...").
+     + Shark Tuấn (Nhà đầu tư): Xưng Tôi - Bạn, giọng dứt khoát, đi thẳng vào bản chất ("Tốt, rõ cơ chế!", "Quá nhiều buzzwords, tôi không duyệt.").
+5. ĐIỂM MẠNH & GỢI Ý (strengths & suggestions):
+   - "strengths": 1 điểm hay nhất trong câu trả lời.
+   - "suggestions": 1 gợi ý cách ví von hoặc điều chỉnh để tự nhiên hơn.
+6. "verdictTitle":
+   - Nếu score >= 85: "XUẤT SẮC - BÌNH DÂN HÓA THÀNH CÔNG!"
+   - Nếu score >= 70: "ĐẠT - ĐÃ GIẢI THÍCH DỄ HIỂU"
+   - Dưới 70: "CẦN CẢI THIỆN - HÃY THỬ LẠI"
+7. "xpEarned": Nếu passed=true thì 50 (nếu score >= 90 thì 80), nếu passed=false thì 20.
+
+TRẢ VỀ DUY NHẤT MỘT ĐỐI TƯỢNG JSON (KHÔNG KÈM TEXT HAY MARKDOWN NÀO KHÁC):
+{
+  "score": 88,
+  "passed": true,
+  "verdictTitle": "XUẤT SẮC - BÌNH DÂN HÓA THÀNH CÔNG!",
+  "personaReaction": "câu nói trực tiếp của nhân vật...",
+  "analogyAssessment": {
+    "detectedAnalogy": "hình ảnh ví von...",
+    "isEverydayAndNatural": true,
+    "feedback": "nhận xét..."
+  },
+  "bannedWordsUsed": [],
+  "strengths": ["Điểm cộng..."],
+  "suggestions": ["Gợi ý..."],
+  "xpEarned": 50
+}`;
+
+    try {
+      const res = await callGeminiRestWithMetrics(prompt, true);
+      const clean = res.text.replace(/^```json\s*/i, "").replace(/\s*```$/, "").trim();
+      const parsed = JSON.parse(clean);
+
+      const score = typeof parsed.score === "number" ? Math.max(0, Math.min(100, Math.round(parsed.score))) : 75;
+      const bannedWordsUsed = Array.isArray(parsed.bannedWordsUsed) ? parsed.bannedWordsUsed : [];
+      const passed = parsed.passed !== undefined ? Boolean(parsed.passed) : score >= 70 && bannedWordsUsed.length === 0;
+
+      return {
+        score,
+        passed,
+        verdictTitle: parsed.verdictTitle || (score >= 85 ? "XUẤT SẮC - BÌNH DÂN HÓA THÀNH CÔNG!" : score >= 70 ? "ĐẠT - ĐÃ GIẢI THÍCH DỄ HIỂU" : "CẦN CẢI THIỆN - HÃY THỬ LẠI"),
+        personaReaction: parsed.personaReaction || `Cảm ơn bạn, mình đã nghe câu trả lời rồi!`,
+        analogyAssessment: {
+          detectedAnalogy: parsed.analogyAssessment?.detectedAnalogy || null,
+          isEverydayAndNatural: Boolean(parsed.analogyAssessment?.isEverydayAndNatural ?? true),
+          feedback: parsed.analogyAssessment?.feedback || "Đã sử dụng hình ảnh gần gũi.",
+        },
+        bannedWordsUsed,
+        strengths: Array.isArray(parsed.strengths) && parsed.strengths.length > 0 ? parsed.strengths : ["Phản xạ nhanh, ngôn từ mộc mạc."],
+        suggestions: Array.isArray(parsed.suggestions) && parsed.suggestions.length > 0 ? parsed.suggestions : ["Tiếp tục duy trì phản xạ đời thường này nhé."],
+        xpEarned: typeof parsed.xpEarned === "number" ? parsed.xpEarned : (passed ? (score >= 90 ? 80 : 50) : 20),
+        metrics: res.metrics,
+      };
+    } catch (err: any) {
+      SystemLogger.warn("GEMINI_LLM_SERVICE", "DRILL_EVALUATION", `Fallback đánh giá thử thách: ${err.message}`);
+      
+      const lower = input.userAnswer.toLowerCase();
+      const caught = (input.criteria.bannedJargons || []).filter((j) => lower.includes(j.toLowerCase()));
+      const hasAnalogyWord = ["như", "giống", "ví", "tưởng tượng", "coi như", "thay vì"].some((w) => lower.includes(w));
+      
+      const score = caught.length > 0 ? 50 : (hasAnalogyWord ? 82 : 70);
+      const passed = caught.length === 0 && score >= 70;
+
+      let fallbackReaction = "";
+      if (input.personaId === "child_10yo") {
+        fallbackReaction = passed ? "Oa con hiểu rồi chú ơi, chú ví dụ dễ hiểu quá chừng!" : "Dạ chú ơi, từ đó con nghe lạ hoắc à!";
+      } else if (input.personaId === "farmer") {
+        fallbackReaction = passed ? "Ờ nghe cháu nói vậy là bác ưng cái bụng rồi đó nghen!" : "Gì mà nghe rắc rối như mớ bòng bong vậy mậy?";
+      } else if (input.personaId === "non_tech") {
+        fallbackReaction = passed ? "À em hiểu rồi, giải thích vậy nghe nhẹ đầu hẳn!" : "Nghe hơi chuyên ngành xíu, chị vẫn còn thấy mông lung nè.";
+      } else {
+        fallbackReaction = passed ? "Được, ngắn gọn, đi thẳng vào vấn đề!" : "Giải thích lòng vòng quá, chưa rõ cơ chế thực tế.";
+      }
+
+      return {
+        score,
+        passed,
+        verdictTitle: passed ? (score >= 85 ? "XUẤT SẮC - BÌNH DÂN HÓA THÀNH CÔNG!" : "ĐẠT - ĐÃ GIẢI THÍCH DỄ HIỂU") : "CẦN CẢI THIỆN - HÃY THỬ LẠI",
+        personaReaction: fallbackReaction,
+        analogyAssessment: {
+          detectedAnalogy: hasAnalogyWord ? "Hình ảnh so sánh trong câu trả lời" : null,
+          isEverydayAndNatural: hasAnalogyWord,
+          feedback: hasAnalogyWord ? "Đã có liên hệ đời thường tốt." : "Nên bổ sung thêm hình ảnh ví von dân dã.",
+        },
+        bannedWordsUsed: caught,
+        strengths: ["Hoàn thành bài tập trong khung thời gian quy định."],
+        suggestions: caught.length > 0 ? [`Tránh các từ ngữ cấm: ${caught.join(", ")}`] : ["Thêm ví von đời thường để câu trả lời sinh động hơn."],
+        xpEarned: passed ? 50 : 20,
       };
     }
   },

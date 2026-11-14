@@ -12,9 +12,16 @@
 import { supabase, supabaseAdmin } from "@/lib/supabase";
 import { AuditLogService } from "./audit-log-service";
 import {
+  GeminiCurriculumService,
+  QuickDrillEvaluationInput,
+  QuickDrillEvaluationResult,
+} from "./gemini-service";
+import {
   PersonaDrillQuestion,
   INITIAL_PERSONA_DRILL_QUESTIONS,
 } from "@/data/persona-drill-questions.data";
+
+export type { QuickDrillEvaluationInput, QuickDrillEvaluationResult };
 
 const STORAGE_DRILL_KEY = "THEODORE_DRILL_QUESTIONS_V2";
 
@@ -299,6 +306,31 @@ export const QuickDrillService = {
     });
 
     return true;
+  },
+
+  /**
+   * Đánh giá và chấm điểm thực tế câu trả lời Thử Thách 60s bằng Tác nhân AI
+   */
+  async evaluateAnswer(input: QuickDrillEvaluationInput): Promise<QuickDrillEvaluationResult> {
+    const result = await GeminiCurriculumService.evaluateQuickDrillAnswer(input);
+
+    // Ghi nhận Audit Log hành động của người học
+    AuditLogService.logAction({
+      action: "USER_DRILL_ANSWER_EVALUATED",
+      category: "LEARNING",
+      component: "QuickDrillService",
+      status: result.passed ? "SUCCESS" : "WARNING",
+      details: {
+        personaId: input.personaId,
+        topic: input.topic,
+        score: result.score,
+        passed: result.passed,
+        timeSpent: input.timeSpentSeconds,
+        bannedWordsUsed: result.bannedWordsUsed,
+      },
+    });
+
+    return result;
   },
 
   /**
