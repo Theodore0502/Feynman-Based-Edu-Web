@@ -53,7 +53,7 @@ export function App() {
         <Route path="/lectures/:domainSlug" element={<LecturesExplorer />} />
         <Route path="/lectures/:domainSlug/:subjectSlug" element={<LecturesExplorer />} />
         <Route path="/study" element={<StudyPrepLab />} />
-        <Route path="/stage" element={<Navigate to="/stage/new" replace />} />
+        <Route path="/stage" element={<Navigate to="/lectures" replace />} />
         <Route path="/stage/new" element={<StageSetup />} />
         <Route path="/stage/:sessionId" element={<FeynmanStageLiveRoom />} />
         <Route path="/stage/:sessionId/report" element={<MasteryReportCard />} />

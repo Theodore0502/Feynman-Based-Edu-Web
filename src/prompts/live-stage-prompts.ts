@@ -244,3 +244,4 @@ Hãy phân tích toàn bộ lịch sử đối thoại giữa người học và
 - summaryFeedback: Nhận xét đúc kết súc tích từ 2-3 câu động viên và chỉ rõ điểm cần ôn lại.
 - extractedVaultTerms: Danh sách các thuật ngữ người học đã giải thích tốt để lưu vào kho từ vựng cá nhân.`;
 }
+

@@ -29,6 +29,7 @@ import {
   Layers,
   Sparkles,
   ArrowLeft,
+  ArrowRight,
   GraduationCap,
   CheckCircle2,
   Clock,
@@ -204,6 +205,13 @@ export const LecturesExplorer: React.FC = () => {
     return THREE_TIER_LECTURES.filter((l) => l.status === "COMPLETED").length;
   }, []);
 
+  // Danh sách các bài giảng đang học dở để hiển thị ngay đầu Cấp 1
+  const inProgressLectures = useMemo(() => {
+    return THREE_TIER_LECTURES.filter(
+      (l) => l.status === "IN_PROGRESS" || l.status === "NEEDS_REVIEW"
+    ).slice(0, 3);
+  }, []);
+
   return (
     <div className="space-y-6 w-full pb-16">
       {/* ========================================================================= */}
@@ -258,11 +266,79 @@ export const LecturesExplorer: React.FC = () => {
             </div>
           </div>
 
+          {/* Section: Bài giảng đang học dở (Quick Resume) */}
+          {inProgressLectures.length > 0 && (
+            <div className="space-y-3">
+              <div className="flex items-center justify-between">
+                <div className="flex items-center gap-2">
+                  <Clock className="w-4 h-4 text-amber-500" />
+                  <h2 className="text-sm sm:text-base font-bold text-slate-800">
+                    Bài Giảng Đang Học Dở (Tiếp Tục Luyện Tập)
+                  </h2>
+                </div>
+                <span className="text-xs text-slate-400 font-medium">
+                  {inProgressLectures.length} bài học gần nhất
+                </span>
+              </div>
+
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                {inProgressLectures.map((lec) => (
+                  <div
+                    key={lec.id}
+                    onClick={() => {
+                      const params = new URLSearchParams({
+                        topic: lec.title,
+                      });
+                      if (lec.subjectSlug) params.set("subject", lec.subjectSlug);
+                      navigate(`/stage/new?${params.toString()}`);
+                    }}
+                    className="p-4 rounded-2xl bg-white border border-[#E8EEF8] hover:border-[#7286D3] shadow-2xs hover:shadow-subtle transition-all cursor-pointer flex flex-col justify-between space-y-3 group"
+                  >
+                    <div className="space-y-1.5">
+                      <div className="flex items-center justify-between gap-1">
+                        <span className="text-[10px] font-bold px-2 py-0.5 rounded-md bg-amber-50 text-amber-700 border border-amber-200">
+                          {lec.status === "IN_PROGRESS" ? "Đang học" : "Cần ôn lại"}
+                        </span>
+                        {lec.highestClarityScore && (
+                          <span className="text-[10px] font-bold text-slate-500 font-mono">
+                            {lec.highestClarityScore}/100 XP
+                          </span>
+                        )}
+                      </div>
+                      <h3 className="text-xs sm:text-sm font-bold text-slate-800 group-hover:text-[#5066A1] transition-colors line-clamp-2">
+                        {lec.title}
+                      </h3>
+                      <p className="text-[11px] text-slate-500 truncate">
+                        {lec.subjectName || "Môn học nền tảng"}
+                      </p>
+                    </div>
+
+                    <div className="pt-2 border-t border-slate-100 flex items-center justify-between text-xs text-[#7286D3] font-bold">
+                      <span>Vào luyện tập</span>
+                      <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
+
           {/* Grid 4 Cột: 8 Nhóm Ngành */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            {domains.map((domain, idx) => (
-              <DomainCard key={domain.id} domain={domain} index={idx} />
-            ))}
+          <div className="space-y-3 pt-2">
+            <div className="flex items-center justify-between">
+              <h2 className="text-sm sm:text-base font-bold text-slate-800">
+                Khám Phá Toàn Bộ 8 Nhóm Ngành Học Thuật
+              </h2>
+              <span className="text-xs text-slate-400">
+                Chọn ngành & môn học để mở khóa bài giảng mới
+              </span>
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+              {domains.map((domain, idx) => (
+                <DomainCard key={domain.id} domain={domain} index={idx} />
+              ))}
+            </div>
           </div>
         </div>
       )}

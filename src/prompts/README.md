@@ -127,3 +127,4 @@ Tất cả các dịch vụ nghiệp vụ chính trong ứng dụng đã đượ
 1. **Tính Trong Suốt & Tái Lập (Transparency & Reproducibility):** Toàn bộ quy trình định hướng mô hình ngôn ngữ lớn (LLM) được văn bản hóa rõ ràng, cho phép kiểm chứng độc lập hiệu quả sư phạm của phương pháp Feynman.
 2. **An Toàn Đa Tầng Cho Giáo Dục (Educational Safety by Design):** Giải quyết triệt để bài toán an toàn thông tin khi AI tương tác với các đối tượng nhạy cảm như trẻ em hoặc mô phỏng người lớn tuổi.
 3. **Hiệu Năng & Tiết Kiệm Chi Phí (Cost & Latency Optimization):** Cấu trúc Prompt hợp nhất (Unified Turn Prompt) giúp giảm mạnh chi phí vận hành API Gemini Flash Lite đồng thời duy trì phản hồi nhanh dưới 1.5 giây trên Giảng đài Live.
+

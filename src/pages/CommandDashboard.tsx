@@ -132,7 +132,7 @@ export const CommandDashboard: React.FC = () => {
                 Khám Phá Kiến Thức
               </Link>
               <Link
-                to="/stage"
+                to="/lectures"
                 className="px-5 py-2.5 rounded-2xl bg-[#7286D3] hover:bg-[#5066A1] text-white text-xs font-bold shadow-xs transition-all cursor-pointer"
               >
                 Bắt Đầu Luyện Tập
@@ -213,7 +213,7 @@ export const CommandDashboard: React.FC = () => {
               <p className="text-xs text-slate-500">Lịch sử các lần rèn luyện phản xạ lưu trữ trên đám mây</p>
             </div>
             <Link
-              to="/stage/new"
+              to="/lectures"
               className="text-xs font-bold text-[#7286D3] hover:text-[#5066A1] flex items-center gap-1"
             >
               <span>Luyện tập mới</span>
@@ -318,7 +318,7 @@ export const CommandDashboard: React.FC = () => {
                 </p>
               </div>
               <Link
-                to="/stage"
+                to="/lectures"
                 className="px-6 py-2.5 rounded-2xl bg-[#7286D3] hover:bg-[#5066A1] text-white text-xs font-bold transition-all shadow-xs"
               >
                 Bắt Đầu Luyện Tập

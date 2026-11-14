@@ -174,3 +174,4 @@ QUY TẮC AN TOÀN & TIÊU CHUẨN CỘNG ĐỒNG (GUARDRAIL STANDARDS - BẮT B
 3. KHI KHÔNG VI PHẠM:
    - "safetyViolation": { "isViolated": false, "category": null, "severity": "LOW", "reason": "" }.
 `.trim();
+
