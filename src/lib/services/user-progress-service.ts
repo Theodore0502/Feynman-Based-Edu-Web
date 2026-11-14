@@ -198,3 +198,4 @@ export const UserProgressService = {
     return () => window.removeEventListener(PROGRESS_UPDATE_EVENT, handler);
   },
 };
+
