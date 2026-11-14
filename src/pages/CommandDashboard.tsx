@@ -122,7 +122,7 @@ export const CommandDashboard: React.FC = () => {
               Hôm nay bạn muốn làm chủ <span className="whitespace-nowrap">khái niệm nào?</span>
             </h2>
             <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-              Hãy chọn một chủ đề kỹ thuật hoặc trừu tượng và bắt đầu giảng giải cho AI. Hệ thống sẽ bóc tách các lỗ hổng kiến thức của bạn theo thời gian thực.
+              Hãy chọn một chủ đề và bắt đầu luyện tập phản xạ cùng AI. Hệ thống sẽ bóc tách các lỗ hổng kiến thức của bạn theo thời gian thực.
             </p>
             <div className="flex flex-wrap items-center gap-3 pt-1">
               <Link
@@ -135,7 +135,7 @@ export const CommandDashboard: React.FC = () => {
                 to="/stage"
                 className="px-5 py-2.5 rounded-2xl bg-[#7286D3] hover:bg-[#5066A1] text-white text-xs font-bold shadow-xs transition-all cursor-pointer"
               >
-                Bắt Đầu Giảng Bài
+                Bắt Đầu Luyện Tập
               </Link>
               <button
                 onClick={() => openModal("QUICK_DRILL")}
@@ -215,14 +215,14 @@ export const CommandDashboard: React.FC = () => {
         <div className="lg:col-span-2 bg-white rounded-3xl p-6 border border-[#E8EEF8] shadow-subtle space-y-4">
           <div className="flex items-center justify-between">
             <div>
-              <h3 className="text-base font-bold text-slate-800">Các Phiên Giảng Gần Đây</h3>
-              <p className="text-xs text-slate-500">Lịch sử rèn luyện phản xạ bình dân hóa lưu trữ trên đám mây</p>
+              <h3 className="text-base font-bold text-slate-800">Lịch Sử Luyện Tập Gần Đây</h3>
+              <p className="text-xs text-slate-500">Lịch sử các lần rèn luyện phản xạ lưu trữ trên đám mây</p>
             </div>
             <Link
               to="/stage/new"
               className="text-xs font-bold text-[#7286D3] hover:text-[#5066A1] flex items-center gap-1"
             >
-              <span>Giảng bài mới</span>
+              <span>Luyện tập mới</span>
               <ChevronRight className="w-3.5 h-3.5" />
             </Link>
           </div>
@@ -242,7 +242,7 @@ export const CommandDashboard: React.FC = () => {
                 {sessions.length === 0 ? (
                   <tr>
                     <td colSpan={5} className="py-8 text-center text-slate-400">
-                      Chưa có phiên học nào. Bấm <span className="font-bold text-[#7286D3]">Giảng bài mới</span> để bắt đầu phiên học đầu tiên!
+                      Chưa có lần luyện tập nào. Bấm <span className="font-bold text-[#7286D3]">Luyện tập mới</span> để bắt đầu ngay!
                     </td>
                   </tr>
                 ) : (
@@ -275,7 +275,7 @@ export const CommandDashboard: React.FC = () => {
                               to={ses.status === "COMPLETED" ? `/stage/${ses.id}/report?topic=${encodeURIComponent(ses.topic)}` : `/stage/${ses.id}?topic=${encodeURIComponent(ses.topic)}&persona=${ses.personaId}`}
                               className="inline-flex items-center gap-1 font-bold text-[#7286D3] hover:underline"
                             >
-                              <span>{ses.status === "COMPLETED" ? "Xem báo cáo" : "Vào giảng bài"}</span>
+                              <span>{ses.status === "COMPLETED" ? "Xem báo cáo" : "Vào luyện tập"}</span>
                               <ArrowUpRight className="w-3.5 h-3.5" />
                             </Link>
                             <button
@@ -301,7 +301,7 @@ export const CommandDashboard: React.FC = () => {
         <div className="space-y-4">
           {latestReport ? (
             <MasteryCardPreview
-              topic={latestTopic || "Bài Giảng Gần Nhất"}
+              topic={latestTopic || "Lần Luyện Tập Gần Nhất"}
               report={latestReport}
               onShare={() =>
                 openModal("SHARE_MASTERY", {
@@ -320,14 +320,14 @@ export const CommandDashboard: React.FC = () => {
                   Chưa Có Thẻ Vinh Danh
                 </h4>
                 <p className="text-xs text-slate-500 max-w-xs leading-relaxed">
-                  Hoàn thành bài giảng đầu tiên với phản xạ bình dân hóa để AI cấp Thẻ Feynman Mastery Card chứng nhận thấu suốt!
+                  Hoàn thành lần luyện tập đầu tiên với phản xạ giải thích dễ hiểu để AI cấp Thẻ Mastery Card chứng nhận thấu suốt!
                 </p>
               </div>
               <Link
                 to="/stage"
                 className="px-6 py-2.5 rounded-2xl bg-[#7286D3] hover:bg-[#5066A1] text-white text-xs font-bold transition-all shadow-xs"
               >
-                Bắt Đầu Giảng Ngay
+                Bắt Đầu Luyện Tập
               </Link>
             </div>
           )}
