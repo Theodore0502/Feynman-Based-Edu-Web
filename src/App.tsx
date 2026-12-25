@@ -27,6 +27,7 @@ import AboutPage from "./pages/AboutPage";
 import MaterialUploadHub from "./pages/MaterialUploadHub";
 
 // Curator / Submitter Suite Pages
+import Library from "./pages/Library";
 import CuratorValidationCenter from "./pages/curator/CuratorValidationCenter";
 
 // Admin Moderator Suite Pages
@@ -60,6 +61,7 @@ export function App() {
         <Route path="/personas" element={<PersonaStudio />} />
         <Route path="/topics" element={<TopicKnowledgeGraph />} />
         <Route path="/vault" element={<AnalogyJargonVault />} />
+        <Route path="/library" element={<Library />} />
         <Route path="/materials/upload" element={<MaterialUploadHub />} />
         <Route path="/about" element={<AboutPage />} />
         <Route path="/settings" element={<SettingsAndAIConfig />} />
@@ -110,7 +112,7 @@ export function App() {
         <Route
           path="/admin/curriculum"
           element={
-            <RoleGuard allowedRoles={["admin"]}>
+            <RoleGuard allowedRoles={["curator","admin"]}>
               <AdminCurriculumManager />
             </RoleGuard>
           }

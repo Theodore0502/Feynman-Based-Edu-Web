@@ -88,6 +88,7 @@ Hãy trả lời bằng tiếng Việt tự nhiên:`;
  * Kết hợp cả Đóng vai Persona và Phân tích Clarity chỉ trong 1 lần gọi API
  */
 export function buildLiveTrialTurnPrompt(params: {
+  lessonContext?: string;
   topic: string;
   persona: PersonaDefinition;
   chatHistory: Array<{ role: string; content: string }>;
@@ -103,7 +104,7 @@ export function buildLiveTrialTurnPrompt(params: {
   const badge = persona.badgeText || persona.title || "Khán giả phản biện";
   const worldview = persona.worldview || persona.description || "Lăng kính thực tế";
 
-  return `Bạn là Hệ thống Khảo thí & Đối thoại Socrates Đa nhiệm của Elis Feynman Stage.
+  return (params.lessonContext ? "Dữ liệu đối chiếu của bài học: " + params.lessonContext + "\nDanh sách khái niệm chỉ định phạm vi. Chỉ kết luận lỗi kiến thức khi có căn cứ. Nếu thiếu dữ kiện, hỏi lại và chưa công nhận thành thạo.\n" : "") + `Bạn là Hệ thống Khảo thí & Đối thoại Socrates Đa nhiệm của Elis Feynman Stage.
 Bạn có 2 nhiệm vụ đồng thời cho lượt đối thoại này:
 
 NHIỆM VỤ 1: ĐÓNG VAI KHÁN GIẢ AI - "${persona.name}" (${badge})

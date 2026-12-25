@@ -46,6 +46,7 @@ export interface NavItem {
 }
 
 export const LEARNER_NAVIGATION: NavItem[] = [
+  { label: "Kho cá nhân", href: "/library", icon: "FileText" },
   { label: "Tổng quan", href: APP_ROUTES.DASHBOARD, icon: "LayoutDashboard" },
   { label: "Bài giảng", href: APP_ROUTES.LECTURES, icon: "BookOpen" },
   { label: "Tải tài liệu", href: APP_ROUTES.MATERIALS_UPLOAD, icon: "UploadCloud" },
@@ -60,7 +61,7 @@ export const LEARNER_NAVIGATION: NavItem[] = [
 export const CURATOR_NAVIGATION: NavItem[] = [
   { label: "Thẩm Định Tri Thức", href: APP_ROUTES.CURATOR_VALIDATION, icon: "FileCheck" },
   { label: "Kho Tri Thức", href: APP_ROUTES.ADMIN_CURRICULUM, icon: "FileText" },
-  { label: "Kiểm Duyệt Phản Biện", href: APP_ROUTES.ADMIN_AUDITS, icon: "ShieldAlert" },
+
   { label: "Về Trang Học Tập", href: APP_ROUTES.DASHBOARD, icon: "ArrowLeft" },
 ];
 

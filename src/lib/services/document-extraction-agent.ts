@@ -7,11 +7,11 @@
  *   3. Phân tích ngữ nghĩa chuyên sâu bằng Tác nhân Gemini (gemini-3.1-flash-lite) kết nối trực tiếp Supabase.
  *   4. Bóc tách ranh giới ý niệm (Semantic Chunking) & Tiền đề ngữ cảnh Anthropic Contextual Retrieval.
  *   5. Chiếu xạ Đồ thị Tri thức (Master Knowledge Graph Projection) trên Supabase để xác định vị trí tiên quyết.
- *   6. Đóng gói Lesson Draft chuẩn Feynman & Lưu trữ vào Supabase academic_materials.
+ *   6. Trả về bản nháp riêng cho màn hình tải tài liệu.
  *   7. Ghi nhận toàn bộ sự kiện vào SystemLogger.
  */
 
-import { supabase, supabaseAdmin } from "@/lib/supabase";
+
 import { UserProfile } from "@/types/auth.types";
 import { CatalogTopic } from "@/types/catalog.types";
 import { TaxonomyClassifier } from "@/lib/services/taxonomy-classifier";
@@ -57,47 +57,13 @@ export interface ExtractedLessonDraft {
   suggestedRoadmapPosition?: string;
 
   // Trạng thái thẩm định
-  status: "PENDING_VALIDATION" | "VALIDATED" | "REJECTED";
+  status: "PRIVATE" | "PENDING_VALIDATION" | "VALIDATED" | "REJECTED";
   validationNote?: string;
   validatedBy?: string;
   validatedAt?: string;
 }
 
-const STORAGE_KEY = "elis_curator_lesson_drafts";
-
 export const DocumentExtractionAgent = {
-  /**
-   * Lấy toàn bộ danh sách bản nháp từ LocalStorage và Supabase (Không dùng mock data)
-   */
-  async getAllDrafts(): Promise<ExtractedLessonDraft[]> {
-    if (typeof window === "undefined") return [];
-    try {
-      const raw = localStorage.getItem(STORAGE_KEY);
-      if (!raw) {
-        return [];
-      }
-      const parsed: ExtractedLessonDraft[] = JSON.parse(raw);
-      return parsed;
-    } catch (e: any) {
-      SystemLogger.warn("AGENT_EXTRACTION", "GET_DRAFTS", `Lỗi đọc drafts: ${e.message}`);
-      return [];
-    }
-  },
-
-  /**
-   * Lấy danh sách bản nháp lọc theo các Nhóm Ngành được phân công của Curator
-   */
-  async getDraftsForCurator(assignedDomains?: string[]): Promise<ExtractedLessonDraft[]> {
-    const all = await this.getAllDrafts();
-    if (!assignedDomains || assignedDomains.length === 0) {
-      return all;
-    }
-    return all.filter((d) => assignedDomains.includes(d.domainId));
-  },
-
-  /**
-   * AI Extraction Engine: Đọc file thực tế, gọi Gemini LLM và tạo ra Lesson Draft chuẩn Feynman.
-   */
   async extractCurriculumFromFile(params: {
     file: File | { name: string; buffer: Buffer; type?: string };
     domainId?: string;
@@ -229,60 +195,8 @@ export const DocumentExtractionAgent = {
       ontologyAlignment: ontologyResult,
       prerequisiteTopics: ontologyResult.prerequisiteTopics,
       suggestedRoadmapPosition: ontologyResult.suggestedRoadmapPosition,
-      status: "PENDING_VALIDATION",
+      status: "PRIVATE",
     };
-
-    // Lưu vào LocalStorage
-    await this.saveDraftLocally(newDraft);
-
-    // =========================================================================
-    // Lưu vào Supabase academic_materials
-    // =========================================================================
-    try {
-      const db = supabaseAdmin || supabase;
-      const targetTopicId =
-        ontologyResult.matchedMasterTopics?.[0]?.id || "top-toan-roi-rac-01";
-
-      const { data: insertedMat, error: insertErr } = await db
-        .from("academic_materials")
-        .insert({
-          topic_id: targetTopicId,
-          title: parsedDoc.fileName,
-          source_type:
-            parsedDoc.fileName.endsWith(".pdf") || parsedDoc.fileName.endsWith(".pdfa")
-              ? "PDF"
-              : parsedDoc.fileName.endsWith(".pptx")
-              ? "SLIDE"
-              : "TEXT_NOTE",
-          storage_file_path: `materials/${newDraft.id}/${parsedDoc.fileName}`,
-          extracted_text: newDraft.summary,
-        })
-        .select()
-        .single();
-
-      if (insertErr) {
-        SystemLogger.warn(
-          "SUPABASE_CLIENT",
-          "INSERT_ACADEMIC_MATERIAL",
-          `Cảnh báo lưu academic_materials: ${insertErr.message}`
-        );
-      } else if (insertedMat) {
-        newDraft.materialId = insertedMat.id;
-        await this.saveDraftLocally(newDraft);
-        SystemLogger.info(
-          "SUPABASE_CLIENT",
-          "INSERT_ACADEMIC_MATERIAL",
-          `Đã lưu thành công academic_materials trên Supabase! ID: ${insertedMat.id}`
-        );
-      }
-    } catch (e: any) {
-      SystemLogger.error(
-        "SUPABASE_CLIENT",
-        "INSERT_ACADEMIC_MATERIAL",
-        `Lỗi khi lưu material vào Supabase: ${e.message}`,
-        e
-      );
-    }
 
     const duration = Date.now() - startTime;
     SystemLogger.info(
@@ -294,157 +208,5 @@ export const DocumentExtractionAgent = {
     );
 
     return newDraft;
-  },
-
-  /**
-   * Cập nhật và lưu các chỉnh sửa của Curator cho một Draft
-   */
-  async updateDraft(draftId: string, updates: Partial<ExtractedLessonDraft>): Promise<ExtractedLessonDraft | null> {
-    const all = await this.getAllDrafts();
-    const idx = all.findIndex((d) => d.id === draftId);
-    if (idx === -1) return null;
-
-    const updated: ExtractedLessonDraft = {
-      ...all[idx],
-      ...updates,
-      updatedAt: new Date().toISOString(),
-    };
-    all[idx] = updated;
-
-    if (typeof window !== "undefined") {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(all));
-    }
-    SystemLogger.info("CURATOR_HUB", "UPDATE_DRAFT", `Curator cập nhật bản nháp [${draftId}]`);
-    return updated;
-  },
-
-  /**
-   * Phê duyệt bài học (Validate & Publish):
-   * Đưa bài học chính thức lên Supabase (academic_topics) với status = 'VALIDATED'
-   */
-  async validateAndPublishDraft(
-    draftId: string,
-    curatorUser: UserProfile,
-    edits?: Partial<ExtractedLessonDraft>
-  ): Promise<{ success: boolean; topic?: CatalogTopic; error?: string }> {
-    try {
-      const all = await this.getAllDrafts();
-      const idx = all.findIndex((d) => d.id === draftId);
-      if (idx === -1) {
-        return { success: false, error: "Không tìm thấy bài học bản nháp cần duyệt" };
-      }
-
-      let draft = all[idx];
-      if (edits) {
-        draft = { ...draft, ...edits };
-      }
-
-      const nowIso = new Date().toISOString();
-      draft.status = "VALIDATED";
-      draft.validatedBy = curatorUser.displayName || curatorUser.email;
-      draft.validatedAt = nowIso;
-      draft.updatedAt = nowIso;
-      all[idx] = draft;
-
-      if (typeof window !== "undefined") {
-        localStorage.setItem(STORAGE_KEY, JSON.stringify(all));
-      }
-
-      const topicId = `top-${draft.slug}-${Date.now().toString(36).slice(-4)}`;
-      const topicPayload = {
-        id: topicId,
-        subject_id: draft.subjectId,
-        title: draft.title,
-        slug: draft.slug,
-        summary: draft.summary,
-        difficulty_level: draft.difficultyLevel,
-        estimated_reading_minutes: draft.estimatedReadingMinutes,
-        required_concepts: draft.requiredConcepts,
-        status: "VALIDATED",
-        order_index: 99,
-      };
-
-      const db = supabaseAdmin || supabase;
-      const { data, error } = await db
-        .from("academic_topics")
-        .upsert(topicPayload, { onConflict: "id" })
-        .select()
-        .single();
-
-      if (error) {
-        SystemLogger.warn("SUPABASE_CLIENT", "PUBLISH_TOPIC", `Lưu academic_topics có cảnh báo: ${error.message}`);
-      } else {
-        SystemLogger.info(
-          "SUPABASE_CLIENT",
-          "PUBLISH_TOPIC",
-          `Đã xuất bản bài học mới vào academic_topics trên Supabase! ID: ${topicId}`
-        );
-      }
-
-      const publishedTopic: CatalogTopic = {
-        id: topicId,
-        subjectId: draft.subjectId,
-        domainId: draft.domainId,
-        title: draft.title,
-        slug: draft.slug,
-        summary: draft.summary,
-        difficultyLevel: draft.difficultyLevel,
-        estimatedReadingMinutes: draft.estimatedReadingMinutes,
-        requiredConcepts: draft.requiredConcepts,
-        status: "VALIDATED",
-        orderIndex: 99,
-      };
-
-      return { success: true, topic: publishedTopic };
-    } catch (err: any) {
-      SystemLogger.error("CURATOR_HUB", "PUBLISH_TOPIC", `Lỗi khi validate bài học: ${err.message}`, err);
-      return { success: false, error: err.message || "Lỗi không xác định khi xuất bản" };
-    }
-  },
-
-  /**
-   * Từ chối bài học bản nháp
-   */
-  async rejectDraft(draftId: string, reason: string, curatorUser: UserProfile): Promise<boolean> {
-    const all = await this.getAllDrafts();
-    const idx = all.findIndex((d) => d.id === draftId);
-    if (idx === -1) return false;
-
-    all[idx].status = "REJECTED";
-    all[idx].validationNote = reason;
-    all[idx].validatedBy = curatorUser.displayName || curatorUser.email;
-    all[idx].validatedAt = new Date().toISOString();
-
-    if (typeof window !== "undefined") {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(all));
-    }
-    SystemLogger.info("CURATOR_HUB", "REJECT_DRAFT", `Curator từ chối bản nháp [${draftId}]: ${reason}`);
-    return true;
-  },
-
-  /**
-   * Xóa bản nháp
-   */
-  async deleteDraft(draftId: string): Promise<boolean> {
-    const all = await this.getAllDrafts();
-    const filtered = all.filter((d) => d.id !== draftId);
-    if (typeof window !== "undefined") {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(filtered));
-    }
-    SystemLogger.info("CURATOR_HUB", "DELETE_DRAFT", `Đã xóa bản nháp [${draftId}]`);
-    return true;
-  },
-
-  async saveDraftLocally(draft: ExtractedLessonDraft) {
-    const all = await this.getAllDrafts();
-    const existingIdx = all.findIndex((d) => d.id === draft.id);
-    if (existingIdx >= 0) {
-      all[existingIdx] = draft;
-    } else {
-      all.unshift(draft);
-    }
-    if (typeof window !== "undefined") {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(all));
-    }
   },
 };

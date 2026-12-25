@@ -8,7 +8,7 @@
  *   - Đăng ký tài khoản gửi Email Xác Nhận kèm mã OTP 6 số.
  *   - Hỗ trợ nhập mã OTP kích hoạt trực tiếp hoặc bấm vào link trong email.
  *   - Quên mật khẩu gửi mã OTP khôi phục để đặt lại mật khẩu mới an toàn.
- *   - Giữ nguyên các tài khoản kiểm thử nhanh (learn123, curator123, admin123).
+ *   - Giữ nguyên các tài khoản kiểm thử nhanh (chỉ dành cho người học).
  *   - Zero Scrollbar: Thiết kế tối ưu hiển thị vừa vặn trong 100vh.
  */
 
@@ -59,7 +59,7 @@ export interface QuickAccountItem {
 }
 
 export const QUICK_ACCOUNTS_LIST: QuickAccountItem[] = [
-  // 5 Tài khoản mới tinh (0 XP)
+  // 3 Tài khoản mới tinh (0 XP)
   {
     key: "minhanh_it",
     name: "Trần Minh Anh",
@@ -96,31 +96,7 @@ export const QUICK_ACCOUNTS_LIST: QuickAccountItem[] = [
     isFresh: true,
     avatarIcon: "🩺",
   },
-  {
-    key: "quocbao_curator",
-    name: "Đặng Quốc Bảo",
-    username: "quocbao_curator",
-    email: "quocbao.curator@elis.edu.vn",
-    password: "Password@123",
-    role: "curator",
-    roleLabel: "Thẩm Định Viên",
-    field: "Kiểm Định Tri Thức & Sư Phạm",
-    isFresh: true,
-    avatarIcon: "📜",
-  },
-  {
-    key: "phuonglinh_admin",
-    name: "Vũ Phương Linh",
-    username: "phuonglinh_admin",
-    email: "phuonglinh.admin@elis.edu.vn",
-    password: "Password@123",
-    role: "admin",
-    roleLabel: "Quản Trị Viên",
-    field: "Quản Trị Hệ Thống & Kiểm Chuẩn AI",
-    isFresh: true,
-    avatarIcon: "🛡️",
-  },
-  // 3 Tài khoản mẫu có sẵn
+  // 1 Tài khoản mẫu có sẵn
   {
     key: "learn123",
     name: "Nguyễn Người Học",
@@ -132,30 +108,6 @@ export const QUICK_ACCOUNTS_LIST: QuickAccountItem[] = [
     field: "Công Nghệ Thông Tin & Toán",
     isFresh: false,
     avatarIcon: "🎓",
-  },
-  {
-    key: "curator123",
-    name: "Lê Thẩm Định",
-    username: "curator123",
-    email: "curator123@elis.edu.vn",
-    password: "123123",
-    role: "curator",
-    roleLabel: "Thẩm Định (Demo 1600 XP)",
-    field: "Kiểm Định & Gán Nhãn Tri Thức",
-    isFresh: false,
-    avatarIcon: "✨",
-  },
-  {
-    key: "admin123",
-    name: "Trần Kiểm Chuẩn",
-    username: "admin123",
-    email: "admin123@elis.edu.vn",
-    password: "123123",
-    role: "admin",
-    roleLabel: "Quản Trị (Demo 2500 XP)",
-    field: "Quản Trị Học Thuật & Đánh Giá AI",
-    isFresh: false,
-    avatarIcon: "👑",
   },
 ];
 
@@ -187,7 +139,7 @@ export const AuthAndOnboarding: React.FC = () => {
   const [regUsername, setRegUsername] = useState("");
   const [regEmail, setRegEmail] = useState("");
   const [regPassword, setRegPassword] = useState("");
-  const [regRole, setRegRole] = useState<UserRole>("learner");
+  const regRole = "learner" as const;
 
   // Form states - Confirm Email OTP
   const [confirmEmail, setConfirmEmail] = useState("");
@@ -301,7 +253,7 @@ export const AuthAndOnboarding: React.FC = () => {
     if (cleanUser.includes("@")) {
       setRegEmail(cleanUser);
       setRegUsername(cleanUser.split("@")[0]);
-    } else if (cleanUser && !["learn123", "curator123", "admin123"].includes(cleanUser)) {
+    } else if (cleanUser && !["learn123"].includes(cleanUser)) {
       setRegUsername(cleanUser);
     }
     setLocalError(null);
@@ -323,13 +275,7 @@ export const AuthAndOnboarding: React.FC = () => {
           description: `Chào mừng bạn trở lại, ${username}!`,
         });
         const cleanUser = username.trim().toLowerCase();
-        if (cleanUser === "admin123") {
-          navigate("/admin/rubrics");
-        } else if (cleanUser === "curator123") {
-          navigate("/curator/validation");
-        } else {
-          navigate("/dashboard");
-        }
+        navigate("/dashboard");
       } else if (res.needConfirmation) {
         setConfirmEmail(res.email || username);
         setActiveTab("CONFIRM_EMAIL");
@@ -641,7 +587,7 @@ export const AuthAndOnboarding: React.FC = () => {
               ===================================================================== */}
           {activeTab === "LOGIN" && (
             <div className="space-y-3 animate-fade-in">
-              {/* Quick Fill Pills for Demo & 5 Fresh Accounts */}
+              {/* Quick Fill Pills for Demo & 3 Fresh Accounts */}
               <div className="space-y-1.5">
                 <div className="flex items-center justify-between text-[10px] font-black uppercase tracking-wider text-slate-400">
                   <span>Tài Khoản Kiểm Thử Nhanh</span>
@@ -649,14 +595,14 @@ export const AuthAndOnboarding: React.FC = () => {
                     type="button"
                     onClick={() => setShowAccountListModal(true)}
                     className="flex items-center gap-1 text-[10.5px] font-extrabold text-[#5066A1] hover:text-[#7286D3] bg-[#EEF2FC] hover:bg-[#E2EAFD] px-2 py-0.5 rounded-lg border border-[#D5E1FA] transition-all cursor-pointer shadow-2xs"
-                    title="Mở danh sách chi tiết và đăng nhập 1-click cho tất cả 8 tài khoản"
+                    title="Mở danh sách chi tiết và đăng nhập 1-click cho tất cả 4 tài khoản mẫu"
                   >
                     <Users className="w-3 h-3 text-[#7286D3]" />
-                    <span>Xem Bảng 8 Acc</span>
+                    <span>Xem 4 tài khoản mẫu</span>
                   </button>
                 </div>
 
-                {/* 5 Tài khoản mới tinh (0 XP) */}
+                {/* 3 Tài khoản mới tinh (0 XP) */}
                 <div className="flex items-center gap-1 overflow-x-auto no-scrollbar py-0.5">
                   <span className="text-[9px] font-bold text-emerald-600 bg-emerald-50 px-1.5 py-0.5 rounded border border-emerald-200 shrink-0">
                     Mới tinh:
@@ -665,8 +611,8 @@ export const AuthAndOnboarding: React.FC = () => {
                     { key: "minhanh_it", name: "Minh Anh", role: "IT", icon: "💻" },
                     { key: "hoangnam_ecom", name: "Hoàng Nam", role: "Ecom", icon: "🛒" },
                     { key: "thuha_med", name: "Thu Hà", role: "Y Dược", icon: "🩺" },
-                    { key: "quocbao_curator", name: "Quốc Bảo", role: "Curator", icon: "📜" },
-                    { key: "phuonglinh_admin", name: "Phương Linh", role: "Admin", icon: "🛡️" },
+
+
                   ].map((u) => (
                     <button
                       key={u.key}
@@ -702,37 +648,6 @@ export const AuthAndOnboarding: React.FC = () => {
                     <p className="text-[8.5px] text-slate-500 truncate">🎓 Học viên</p>
                   </button>
 
-                  <button
-                    type="button"
-                    onClick={() => fillQuickAccount("curator123")}
-                    className={`p-1.5 rounded-xl border text-left transition-all cursor-pointer space-y-0.5 ${
-                      username === "curator123"
-                        ? "bg-indigo-50/80 border-indigo-500 ring-1 ring-indigo-500/30"
-                        : "bg-[#F8FAFD] hover:bg-indigo-50/40 border-[#E2EAFD]"
-                    }`}
-                  >
-                    <div className="flex items-center gap-1 text-[10px] font-black text-indigo-700 truncate">
-                      <Sparkles className="w-3 h-3 text-indigo-600 shrink-0" />
-                      <span>curator123</span>
-                    </div>
-                    <p className="text-[8.5px] text-slate-500 truncate">📜 Thẩm định</p>
-                  </button>
-
-                  <button
-                    type="button"
-                    onClick={() => fillQuickAccount("admin123")}
-                    className={`p-1.5 rounded-xl border text-left transition-all cursor-pointer space-y-0.5 ${
-                      username === "admin123"
-                        ? "bg-purple-50/80 border-purple-500 ring-1 ring-purple-500/30"
-                        : "bg-[#F8FAFD] hover:bg-purple-50/40 border-[#E2EAFD]"
-                    }`}
-                  >
-                    <div className="flex items-center gap-1 text-[10px] font-black text-purple-700 truncate">
-                      <ShieldCheck className="w-3 h-3 text-purple-600 shrink-0" />
-                      <span>admin123</span>
-                    </div>
-                    <p className="text-[8.5px] text-slate-500 truncate">🛡️ Quản trị</p>
-                  </button>
                 </div>
               </div>
 
@@ -909,51 +824,6 @@ export const AuthAndOnboarding: React.FC = () => {
                     ) : (
                       <Eye className="w-3.5 h-3.5" />
                     )}
-                  </button>
-                </div>
-              </div>
-
-              {/* Role Selection */}
-              <div>
-                <label className="block text-[11px] font-bold text-slate-700 mb-1">
-                  Vai trò mục tiêu
-                </label>
-                <div className="grid grid-cols-3 gap-1.5">
-                  <button
-                    type="button"
-                    onClick={() => setRegRole("learner")}
-                    className={`py-1.5 px-1.5 rounded-xl border text-[10px] font-bold transition-all cursor-pointer flex items-center justify-center gap-1 ${
-                      regRole === "learner"
-                        ? "bg-purple-50 text-purple-700 border-purple-400 ring-1 ring-purple-400/30"
-                        : "bg-slate-50 text-slate-600 border-slate-200 hover:bg-slate-100"
-                    }`}
-                  >
-                    <GraduationCap className="w-3 h-3" />
-                    <span>Người Học</span>
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() => setRegRole("curator")}
-                    className={`py-1.5 px-1.5 rounded-xl border text-[10px] font-bold transition-all cursor-pointer flex items-center justify-center gap-1 ${
-                      regRole === "curator"
-                        ? "bg-indigo-50 text-indigo-700 border-indigo-400 ring-1 ring-indigo-400/30"
-                        : "bg-slate-50 text-slate-600 border-slate-200 hover:bg-slate-100"
-                    }`}
-                  >
-                    <Sparkles className="w-3 h-3" />
-                    <span>Thẩm Định</span>
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() => setRegRole("admin")}
-                    className={`py-1.5 px-1.5 rounded-xl border text-[10px] font-bold transition-all cursor-pointer flex items-center justify-center gap-1 ${
-                      regRole === "admin"
-                        ? "bg-purple-50 text-purple-700 border-purple-400 ring-1 ring-purple-400/30"
-                        : "bg-slate-50 text-slate-600 border-slate-200 hover:bg-slate-100"
-                    }`}
-                  >
-                    <ShieldCheck className="w-3 h-3" />
-                    <span>Quản Trị</span>
                   </button>
                 </div>
               </div>
@@ -1322,7 +1192,7 @@ export const AuthAndOnboarding: React.FC = () => {
                     : "bg-white text-slate-600 hover:bg-slate-100 border border-slate-200"
                 }`}
               >
-                Tất cả (8)
+                Tất cả (4)
               </button>
               <button
                 type="button"
@@ -1333,7 +1203,7 @@ export const AuthAndOnboarding: React.FC = () => {
                     : "bg-white text-emerald-700 hover:bg-emerald-50 border border-emerald-200"
                 }`}
               >
-                <span>✨ 5 Tài khoản mới tinh (0 XP)</span>
+                <span>✨ 3 Tài khoản mới tinh (0 XP)</span>
               </button>
               <button
                 type="button"
@@ -1344,13 +1214,14 @@ export const AuthAndOnboarding: React.FC = () => {
                     : "bg-white text-indigo-700 hover:bg-indigo-50 border border-indigo-200"
                 }`}
               >
-                <span>🎓 3 Tài khoản mẫu</span>
+                <span>🎓 1 Tài khoản mẫu</span>
               </button>
             </div>
 
             {/* Account List Grid */}
             <div className="flex-1 p-4 sm:p-6 overflow-y-auto space-y-3">
               {QUICK_ACCOUNTS_LIST.filter((acc) => {
+                if (acc.role !== "learner") return false;
                 if (accountFilter === "fresh") return acc.isFresh;
                 if (accountFilter === "demo") return !acc.isFresh;
                 return true;

@@ -6,8 +6,6 @@
  *      Password Reset with Email OTP & Recovery, and Session Persistence.
  *   2. Instant Preconfigured Accounts for Dev/Demo:
  *      - learn123 / 123123 (Role: learner)
- *      - curator123 / 123123 (Role: curator)
- *      - admin123 / 123123 (Role: admin)
  */
 
 import { create } from "zustand";
@@ -56,7 +54,7 @@ interface AuthState {
   updatePassword: (newPassword: string) => Promise<AuthResponse>;
 
   logout: () => Promise<void>;
-  switchRole: (newRole: UserRole) => void;
+
   setProfile: (profile: Partial<UserProfile>) => void;
   clearError: () => void;
 }
@@ -77,49 +75,6 @@ export const PRECONFIGURED_USERS: Record<string, { password: string; profile: Us
       clarityAverage: 82,
       streakCount: 14,
       createdAt: "2026-11-01T08:00:00Z",
-    },
-  },
-  curator123: {
-    password: "123123",
-    profile: {
-      id: "5f998525-0951-4988-af1d-036f3cc61ad5",
-      username: "curator123",
-      email: "curator123@elis.edu.vn",
-      fullName: "Lê Thẩm Định (Knowledge Curator)",
-      displayName: "Lê Thẩm Định (Knowledge Curator)",
-      role: "curator",
-      fieldOfStudy: "Kiểm Định & Gán Nhãn Tri Thức",
-      assignedDomains: ["dom-it", "dom-cs", "dom-se"],
-      masteryPoints: 1600,
-      clarityAverage: 94,
-      streakCount: 28,
-      createdAt: "2026-11-05T08:00:00Z",
-    },
-  },
-  admin123: {
-    password: "123123",
-    profile: {
-      id: "bdbfaae1-c1e0-4ec0-bec5-f132345a71f6",
-      username: "admin123",
-      email: "admin123@elis.edu.vn",
-      fullName: "Trần Kiểm Chuẩn (Moderator Admin)",
-      displayName: "Trần Kiểm Chuẩn (Moderator Admin)",
-      role: "admin",
-      fieldOfStudy: "Quản Trị Học Thuật & Đánh Giá AI",
-      assignedDomains: [
-        "dom-it",
-        "dom-cs",
-        "dom-se",
-        "dom-ecom",
-        "dom-acc",
-        "dom-biz",
-        "dom-tour",
-        "dom-med",
-      ],
-      masteryPoints: 2500,
-      clarityAverage: 98,
-      streakCount: 45,
-      createdAt: "2026-10-15T00:00:00Z",
     },
   },
 
@@ -172,51 +127,12 @@ export const PRECONFIGURED_USERS: Record<string, { password: string; profile: Us
       createdAt: "2026-11-13T00:00:00Z",
     },
   },
-  quocbao_curator: {
-    password: "Password@123",
-    profile: {
-      id: "fa9bae41-b01a-417b-ae15-a46629f62a52",
-      username: "quocbao_curator",
-      email: "quocbao.curator@elis.edu.vn",
-      fullName: "Đặng Quốc Bảo",
-      displayName: "Đặng Quốc Bảo",
-      role: "curator",
-      fieldOfStudy: "Kiểm Định Tri Thức & Sư Phạm",
-      assignedDomains: ["dom-it", "dom-cs", "dom-se", "dom-ecom", "dom-med"],
-      masteryPoints: 0,
-      clarityAverage: 0,
-      streakCount: 0,
-      createdAt: "2026-11-13T00:00:00Z",
-    },
-  },
-  phuonglinh_admin: {
-    password: "Password@123",
-    profile: {
-      id: "1eac20a1-477d-4a44-a2c9-3173dd5dc721",
-      username: "phuonglinh_admin",
-      email: "phuonglinh.admin@elis.edu.vn",
-      fullName: "Vũ Phương Linh",
-      displayName: "Vũ Phương Linh",
-      role: "admin",
-      fieldOfStudy: "Quản Trị Hệ Thống & Kiểm Chuẩn AI",
-      assignedDomains: [
-        "dom-it",
-        "dom-cs",
-        "dom-se",
-        "dom-ecom",
-        "dom-acc",
-        "dom-biz",
-        "dom-tour",
-        "dom-med",
-        "dom-edu",
-      ],
-      masteryPoints: 0,
-      clarityAverage: 0,
-      streakCount: 0,
-      createdAt: "2026-11-13T00:00:00Z",
-    },
-  },
 };
+
+export async function getLibraryRole(): Promise<UserRole> {
+  const { data, error } = await supabase.rpc("elis_role");
+  return !error && (data === "admin" || data === "curator") ? data : "learner";
+}
 
 export const useAuthStore = create<AuthState>()(
   persist(
@@ -243,11 +159,9 @@ export const useAuthStore = create<AuthState>()(
             u.profile.email.toLowerCase() === cleanInput
         );
 
-        if (targetEntry) {
+        if (targetEntry && !cleanInput.includes("@")) {
           const isPasswordValid =
-            targetEntry.password === password ||
-            password === "123123" ||
-            password === "Password@123";
+            targetEntry.password === password;
 
           if (!isPasswordValid) {
             set({
@@ -261,6 +175,7 @@ export const useAuthStore = create<AuthState>()(
             };
           }
 
+          await supabase.auth.signOut({ scope: "local" });
           if (typeof window !== "undefined") {
             localStorage.removeItem("elis_persistent_sessions");
             if (targetEntry.profile.streakCount === 0) {
@@ -270,7 +185,7 @@ export const useAuthStore = create<AuthState>()(
           }
 
           set({
-            user: targetEntry.profile,
+            user: { ...targetEntry.profile, role: "learner" },
             isAuthenticated: true,
             isLoading: false,
             loginError: null,
@@ -292,7 +207,7 @@ export const useAuthStore = create<AuthState>()(
             details: {
               method: "PRECONFIGURED_DEMO",
               username: targetEntry.profile.username,
-              role: targetEntry.profile.role,
+              role: "learner",
             },
           });
 
@@ -370,7 +285,7 @@ export const useAuthStore = create<AuthState>()(
               email: data.user.email || "",
               fullName: userMeta.full_name || data.user.email?.split("@")[0] || "Học viên Elis",
               displayName: userMeta.full_name || data.user.email?.split("@")[0] || "Học viên Elis",
-              role: (userMeta.role as UserRole) || "learner",
+              role: await getLibraryRole(),
               fieldOfStudy: userMeta.field_of_study || "Phương pháp Feynman",
               masteryPoints: totalXp,
               clarityAverage: 0,
@@ -424,7 +339,7 @@ export const useAuthStore = create<AuthState>()(
               data: {
                 full_name: data.fullName.trim() || data.username.trim(),
                 username: data.username.trim(),
-                role: data.role || "learner",
+                role: "learner",
               },
               emailRedirectTo: redirectUrl,
             },
@@ -454,7 +369,7 @@ export const useAuthStore = create<AuthState>()(
               email: cleanEmail,
               fullName: data.fullName.trim() || data.username.trim(),
               displayName: data.fullName.trim() || data.username.trim(),
-              role: data.role || "learner",
+              role: "learner",
               fieldOfStudy: data.role === "admin" ? "Quản Trị Học Thuật" : "Khoa Học & Công Nghệ",
               masteryPoints: 0,
               clarityAverage: 0,
@@ -507,7 +422,7 @@ export const useAuthStore = create<AuthState>()(
               email: data.user.email || email,
               fullName: userMeta.full_name || "Học viên Elis",
               displayName: userMeta.full_name || "Học viên Elis",
-              role: (userMeta.role as UserRole) || "learner",
+              role: await getLibraryRole(),
               fieldOfStudy: userMeta.field_of_study || "Phương pháp Feynman",
               masteryPoints: 0,
               clarityAverage: 0,
@@ -668,75 +583,16 @@ export const useAuthStore = create<AuthState>()(
         useGamificationStore.getState().resetForUser(0, 0);
       },
 
-      switchRole: (newRole: UserRole) => {
-        if (newRole === "admin") {
-          const p = PRECONFIGURED_USERS.admin123.profile;
-          set({
-            user: p,
-            isAuthenticated: true,
-            loginError: null,
-          });
-          useGamificationStore.getState().resetForUser(p.streakCount ?? 0, p.masteryPoints ?? 0);
-          AuditLogService.logAction({
-            action: "SWITCH_ROLE",
-            category: "AUTH",
-            component: "RoleGuard",
-            userId: p.id,
-            userEmail: p.email,
-            userRole: p.role,
-            userName: p.fullName || p.displayName,
-            status: "SUCCESS",
-            details: { newRole: "admin" },
-          });
-        } else if (newRole === "curator") {
-          const p = PRECONFIGURED_USERS.curator123.profile;
-          set({
-            user: p,
-            isAuthenticated: true,
-            loginError: null,
-          });
-          useGamificationStore.getState().resetForUser(p.streakCount ?? 0, p.masteryPoints ?? 0);
-          AuditLogService.logAction({
-            action: "SWITCH_ROLE",
-            category: "AUTH",
-            component: "RoleGuard",
-            userId: p.id,
-            userEmail: p.email,
-            userRole: p.role,
-            userName: p.fullName || p.displayName,
-            status: "SUCCESS",
-            details: { newRole: "curator" },
-          });
-        } else {
-          const p = PRECONFIGURED_USERS.learn123.profile;
-          set({
-            user: p,
-            isAuthenticated: true,
-            loginError: null,
-          });
-          useGamificationStore.getState().resetForUser(p.streakCount ?? 0, p.masteryPoints ?? 0);
-          AuditLogService.logAction({
-            action: "SWITCH_ROLE",
-            category: "AUTH",
-            component: "RoleGuard",
-            userId: p.id,
-            userEmail: p.email,
-            userRole: p.role,
-            userName: p.fullName || p.displayName,
-            status: "SUCCESS",
-            details: { newRole: "learner" },
-          });
-        }
-      },
-
       setProfile: (updates: Partial<UserProfile>) => {
         set((state) => ({
-          user: state.user ? { ...state.user, ...updates } : null,
+          user: state.user ? { ...state.user, ...updates, id: state.user.id, role: state.user.role } : null,
         }));
       },
     }),
     {
       name: "elis_auth_session",
+      version: 2,
+      migrate: (old: any) => ({...old, user: old?.user ? {...old.user,role:"learner"} : null}),
     }
   )
 );

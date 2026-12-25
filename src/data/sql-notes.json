@@ -1,0 +1,151 @@
+{
+  "top-co-so-du-lieu-sql-01": {
+    "url": "https://www.postgresql.org/docs/current/tutorial.html",
+    "definitions": {
+      "SQL": "Ngôn ngữ mô tả cấu trúc dữ liệu và yêu cầu thao tác trên dữ liệu quan hệ.",
+      "Cơ sở dữ liệu (Database)": "Tập hợp dữ liệu có tổ chức, chẳng hạn các bảng lớp học, sinh viên và điểm.",
+      "Bảng (Table: Row & Column)": "Mỗi hàng biểu diễn một bản ghi. Mỗi cột mô tả một thuộc tính với kiểu dữ liệu xác định.",
+      "Hệ quản trị CSDL quan hệ (RDBMS)": "Phần mềm quản lý bảng, quan hệ, truy vấn và quyền truy cập, chẳng hạn PostgreSQL."
+    },
+    "example": "Từ bảng điểm, giáo viên yêu cầu lấy tên những bạn đạt ít nhất tám điểm. Hệ quản trị chọn cách tìm các dòng phù hợp."
+  },
+  "top-co-so-du-lieu-sql-02": {
+    "url": "https://www.postgresql.org/docs/current/ddl.html",
+    "definitions": {
+      "CREATE TABLE": "Tạo bảng mới bằng cách khai báo tên, các cột và ràng buộc.",
+      "ALTER TABLE": "Thay đổi cấu trúc bảng hiện có, chẳng hạn thêm cột hoặc ràng buộc.",
+      "DROP TABLE": "Gỡ bảng cùng dữ liệu của bảng khỏi cơ sở dữ liệu.",
+      "TRUNCATE TABLE": "Xóa toàn bộ hàng trong bảng nhưng giữ cấu trúc bảng."
+    },
+    "example": "Khi trường bắt đầu lưu email, thêm cột vào bảng sinh viên đang có để giữ lại các bản ghi cũ."
+  },
+  "top-co-so-du-lieu-sql-03": {
+    "url": "https://www.postgresql.org/docs/current/dml.html",
+    "definitions": {
+      "INSERT INTO": "Thêm một hoặc nhiều hàng mới vào bảng.",
+      "UPDATE": "Sửa giá trị ở các hàng được chọn. Thiếu điều kiện lọc có thể làm thay đổi toàn bảng.",
+      "DELETE": "Loại bỏ các hàng thỏa điều kiện, vẫn giữ định nghĩa bảng.",
+      "Mệnh đề WHERE trong DML": "Điều kiện xác định những hàng chịu tác động của UPDATE hoặc DELETE."
+    },
+    "example": "Khi một sinh viên đổi email, dùng mã sinh viên để xác định đúng hàng cần sửa."
+  },
+  "top-co-so-du-lieu-sql-04": {
+    "url": "https://www.postgresql.org/docs/current/tutorial-select.html",
+    "definitions": {
+      "SELECT": "Chỉ định các giá trị hoặc cột cần trả về trong một truy vấn.",
+      "Mệnh đề WHERE": "Chỉ giữ hàng mà biểu thức điều kiện cho kết quả đúng.",
+      "Toán tử so sánh & logic": "Phép so sánh tạo điều kiện. AND, OR và NOT kết hợp hoặc đảo điều kiện.",
+      "Toán tử tìm kiếm LIKE & IN": "LIKE so khớp một mẫu văn bản. IN kiểm tra một giá trị có thuộc danh sách hay không."
+    },
+    "example": "Để xem tên sinh viên của lớp A, chỉ lấy cột tên và giữ các hàng có mã lớp A."
+  },
+  "top-co-so-du-lieu-sql-05": {
+    "url": "https://www.postgresql.org/docs/current/queries-table-expressions.html",
+    "definitions": {
+      "ORDER BY (ASC / DESC)": "Quy định thứ tự kết quả. ASC tăng dần, DESC giảm dần.",
+      "GROUP BY": "Gộp những hàng có cùng giá trị khóa nhóm để tính chỉ số cho từng nhóm.",
+      "Mệnh đề HAVING": "Lọc nhóm đã hình thành, có thể dựa trên kết quả tính tổng hoặc đếm.",
+      "Phân biệt WHERE và HAVING": "WHERE chọn từng hàng trước khi gom. HAVING chọn nhóm sau khi gom."
+    },
+    "example": "Lọc các lượt thi năm nay, gom theo lớp, giữ lớp có ít nhất mười lượt rồi xếp theo điểm trung bình."
+  },
+  "top-co-so-du-lieu-sql-06": {
+    "url": "https://www.postgresql.org/docs/current/tutorial-agg.html",
+    "definitions": {
+      "COUNT()": "COUNT(*) đếm hàng. COUNT trên một cột chỉ đếm giá trị khác NULL.",
+      "SUM()": "Cộng các giá trị khác NULL trong nhóm.",
+      "AVG()": "Tính trung bình cộng trên các giá trị khác NULL.",
+      "MIN() & MAX()": "Lấy giá trị nhỏ nhất và lớn nhất trong nhóm, bỏ qua NULL."
+    },
+    "example": "Ba lượt có điểm 6, 8 và một giá trị chưa có. Đếm hàng được 3, đếm điểm được 2 và trung bình là 7."
+  },
+  "top-co-so-du-lieu-sql-07": {
+    "url": "https://www.postgresql.org/docs/current/tutorial-join.html",
+    "definitions": {
+      "Khóa chính (PK) & Khóa ngoại (FK)": "Khóa chính nhận diện duy nhất một hàng. Khóa ngoại ràng buộc giá trị tham chiếu tới khóa hợp lệ.",
+      "INNER JOIN": "Chỉ trả các cặp hàng thỏa điều kiện nối ở hai bảng.",
+      "LEFT JOIN": "Giữ mọi hàng bên trái. Nếu không có hàng khớp, các cột bên phải nhận NULL.",
+      "RIGHT JOIN": "Giữ mọi hàng bên phải, bổ sung NULL cho phía trái nếu không khớp.",
+      "FULL OUTER JOIN": "Giữ hàng khớp và cả những hàng không có đối tác ở hai phía."
+    },
+    "example": "Khi cần liệt kê cả sinh viên chưa thi, đặt bảng sinh viên bên trái và nối trái với bảng lượt thi."
+  },
+  "top-co-so-du-lieu-sql-08": {
+    "url": "https://www.postgresql.org/docs/current/tutorial-views.html",
+    "definitions": {
+      "Truy vấn lồng (Subquery)": "Một truy vấn đặt bên trong câu lệnh khác, ví dụ tìm điểm cao hơn trung bình.",
+      "Bảng ảo (View)": "Tên đại diện cho một truy vấn đã lưu. Khung nhìn thông thường được tính khi truy vấn.",
+      "Thủ tục lưu trữ (Stored Procedure)": "Một thủ tục có tên lưu ở máy chủ và được gọi để thực hiện các bước xử lý."
+    },
+    "example": "Có thể đặt tên cho truy vấn thống kê điểm từng lớp để giáo viên sử dụng nhiều lần."
+  },
+  "top-co-so-du-lieu-sql-09": {
+    "url": "https://opentextbc.ca/dbdesign01/chapter/chapter-12-normalization/",
+    "definitions": {
+      "1NF (Tính nguyên tử)": "Mỗi vị trí hàng và cột mang một giá trị thuộc miền đã định, không chứa nhóm lặp.",
+      "2NF (Phụ thuộc đầy đủ)": "Đạt 1NF và mỗi thuộc tính ngoài mọi khóa ứng viên phụ thuộc đầy đủ vào từng khóa ứng viên.",
+      "3NF (Không bắc cầu)": "Với mọi phụ thuộc hàm không tầm thường X xác định A, X là siêu khóa hoặc A thuộc một khóa ứng viên.",
+      "Phi chuẩn hóa (Denormalization)": "Chủ động lưu dư một phần dữ liệu để cải thiện một số truy vấn, đồng thời phải kiểm soát tính nhất quán."
+    },
+    "example": "Nếu mỗi lượt đăng ký môn đều lặp lại tên khoa, đổi tên khoa dễ dẫn đến nhiều phiên bản. Tách bảng khoa và dùng mã khoa để liên kết."
+  },
+  "top-co-so-du-lieu-sql-10": {
+    "url": "https://www.postgresql.org/docs/current/queries-with.html",
+    "definitions": {
+      "CTEs (Mệnh đề WITH)": "Đặt tên cho một kết quả trung gian trong phạm vi một câu lệnh.",
+      "Recursive CTE (WITH RECURSIVE)": "Kết hợp truy vấn khởi đầu với bước lặp tham chiếu kết quả ở vòng trước, cần bảo đảm điều kiện dừng.",
+      "Truy vấn dữ liệu phân cấp (Cây thư mục)": "Mỗi nút lưu tham chiếu đến nút cha. Có thể lần theo liên kết để lấy tổ tiên hoặc hậu duệ."
+    },
+    "example": "Muốn liệt kê mọi thư mục nằm dưới một thư mục gốc, bắt đầu ở gốc rồi lần lượt tìm con của những mục vừa tìm được."
+  },
+  "top-co-so-du-lieu-sql-11": {
+    "url": "https://www.postgresql.org/docs/current/tutorial-window.html",
+    "definitions": {
+      "OVER() & PARTITION BY": "OVER xác định cửa sổ tính cho mỗi hàng. PARTITION BY chia dữ liệu thành các nhóm cửa sổ độc lập.",
+      "ROW_NUMBER()": "Đánh số từng hàng trong nhóm theo thứ tự chỉ định. Cần khóa phụ để thứ tự ổn định khi bằng điểm.",
+      "RANK() & DENSE_RANK()": "Hai hàm đều cho các hàng đồng hạng cùng thứ hạng. RANK để khoảng trống sau đồng hạng còn DENSE_RANK thì không.",
+      "Hàm trượt LEAD() & LAG()": "LEAD lấy giá trị từ hàng sau và LAG lấy từ hàng trước theo thứ tự cửa sổ."
+    },
+    "example": "Với ba điểm 9, 9 và 7, thứ hạng theo RANK là 1, 1, 3 còn DENSE_RANK cho 1, 1, 2."
+  },
+  "top-co-so-du-lieu-sql-12": {
+    "url": "https://www.postgresql.org/docs/current/tutorial-transactions.html",
+    "definitions": {
+      "Giao dịch (BEGIN / COMMIT / ROLLBACK)": "BEGIN mở giao dịch, COMMIT xác nhận kết quả và ROLLBACK hủy các thay đổi chưa xác nhận.",
+      "Đặc tính ACID": "Bốn đặc tính gồm nguyên tử, nhất quán, cô lập và bền vững.",
+      "Mức độ cô lập (Isolation Levels)": "Quy định khả năng một giao dịch quan sát thay đổi của giao dịch đồng thời.",
+      "Hiện tượng dị thường (Dirty Read, Phantom Read)": "Đọc bẩn là đọc thay đổi chưa xác nhận. Đọc bóng ma xảy ra khi cùng điều kiện cho tập hàng khác do giao dịch khác xác nhận thay đổi."
+    },
+    "example": "Khi ghi một lượt thi và các câu trả lời, nếu bước lưu câu trả lời lỗi, có thể hủy cả lượt thi chưa hoàn tất."
+  },
+  "top-co-so-du-lieu-sql-13": {
+    "url": "https://www.postgresql.org/docs/current/indexes.html",
+    "definitions": {
+      "B-Tree Index": "Chỉ mục có thứ tự phù hợp với tra cứu bằng và khoảng giá trị.",
+      "GIN / GiST Index": "GIN tra các phần tử trong giá trị phức hợp. GiST là khuôn khổ chỉ mục hỗ trợ nhiều phép so sánh như quan hệ không gian.",
+      "Index Scan vs Seq Scan": "Quét chỉ mục lần theo cấu trúc tra cứu. Quét tuần tự đọc lần lượt các hàng của bảng.",
+      "Lệnh EXPLAIN & EXPLAIN ANALYZE": "EXPLAIN hiển thị kế hoạch ước tính. EXPLAIN ANALYZE thực sự chạy câu lệnh và thu số liệu."
+    },
+    "example": "Tìm một mã sinh viên giữa hàng triệu bản ghi khác với đọc toàn bộ danh sách. Bộ lập kế hoạch có thể chọn cách truy cập khác nhau."
+  },
+  "top-co-so-du-lieu-sql-14": {
+    "url": "https://supabase.com/docs/guides/database/postgres/row-level-security",
+    "definitions": {
+      "ENABLE ROW LEVEL SECURITY": "Bật kiểm soát truy cập theo hàng trên bảng. Khi chưa có chính sách phù hợp, vai trò chịu RLS bị từ chối theo mặc định.",
+      "CREATE POLICY": "Khai báo quy tắc cho vai trò và thao tác, gồm điều kiện hàng nhìn thấy hoặc dữ liệu được phép ghi.",
+      "auth.uid()": "Hàm Supabase trả ID người dùng của yêu cầu đã xác thực, hoặc NULL khi chưa xác thực.",
+      "Phân quyền truy cập đa người dùng": "Quyền trên bảng quyết định thao tác được phép. RLS giới hạn hàng mà vai trò chịu chính sách có thể đọc hay thay đổi."
+    },
+    "example": "Hai người học cùng mở trang lịch sử. Chính sách đọc đối chiếu chủ sở hữu của từng hàng với người đang đăng nhập."
+  },
+  "top-co-so-du-lieu-sql-15": {
+    "url": "https://www.postgresql.org/docs/current/datatype-json.html",
+    "definitions": {
+      "Kiểu dữ liệu JSONB": "Dạng lưu JSON đã phân tích trong PostgreSQL, hỗ trợ truy vấn cấu trúc và lập chỉ mục.",
+      "Toán tử trích xuất (->, ->>)": "Mũi tên đơn trích ra giá trị JSON. Mũi tên kép lấy kết quả dạng văn bản.",
+      "Toán tử chứa (@>)": "Kiểm tra tài liệu JSONB bên trái có chứa cấu trúc bên phải theo quy tắc của PostgreSQL hay không.",
+      "Lưu trữ metadata & lịch sử phiên học": "Các thuộc tính thay đổi linh hoạt có thể đặt trong JSONB. Những khóa tham chiếu quan trọng nên dùng cột có ràng buộc."
+    },
+    "example": "Một phiên học có thể lưu tùy chọn giao diện trong JSONB và giữ mã người học ở cột riêng để liên kết với bảng hồ sơ."
+  }
+}

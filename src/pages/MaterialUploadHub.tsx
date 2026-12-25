@@ -19,6 +19,8 @@
 import React, { useState, useEffect, useRef, useMemo } from "react";
 import { useNavigate } from "react-router-dom";
 import { toast } from "sonner";
+import {requireAccount, saveLesson} from "@/lib/services/library";
+import {supabase} from "@/lib/supabase";
 import { useAuthStore } from "@/hooks/useAuthStore";
 import { CurriculumService } from "@/lib/services/curriculum-service";
 import {
@@ -69,7 +71,7 @@ export const MaterialUploadHub: React.FC = () => {
     Array<{ domain_id: string; subject_id: string }>
   >([]);
   const [catalogTopics, setCatalogTopics] = useState<CatalogTopic[]>([]);
-  const [userDrafts, setUserDrafts] = useState<ExtractedLessonDraft[]>([]);
+  const [userDrafts, setUserDrafts] = useState<Pick<ExtractedLessonDraft,"id"|"title"|"uploadedAt"|"updatedAt">[]>([]);
 
   const [selectedDomainId, setSelectedDomainId] = useState<string>("");
   const [selectedSubjectId, setSelectedSubjectId] = useState<string>("");
@@ -114,11 +116,9 @@ export const MaterialUploadHub: React.FC = () => {
       }
     });
 
-    DocumentExtractionAgent.getAllDrafts().then((drafts) => {
-      if (!mounted) return;
-      setUserDrafts(drafts || []);
+    if(user?.id) void supabase.from("personal_lessons").select("id,title,created_at").eq("owner_id",user.id).then(({data})=>{
+      if(mounted&&data)setUserDrafts(data.map(d=>({id:d.id,title:d.title,uploadedAt:d.created_at})));
     });
-
     return () => {
       mounted = false;
     };
@@ -489,6 +489,7 @@ export const MaterialUploadHub: React.FC = () => {
     setStageMessage("Quét cấu trúc ngữ nghĩa & nhận diện sư phạm...");
 
     try {
+      await requireAccount(user?.id);
       const draft = await DocumentExtractionAgent.extractCurriculumFromFile({
         file: uploadedFile,
         domainId: selectedDomainId,
@@ -521,6 +522,12 @@ export const MaterialUploadHub: React.FC = () => {
         draft.title = activeDoc.suggestedTitle;
       }
 
+      const saved = await saveLesson(user!.id,{
+        course:subjects.find(s=>s.id===selectedSubjectId)?.name||"Tài liệu riêng",
+        title:draft.title,summary:draft.summary,concepts:draft.requiredConcepts,
+        source:draft.refLink||""
+      });
+      draft.id=saved.id;
       // Cập nhật kết quả trích xuất trực tiếp vào bản ghi của tệp đang chọn
       setUploadedDocs((prev) =>
         prev.map((d) =>
@@ -539,14 +546,10 @@ export const MaterialUploadHub: React.FC = () => {
       // Cập nhật user drafts cache
       setUserDrafts((prev) => [draft, ...prev.filter((d) => d.id !== draft.id)]);
 
-      toast.success(
-        activeDoc.isMerged
-          ? `AI Agent đã hệ thống hóa và gộp bài học thành công vào "${activeDoc.mergeTargetTitle}"!`
-          : "AI Agent đã trích xuất & cập nhật dữ liệu thành công vào bảng thông tin bên phải!"
-      );
+      toast.success("Đã lưu vào kho cá nhân. Bạn có thể học ngay.");
     } catch (err: any) {
       console.error("[ELIS AUDIT] Lỗi trích xuất:", err);
-      toast.error("Có lỗi xảy ra trong quá trình xử lý bài học.");
+      toast.error(err.message || "Không thể lưu bài học.");
       setUploadedDocs((prev) =>
         prev.map((d) => (d.id === currentDocId ? { ...d, isExtracting: false, status: "ready" } : d))
       );
@@ -563,7 +566,7 @@ export const MaterialUploadHub: React.FC = () => {
         badge={
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-indigo-50 text-indigo-700 text-xs font-black border border-indigo-200/80 shadow-2xs">
             <span className="w-2 h-2 rounded-full bg-indigo-600 inline-block animate-pulse" />
-            <span className="uppercase tracking-wider">Quy Trình Kiểm Duyệt 2 Lớp</span>
+            <span className="uppercase tracking-wider">Kho cá nhân</span>
           </div>
         }
         title={
@@ -572,7 +575,7 @@ export const MaterialUploadHub: React.FC = () => {
             <span className="whitespace-nowrap">Bài Học Chuẩn Feynman</span>
           </>
         }
-        description="Sau khi AI Agent trích xuất bài học, tài liệu sẽ được đưa vào hàng đợi Bàn Thẩm Định (Curator Validation Studio). Các Kiểm Định Viên chuyên môn sẽ kiểm tra, hiệu chỉnh Khái niệm cốt lõi & Bẫy thuật ngữ trước khi chính thức xuất bản lên Cây Tri Thức toàn sàn."
+        description="AI trích xuất nội dung và lưu bài vào kho riêng của bạn. Chỉ gửi duyệt khi bạn muốn chia sẻ."
         mascotSrc="/images/elis-upload-owl.png"
         mascotAlt="Linh vật Cú Mèo Tải tài liệu Elis"
         mascotClassName="w-52 h-52 sm:w-64 sm:h-64 lg:w-76 lg:h-76 xl:w-84 xl:h-84"
@@ -587,10 +590,10 @@ export const MaterialUploadHub: React.FC = () => {
             </button>
             <button
               type="button"
-              onClick={() => navigate("/curator/validation")}
+              onClick={() => navigate(isCuratorOrAdmin?"/curator/validation":"/library")}
               className="px-5 py-2.5 rounded-2xl bg-white/90 hover:bg-white text-slate-700 text-xs font-bold border border-slate-200/80 shadow-xs transition-all cursor-pointer"
             >
-              [ Sang Bàn Thẩm Định ]
+              {isCuratorOrAdmin?"Thẩm định":"Kho cá nhân"}
             </button>
           </>
         }
@@ -1696,31 +1699,9 @@ export const MaterialUploadHub: React.FC = () => {
 
                     {/* Nút hành động chuyển giao sang Bàn Thẩm Định */}
                     <div className="pt-2 border-t border-indigo-100 flex flex-wrap items-center justify-between gap-2">
-                      <span className="text-[11px] font-bold text-slate-500">
-                        Trạng thái: Chờ Kiểm Định Viên phê duyệt
-                      </span>
-                      <div className="flex items-center gap-2">
-                        {isCuratorOrAdmin ? (
-                          <button
-                            type="button"
-                            onClick={() => navigate("/curator/validation")}
-                            className="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-black text-xs transition-all shadow-xs cursor-pointer"
-                          >
-                            [ Sang Bàn Thẩm Định Ngay → ]
-                          </button>
-                        ) : (
-                          <button
-                            type="button"
-                            onClick={() => {
-                              toast.success("Bài học đã được gửi tới Hàng đợi Bàn Thẩm Định thành công!");
-                              navigate("/topics");
-                            }}
-                            className="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-black text-xs transition-all shadow-xs cursor-pointer"
-                          >
-                            [ Xác Nhận &amp; Gửi Vào Hàng Đợi Thẩm Định ]
-                          </button>
-                        )}
-                      </div>
+                      <span className="text-sm">Đã lưu riêng tư</span>
+                      <button className="rounded-xl px-4 py-2 bg-indigo-600 text-white" onClick={()=>navigate("/stage/new?topic=private-"+activeExtractedDraft.id)}>Học ngay</button>
+                      <button className="rounded-xl px-4 py-2 bg-white" onClick={()=>navigate("/library")}>Mở kho và chia sẻ</button>
                     </div>
                   </div>
                 ) : (

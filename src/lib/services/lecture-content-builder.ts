@@ -1,3 +1,4 @@
+import { lessonNotes } from "@/data/lesson-notes";
 /**
  * File: src/lib/services/lecture-content-builder.ts
  * Mục đích: Xây dựng nội dung bài giảng Kiến Thức Raw & Danh mục Chú thích Feynman tương tác cho trang Luyện tập (/stage/new).
@@ -536,47 +537,24 @@ function getConceptExplanation(term: string, fallbackSummary?: string): { plainM
     return CONCEPT_KNOWLEDGE_BASE[normalized];
   }
 
-  for (const [key, value] of Object.entries(CONCEPT_KNOWLEDGE_BASE)) {
-    if (normalized.includes(key) || key.includes(normalized)) {
-      return value;
-    }
-  }
-
-  // 2. Fallback thông minh dựa trên ngữ cảnh thuật ngữ
-  const plainMeaning = fallbackSummary
-    ? fallbackSummary
-    : `Bản chất nguyên lý của "${term}": Mắt xích quan trọng giúp hệ thống vận hành ổn định và đảm bảo tính đúng đắn logic của bài toán.`;
-
-  const analogy = `Có thể liên hệ với một quy trình quen thuộc trong đời sống (như dòng chảy nước qua đường ống, luật chơi thể thao, hay việc xếp hàng) để người nghe dễ hình dung cơ chế.`;
-
+  const plainMeaning = fallbackSummary || "";
+  const analogy = "";
   return { plainMeaning, analogy };
 }
 
 /**
  * Tìm kiếm bài giảng theo Tiêu đề, Slug hoặc ID
  */
-export function findLectureData(query: string): CatalogTopic | undefined {
+export function findLectureData(query: string, subjectSlug?: string): CatalogTopic | undefined {
   if (!query) return undefined;
   const q = query.trim().toLowerCase();
 
-  // 1. Tìm trong ACADEMIC_TOPICS
-  const fromAcademic = ACADEMIC_TOPICS.find(
-    (t) =>
-      t.id.toLowerCase() === q ||
-      t.slug.toLowerCase() === q ||
-      t.title.toLowerCase() === q ||
-      (t.titleVi && t.titleVi.toLowerCase() === q)
-  );
-  if (fromAcademic) return fromAcademic;
-
-  // 2. Tìm trong THREE_TIER_LECTURES
-  const fromThreeTier = THREE_TIER_LECTURES.find(
-    (t) =>
-      t.id.toLowerCase() === q ||
-      t.slug.toLowerCase() === q ||
-      t.title.toLowerCase() === q
-  );
-  if (fromThreeTier) return fromThreeTier;
+  const matchKey = (t: CatalogTopic) => t.id.toLowerCase() === q || t.slug.toLowerCase() === q;
+  const matchTitle = (t: CatalogTopic) => t.title.toLowerCase() === q || t.titleVi?.toLowerCase() === q;
+  const exact = THREE_TIER_LECTURES.find(matchKey) ?? ACADEMIC_TOPICS.find(matchKey)
+    ?? THREE_TIER_LECTURES.find(t => t.subjectSlug === subjectSlug && matchTitle(t))
+    ?? THREE_TIER_LECTURES.find(matchTitle) ?? ACADEMIC_TOPICS.find(matchTitle);
+  if (exact) return exact;
 
   // 3. Tìm gần đúng
   return (
@@ -591,20 +569,21 @@ export function findLectureData(query: string): CatalogTopic | undefined {
 export function buildLectureContent(
   topicQuery?: string,
   domainSlugQuery?: string,
-  subjectSlugQuery?: string
+  subjectSlugQuery?: string,
+  override?: CatalogTopic
 ): LectureContentData {
   // 1. Xác định bài học mục tiêu
-  let topic = topicQuery ? findLectureData(topicQuery) : undefined;
+  let topic = override ?? (topicQuery ? findLectureData(topicQuery, subjectSlugQuery) : undefined);
   if (!topic) {
     topic = ACADEMIC_TOPICS[0] || THREE_TIER_LECTURES[0];
   }
 
   // 2. Xác định Domain & Subject
-  const subjectSlug = topic.subjectSlug || subjectSlugQuery || "toan-roi-rac";
+  const subjectSlug = topic.subjectSlug || subjectSlugQuery || (override ? "" : "toan-roi-rac");
   const subjectObj = getSubjectBySlug(subjectSlug);
   const subjectName = topic.subjectName || subjectObj?.name || "Toán Rời Rạc & Lý Thuyết Đồ Thị";
 
-  const domainSlug = domainSlugQuery || subjectObj?.domainSlug || "cong-nghe-thong-tin";
+  const domainSlug = domainSlugQuery || subjectObj?.domainSlug || (override ? "" : "cong-nghe-thong-tin");
   const domainObj = getDomainBySlug(domainSlug);
   const domainName = topic.domainName || domainObj?.name || "Công Nghệ Thông Tin";
 
@@ -613,6 +592,7 @@ export function buildLectureContent(
     topic.groundTruthVi ||
     `Khái niệm '${topic.title}' là nền tảng cốt lõi trong môn ${subjectName}. Bản chất là hiểu rõ cơ chế vận hành thực tế thay vì ghi nhớ công thức hình thức.`;
 
+  const note = lessonNotes[topic.id];
   // 3. Khởi tạo danh mục Chú thích (Annotations)
   const annotations: Record<string, LectureAnnotation> = {};
 
@@ -626,7 +606,7 @@ export function buildLectureContent(
     badgeLabel: "Thuật ngữ trọng tâm",
     plainMeaning: topicExpl.plainMeaning,
     trapWarning: "",
-    analogy: topic.starterAnalogies?.[0]?.metaphor || topicExpl.analogy,
+    analogy: topic.starterAnalogies?.[0]?.metaphor || note?.example || topicExpl.analogy,
     socraticTip: `Hãy bắt đầu bằng một ví dụ đời thường quen thuộc trước khi nói về định nghĩa chuyên ngành!`,
   };
 
@@ -640,9 +620,9 @@ export function buildLectureContent(
       term: c,
       type: "CORE_CONCEPT",
       badgeLabel: "Khái niệm cốt lõi",
-      plainMeaning: expl.plainMeaning,
+      plainMeaning: note?.definitions[c] || expl.plainMeaning,
       trapWarning: "",
-      analogy: expl.analogy,
+      analogy: note?.example || expl.analogy,
       socraticTip: `Giải thích cho Bé Bắp bằng đồ chơi hoặc giải thích cho Bác Năm bằng công việc đồng áng.`,
     };
   });
@@ -663,91 +643,22 @@ export function buildLectureContent(
     };
   });
 
-  // (D) CHÚ THÍCH CHO CÁC ĐIỂM DỄ NGỘ NHẬN CÓ DẤU SAO (*)
-  const starId1 = "nuance-star-1";
-  annotations[starId1] = {
-    id: starId1,
-    term: `Điều kiện biên & Ngoại lệ bất biến`,
-    type: "DIFFICULT_NUANCE",
-    badgeLabel: "Điểm dễ ngộ nhận (*)",
-    hasStar: true,
-    plainMeaning: `Trường hợp hệ thống gặp dữ liệu dị biệt hoặc điều kiện biên khiến các giả định thông thường không còn đúng.`,
-    trapWarning: `90% người học bỏ qua bước kiểm tra điều kiện này, dẫn đến thuật ngữ bị sai lệch hoàn toàn khi áp dụng thực tế.`,
-    analogy: `Giống như một cây cầu chịu tải 10 tấn, nếu có xe 10.01 tấn đi qua thì cơ chế an toàn sẽ phản ứng thế nào.`,
-    socraticTip: `Thầy Tuấn rất thích vặn vào điểm này để xem bạn có hiểu bản chất và kỹ thuật tối ưu thực tế không!`,
-  };
-
-  const starId2 = "nuance-star-2";
-  annotations[starId2] = {
-    id: starId2,
-    term: `Đánh đổi hiệu năng (Trade-off)`,
-    type: "DIFFICULT_NUANCE",
-    badgeLabel: "Đánh đổi bản chất (*)",
-    hasStar: true,
-    plainMeaning: `Không có giải pháp nào hoàn hảo 100%: Muốn nhanh hơn thì tốn bộ nhớ hơn, muốn an toàn hơn thì độ phức tạp cao hơn.`,
-    trapWarning: `Khẳng định tuyệt đối rằng phương pháp này 'luôn tốt nhất trong mọi trường hợp' là sai lầm chết người.`,
-    analogy: `Giống như chọn đi máy bay (nhanh nhưng đắt) hay đi xe buýt (chậm nhưng tiết kiệm chi phí).`,
-    socraticTip: `Hãy chuẩn bị sẵn câu trả lời: Trong trường hợp nào thì KHÔNG NÊN dùng phương pháp này!`,
-  };
-
-  // 4. Tạo các Phân đoạn văn bản Raw chứa Interactive Tokens ĐƯỢC ÁNH XẠ 1-1 CHÍNH XÁC
-  const c1 = conceptList[0] ? annotations["concept-1"] : undefined;
-  const c2 = conceptList[1] ? annotations["concept-2"] : undefined;
-  const c3 = conceptList[2] ? annotations["concept-3"] : undefined;
-  const c4 = conceptList[3] ? annotations["concept-4"] : undefined;
-  const j1 = jargonList[0] ? annotations["jargon-1"] : undefined;
-  const s1 = annotations[starId1];
-  const s2 = annotations[starId2];
-
   const sections: RawSection[] = [
-    {
-      heading: "1. Đặt Vấn Đề & Bản Chất Hiện Tượng",
-      tokens: [
-        { text: "Trong môn học " },
-        { text: subjectName },
-        { text: ", chủ đề " },
-        // Token này là chính Tên bài giảng, được gắn ĐÚNG vào topicAnnotationId
-        { text: topic.title, annotationId: topicAnnotationId, type: "CORE_CONCEPT" },
-        { text: " xuất phát từ nhu cầu giải quyết bài toán và biểu diễn tri thức trong thực tế. Thay vì tiếp cận bằng các định nghĩa hình thức trừu tượng, bản chất vấn đề nằm ở việc thiết lập chuỗi quan hệ nguyên nhân - kết quả mạch lạc. " },
-        ...(j1
-          ? [
-              { text: "Khi người học tiếp cận, một trong những thách thức là hiểu đúng " },
-              { text: j1.term, annotationId: j1.id, type: "JARGON_TRAP" as const },
-              { text: " mà không bị sa vào thuật ngữ hình thức khô khan." },
-            ]
-          : []),
-      ],
-    },
-    {
-      heading: "2. Cơ Chế Vận Hành & Các Khái Niệm Cốt Lõi",
-      tokens: [
-        { text: "Để cơ chế này hoạt động chính xác, người học cần nắm vững các mắt xích nền tảng gồm " },
-        ...(c1 ? [{ text: c1.term, annotationId: c1.id, type: "CORE_CONCEPT" as const }] : []),
-        ...(c2 ? [{ text: " và " }, { text: c2.term, annotationId: c2.id, type: "CORE_CONCEPT" as const }] : []),
-        ...(c3 ? [{ text: ", đi kèm với " }, { text: c3.term, annotationId: c3.id, type: "CORE_CONCEPT" as const }] : []),
-        ...(c4 ? [{ text: " cũng như kỹ thuật mở rộng " }, { text: c4.term, annotationId: c4.id, type: "CORE_CONCEPT" as const }] : []),
-        { text: ". Các thành phần này liên tục tác động qua lại: mỗi bước làm tiền đề vững chắc cho bước kế tiếp để đảm bảo tính đúng đắn và chặt chẽ của toàn bộ lời giải." },
-      ],
-    },
-    {
-      heading: "3. Cạm Bẫy Tư Duy & Điểm Dễ Ngộ Nhận (*)",
-      tokens: [
-        { text: "Một sai lầm rất phổ biến là coi nhẹ " },
-        { text: s1.term, annotationId: s1.id, type: "DIFFICULT_NUANCE", hasStar: true },
-        { text: ". Khi các điều kiện giả định ban đầu bị vi phạm, hệ thống có thể rơi vào trạng thái bế tắc hoặc cho ra kết quả sai lệch mà không có cảnh báo. Ngoài ra, người học cần đặc biệt lưu tâm tới " },
-        { text: s2.term, annotationId: s2.id, type: "DIFFICULT_NUANCE", hasStar: true },
-        { text: " giữa chi phí tính toán và độ chính xác của lời giải." },
-      ],
-    },
-    {
-      heading: "4. Ứng Dụng Thực Tiễn & Kỹ Năng Bình Dân Hóa",
-      tokens: [
-        { text: "Khi mang chủ đề này lên Giảng Đài Socrates để giải thích cho Khán Giả AI (như Bé Bắp 10 tuổi hay Bác Năm nông dân), bạn phải tuyệt đối tránh nói suông. Hãy tưởng tượng toàn bộ cơ chế này như một hiện tượng sinh động ngoài đời thực: " },
-        { text: topic.starterAnalogies?.[0]?.metaphor || topicExpl.analogy || "một chuỗi các mắt xích tương tác ăn khớp hoàn hảo trong đời sống." },
-        { text: " Nắm vững bản chất này sẽ giúp bạn vượt qua mọi câu hỏi vặn vẹo của AI!" },
-      ],
-    },
+    { heading: "Kiến thức trọng tâm", tokens: [
+      { text: topic.title, annotationId: topicAnnotationId, type: "CORE_CONCEPT" },
+      ...conceptList.map((term, idx): InteractiveToken => ({
+        text: " · " + term, annotationId: "concept-" + (idx+1), type: "CORE_CONCEPT"
+      }))
+    ] }
   ];
+  if (note) sections.push({ heading: "Ví dụ", tokens: [{ text: note.example }] });
+  if (jargonList.length) sections.push({ heading: "Thuật ngữ cần giải thích",
+    tokens: jargonList.map((j,idx)=>({text:(idx?" · ":"")+j.term,annotationId:"jargon-"+(idx+1),type:"JARGON_TRAP"}))
+  });
+  sections.push({heading:"Thử giảng lại", tokens: [
+    { text: "Hãy giải thích bằng lời của bạn. " },
+    { text: conceptList.length>1 ? `“${conceptList[0]}” và “${conceptList[1]}” có liên hệ gì trong bài này? Hãy nêu một ví dụ và điều kiện áp dụng.` : "Đưa ra ví dụ và chỉ rõ khi nào ví dụ đó không còn đúng." }
+  ]});
 
   return {
     topic,

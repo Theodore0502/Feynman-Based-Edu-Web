@@ -335,13 +335,12 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "criteria": {
       "requiredAnalogy": "Kẻ trộm tí hon đột nhập cướp xưởng đồ chơi",
       "bannedJargons": [
-        "Virus",
         "Tế bào chủ",
         "Hệ miễn dịch",
         "Nhân bản RNA",
         "Protein gai"
       ],
-      "rubricGuide": "Giải thích đúng bản chất bằng lăng kính của Bé Bắp (10 tuổi), tuyệt đối không dùng các từ cấm [Virus, Tế bào chủ, Hệ miễn dịch, Nhân bản RNA, Protein gai], sử dụng phép ẩn dụ trực quan."
+      "rubricGuide": "Giải thích cơ chế của Virus cảm cúm bằng lời dễ hiểu. Liên hệ với hình ảnh “Kẻ trộm tí hon đột nhập cướp xưởng đồ chơi” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
@@ -1234,20 +1233,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "child_10yo_059",
     "personaId": "child_10yo",
     "personaName": "Bé Bắp (10 tuổi)",
-    "topic": "Chảy máu cam",
-    "question": "Sao ngoáy mũi hay chạy ngoài nắng một tí là mũi con lại bị chảy máu cam ra áo hả chú?",
+    "topic": "Đồng bộ",
+    "question": "Chú ơi, sao con tô hình trên máy tính bảng mà máy của mẹ cũng hiện vậy ạ?",
     "criteria": {
-      "requiredAnalogy": "Những cọng rễ cây máu li ti trong hốc mũi mỏng manh bị nứt vỡ",
+      "requiredAnalogy": "hai cuốn sổ chép lại thay đổi",
       "bannedJargons": [
-        "Niêm mạc mũi",
-        "Mao mạch",
-        "Đông máu",
-        "Áp lực tĩnh mạch"
+        "synchronization"
       ],
-      "rubricGuide": "Giải thích cho Bé Bắp (10 tuổi) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế đồng bộ bằng lời thường ngày. Liên hệ trực tiếp tình huống “con tô hình trên máy tính bảng mà máy của mẹ cũng hiện”. Dùng hình ảnh hai cuốn sổ chép lại thay đổi hoặc ví dụ tương đương."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "difficulty": "EASY",
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-12T14:32:33.457Z",
     "updatedAt": "2026-11-14T07:32:33.457Z"
   },
@@ -1255,16 +1251,14 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "child_10yo_060",
     "personaId": "child_10yo",
     "personaName": "Bé Bắp (10 tuổi)",
-    "topic": "Nấc cụt",
-    "question": "Sao tự nhiên con lại bị nấc cụt 'hức... hức...' liên tục không dừng lại được, có con bọ nào cắn trong cổ họng không chú?",
+    "topic": "Bộ nhớ đệm",
+    "question": "Chú ơi, sao con xem lại truyện mà tranh hiện nhanh hơn vậy ạ?",
     "criteria": {
-      "requiredAnalogy": "Cái quạt cơ hoành dưới bụng bị giật mình co giật bất ngờ",
+      "requiredAnalogy": "để đồ hay dùng ngay trên bàn",
       "bannedJargons": [
-        "Cơ hoành",
-        "Thần kinh phế vị",
-        "Co thắt vô điều kiện"
+        "cache"
       ],
-      "rubricGuide": "Giải thích cho Bé Bắp (10 tuổi) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế bộ nhớ đệm bằng lời thường ngày. Liên hệ trực tiếp tình huống “con xem lại truyện mà tranh hiện nhanh hơn”. Dùng hình ảnh để đồ hay dùng ngay trên bàn hoặc ví dụ tương đương."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
@@ -1275,18 +1269,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "child_10yo_061",
     "personaId": "child_10yo",
     "personaName": "Bé Bắp (10 tuổi)",
-    "topic": "Gà gáy sáng",
-    "question": "Sao con gà trống nhà bà không đeo đồng hồ mà cứ đúng 5 giờ sáng là nhảy lên đống rơm gáy vang ó o o hả chú?",
+    "topic": "Nén dữ liệu",
+    "question": "Chú ơi, sao một bức tranh nhiều màu giống nhau có thể cất trong tệp nhỏ vậy ạ?",
     "criteria": {
-      "requiredAnalogy": "Chiếc đồng hồ sinh học tự động đếm giờ trong cơ thể con gà",
+      "requiredAnalogy": "ghi ba lần đỏ thay cho đỏ đỏ đỏ",
       "bannedJargons": [
-        "Nhịp sinh học Circadian",
-        "Tuyến tùng",
-        "Melatonin"
+        "compression"
       ],
-      "rubricGuide": "Giải thích cho Bé Bắp (10 tuổi) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế nén dữ liệu bằng lời thường ngày. Liên hệ trực tiếp tình huống “một bức tranh nhiều màu giống nhau có thể cất trong tệp nhỏ”. Dùng hình ảnh ghi ba lần đỏ thay cho đỏ đỏ đỏ hoặc ví dụ tương đương."
     },
-    "difficulty": "MEDIUM",
+    "difficulty": "EASY",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-12T16:32:33.457Z",
     "updatedAt": "2026-11-14T07:32:33.457Z"
@@ -1295,20 +1287,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "child_10yo_062",
     "personaId": "child_10yo",
     "personaName": "Bé Bắp (10 tuổi)",
-    "topic": "Bánh mì nở phồng",
-    "question": "Mẹ con nhào bột dẹt lép, sao nướng trong lò một lúc bánh mì lại phồng to xốp xúp như đám mây vậy chú?",
+    "topic": "Sao lưu",
+    "question": "Chú ơi, sao con có thể lấy lại bức tranh nếu đã cất thêm một bản vậy ạ?",
     "criteria": {
-      "requiredAnalogy": "Những chú men tí hon ăn bột thở ra vô số bóng khí thổi phồng bánh",
+      "requiredAnalogy": "bản sao cất ở tủ khác",
       "bannedJargons": [
-        "Lên men",
-        "Khí CO2",
-        "Nấm men Saccharomyces",
-        "Gluten tạo màng"
+        "backup"
       ],
-      "rubricGuide": "Giải thích cho Bé Bắp (10 tuổi) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế sao lưu bằng lời thường ngày. Liên hệ trực tiếp tình huống “con có thể lấy lại bức tranh nếu đã cất thêm một bản”. Dùng hình ảnh bản sao cất ở tủ khác hoặc ví dụ tương đương."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "difficulty": "EASY",
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-12T17:32:33.457Z",
     "updatedAt": "2026-11-14T07:32:33.457Z"
   },
@@ -1316,16 +1305,14 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "child_10yo_063",
     "personaId": "child_10yo",
     "personaName": "Bé Bắp (10 tuổi)",
-    "topic": "Bỏng rát ớt cay",
-    "question": "Quả ớt đỏ chót không có tí lửa nào, sao cắn vào lưỡi con lại cay xè như bị lửa đốt cháy thế chú?",
+    "topic": "Phân quyền",
+    "question": "Chú ơi, sao con xem được truyện của lớp nhưng không sửa được vậy ạ?",
     "criteria": {
-      "requiredAnalogy": "Chất cay gõ lừa vào chuông báo cháy nóng của chiếc lưỡi",
+      "requiredAnalogy": "chìa khóa riêng từng phòng",
       "bannedJargons": [
-        "Capsaicin",
-        "Thụ thể nhiệt TRPV1",
-        "Tín hiệu thần kinh"
+        "authorization"
       ],
-      "rubricGuide": "Giải thích cho Bé Bắp (10 tuổi) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế phân quyền bằng lời thường ngày. Liên hệ trực tiếp tình huống “con xem được truyện của lớp nhưng không sửa được”. Dùng hình ảnh chìa khóa riêng từng phòng hoặc ví dụ tương đương."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
@@ -1336,18 +1323,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "child_10yo_064",
     "personaId": "child_10yo",
     "personaName": "Bé Bắp (10 tuổi)",
-    "topic": "Răng sữa rụng",
-    "question": "Răng của con đang chắc khỏe sao tự nhiên lung lay rồi rụng mất, con có bị biến thành bà già móm không chú?",
+    "topic": "Lịch sử phiên bản",
+    "question": "Chú ơi, sao con có thể quay lại bức tranh trước khi tô nhầm vậy ạ?",
     "criteria": {
-      "requiredAnalogy": "Hạt mầm răng mới đẩy viên gạch cũ ra ngoài để thay bộ áo người lớn",
+      "requiredAnalogy": "các bản nháp có đánh số",
       "bannedJargons": [
-        "Tiêu chân răng",
-        "Răng vĩnh viễn",
-        "Mầm răng thay thế"
+        "version control"
       ],
-      "rubricGuide": "Giải thích cho Bé Bắp (10 tuổi) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế lịch sử phiên bản bằng lời thường ngày. Liên hệ trực tiếp tình huống “con có thể quay lại bức tranh trước khi tô nhầm”. Dùng hình ảnh các bản nháp có đánh số hoặc ví dụ tương đương."
     },
-    "difficulty": "MEDIUM",
+    "difficulty": "EASY",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-12T19:32:33.457Z",
     "updatedAt": "2026-11-14T07:32:33.457Z"
@@ -1356,19 +1341,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "child_10yo_065",
     "personaId": "child_10yo",
     "personaName": "Bé Bắp (10 tuổi)",
-    "topic": "Xoáy nước bồn cầu",
-    "question": "Khi con bấm xả nước bồn cầu, sao nước lại xoáy tít thành cái phễu rồi mới trôi tuột đi hả chú?",
+    "topic": "Hàng đợi",
+    "question": "Chú ơi, sao con bấm in sau bạn thì phải chờ vậy ạ?",
     "criteria": {
-      "requiredAnalogy": "Dòng nước tranh nhau chen qua một cánh cửa hẹp",
+      "requiredAnalogy": "xếp hàng mua vé",
       "bannedJargons": [
-        "Hiệu ứng Coriolis",
-        "Lực hướng tâm",
-        "Áp suất chân không ống siphon"
+        "queue"
       ],
-      "rubricGuide": "Giải thích cho Bé Bắp (10 tuổi) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế hàng đợi bằng lời thường ngày. Liên hệ trực tiếp tình huống “con bấm in sau bạn thì phải chờ”. Dùng hình ảnh xếp hàng mua vé hoặc ví dụ tương đương."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "difficulty": "EASY",
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-12T20:32:33.457Z",
     "updatedAt": "2026-11-14T07:32:33.457Z"
   },
@@ -1376,17 +1359,14 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "child_10yo_066",
     "personaId": "child_10yo",
     "personaName": "Bé Bắp (10 tuổi)",
-    "topic": "Tiếng còi xe cứu hỏa đổi giọng (Hiệu ứng Doppler)",
-    "question": "Tại sao xe cứu hỏa chạy lại gần con thì tiếng còi ré thé, mà chạy vút qua xa dần thì tiếng còi lại trầm hẳn xuống hả chú?",
+    "topic": "Xử lý song song",
+    "question": "Chú ơi, sao chia đồ chơi cho cả nhóm cùng xếp lại nhanh hơn vậy ạ?",
     "criteria": {
-      "requiredAnalogy": "Sóng âm bị ép dồn lại khi xe chạy tới và giãn dài ra khi xe chạy xa",
+      "requiredAnalogy": "nhiều người cùng chia việc",
       "bannedJargons": [
-        "Hiệu ứng Doppler",
-        "Tần số f",
-        "Bước sóng lambda",
-        "Vận tốc tương đối"
+        "parallel processing"
       ],
-      "rubricGuide": "Giải thích cho Bé Bắp (10 tuổi) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế xử lý song song bằng lời thường ngày. Liên hệ trực tiếp tình huống “chia đồ chơi cho cả nhóm cùng xếp lại nhanh hơn”. Dùng hình ảnh nhiều người cùng chia việc hoặc ví dụ tương đương."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
@@ -1397,19 +1377,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "child_10yo_067",
     "personaId": "child_10yo",
     "personaName": "Bé Bắp (10 tuổi)",
-    "topic": "Chảy máu cam",
-    "question": "Sao ngoáy mũi hay chạy ngoài nắng một tí là mũi con lại bị chảy máu cam ra áo hả chú?",
+    "topic": "Độ trễ",
+    "question": "Chú ơi, sao con nói chuyện qua máy mà bạn nghe chậm một chút vậy ạ?",
     "criteria": {
-      "requiredAnalogy": "Những cọng rễ cây máu li ti trong hốc mũi mỏng manh bị nứt vỡ",
+      "requiredAnalogy": "thời gian lá thư đi đường",
       "bannedJargons": [
-        "Niêm mạc mũi",
-        "Mao mạch",
-        "Đông máu",
-        "Áp lực tĩnh mạch"
+        "latency"
       ],
-      "rubricGuide": "Giải thích cho Bé Bắp (10 tuổi) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế độ trễ bằng lời thường ngày. Liên hệ trực tiếp tình huống “con nói chuyện qua máy mà bạn nghe chậm một chút”. Dùng hình ảnh thời gian lá thư đi đường hoặc ví dụ tương đương."
     },
-    "difficulty": "MEDIUM",
+    "difficulty": "EASY",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-12T22:32:33.457Z",
     "updatedAt": "2026-11-14T07:32:33.457Z"
@@ -1418,19 +1395,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "child_10yo_068",
     "personaId": "child_10yo",
     "personaName": "Bé Bắp (10 tuổi)",
-    "topic": "Nấc cụt",
-    "question": "Sao tự nhiên con lại bị nấc cụt 'hức... hức...' liên tục không dừng lại được, có con bọ nào cắn trong cổ họng không chú?",
+    "topic": "Băng thông",
+    "question": "Chú ơi, sao cả nhà cùng xem phim thì phim của con hay đứng vậy ạ?",
     "criteria": {
-      "requiredAnalogy": "Cái quạt cơ hoành dưới bụng bị giật mình co giật bất ngờ",
+      "requiredAnalogy": "đường có nhiều làn xe",
       "bannedJargons": [
-        "Cơ hoành",
-        "Thần kinh phế vị",
-        "Co thắt vô điều kiện"
+        "bandwidth"
       ],
-      "rubricGuide": "Giải thích cho Bé Bắp (10 tuổi) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế băng thông bằng lời thường ngày. Liên hệ trực tiếp tình huống “cả nhà cùng xem phim thì phim của con hay đứng”. Dùng hình ảnh đường có nhiều làn xe hoặc ví dụ tương đương."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "difficulty": "EASY",
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-12T23:32:33.457Z",
     "updatedAt": "2026-11-14T07:32:33.457Z"
   },
@@ -1438,16 +1413,14 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "child_10yo_069",
     "personaId": "child_10yo",
     "personaName": "Bé Bắp (10 tuổi)",
-    "topic": "Gà gáy sáng",
-    "question": "Sao con gà trống nhà bà không đeo đồng hồ mà cứ đúng 5 giờ sáng là nhảy lên đống rơm gáy vang ó o o hả chú?",
+    "topic": "Chế độ ngoại tuyến",
+    "question": "Chú ơi, sao con vẽ được khi mất mạng mà chưa gửi cho bạn được vậy ạ?",
     "criteria": {
-      "requiredAnalogy": "Chiếc đồng hồ sinh học tự động đếm giờ trong cơ thể con gà",
+      "requiredAnalogy": "ghi sổ trước rồi nộp sau",
       "bannedJargons": [
-        "Nhịp sinh học Circadian",
-        "Tuyến tùng",
-        "Melatonin"
+        "offline mode"
       ],
-      "rubricGuide": "Giải thích cho Bé Bắp (10 tuổi) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế chế độ ngoại tuyến bằng lời thường ngày. Liên hệ trực tiếp tình huống “con vẽ được khi mất mạng mà chưa gửi cho bạn được”. Dùng hình ảnh ghi sổ trước rồi nộp sau hoặc ví dụ tương đương."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
@@ -1458,19 +1431,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "child_10yo_070",
     "personaId": "child_10yo",
     "personaName": "Bé Bắp (10 tuổi)",
-    "topic": "Bánh mì nở phồng",
-    "question": "Mẹ con nhào bột dẹt lép, sao nướng trong lò một lúc bánh mì lại phồng to xốp xúp như đám mây vậy chú?",
+    "topic": "Dấu thời gian",
+    "question": "Chú ơi, sao máy biết tấm ảnh nào con chụp trước vậy ạ?",
     "criteria": {
-      "requiredAnalogy": "Những chú men tí hon ăn bột thở ra vô số bóng khí thổi phồng bánh",
+      "requiredAnalogy": "dấu ngày trên phong bì",
       "bannedJargons": [
-        "Lên men",
-        "Khí CO2",
-        "Nấm men Saccharomyces",
-        "Gluten tạo màng"
+        "timestamp"
       ],
-      "rubricGuide": "Giải thích cho Bé Bắp (10 tuổi) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế dấu thời gian bằng lời thường ngày. Liên hệ trực tiếp tình huống “máy biết tấm ảnh nào con chụp trước”. Dùng hình ảnh dấu ngày trên phong bì hoặc ví dụ tương đương."
     },
-    "difficulty": "MEDIUM",
+    "difficulty": "EASY",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-13T01:32:33.457Z",
     "updatedAt": "2026-11-14T07:32:33.457Z"
@@ -1479,19 +1449,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "child_10yo_071",
     "personaId": "child_10yo",
     "personaName": "Bé Bắp (10 tuổi)",
-    "topic": "Bỏng rát ớt cay",
-    "question": "Quả ớt đỏ chót không có tí lửa nào, sao cắn vào lưỡi con lại cay xè như bị lửa đốt cháy thế chú?",
+    "topic": "Múi giờ",
+    "question": "Chú ơi, sao bạn ở nước khác thấy giờ gọi khác con vậy ạ?",
     "criteria": {
-      "requiredAnalogy": "Chất cay gõ lừa vào chuông báo cháy nóng của chiếc lưỡi",
+      "requiredAnalogy": "hai đồng hồ chỉ cùng một thời điểm",
       "bannedJargons": [
-        "Capsaicin",
-        "Thụ thể nhiệt TRPV1",
-        "Tín hiệu thần kinh"
+        "time zone"
       ],
-      "rubricGuide": "Giải thích cho Bé Bắp (10 tuổi) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế múi giờ bằng lời thường ngày. Liên hệ trực tiếp tình huống “bạn ở nước khác thấy giờ gọi khác con”. Dùng hình ảnh hai đồng hồ chỉ cùng một thời điểm hoặc ví dụ tương đương."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "difficulty": "EASY",
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-13T02:32:33.457Z",
     "updatedAt": "2026-11-14T07:32:33.457Z"
   },
@@ -1499,16 +1467,14 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "child_10yo_072",
     "personaId": "child_10yo",
     "personaName": "Bé Bắp (10 tuổi)",
-    "topic": "Răng sữa rụng",
-    "question": "Răng của con đang chắc khỏe sao tự nhiên lung lay rồi rụng mất, con có bị biến thành bà già móm không chú?",
+    "topic": "Lọc dữ liệu",
+    "question": "Chú ơi, sao con chỉ thấy đồ chơi màu đỏ mà những món khác vẫn còn vậy ạ?",
     "criteria": {
-      "requiredAnalogy": "Hạt mầm răng mới đẩy viên gạch cũ ra ngoài để thay bộ áo người lớn",
+      "requiredAnalogy": "cái rây giữ đúng cỡ hạt",
       "bannedJargons": [
-        "Tiêu chân răng",
-        "Răng vĩnh viễn",
-        "Mầm răng thay thế"
+        "filtering"
       ],
-      "rubricGuide": "Giải thích cho Bé Bắp (10 tuổi) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế lọc dữ liệu bằng lời thường ngày. Liên hệ trực tiếp tình huống “con chỉ thấy đồ chơi màu đỏ mà những món khác vẫn còn”. Dùng hình ảnh cái rây giữ đúng cỡ hạt hoặc ví dụ tương đương."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
@@ -1519,18 +1485,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "child_10yo_073",
     "personaId": "child_10yo",
     "personaName": "Bé Bắp (10 tuổi)",
-    "topic": "Xoáy nước bồn cầu",
-    "question": "Khi con bấm xả nước bồn cầu, sao nước lại xoáy tít thành cái phễu rồi mới trôi tuột đi hả chú?",
+    "topic": "Sắp xếp",
+    "question": "Chú ơi, sao con bấm xếp theo giá thì các món đồ đổi chỗ vậy ạ?",
     "criteria": {
-      "requiredAnalogy": "Dòng nước tranh nhau chen qua một cánh cửa hẹp",
+      "requiredAnalogy": "xếp sách theo chiều cao",
       "bannedJargons": [
-        "Hiệu ứng Coriolis",
-        "Lực hướng tâm",
-        "Áp suất chân không ống siphon"
+        "sorting"
       ],
-      "rubricGuide": "Giải thích cho Bé Bắp (10 tuổi) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế sắp xếp bằng lời thường ngày. Liên hệ trực tiếp tình huống “con bấm xếp theo giá thì các món đồ đổi chỗ”. Dùng hình ảnh xếp sách theo chiều cao hoặc ví dụ tương đương."
     },
-    "difficulty": "MEDIUM",
+    "difficulty": "EASY",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-13T04:32:33.457Z",
     "updatedAt": "2026-11-14T07:32:33.457Z"
@@ -1539,20 +1503,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "child_10yo_074",
     "personaId": "child_10yo",
     "personaName": "Bé Bắp (10 tuổi)",
-    "topic": "Tiếng còi xe cứu hỏa đổi giọng (Hiệu ứng Doppler)",
-    "question": "Tại sao xe cứu hỏa chạy lại gần con thì tiếng còi ré thé, mà chạy vút qua xa dần thì tiếng còi lại trầm hẳn xuống hả chú?",
+    "topic": "Tìm gần đúng",
+    "question": "Chú ơi, sao con gõ thiếu chữ mà vẫn tìm được tên truyện vậy ạ?",
     "criteria": {
-      "requiredAnalogy": "Sóng âm bị ép dồn lại khi xe chạy tới và giãn dài ra khi xe chạy xa",
+      "requiredAnalogy": "đoán chữ còn thiếu trong ô chữ",
       "bannedJargons": [
-        "Hiệu ứng Doppler",
-        "Tần số f",
-        "Bước sóng lambda",
-        "Vận tốc tương đối"
+        "fuzzy search"
       ],
-      "rubricGuide": "Giải thích cho Bé Bắp (10 tuổi) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế tìm gần đúng bằng lời thường ngày. Liên hệ trực tiếp tình huống “con gõ thiếu chữ mà vẫn tìm được tên truyện”. Dùng hình ảnh đoán chữ còn thiếu trong ô chữ hoặc ví dụ tương đương."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "difficulty": "EASY",
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-13T05:32:33.457Z",
     "updatedAt": "2026-11-14T07:32:33.457Z"
   },
@@ -1560,17 +1521,14 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "child_10yo_075",
     "personaId": "child_10yo",
     "personaName": "Bé Bắp (10 tuổi)",
-    "topic": "Chảy máu cam",
-    "question": "Sao ngoáy mũi hay chạy ngoài nắng một tí là mũi con lại bị chảy máu cam ra áo hả chú?",
+    "topic": "Chỉ mục",
+    "question": "Chú ơi, sao con tìm đúng trang truyện mà không cần lật từng trang vậy ạ?",
     "criteria": {
-      "requiredAnalogy": "Những cọng rễ cây máu li ti trong hốc mũi mỏng manh bị nứt vỡ",
+      "requiredAnalogy": "mục lục cuối sách",
       "bannedJargons": [
-        "Niêm mạc mũi",
-        "Mao mạch",
-        "Đông máu",
-        "Áp lực tĩnh mạch"
+        "indexing"
       ],
-      "rubricGuide": "Giải thích cho Bé Bắp (10 tuổi) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế chỉ mục bằng lời thường ngày. Liên hệ trực tiếp tình huống “con tìm đúng trang truyện mà không cần lật từng trang”. Dùng hình ảnh mục lục cuối sách hoặc ví dụ tương đương."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
@@ -1581,18 +1539,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "child_10yo_076",
     "personaId": "child_10yo",
     "personaName": "Bé Bắp (10 tuổi)",
-    "topic": "Nấc cụt",
-    "question": "Sao tự nhiên con lại bị nấc cụt 'hức... hức...' liên tục không dừng lại được, có con bọ nào cắn trong cổ họng không chú?",
+    "topic": "Mã định danh",
+    "question": "Chú ơi, sao hai bạn trùng tên vẫn có số khác nhau trong lớp vậy ạ?",
     "criteria": {
-      "requiredAnalogy": "Cái quạt cơ hoành dưới bụng bị giật mình co giật bất ngờ",
+      "requiredAnalogy": "số báo danh",
       "bannedJargons": [
-        "Cơ hoành",
-        "Thần kinh phế vị",
-        "Co thắt vô điều kiện"
+        "unique identifier"
       ],
-      "rubricGuide": "Giải thích cho Bé Bắp (10 tuổi) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế mã định danh bằng lời thường ngày. Liên hệ trực tiếp tình huống “hai bạn trùng tên vẫn có số khác nhau trong lớp”. Dùng hình ảnh số báo danh hoặc ví dụ tương đương."
     },
-    "difficulty": "MEDIUM",
+    "difficulty": "EASY",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-13T07:32:33.457Z",
     "updatedAt": "2026-11-14T07:32:33.457Z"
@@ -1601,19 +1557,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "child_10yo_077",
     "personaId": "child_10yo",
     "personaName": "Bé Bắp (10 tuổi)",
-    "topic": "Gà gáy sáng",
-    "question": "Sao con gà trống nhà bà không đeo đồng hồ mà cứ đúng 5 giờ sáng là nhảy lên đống rơm gáy vang ó o o hả chú?",
+    "topic": "Loại bản trùng",
+    "question": "Chú ơi, sao con gửi bài hai lần mà cô chỉ thấy một bài vậy ạ?",
     "criteria": {
-      "requiredAnalogy": "Chiếc đồng hồ sinh học tự động đếm giờ trong cơ thể con gà",
+      "requiredAnalogy": "kiểm lại số vé trước khi đếm",
       "bannedJargons": [
-        "Nhịp sinh học Circadian",
-        "Tuyến tùng",
-        "Melatonin"
+        "deduplication"
       ],
-      "rubricGuide": "Giải thích cho Bé Bắp (10 tuổi) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế loại bản trùng bằng lời thường ngày. Liên hệ trực tiếp tình huống “con gửi bài hai lần mà cô chỉ thấy một bài”. Dùng hình ảnh kiểm lại số vé trước khi đếm hoặc ví dụ tương đương."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "difficulty": "EASY",
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-13T08:32:33.457Z",
     "updatedAt": "2026-11-14T07:32:33.457Z"
   },
@@ -1621,17 +1575,14 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "child_10yo_078",
     "personaId": "child_10yo",
     "personaName": "Bé Bắp (10 tuổi)",
-    "topic": "Bánh mì nở phồng",
-    "question": "Mẹ con nhào bột dẹt lép, sao nướng trong lò một lúc bánh mì lại phồng to xốp xúp như đám mây vậy chú?",
+    "topic": "Trường bắt buộc",
+    "question": "Chú ơi, sao con chưa điền tên thì không nộp được bài vậy ạ?",
     "criteria": {
-      "requiredAnalogy": "Những chú men tí hon ăn bột thở ra vô số bóng khí thổi phồng bánh",
+      "requiredAnalogy": "phiếu thiếu ô ký tên",
       "bannedJargons": [
-        "Lên men",
-        "Khí CO2",
-        "Nấm men Saccharomyces",
-        "Gluten tạo màng"
+        "mandatory field"
       ],
-      "rubricGuide": "Giải thích cho Bé Bắp (10 tuổi) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế trường bắt buộc bằng lời thường ngày. Liên hệ trực tiếp tình huống “con chưa điền tên thì không nộp được bài”. Dùng hình ảnh phiếu thiếu ô ký tên hoặc ví dụ tương đương."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
@@ -1642,16 +1593,14 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "child_10yo_079",
     "personaId": "child_10yo",
     "personaName": "Bé Bắp (10 tuổi)",
-    "topic": "Bỏng rát ớt cay",
-    "question": "Quả ớt đỏ chót không có tí lửa nào, sao cắn vào lưỡi con lại cay xè như bị lửa đốt cháy thế chú?",
+    "topic": "Giá trị mặc định",
+    "question": "Chú ơi, sao trò chơi tự chọn màu xanh khi con chưa chọn gì vậy ạ?",
     "criteria": {
-      "requiredAnalogy": "Chất cay gõ lừa vào chuông báo cháy nóng của chiếc lưỡi",
+      "requiredAnalogy": "ô được điền sẵn bằng bút chì",
       "bannedJargons": [
-        "Capsaicin",
-        "Thụ thể nhiệt TRPV1",
-        "Tín hiệu thần kinh"
+        "default value"
       ],
-      "rubricGuide": "Giải thích cho Bé Bắp (10 tuổi) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế giá trị mặc định bằng lời thường ngày. Liên hệ trực tiếp tình huống “trò chơi tự chọn màu xanh khi con chưa chọn gì”. Dùng hình ảnh ô được điền sẵn bằng bút chì hoặc ví dụ tương đương."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
@@ -1662,19 +1611,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "child_10yo_080",
     "personaId": "child_10yo",
     "personaName": "Bé Bắp (10 tuổi)",
-    "topic": "Răng sữa rụng",
-    "question": "Răng của con đang chắc khỏe sao tự nhiên lung lay rồi rụng mất, con có bị biến thành bà già móm không chú?",
+    "topic": "Tự động hoàn thành",
+    "question": "Chú ơi, sao con mới gõ đầu tên truyện mà máy đoán phần sau vậy ạ?",
     "criteria": {
-      "requiredAnalogy": "Hạt mầm răng mới đẩy viên gạch cũ ra ngoài để thay bộ áo người lớn",
+      "requiredAnalogy": "đoán phần cuối câu quen thuộc",
       "bannedJargons": [
-        "Tiêu chân răng",
-        "Răng vĩnh viễn",
-        "Mầm răng thay thế"
+        "autocomplete"
       ],
-      "rubricGuide": "Giải thích cho Bé Bắp (10 tuổi) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế tự động hoàn thành bằng lời thường ngày. Liên hệ trực tiếp tình huống “con mới gõ đầu tên truyện mà máy đoán phần sau”. Dùng hình ảnh đoán phần cuối câu quen thuộc hoặc ví dụ tương đương."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "difficulty": "MEDIUM",
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-13T11:32:33.457Z",
     "updatedAt": "2026-11-14T07:32:33.457Z"
   },
@@ -1682,18 +1629,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "child_10yo_081",
     "personaId": "child_10yo",
     "personaName": "Bé Bắp (10 tuổi)",
-    "topic": "Xoáy nước bồn cầu",
-    "question": "Khi con bấm xả nước bồn cầu, sao nước lại xoáy tít thành cái phễu rồi mới trôi tuột đi hả chú?",
+    "topic": "Nhận dạng chữ",
+    "question": "Chú ơi, sao con chụp trang sách mà máy chép ra chữ được vậy ạ?",
     "criteria": {
-      "requiredAnalogy": "Dòng nước tranh nhau chen qua một cánh cửa hẹp",
+      "requiredAnalogy": "đọc rồi chép lại chữ trên ảnh",
       "bannedJargons": [
-        "Hiệu ứng Coriolis",
-        "Lực hướng tâm",
-        "Áp suất chân không ống siphon"
+        "OCR"
       ],
-      "rubricGuide": "Giải thích cho Bé Bắp (10 tuổi) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế nhận dạng chữ bằng lời thường ngày. Liên hệ trực tiếp tình huống “con chụp trang sách mà máy chép ra chữ được”. Dùng hình ảnh đọc rồi chép lại chữ trên ảnh hoặc ví dụ tương đương."
     },
-    "difficulty": "EASY",
+    "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-13T12:32:33.457Z",
     "updatedAt": "2026-11-14T07:32:33.457Z"
@@ -1702,17 +1647,14 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "child_10yo_082",
     "personaId": "child_10yo",
     "personaName": "Bé Bắp (10 tuổi)",
-    "topic": "Tiếng còi xe cứu hỏa đổi giọng (Hiệu ứng Doppler)",
-    "question": "Tại sao xe cứu hỏa chạy lại gần con thì tiếng còi ré thé, mà chạy vút qua xa dần thì tiếng còi lại trầm hẳn xuống hả chú?",
+    "topic": "Nhận dạng giọng nói",
+    "question": "Chú ơi, sao con nói mà máy viết được lời con vậy ạ?",
     "criteria": {
-      "requiredAnalogy": "Sóng âm bị ép dồn lại khi xe chạy tới và giãn dài ra khi xe chạy xa",
+      "requiredAnalogy": "nghe rồi ghi lời đọc",
       "bannedJargons": [
-        "Hiệu ứng Doppler",
-        "Tần số f",
-        "Bước sóng lambda",
-        "Vận tốc tương đối"
+        "speech recognition"
       ],
-      "rubricGuide": "Giải thích cho Bé Bắp (10 tuổi) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế nhận dạng giọng nói bằng lời thường ngày. Liên hệ trực tiếp tình huống “con nói mà máy viết được lời con”. Dùng hình ảnh nghe rồi ghi lời đọc hoặc ví dụ tương đương."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
@@ -1723,20 +1665,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "child_10yo_083",
     "personaId": "child_10yo",
     "personaName": "Bé Bắp (10 tuổi)",
-    "topic": "Chảy máu cam",
-    "question": "Sao ngoáy mũi hay chạy ngoài nắng một tí là mũi con lại bị chảy máu cam ra áo hả chú?",
+    "topic": "Tổng hợp giọng nói",
+    "question": "Chú ơi, sao máy đọc được truyện mới mà chưa ai thu âm truyện đó vậy ạ?",
     "criteria": {
-      "requiredAnalogy": "Những cọng rễ cây máu li ti trong hốc mũi mỏng manh bị nứt vỡ",
+      "requiredAnalogy": "ghép lời từ âm đọc",
       "bannedJargons": [
-        "Niêm mạc mũi",
-        "Mao mạch",
-        "Đông máu",
-        "Áp lực tĩnh mạch"
+        "text to speech"
       ],
-      "rubricGuide": "Giải thích cho Bé Bắp (10 tuổi) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế tổng hợp giọng nói bằng lời thường ngày. Liên hệ trực tiếp tình huống “máy đọc được truyện mới mà chưa ai thu âm truyện đó”. Dùng hình ảnh ghép lời từ âm đọc hoặc ví dụ tương đương."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "difficulty": "MEDIUM",
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-13T14:32:33.457Z",
     "updatedAt": "2026-11-14T07:32:33.457Z"
   },
@@ -1744,18 +1683,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "child_10yo_084",
     "personaId": "child_10yo",
     "personaName": "Bé Bắp (10 tuổi)",
-    "topic": "Nấc cụt",
-    "question": "Sao tự nhiên con lại bị nấc cụt 'hức... hức...' liên tục không dừng lại được, có con bọ nào cắn trong cổ họng không chú?",
+    "topic": "Điểm ảnh",
+    "question": "Chú ơi, sao con phóng to ảnh thì thấy nhiều ô màu vậy ạ?",
     "criteria": {
-      "requiredAnalogy": "Cái quạt cơ hoành dưới bụng bị giật mình co giật bất ngờ",
+      "requiredAnalogy": "tranh ghép ô vuông",
       "bannedJargons": [
-        "Cơ hoành",
-        "Thần kinh phế vị",
-        "Co thắt vô điều kiện"
+        "pixel"
       ],
-      "rubricGuide": "Giải thích cho Bé Bắp (10 tuổi) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế điểm ảnh bằng lời thường ngày. Liên hệ trực tiếp tình huống “con phóng to ảnh thì thấy nhiều ô màu”. Dùng hình ảnh tranh ghép ô vuông hoặc ví dụ tương đương."
     },
-    "difficulty": "EASY",
+    "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-13T15:32:33.457Z",
     "updatedAt": "2026-11-14T07:32:33.457Z"
@@ -1764,16 +1701,14 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "child_10yo_085",
     "personaId": "child_10yo",
     "personaName": "Bé Bắp (10 tuổi)",
-    "topic": "Gà gáy sáng",
-    "question": "Sao con gà trống nhà bà không đeo đồng hồ mà cứ đúng 5 giờ sáng là nhảy lên đống rơm gáy vang ó o o hả chú?",
+    "topic": "Độ phân giải",
+    "question": "Chú ơi, sao hai tấm hình to bằng nhau mà một tấm rõ hơn vậy ạ?",
     "criteria": {
-      "requiredAnalogy": "Chiếc đồng hồ sinh học tự động đếm giờ trong cơ thể con gà",
+      "requiredAnalogy": "lưới ô nhỏ giữ nhiều chi tiết",
       "bannedJargons": [
-        "Nhịp sinh học Circadian",
-        "Tuyến tùng",
-        "Melatonin"
+        "resolution"
       ],
-      "rubricGuide": "Giải thích cho Bé Bắp (10 tuổi) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế độ phân giải bằng lời thường ngày. Liên hệ trực tiếp tình huống “hai tấm hình to bằng nhau mà một tấm rõ hơn”. Dùng hình ảnh lưới ô nhỏ giữ nhiều chi tiết hoặc ví dụ tương đương."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
@@ -1784,20 +1719,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "child_10yo_086",
     "personaId": "child_10yo",
     "personaName": "Bé Bắp (10 tuổi)",
-    "topic": "Bánh mì nở phồng",
-    "question": "Mẹ con nhào bột dẹt lép, sao nướng trong lò một lúc bánh mì lại phồng to xốp xúp như đám mây vậy chú?",
+    "topic": "Cắt ảnh",
+    "question": "Chú ơi, sao con đặt ảnh làm hình đại diện thì tai mèo bị mất vậy ạ?",
     "criteria": {
-      "requiredAnalogy": "Những chú men tí hon ăn bột thở ra vô số bóng khí thổi phồng bánh",
+      "requiredAnalogy": "khung giấy che mép tranh",
       "bannedJargons": [
-        "Lên men",
-        "Khí CO2",
-        "Nấm men Saccharomyces",
-        "Gluten tạo màng"
+        "cropping"
       ],
-      "rubricGuide": "Giải thích cho Bé Bắp (10 tuổi) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế cắt ảnh bằng lời thường ngày. Liên hệ trực tiếp tình huống “con đặt ảnh làm hình đại diện thì tai mèo bị mất”. Dùng hình ảnh khung giấy che mép tranh hoặc ví dụ tương đương."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "difficulty": "MEDIUM",
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-13T17:32:33.457Z",
     "updatedAt": "2026-11-14T07:32:33.457Z"
   },
@@ -1805,18 +1737,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "child_10yo_087",
     "personaId": "child_10yo",
     "personaName": "Bé Bắp (10 tuổi)",
-    "topic": "Bỏng rát ớt cay",
-    "question": "Quả ớt đỏ chót không có tí lửa nào, sao cắn vào lưỡi con lại cay xè như bị lửa đốt cháy thế chú?",
+    "topic": "Phát trực tuyến",
+    "question": "Chú ơi, sao con xem phim ngay cả khi phần cuối chưa tải về vậy ạ?",
     "criteria": {
-      "requiredAnalogy": "Chất cay gõ lừa vào chuông báo cháy nóng của chiếc lưỡi",
+      "requiredAnalogy": "vừa rót nước vừa dùng",
       "bannedJargons": [
-        "Capsaicin",
-        "Thụ thể nhiệt TRPV1",
-        "Tín hiệu thần kinh"
+        "streaming"
       ],
-      "rubricGuide": "Giải thích cho Bé Bắp (10 tuổi) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế phát trực tuyến bằng lời thường ngày. Liên hệ trực tiếp tình huống “con xem phim ngay cả khi phần cuối chưa tải về”. Dùng hình ảnh vừa rót nước vừa dùng hoặc ví dụ tương đương."
     },
-    "difficulty": "EASY",
+    "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-13T18:32:33.457Z",
     "updatedAt": "2026-11-14T07:32:33.457Z"
@@ -1825,16 +1755,14 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "child_10yo_088",
     "personaId": "child_10yo",
     "personaName": "Bé Bắp (10 tuổi)",
-    "topic": "Răng sữa rụng",
-    "question": "Răng của con đang chắc khỏe sao tự nhiên lung lay rồi rụng mất, con có bị biến thành bà già móm không chú?",
+    "topic": "Vùng đệm video",
+    "question": "Chú ơi, sao con tắt mạng rồi mà phim còn chạy một đoạn vậy ạ?",
     "criteria": {
-      "requiredAnalogy": "Hạt mầm răng mới đẩy viên gạch cũ ra ngoài để thay bộ áo người lớn",
+      "requiredAnalogy": "bể chứa nước dùng lúc yếu dòng",
       "bannedJargons": [
-        "Tiêu chân răng",
-        "Răng vĩnh viễn",
-        "Mầm răng thay thế"
+        "buffering"
       ],
-      "rubricGuide": "Giải thích cho Bé Bắp (10 tuổi) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế vùng đệm video bằng lời thường ngày. Liên hệ trực tiếp tình huống “con tắt mạng rồi mà phim còn chạy một đoạn”. Dùng hình ảnh bể chứa nước dùng lúc yếu dòng hoặc ví dụ tương đương."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
@@ -1845,19 +1773,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "child_10yo_089",
     "personaId": "child_10yo",
     "personaName": "Bé Bắp (10 tuổi)",
-    "topic": "Xoáy nước bồn cầu",
-    "question": "Khi con bấm xả nước bồn cầu, sao nước lại xoáy tít thành cái phễu rồi mới trôi tuột đi hả chú?",
+    "topic": "Khử tiếng ồn",
+    "question": "Chú ơi, sao bạn nghe con nói mà ít nghe tiếng quạt vậy ạ?",
     "criteria": {
-      "requiredAnalogy": "Dòng nước tranh nhau chen qua một cánh cửa hẹp",
+      "requiredAnalogy": "tách tiếng người khỏi tiếng nền",
       "bannedJargons": [
-        "Hiệu ứng Coriolis",
-        "Lực hướng tâm",
-        "Áp suất chân không ống siphon"
+        "noise cancellation"
       ],
-      "rubricGuide": "Giải thích cho Bé Bắp (10 tuổi) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế khử tiếng ồn bằng lời thường ngày. Liên hệ trực tiếp tình huống “bạn nghe con nói mà ít nghe tiếng quạt”. Dùng hình ảnh tách tiếng người khỏi tiếng nền hoặc ví dụ tương đương."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "difficulty": "MEDIUM",
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-13T20:32:33.457Z",
     "updatedAt": "2026-11-14T07:32:33.457Z"
   },
@@ -1865,19 +1791,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "child_10yo_090",
     "personaId": "child_10yo",
     "personaName": "Bé Bắp (10 tuổi)",
-    "topic": "Tiếng còi xe cứu hỏa đổi giọng (Hiệu ứng Doppler)",
-    "question": "Tại sao xe cứu hỏa chạy lại gần con thì tiếng còi ré thé, mà chạy vút qua xa dần thì tiếng còi lại trầm hẳn xuống hả chú?",
+    "topic": "Phản hồi âm thanh",
+    "question": "Chú ơi, sao con gọi cho mẹ ngồi ngay cạnh thì nghe tiếng con hai lần vậy ạ?",
     "criteria": {
-      "requiredAnalogy": "Sóng âm bị ép dồn lại khi xe chạy tới và giãn dài ra khi xe chạy xa",
+      "requiredAnalogy": "tiếng loa quay lại micro",
       "bannedJargons": [
-        "Hiệu ứng Doppler",
-        "Tần số f",
-        "Bước sóng lambda",
-        "Vận tốc tương đối"
+        "audio feedback"
       ],
-      "rubricGuide": "Giải thích cho Bé Bắp (10 tuổi) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế phản hồi âm thanh bằng lời thường ngày. Liên hệ trực tiếp tình huống “con gọi cho mẹ ngồi ngay cạnh thì nghe tiếng con hai lần”. Dùng hình ảnh tiếng loa quay lại micro hoặc ví dụ tương đương."
     },
-    "difficulty": "EASY",
+    "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-13T21:32:33.457Z",
     "updatedAt": "2026-11-14T07:32:33.457Z"
@@ -1886,17 +1809,14 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "child_10yo_091",
     "personaId": "child_10yo",
     "personaName": "Bé Bắp (10 tuổi)",
-    "topic": "Chảy máu cam",
-    "question": "Sao ngoáy mũi hay chạy ngoài nắng một tí là mũi con lại bị chảy máu cam ra áo hả chú?",
+    "topic": "Cảm biến ánh sáng",
+    "question": "Chú ơi, sao máy tính bảng tự giảm sáng trong phòng tối vậy ạ?",
     "criteria": {
-      "requiredAnalogy": "Những cọng rễ cây máu li ti trong hốc mũi mỏng manh bị nứt vỡ",
+      "requiredAnalogy": "đèn tự điều chỉnh theo trời sáng tối",
       "bannedJargons": [
-        "Niêm mạc mũi",
-        "Mao mạch",
-        "Đông máu",
-        "Áp lực tĩnh mạch"
+        "ambient light sensor"
       ],
-      "rubricGuide": "Giải thích cho Bé Bắp (10 tuổi) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế cảm biến ánh sáng bằng lời thường ngày. Liên hệ trực tiếp tình huống “máy tính bảng tự giảm sáng trong phòng tối”. Dùng hình ảnh đèn tự điều chỉnh theo trời sáng tối hoặc ví dụ tương đương."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
@@ -1907,19 +1827,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "child_10yo_092",
     "personaId": "child_10yo",
     "personaName": "Bé Bắp (10 tuổi)",
-    "topic": "Nấc cụt",
-    "question": "Sao tự nhiên con lại bị nấc cụt 'hức... hức...' liên tục không dừng lại được, có con bọ nào cắn trong cổ họng không chú?",
+    "topic": "Cảm biến chuyển động",
+    "question": "Chú ơi, sao đèn cầu thang tự bật khi con bước tới vậy ạ?",
     "criteria": {
-      "requiredAnalogy": "Cái quạt cơ hoành dưới bụng bị giật mình co giật bất ngờ",
+      "requiredAnalogy": "chuông cửa báo khi có người tới",
       "bannedJargons": [
-        "Cơ hoành",
-        "Thần kinh phế vị",
-        "Co thắt vô điều kiện"
+        "motion sensor"
       ],
-      "rubricGuide": "Giải thích cho Bé Bắp (10 tuổi) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế cảm biến chuyển động bằng lời thường ngày. Liên hệ trực tiếp tình huống “đèn cầu thang tự bật khi con bước tới”. Dùng hình ảnh chuông cửa báo khi có người tới hoặc ví dụ tương đương."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "difficulty": "MEDIUM",
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-13T23:32:33.457Z",
     "updatedAt": "2026-11-14T07:32:33.457Z"
   },
@@ -1927,18 +1845,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "child_10yo_093",
     "personaId": "child_10yo",
     "personaName": "Bé Bắp (10 tuổi)",
-    "topic": "Gà gáy sáng",
-    "question": "Sao con gà trống nhà bà không đeo đồng hồ mà cứ đúng 5 giờ sáng là nhảy lên đống rơm gáy vang ó o o hả chú?",
+    "topic": "Định hướng màn hình",
+    "question": "Chú ơi, sao con xoay máy thì phim cũng xoay vậy ạ?",
     "criteria": {
-      "requiredAnalogy": "Chiếc đồng hồ sinh học tự động đếm giờ trong cơ thể con gà",
+      "requiredAnalogy": "quả dọi chỉ hướng xuống",
       "bannedJargons": [
-        "Nhịp sinh học Circadian",
-        "Tuyến tùng",
-        "Melatonin"
+        "accelerometer"
       ],
-      "rubricGuide": "Giải thích cho Bé Bắp (10 tuổi) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế định hướng màn hình bằng lời thường ngày. Liên hệ trực tiếp tình huống “con xoay máy thì phim cũng xoay”. Dùng hình ảnh quả dọi chỉ hướng xuống hoặc ví dụ tương đương."
     },
-    "difficulty": "EASY",
+    "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-14T00:32:33.457Z",
     "updatedAt": "2026-11-14T07:32:33.457Z"
@@ -1947,17 +1863,14 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "child_10yo_094",
     "personaId": "child_10yo",
     "personaName": "Bé Bắp (10 tuổi)",
-    "topic": "Bánh mì nở phồng",
-    "question": "Mẹ con nhào bột dẹt lép, sao nướng trong lò một lúc bánh mì lại phồng to xốp xúp như đám mây vậy chú?",
+    "topic": "Định vị trong nhà",
+    "question": "Chú ơi, sao con vào trong nhà thì bản đồ khó tìm chỗ con hơn vậy ạ?",
     "criteria": {
-      "requiredAnalogy": "Những chú men tí hon ăn bột thở ra vô số bóng khí thổi phồng bánh",
+      "requiredAnalogy": "tín hiệu bị mái che chắn",
       "bannedJargons": [
-        "Lên men",
-        "Khí CO2",
-        "Nấm men Saccharomyces",
-        "Gluten tạo màng"
+        "indoor positioning"
       ],
-      "rubricGuide": "Giải thích cho Bé Bắp (10 tuổi) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế định vị trong nhà bằng lời thường ngày. Liên hệ trực tiếp tình huống “con vào trong nhà thì bản đồ khó tìm chỗ con hơn”. Dùng hình ảnh tín hiệu bị mái che chắn hoặc ví dụ tương đương."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
@@ -1968,19 +1881,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "child_10yo_095",
     "personaId": "child_10yo",
     "personaName": "Bé Bắp (10 tuổi)",
-    "topic": "Bỏng rát ớt cay",
-    "question": "Quả ớt đỏ chót không có tí lửa nào, sao cắn vào lưỡi con lại cay xè như bị lửa đốt cháy thế chú?",
+    "topic": "Ước lượng thời gian đến",
+    "question": "Chú ơi, sao đường đến trường vẫn thế mà máy báo hôm nay đi lâu hơn vậy ạ?",
     "criteria": {
-      "requiredAnalogy": "Chất cay gõ lừa vào chuông báo cháy nóng của chiếc lưỡi",
+      "requiredAnalogy": "quãng đường chia cho tốc độ dự kiến",
       "bannedJargons": [
-        "Capsaicin",
-        "Thụ thể nhiệt TRPV1",
-        "Tín hiệu thần kinh"
+        "estimated time of arrival"
       ],
-      "rubricGuide": "Giải thích cho Bé Bắp (10 tuổi) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế ước lượng thời gian đến bằng lời thường ngày. Liên hệ trực tiếp tình huống “đường đến trường vẫn thế mà máy báo hôm nay đi lâu hơn”. Dùng hình ảnh quãng đường chia cho tốc độ dự kiến hoặc ví dụ tương đương."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "difficulty": "MEDIUM",
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-14T02:32:33.457Z",
     "updatedAt": "2026-11-14T07:32:33.457Z"
   },
@@ -1988,18 +1899,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "child_10yo_096",
     "personaId": "child_10yo",
     "personaName": "Bé Bắp (10 tuổi)",
-    "topic": "Răng sữa rụng",
-    "question": "Răng của con đang chắc khỏe sao tự nhiên lung lay rồi rụng mất, con có bị biến thành bà già móm không chú?",
+    "topic": "Đổi tuyến đường",
+    "question": "Chú ơi, sao máy chỉ bố đi đường dài hơn để về nhanh hơn vậy ạ?",
     "criteria": {
-      "requiredAnalogy": "Hạt mầm răng mới đẩy viên gạch cũ ra ngoài để thay bộ áo người lớn",
+      "requiredAnalogy": "chọn lối vòng tránh chỗ đông",
       "bannedJargons": [
-        "Tiêu chân răng",
-        "Răng vĩnh viễn",
-        "Mầm răng thay thế"
+        "routing"
       ],
-      "rubricGuide": "Giải thích cho Bé Bắp (10 tuổi) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế đổi tuyến đường bằng lời thường ngày. Liên hệ trực tiếp tình huống “máy chỉ bố đi đường dài hơn để về nhanh hơn”. Dùng hình ảnh chọn lối vòng tránh chỗ đông hoặc ví dụ tương đương."
     },
-    "difficulty": "EASY",
+    "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-14T03:32:33.457Z",
     "updatedAt": "2026-11-14T07:32:33.457Z"
@@ -2008,16 +1917,14 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "child_10yo_097",
     "personaId": "child_10yo",
     "personaName": "Bé Bắp (10 tuổi)",
-    "topic": "Xoáy nước bồn cầu",
-    "question": "Khi con bấm xả nước bồn cầu, sao nước lại xoáy tít thành cái phễu rồi mới trôi tuột đi hả chú?",
+    "topic": "Pin và mức tiêu thụ",
+    "question": "Chú ơi, sao máy con nhanh hết pin hơn khi bật màn hình sáng vậy ạ?",
     "criteria": {
-      "requiredAnalogy": "Dòng nước tranh nhau chen qua một cánh cửa hẹp",
+      "requiredAnalogy": "bình nước có nhiều vòi đang mở",
       "bannedJargons": [
-        "Hiệu ứng Coriolis",
-        "Lực hướng tâm",
-        "Áp suất chân không ống siphon"
+        "power consumption"
       ],
-      "rubricGuide": "Giải thích cho Bé Bắp (10 tuổi) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế pin và mức tiêu thụ bằng lời thường ngày. Liên hệ trực tiếp tình huống “máy con nhanh hết pin hơn khi bật màn hình sáng”. Dùng hình ảnh bình nước có nhiều vòi đang mở hoặc ví dụ tương đương."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
@@ -2028,20 +1935,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "child_10yo_098",
     "personaId": "child_10yo",
     "personaName": "Bé Bắp (10 tuổi)",
-    "topic": "Tiếng còi xe cứu hỏa đổi giọng (Hiệu ứng Doppler)",
-    "question": "Tại sao xe cứu hỏa chạy lại gần con thì tiếng còi ré thé, mà chạy vút qua xa dần thì tiếng còi lại trầm hẳn xuống hả chú?",
+    "topic": "Chế độ tiết kiệm pin",
+    "question": "Chú ơi, sao máy dùng lâu hơn khi giảm sáng và bớt việc chạy ngầm vậy ạ?",
     "criteria": {
-      "requiredAnalogy": "Sóng âm bị ép dồn lại khi xe chạy tới và giãn dài ra khi xe chạy xa",
+      "requiredAnalogy": "tắt bớt đèn phòng trống",
       "bannedJargons": [
-        "Hiệu ứng Doppler",
-        "Tần số f",
-        "Bước sóng lambda",
-        "Vận tốc tương đối"
+        "power saving mode"
       ],
-      "rubricGuide": "Giải thích cho Bé Bắp (10 tuổi) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế chế độ tiết kiệm pin bằng lời thường ngày. Liên hệ trực tiếp tình huống “máy dùng lâu hơn khi giảm sáng và bớt việc chạy ngầm”. Dùng hình ảnh tắt bớt đèn phòng trống hoặc ví dụ tương đương."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "difficulty": "MEDIUM",
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-14T05:32:33.457Z",
     "updatedAt": "2026-11-14T07:32:33.457Z"
   },
@@ -2049,19 +1953,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "child_10yo_099",
     "personaId": "child_10yo",
     "personaName": "Bé Bắp (10 tuổi)",
-    "topic": "Chảy máu cam",
-    "question": "Sao ngoáy mũi hay chạy ngoài nắng một tí là mũi con lại bị chảy máu cam ra áo hả chú?",
+    "topic": "Ghép nối thiết bị",
+    "question": "Chú ơi, sao tai nghe tự tìm lại máy con đã dùng hôm qua vậy ạ?",
     "criteria": {
-      "requiredAnalogy": "Những cọng rễ cây máu li ti trong hốc mũi mỏng manh bị nứt vỡ",
+      "requiredAnalogy": "hai người nhận đúng tên nhau",
       "bannedJargons": [
-        "Niêm mạc mũi",
-        "Mao mạch",
-        "Đông máu",
-        "Áp lực tĩnh mạch"
+        "pairing"
       ],
-      "rubricGuide": "Giải thích cho Bé Bắp (10 tuổi) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế ghép nối thiết bị bằng lời thường ngày. Liên hệ trực tiếp tình huống “tai nghe tự tìm lại máy con đã dùng hôm qua”. Dùng hình ảnh hai người nhận đúng tên nhau hoặc ví dụ tương đương."
     },
-    "difficulty": "EASY",
+    "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-14T06:32:33.457Z",
     "updatedAt": "2026-11-14T07:32:33.457Z"
@@ -2070,16 +1971,14 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "child_10yo_100",
     "personaId": "child_10yo",
     "personaName": "Bé Bắp (10 tuổi)",
-    "topic": "Nấc cụt",
-    "question": "Sao tự nhiên con lại bị nấc cụt 'hức... hức...' liên tục không dừng lại được, có con bọ nào cắn trong cổ họng không chú?",
+    "topic": "Giới hạn khoảng cách kết nối",
+    "question": "Chú ơi, sao con đi sang phòng khác thì tai nghe bị mất tiếng vậy ạ?",
     "criteria": {
-      "requiredAnalogy": "Cái quạt cơ hoành dưới bụng bị giật mình co giật bất ngờ",
+      "requiredAnalogy": "tiếng gọi nhỏ dần khi đi xa",
       "bannedJargons": [
-        "Cơ hoành",
-        "Thần kinh phế vị",
-        "Co thắt vô điều kiện"
+        "signal attenuation"
       ],
-      "rubricGuide": "Giải thích cho Bé Bắp (10 tuổi) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế giới hạn khoảng cách kết nối bằng lời thường ngày. Liên hệ trực tiếp tình huống “con đi sang phòng khác thì tai nghe bị mất tiếng”. Dùng hình ảnh tiếng gọi nhỏ dần khi đi xa hoặc ví dụ tương đương."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
@@ -2091,7 +1990,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
     "topic": "Giao thức API",
-    "question": "Em hay nghe mấy bạn IT bảo kết nối API giữa hệ thống nhân sự với ngân hàng, từ API này hiểu nôm na như người bồi bàn hay gì vậy em?",
+    "question": "Mình hay nghe mấy bạn IT bảo kết nối API giữa hệ thống nhân sự với ngân hàng, từ API này hiểu nôm na như người bồi bàn hay gì vậy bạn?",
     "criteria": {
       "requiredAnalogy": "Người bồi bàn cầm thực đơn chuyển yêu cầu vào bếp rồi bưng đồ ăn ra",
       "bannedJargons": [
@@ -2113,17 +2012,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
     "topic": "Bộ nhớ đệm (Cache)",
-    "question": "Tại sao IT cứ bảo em xóa Cache trình duyệt mỗi khi trang web chấm công bị lỗi hiển thị vậy em? Cache là cái gì?",
+    "question": "Tại sao IT cứ bảo mình xóa Cache trình duyệt mỗi khi trang web chấm công bị lỗi hiển thị vậy bạn? Cache là cái gì?",
     "criteria": {
       "requiredAnalogy": "Tập giấy nhớ ghi sẵn thông tin trên bàn làm việc cho nhanh",
       "bannedJargons": [
-        "Cache",
         "In-memory",
         "Redis",
         "Invalidate",
         "TTL Time to live"
       ],
-      "rubricGuide": "Giải thích đúng bản chất bằng lăng kính của Chị Mai (Nhân sự), tuyệt đối không dùng các từ cấm [Cache, In-memory, Redis, Invalidate, TTL Time to live], sử dụng phép ẩn dụ trực quan."
+      "rubricGuide": "Giải thích cơ chế của Bộ nhớ đệm (Cache) bằng lời dễ hiểu. Liên hệ với hình ảnh “Tập giấy nhớ ghi sẵn thông tin trên bàn làm việc cho nhanh” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
@@ -2135,7 +2033,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
     "topic": "Điện toán đám mây (Cloud)",
-    "question": "Công ty chuyển dữ liệu lên Cloud, nếu mất điện toàn thành phố thì tài liệu công ty em có bị mất trắng không?",
+    "question": "Công ty chuyển dữ liệu lên Cloud, nếu mất điện toàn thành phố thì tài liệu công ty mình có bị mất trắng không?",
     "criteria": {
       "requiredAnalogy": "Kho lưu trữ sao lưu đa chi nhánh ở khắp các tỉnh thành",
       "bannedJargons": [
@@ -2156,7 +2054,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
     "topic": "Tường lửa (Firewall)",
-    "question": "Tường lửa máy tính có giống như bảo vệ gác cổng ở tòa nhà văn phòng không em? Nó chặn cái gì?",
+    "question": "Tường lửa máy tính có giống như bảo vệ gác cổng ở tòa nhà văn phòng không bạn? Nó chặn cái gì?",
     "criteria": {
       "requiredAnalogy": "Bác bảo vệ kiểm tra thẻ nhân viên trước cửa tòa nhà",
       "bannedJargons": [
@@ -2178,7 +2076,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
     "topic": "Mã hóa End-to-End",
-    "question": "Ứng dụng chat bảo mật đầu cuối (End-to-End) nghĩa là sếp em cũng không xem lén được tin nhắn phải không?",
+    "question": "Ứng dụng chat bảo mật đầu cuối (End-to-End) nghĩa là sếp mình cũng không xem lén được tin nhắn phải không?",
     "criteria": {
       "requiredAnalogy": "Bức thư bỏ vào hộp khóa chỉ người nhận cầm chìa mở",
       "bannedJargons": [
@@ -2199,7 +2097,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
     "topic": "Cookie trình duyệt",
-    "question": "Tại sao em vừa tìm kiếm váy trên mạng thì lướt Facebook toàn hiện quảng cáo cái váy đó? Cookie làm việc này như thế nào?",
+    "question": "Tại sao mình vừa tìm kiếm váy trên mạng thì lướt Facebook toàn hiện quảng cáo cái váy đó? Cookie làm việc này như thế nào?",
     "criteria": {
       "requiredAnalogy": "Chiếc vé gửi xe ghi nhớ sở thích mua sắm",
       "bannedJargons": [
@@ -2220,7 +2118,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
     "topic": "Cơ sở dữ liệu SQL",
-    "question": "Cơ sở dữ liệu SQL khác gì với bảng tính Excel nghìn dòng mà phòng nhân sự em hay dùng?",
+    "question": "Cơ sở dữ liệu SQL khác gì với bảng tính Excel nghìn dòng mà phòng nhân sự mình hay dùng?",
     "criteria": {
       "requiredAnalogy": "Kho tủ hồ sơ có đánh số chỉ mục và liên kết tự động",
       "bannedJargons": [
@@ -2263,7 +2161,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
     "topic": "Ví điện tử & QR Code",
-    "question": "Khi em quét mã QR mua cốc cà phê, tiền từ tài khoản em chạy sang tài khoản quán kiểu gì mà nhanh thế?",
+    "question": "Khi mình quét mã QR mua cốc cà phê, tiền từ tài khoản mình chạy sang tài khoản quán kiểu gì mà nhanh thế?",
     "criteria": {
       "requiredAnalogy": "Tấm danh thiếp ghi sẵn số tài khoản và giá tiền để bưu điện chuyển phát nhanh",
       "bannedJargons": [
@@ -2284,7 +2182,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
     "topic": "Mã OTP 2 lớp (2FA)",
-    "question": "Tại sao có mật khẩu rồi mà ngân hàng cứ bắt em nhập thêm 6 số gửi về điện thoại, có thực sự an toàn hơn không?",
+    "question": "Tại sao có mật khẩu rồi mà ngân hàng cứ bắt mình nhập thêm 6 số gửi về điện thoại, có thực sự an toàn hơn không?",
     "criteria": {
       "requiredAnalogy": "Cánh cửa cần hai người cầm hai chiếc chìa khóa khác nhau cùng mở",
       "bannedJargons": [
@@ -2327,16 +2225,15 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
     "topic": "Thử nghiệm A/B Testing",
-    "question": "Phòng Marketing bảo đang chạy A/B testing cho nút ứng tuyển việc làm, cách này hoạt động ra sao hả em?",
+    "question": "Phòng Marketing bảo đang chạy A/B testing cho nút ứng tuyển việc làm, cách này hoạt động ra sao hả bạn?",
     "criteria": {
       "requiredAnalogy": "Thử bày hai mẫu áo khác nhau ở hai cửa hàng xem mẫu nào bán chạy hơn",
       "bannedJargons": [
-        "A/B Testing",
         "Mẫu ngẫu nhiên",
         "Độ tin cậy thống kê",
         "Conversion rate"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế của Thử nghiệm A/B Testing bằng lời dễ hiểu. Liên hệ với hình ảnh “Thử bày hai mẫu áo khác nhau ở hai cửa hàng xem mẫu nào bán chạy hơn” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
@@ -2348,7 +2245,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
     "topic": "Đăng nhập một lần (Single Sign-On - SSO)",
-    "question": "Tại sao em đăng nhập tài khoản Google một cái là vào được luôn 10 phần mềm khác của công ty mà không cần gõ mật khẩu lại?",
+    "question": "Tại sao mình đăng nhập tài khoản Google một cái là vào được luôn 10 phần mềm khác của công ty mà không cần gõ mật khẩu lại?",
     "criteria": {
       "requiredAnalogy": "Thẻ đeo ra vào đa năng quét được tất cả các cửa phòng ban",
       "bannedJargons": [
@@ -2370,7 +2267,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
     "topic": "Trí tuệ nhân tạo lọc CV (AI Screening)",
-    "question": "Công ty em định dùng AI lọc 1000 hồ sơ ứng viên, AI nó đọc chữ hay nó nhìn từ khóa kiểu gì hả em?",
+    "question": "Công ty mình định dùng AI lọc 1000 hồ sơ ứng viên, AI nó đọc chữ hay nó nhìn từ khóa kiểu gì hả bạn?",
     "criteria": {
       "requiredAnalogy": "Chiếc kính lọc so khớp các kỹ năng yêu cầu với thành tích ứng viên",
       "bannedJargons": [
@@ -2391,7 +2288,7 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
     "topic": "Thuật toán gợi ý TikTok",
-    "question": "Tại sao em xem một video nấu ăn mà cả buổi tối lướt toàn video ẩm thực, thuật toán theo dõi sở thích em kiểu gì?",
+    "question": "Tại sao mình xem một video nấu ăn mà cả buổi tối lướt toàn video ẩm thực, thuật toán theo dõi sở thích mình kiểu gì?",
     "criteria": {
       "requiredAnalogy": "Người phục vụ quan sát thời gian bạn nán lại ngắm món ăn nào để bưng tiếp",
       "bannedJargons": [
@@ -2454,16 +2351,15 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
     "topic": "Cân bằng tải (Load Balancer)",
-    "question": "Ngày trả lương hàng nghìn nhân viên cùng vào app chấm công làm server bị treo, Load Balancer giúp phân chia thế nào hả em?",
+    "question": "Ngày trả lương hàng nghìn nhân viên cùng vào app chấm công làm server bị treo, Load Balancer giúp phân chia thế nào hả bạn?",
     "criteria": {
       "requiredAnalogy": "Trưởng quầy lễ tân điều phối khách hàng sang các cửa phục vụ vắng vẻ",
       "bannedJargons": [
-        "Load Balancer",
         "Reverse Proxy",
         "Round Robin",
         "Throughput"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế của Cân bằng tải (Load Balancer) bằng lời dễ hiểu. Liên hệ với hình ảnh “Trưởng quầy lễ tân điều phối khách hàng sang các cửa phục vụ vắng vẻ” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
@@ -2474,20 +2370,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_019",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Docker Container",
-    "question": "Mấy bạn IT bảo 'đóng gói ứng dụng vào container chạy đâu cũng được', container này có giống thùng carton đóng đồ văn phòng không?",
+    "topic": "Đồng bộ",
+    "question": "Bạn ơi, tại sao mình sửa lịch họp trên máy tính mà điện thoại cũng đổi theo vậy?",
     "criteria": {
-      "requiredAnalogy": "Căn phòng làm việc thu nhỏ có sẵn bàn ghế máy tính mang đi đâu cắm điện là chạy",
+      "requiredAnalogy": "hai cuốn sổ chép lại thay đổi",
       "bannedJargons": [
-        "Docker",
-        "Image",
-        "Kernel",
-        "Ảo hóa cấp hệ điều hành",
-        "Cgroup"
+        "synchronization"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế đồng bộ bằng lời thường ngày. Liên hệ trực tiếp tình huống “chị sửa lịch họp trên máy tính mà điện thoại cũng đổi theo”. Dùng hình ảnh hai cuốn sổ chép lại thay đổi hoặc ví dụ tương đương."
     },
-    "difficulty": "MEDIUM",
+    "difficulty": "EASY",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-10T22:32:33.457Z",
     "updatedAt": "2026-11-14T07:32:33.457Z"
@@ -2496,20 +2388,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_020",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Thử nghiệm A/B Testing",
-    "question": "Phòng Marketing bảo đang chạy A/B testing cho nút ứng tuyển việc làm, cách này hoạt động ra sao hả em?",
+    "topic": "Bộ nhớ đệm",
+    "question": "Bạn ơi, tại sao mình mở lại hồ sơ lần hai nhanh hơn lần đầu vậy?",
     "criteria": {
-      "requiredAnalogy": "Thử bày hai mẫu áo khác nhau ở hai cửa hàng xem mẫu nào bán chạy hơn",
+      "requiredAnalogy": "để đồ hay dùng ngay trên bàn",
       "bannedJargons": [
-        "A/B Testing",
-        "Mẫu ngẫu nhiên",
-        "Độ tin cậy thống kê",
-        "Conversion rate"
+        "cache"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế bộ nhớ đệm bằng lời thường ngày. Liên hệ trực tiếp tình huống “chị mở lại hồ sơ lần hai nhanh hơn lần đầu”. Dùng hình ảnh để đồ hay dùng ngay trên bàn hoặc ví dụ tương đương."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "difficulty": "EASY",
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-10T23:32:33.457Z",
     "updatedAt": "2026-11-14T07:32:33.457Z"
   },
@@ -2517,18 +2406,14 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_021",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Đăng nhập một lần (Single Sign-On - SSO)",
-    "question": "Tại sao em đăng nhập tài khoản Google một cái là vào được luôn 10 phần mềm khác của công ty mà không cần gõ mật khẩu lại?",
+    "topic": "Nén dữ liệu",
+    "question": "Bạn ơi, tại sao thư mục hồ sơ nén lại chiếm ít chỗ hơn vậy?",
     "criteria": {
-      "requiredAnalogy": "Thẻ đeo ra vào đa năng quét được tất cả các cửa phòng ban",
+      "requiredAnalogy": "ghi ba lần đỏ thay cho đỏ đỏ đỏ",
       "bannedJargons": [
-        "SSO",
-        "SAML",
-        "OAuth 2.0",
-        "Identity Provider",
-        "JWT"
+        "compression"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế nén dữ liệu bằng lời thường ngày. Liên hệ trực tiếp tình huống “thư mục hồ sơ nén lại chiếm ít chỗ hơn”. Dùng hình ảnh ghi ba lần đỏ thay cho đỏ đỏ đỏ hoặc ví dụ tương đương."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
@@ -2539,19 +2424,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_022",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Trí tuệ nhân tạo lọc CV (AI Screening)",
-    "question": "Công ty em định dùng AI lọc 1000 hồ sơ ứng viên, AI nó đọc chữ hay nó nhìn từ khóa kiểu gì hả em?",
+    "topic": "Sao lưu",
+    "question": "Bạn ơi, tại sao mình cần bản dự phòng dù đã lưu bảng lương vậy?",
     "criteria": {
-      "requiredAnalogy": "Chiếc kính lọc so khớp các kỹ năng yêu cầu với thành tích ứng viên",
+      "requiredAnalogy": "bản sao cất ở tủ khác",
       "bannedJargons": [
-        "NLP",
-        "Vector embedding",
-        "Cosine similarity",
-        "Keyword matching"
+        "backup"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế sao lưu bằng lời thường ngày. Liên hệ trực tiếp tình huống “chị cần bản dự phòng dù đã lưu bảng lương”. Dùng hình ảnh bản sao cất ở tủ khác hoặc ví dụ tương đương."
     },
-    "difficulty": "MEDIUM",
+    "difficulty": "EASY",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-11T01:32:33.457Z",
     "updatedAt": "2026-11-14T07:32:33.457Z"
@@ -2560,19 +2442,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_023",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Thuật toán gợi ý TikTok",
-    "question": "Tại sao em xem một video nấu ăn mà cả buổi tối lướt toàn video ẩm thực, thuật toán theo dõi sở thích em kiểu gì?",
+    "topic": "Phân quyền",
+    "question": "Bạn ơi, tại sao mình xem được bảng chấm công nhưng không sửa được vậy?",
     "criteria": {
-      "requiredAnalogy": "Người phục vụ quan sát thời gian bạn nán lại ngắm món ăn nào để bưng tiếp",
+      "requiredAnalogy": "chìa khóa riêng từng phòng",
       "bannedJargons": [
-        "Recommendation engine",
-        "Collaborative filtering",
-        "Học tăng cường"
+        "authorization"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế phân quyền bằng lời thường ngày. Liên hệ trực tiếp tình huống “chị xem được bảng chấm công nhưng không sửa được”. Dùng hình ảnh chìa khóa riêng từng phòng hoặc ví dụ tương đương."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "difficulty": "EASY",
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-11T02:32:33.457Z",
     "updatedAt": "2026-11-14T07:32:33.457Z"
   },
@@ -2580,17 +2460,14 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_024",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Tấn công lừa đảo (Phishing Email)",
-    "question": "Kẻ gian giả mạo email phòng nhân sự bắt nhân viên đổi mật khẩu, cơ chế lừa đảo này tinh vi ở chỗ nào?",
+    "topic": "Lịch sử phiên bản",
+    "question": "Bạn ơi, tại sao mình có thể quay lại bản hợp đồng trước khi sửa vậy?",
     "criteria": {
-      "requiredAnalogy": "Kẻ trộm giả danh thợ sửa khóa đến xin in lại chìa nhà bạn",
+      "requiredAnalogy": "các bản nháp có đánh số",
       "bannedJargons": [
-        "Phishing",
-        "Spoofing domain",
-        "Social engineering",
-        "Malicious link"
+        "version control"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế lịch sử phiên bản bằng lời thường ngày. Liên hệ trực tiếp tình huống “chị có thể quay lại bản hợp đồng trước khi sửa”. Dùng hình ảnh các bản nháp có đánh số hoặc ví dụ tương đương."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
@@ -2601,20 +2478,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_025",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Băng thông Internet (Bandwidth)",
-    "question": "Băng thông mạng 100Mbps với tốc độ mạng khác nhau thế nào, sao phòng họp trực tuyến đông người là hình bị giật lag?",
+    "topic": "Hàng đợi",
+    "question": "Bạn ơi, tại sao mình bấm in mà máy phải in hồ sơ của người khác trước vậy?",
     "criteria": {
-      "requiredAnalogy": "Đường cao tốc nhiều làn xe bị ùn ứ vào giờ tan tầm",
+      "requiredAnalogy": "xếp hàng mua vé",
       "bannedJargons": [
-        "Bandwidth",
-        "Latency",
-        "Ping",
-        "Packet loss",
-        "Throughput"
+        "queue"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế hàng đợi bằng lời thường ngày. Liên hệ trực tiếp tình huống “chị bấm in mà máy phải in hồ sơ của người khác trước”. Dùng hình ảnh xếp hàng mua vé hoặc ví dụ tương đương."
     },
-    "difficulty": "MEDIUM",
+    "difficulty": "EASY",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-11T04:32:33.457Z",
     "updatedAt": "2026-11-14T07:32:33.457Z"
@@ -2623,20 +2496,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_026",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Cân bằng tải (Load Balancer)",
-    "question": "Ngày trả lương hàng nghìn nhân viên cùng vào app chấm công làm server bị treo, Load Balancer giúp phân chia thế nào hả em?",
+    "topic": "Xử lý song song",
+    "question": "Bạn ơi, tại sao chia hồ sơ cho nhiều máy có lúc giúp xử lý nhanh hơn vậy?",
     "criteria": {
-      "requiredAnalogy": "Trưởng quầy lễ tân điều phối khách hàng sang các cửa phục vụ vắng vẻ",
+      "requiredAnalogy": "nhiều người cùng chia việc",
       "bannedJargons": [
-        "Load Balancer",
-        "Reverse Proxy",
-        "Round Robin",
-        "Throughput"
+        "parallel processing"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế xử lý song song bằng lời thường ngày. Liên hệ trực tiếp tình huống “chia hồ sơ cho nhiều máy có lúc giúp xử lý nhanh hơn”. Dùng hình ảnh nhiều người cùng chia việc hoặc ví dụ tương đương."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "difficulty": "EASY",
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-11T05:32:33.457Z",
     "updatedAt": "2026-11-14T07:32:33.457Z"
   },
@@ -2644,18 +2514,14 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_027",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Docker Container",
-    "question": "Mấy bạn IT bảo 'đóng gói ứng dụng vào container chạy đâu cũng được', container này có giống thùng carton đóng đồ văn phòng không?",
+    "topic": "Độ trễ",
+    "question": "Bạn ơi, tại sao mình gọi họp trực tuyến mà tiếng đến chậm dù nghe rõ vậy?",
     "criteria": {
-      "requiredAnalogy": "Căn phòng làm việc thu nhỏ có sẵn bàn ghế máy tính mang đi đâu cắm điện là chạy",
+      "requiredAnalogy": "thời gian lá thư đi đường",
       "bannedJargons": [
-        "Docker",
-        "Image",
-        "Kernel",
-        "Ảo hóa cấp hệ điều hành",
-        "Cgroup"
+        "latency"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế độ trễ bằng lời thường ngày. Liên hệ trực tiếp tình huống “chị gọi họp trực tuyến mà tiếng đến chậm dù nghe rõ”. Dùng hình ảnh thời gian lá thư đi đường hoặc ví dụ tương đương."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
@@ -2666,19 +2532,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_028",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Thử nghiệm A/B Testing",
-    "question": "Phòng Marketing bảo đang chạy A/B testing cho nút ứng tuyển việc làm, cách này hoạt động ra sao hả em?",
+    "topic": "Băng thông",
+    "question": "Bạn ơi, tại sao cả phòng cùng tải tài liệu thì mỗi người lại chậm đi vậy?",
     "criteria": {
-      "requiredAnalogy": "Thử bày hai mẫu áo khác nhau ở hai cửa hàng xem mẫu nào bán chạy hơn",
+      "requiredAnalogy": "đường có nhiều làn xe",
       "bannedJargons": [
-        "A/B Testing",
-        "Mẫu ngẫu nhiên",
-        "Độ tin cậy thống kê",
-        "Conversion rate"
+        "bandwidth"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế băng thông bằng lời thường ngày. Liên hệ trực tiếp tình huống “cả phòng cùng tải tài liệu thì mỗi người lại chậm đi”. Dùng hình ảnh đường có nhiều làn xe hoặc ví dụ tương đương."
     },
-    "difficulty": "MEDIUM",
+    "difficulty": "EASY",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-11T07:32:33.457Z",
     "updatedAt": "2026-11-14T07:32:33.457Z"
@@ -2687,21 +2550,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_029",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Đăng nhập một lần (Single Sign-On - SSO)",
-    "question": "Tại sao em đăng nhập tài khoản Google một cái là vào được luôn 10 phần mềm khác của công ty mà không cần gõ mật khẩu lại?",
+    "topic": "Chế độ ngoại tuyến",
+    "question": "Bạn ơi, tại sao mình vẫn soạn thư được khi mất mạng nhưng chưa gửi được vậy?",
     "criteria": {
-      "requiredAnalogy": "Thẻ đeo ra vào đa năng quét được tất cả các cửa phòng ban",
+      "requiredAnalogy": "ghi sổ trước rồi nộp sau",
       "bannedJargons": [
-        "SSO",
-        "SAML",
-        "OAuth 2.0",
-        "Identity Provider",
-        "JWT"
+        "offline mode"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế chế độ ngoại tuyến bằng lời thường ngày. Liên hệ trực tiếp tình huống “chị vẫn soạn thư được khi mất mạng nhưng chưa gửi được”. Dùng hình ảnh ghi sổ trước rồi nộp sau hoặc ví dụ tương đương."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "difficulty": "EASY",
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-11T08:32:33.457Z",
     "updatedAt": "2026-11-14T07:32:33.457Z"
   },
@@ -2709,17 +2568,14 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_030",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Trí tuệ nhân tạo lọc CV (AI Screening)",
-    "question": "Công ty em định dùng AI lọc 1000 hồ sơ ứng viên, AI nó đọc chữ hay nó nhìn từ khóa kiểu gì hả em?",
+    "topic": "Dấu thời gian",
+    "question": "Bạn ơi, tại sao hệ thống biết đơn xin nghỉ nào gửi trước vậy?",
     "criteria": {
-      "requiredAnalogy": "Chiếc kính lọc so khớp các kỹ năng yêu cầu với thành tích ứng viên",
+      "requiredAnalogy": "dấu ngày trên phong bì",
       "bannedJargons": [
-        "NLP",
-        "Vector embedding",
-        "Cosine similarity",
-        "Keyword matching"
+        "timestamp"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế dấu thời gian bằng lời thường ngày. Liên hệ trực tiếp tình huống “hệ thống biết đơn xin nghỉ nào gửi trước”. Dùng hình ảnh dấu ngày trên phong bì hoặc ví dụ tương đương."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
@@ -2730,18 +2586,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_031",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Thuật toán gợi ý TikTok",
-    "question": "Tại sao em xem một video nấu ăn mà cả buổi tối lướt toàn video ẩm thực, thuật toán theo dõi sở thích em kiểu gì?",
+    "topic": "Múi giờ",
+    "question": "Bạn ơi, tại sao đồng nghiệp ở nước khác thấy giờ họp khác mình vậy?",
     "criteria": {
-      "requiredAnalogy": "Người phục vụ quan sát thời gian bạn nán lại ngắm món ăn nào để bưng tiếp",
+      "requiredAnalogy": "hai đồng hồ chỉ cùng một thời điểm",
       "bannedJargons": [
-        "Recommendation engine",
-        "Collaborative filtering",
-        "Học tăng cường"
+        "time zone"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế múi giờ bằng lời thường ngày. Liên hệ trực tiếp tình huống “đồng nghiệp ở nước khác thấy giờ họp khác chị”. Dùng hình ảnh hai đồng hồ chỉ cùng một thời điểm hoặc ví dụ tương đương."
     },
-    "difficulty": "MEDIUM",
+    "difficulty": "EASY",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-11T10:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -2750,20 +2604,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_032",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Tấn công lừa đảo (Phishing Email)",
-    "question": "Kẻ gian giả mạo email phòng nhân sự bắt nhân viên đổi mật khẩu, cơ chế lừa đảo này tinh vi ở chỗ nào?",
+    "topic": "Lọc dữ liệu",
+    "question": "Bạn ơi, tại sao mình chỉ thấy nhân viên mới mà hồ sơ cũ vẫn còn vậy?",
     "criteria": {
-      "requiredAnalogy": "Kẻ trộm giả danh thợ sửa khóa đến xin in lại chìa nhà bạn",
+      "requiredAnalogy": "cái rây giữ đúng cỡ hạt",
       "bannedJargons": [
-        "Phishing",
-        "Spoofing domain",
-        "Social engineering",
-        "Malicious link"
+        "filtering"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế lọc dữ liệu bằng lời thường ngày. Liên hệ trực tiếp tình huống “chị chỉ thấy nhân viên mới mà hồ sơ cũ vẫn còn”. Dùng hình ảnh cái rây giữ đúng cỡ hạt hoặc ví dụ tương đương."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "difficulty": "EASY",
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-11T11:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
   },
@@ -2771,18 +2622,14 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_033",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Băng thông Internet (Bandwidth)",
-    "question": "Băng thông mạng 100Mbps với tốc độ mạng khác nhau thế nào, sao phòng họp trực tuyến đông người là hình bị giật lag?",
+    "topic": "Sắp xếp",
+    "question": "Bạn ơi, tại sao mình xếp theo ngày vào làm thì thứ tự tên thay đổi vậy?",
     "criteria": {
-      "requiredAnalogy": "Đường cao tốc nhiều làn xe bị ùn ứ vào giờ tan tầm",
+      "requiredAnalogy": "xếp sách theo chiều cao",
       "bannedJargons": [
-        "Bandwidth",
-        "Latency",
-        "Ping",
-        "Packet loss",
-        "Throughput"
+        "sorting"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế sắp xếp bằng lời thường ngày. Liên hệ trực tiếp tình huống “chị xếp theo ngày vào làm thì thứ tự tên thay đổi”. Dùng hình ảnh xếp sách theo chiều cao hoặc ví dụ tương đương."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
@@ -2793,19 +2640,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_034",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Cân bằng tải (Load Balancer)",
-    "question": "Ngày trả lương hàng nghìn nhân viên cùng vào app chấm công làm server bị treo, Load Balancer giúp phân chia thế nào hả em?",
+    "topic": "Tìm gần đúng",
+    "question": "Bạn ơi, tại sao mình gõ thiếu một chữ mà máy vẫn tìm đúng tên phòng vậy?",
     "criteria": {
-      "requiredAnalogy": "Trưởng quầy lễ tân điều phối khách hàng sang các cửa phục vụ vắng vẻ",
+      "requiredAnalogy": "đoán chữ còn thiếu trong ô chữ",
       "bannedJargons": [
-        "Load Balancer",
-        "Reverse Proxy",
-        "Round Robin",
-        "Throughput"
+        "fuzzy search"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế tìm gần đúng bằng lời thường ngày. Liên hệ trực tiếp tình huống “chị gõ thiếu một chữ mà máy vẫn tìm đúng tên phòng”. Dùng hình ảnh đoán chữ còn thiếu trong ô chữ hoặc ví dụ tương đương."
     },
-    "difficulty": "MEDIUM",
+    "difficulty": "EASY",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-11T13:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -2814,21 +2658,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_035",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Docker Container",
-    "question": "Mấy bạn IT bảo 'đóng gói ứng dụng vào container chạy đâu cũng được', container này có giống thùng carton đóng đồ văn phòng không?",
+    "topic": "Chỉ mục",
+    "question": "Bạn ơi, tại sao máy tìm mã nhân viên nhanh hơn khi dò cả bản mô tả vậy?",
     "criteria": {
-      "requiredAnalogy": "Căn phòng làm việc thu nhỏ có sẵn bàn ghế máy tính mang đi đâu cắm điện là chạy",
+      "requiredAnalogy": "mục lục cuối sách",
       "bannedJargons": [
-        "Docker",
-        "Image",
-        "Kernel",
-        "Ảo hóa cấp hệ điều hành",
-        "Cgroup"
+        "indexing"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế chỉ mục bằng lời thường ngày. Liên hệ trực tiếp tình huống “máy tìm mã nhân viên nhanh hơn khi dò cả bản mô tả”. Dùng hình ảnh mục lục cuối sách hoặc ví dụ tương đương."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "difficulty": "EASY",
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-11T14:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
   },
@@ -2836,17 +2676,14 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_036",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Thử nghiệm A/B Testing",
-    "question": "Phòng Marketing bảo đang chạy A/B testing cho nút ứng tuyển việc làm, cách này hoạt động ra sao hả em?",
+    "topic": "Mã định danh",
+    "question": "Bạn ơi, tại sao hai nhân viên trùng tên vẫn phải có mã riêng vậy?",
     "criteria": {
-      "requiredAnalogy": "Thử bày hai mẫu áo khác nhau ở hai cửa hàng xem mẫu nào bán chạy hơn",
+      "requiredAnalogy": "số báo danh",
       "bannedJargons": [
-        "A/B Testing",
-        "Mẫu ngẫu nhiên",
-        "Độ tin cậy thống kê",
-        "Conversion rate"
+        "unique identifier"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế mã định danh bằng lời thường ngày. Liên hệ trực tiếp tình huống “hai nhân viên trùng tên vẫn phải có mã riêng”. Dùng hình ảnh số báo danh hoặc ví dụ tương đương."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
@@ -2857,20 +2694,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_037",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Đăng nhập một lần (Single Sign-On - SSO)",
-    "question": "Tại sao em đăng nhập tài khoản Google một cái là vào được luôn 10 phần mềm khác của công ty mà không cần gõ mật khẩu lại?",
+    "topic": "Loại bản trùng",
+    "question": "Bạn ơi, tại sao mình nhập cùng danh sách hai lần mà hệ thống chỉ tính một lần vậy?",
     "criteria": {
-      "requiredAnalogy": "Thẻ đeo ra vào đa năng quét được tất cả các cửa phòng ban",
+      "requiredAnalogy": "kiểm lại số vé trước khi đếm",
       "bannedJargons": [
-        "SSO",
-        "SAML",
-        "OAuth 2.0",
-        "Identity Provider",
-        "JWT"
+        "deduplication"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế loại bản trùng bằng lời thường ngày. Liên hệ trực tiếp tình huống “chị nhập cùng danh sách hai lần mà hệ thống chỉ tính một lần”. Dùng hình ảnh kiểm lại số vé trước khi đếm hoặc ví dụ tương đương."
     },
-    "difficulty": "MEDIUM",
+    "difficulty": "EASY",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-11T16:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -2879,20 +2712,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_038",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Trí tuệ nhân tạo lọc CV (AI Screening)",
-    "question": "Công ty em định dùng AI lọc 1000 hồ sơ ứng viên, AI nó đọc chữ hay nó nhìn từ khóa kiểu gì hả em?",
+    "topic": "Trường bắt buộc",
+    "question": "Bạn ơi, tại sao mình chưa nhập ngày bắt đầu thì đơn không gửi được vậy?",
     "criteria": {
-      "requiredAnalogy": "Chiếc kính lọc so khớp các kỹ năng yêu cầu với thành tích ứng viên",
+      "requiredAnalogy": "phiếu thiếu ô ký tên",
       "bannedJargons": [
-        "NLP",
-        "Vector embedding",
-        "Cosine similarity",
-        "Keyword matching"
+        "mandatory field"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế trường bắt buộc bằng lời thường ngày. Liên hệ trực tiếp tình huống “chị chưa nhập ngày bắt đầu thì đơn không gửi được”. Dùng hình ảnh phiếu thiếu ô ký tên hoặc ví dụ tương đương."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "difficulty": "EASY",
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-11T17:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
   },
@@ -2900,16 +2730,14 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_039",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Thuật toán gợi ý TikTok",
-    "question": "Tại sao em xem một video nấu ăn mà cả buổi tối lướt toàn video ẩm thực, thuật toán theo dõi sở thích em kiểu gì?",
+    "topic": "Giá trị mặc định",
+    "question": "Bạn ơi, tại sao đơn mới tự chọn ngày hôm nay trước khi mình nhập vậy?",
     "criteria": {
-      "requiredAnalogy": "Người phục vụ quan sát thời gian bạn nán lại ngắm món ăn nào để bưng tiếp",
+      "requiredAnalogy": "ô được điền sẵn bằng bút chì",
       "bannedJargons": [
-        "Recommendation engine",
-        "Collaborative filtering",
-        "Học tăng cường"
+        "default value"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế giá trị mặc định bằng lời thường ngày. Liên hệ trực tiếp tình huống “đơn mới tự chọn ngày hôm nay trước khi chị nhập”. Dùng hình ảnh ô được điền sẵn bằng bút chì hoặc ví dụ tương đương."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
@@ -2920,19 +2748,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_040",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Tấn công lừa đảo (Phishing Email)",
-    "question": "Kẻ gian giả mạo email phòng nhân sự bắt nhân viên đổi mật khẩu, cơ chế lừa đảo này tinh vi ở chỗ nào?",
+    "topic": "Tự động hoàn thành",
+    "question": "Bạn ơi, tại sao mình mới gõ vài chữ mà máy gợi ý tên đồng nghiệp vậy?",
     "criteria": {
-      "requiredAnalogy": "Kẻ trộm giả danh thợ sửa khóa đến xin in lại chìa nhà bạn",
+      "requiredAnalogy": "đoán phần cuối câu quen thuộc",
       "bannedJargons": [
-        "Phishing",
-        "Spoofing domain",
-        "Social engineering",
-        "Malicious link"
+        "autocomplete"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế tự động hoàn thành bằng lời thường ngày. Liên hệ trực tiếp tình huống “chị mới gõ vài chữ mà máy gợi ý tên đồng nghiệp”. Dùng hình ảnh đoán phần cuối câu quen thuộc hoặc ví dụ tương đương."
     },
-    "difficulty": "MEDIUM",
+    "difficulty": "EASY",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-11T19:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -2941,21 +2766,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_041",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Băng thông Internet (Bandwidth)",
-    "question": "Băng thông mạng 100Mbps với tốc độ mạng khác nhau thế nào, sao phòng họp trực tuyến đông người là hình bị giật lag?",
+    "topic": "Nhận dạng chữ",
+    "question": "Bạn ơi, tại sao mình chụp đơn giấy mà máy biến thành chữ sửa được vậy?",
     "criteria": {
-      "requiredAnalogy": "Đường cao tốc nhiều làn xe bị ùn ứ vào giờ tan tầm",
+      "requiredAnalogy": "đọc rồi chép lại chữ trên ảnh",
       "bannedJargons": [
-        "Bandwidth",
-        "Latency",
-        "Ping",
-        "Packet loss",
-        "Throughput"
+        "OCR"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế nhận dạng chữ bằng lời thường ngày. Liên hệ trực tiếp tình huống “chị chụp đơn giấy mà máy biến thành chữ sửa được”. Dùng hình ảnh đọc rồi chép lại chữ trên ảnh hoặc ví dụ tương đương."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "difficulty": "EASY",
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-11T20:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
   },
@@ -2963,17 +2784,14 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_042",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Cân bằng tải (Load Balancer)",
-    "question": "Ngày trả lương hàng nghìn nhân viên cùng vào app chấm công làm server bị treo, Load Balancer giúp phân chia thế nào hả em?",
+    "topic": "Nhận dạng giọng nói",
+    "question": "Bạn ơi, tại sao mình đọc biên bản mà điện thoại tự gõ thành chữ vậy?",
     "criteria": {
-      "requiredAnalogy": "Trưởng quầy lễ tân điều phối khách hàng sang các cửa phục vụ vắng vẻ",
+      "requiredAnalogy": "nghe rồi ghi lời đọc",
       "bannedJargons": [
-        "Load Balancer",
-        "Reverse Proxy",
-        "Round Robin",
-        "Throughput"
+        "speech recognition"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế nhận dạng giọng nói bằng lời thường ngày. Liên hệ trực tiếp tình huống “chị đọc biên bản mà điện thoại tự gõ thành chữ”. Dùng hình ảnh nghe rồi ghi lời đọc hoặc ví dụ tương đương."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
@@ -2984,20 +2802,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_043",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Docker Container",
-    "question": "Mấy bạn IT bảo 'đóng gói ứng dụng vào container chạy đâu cũng được', container này có giống thùng carton đóng đồ văn phòng không?",
+    "topic": "Tổng hợp giọng nói",
+    "question": "Bạn ơi, tại sao máy đọc được thông báo mình vừa viết vậy?",
     "criteria": {
-      "requiredAnalogy": "Căn phòng làm việc thu nhỏ có sẵn bàn ghế máy tính mang đi đâu cắm điện là chạy",
+      "requiredAnalogy": "ghép lời từ âm đọc",
       "bannedJargons": [
-        "Docker",
-        "Image",
-        "Kernel",
-        "Ảo hóa cấp hệ điều hành",
-        "Cgroup"
+        "text to speech"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế tổng hợp giọng nói bằng lời thường ngày. Liên hệ trực tiếp tình huống “máy đọc được thông báo chị vừa viết”. Dùng hình ảnh ghép lời từ âm đọc hoặc ví dụ tương đương."
     },
-    "difficulty": "MEDIUM",
+    "difficulty": "EASY",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-11T22:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -3006,20 +2820,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_044",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Thử nghiệm A/B Testing",
-    "question": "Phòng Marketing bảo đang chạy A/B testing cho nút ứng tuyển việc làm, cách này hoạt động ra sao hả em?",
+    "topic": "Điểm ảnh",
+    "question": "Bạn ơi, tại sao mình phóng to ảnh thẻ thì thấy những ô vuông vậy?",
     "criteria": {
-      "requiredAnalogy": "Thử bày hai mẫu áo khác nhau ở hai cửa hàng xem mẫu nào bán chạy hơn",
+      "requiredAnalogy": "tranh ghép ô vuông",
       "bannedJargons": [
-        "A/B Testing",
-        "Mẫu ngẫu nhiên",
-        "Độ tin cậy thống kê",
-        "Conversion rate"
+        "pixel"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế điểm ảnh bằng lời thường ngày. Liên hệ trực tiếp tình huống “chị phóng to ảnh thẻ thì thấy những ô vuông”. Dùng hình ảnh tranh ghép ô vuông hoặc ví dụ tương đương."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "difficulty": "EASY",
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-11T23:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
   },
@@ -3027,18 +2838,14 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_045",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Đăng nhập một lần (Single Sign-On - SSO)",
-    "question": "Tại sao em đăng nhập tài khoản Google một cái là vào được luôn 10 phần mềm khác của công ty mà không cần gõ mật khẩu lại?",
+    "topic": "Độ phân giải",
+    "question": "Bạn ơi, tại sao hai ảnh cùng cỡ in mà chữ trên một ảnh rõ hơn vậy?",
     "criteria": {
-      "requiredAnalogy": "Thẻ đeo ra vào đa năng quét được tất cả các cửa phòng ban",
+      "requiredAnalogy": "lưới ô nhỏ giữ nhiều chi tiết",
       "bannedJargons": [
-        "SSO",
-        "SAML",
-        "OAuth 2.0",
-        "Identity Provider",
-        "JWT"
+        "resolution"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế độ phân giải bằng lời thường ngày. Liên hệ trực tiếp tình huống “hai ảnh cùng cỡ in mà chữ trên một ảnh rõ hơn”. Dùng hình ảnh lưới ô nhỏ giữ nhiều chi tiết hoặc ví dụ tương đương."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
@@ -3049,19 +2856,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_046",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Trí tuệ nhân tạo lọc CV (AI Screening)",
-    "question": "Công ty em định dùng AI lọc 1000 hồ sơ ứng viên, AI nó đọc chữ hay nó nhìn từ khóa kiểu gì hả em?",
+    "topic": "Cắt ảnh",
+    "question": "Bạn ơi, tại sao mình đổi ảnh chân dung thành ảnh vuông thì mất phần vai vậy?",
     "criteria": {
-      "requiredAnalogy": "Chiếc kính lọc so khớp các kỹ năng yêu cầu với thành tích ứng viên",
+      "requiredAnalogy": "khung giấy che mép tranh",
       "bannedJargons": [
-        "NLP",
-        "Vector embedding",
-        "Cosine similarity",
-        "Keyword matching"
+        "cropping"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế cắt ảnh bằng lời thường ngày. Liên hệ trực tiếp tình huống “chị đổi ảnh chân dung thành ảnh vuông thì mất phần vai”. Dùng hình ảnh khung giấy che mép tranh hoặc ví dụ tương đương."
     },
-    "difficulty": "MEDIUM",
+    "difficulty": "EASY",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-12T01:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -3070,19 +2874,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_047",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Thuật toán gợi ý TikTok",
-    "question": "Tại sao em xem một video nấu ăn mà cả buổi tối lướt toàn video ẩm thực, thuật toán theo dõi sở thích em kiểu gì?",
+    "topic": "Phát trực tuyến",
+    "question": "Bạn ơi, tại sao mình xem được video đào tạo khi máy chưa tải hết vậy?",
     "criteria": {
-      "requiredAnalogy": "Người phục vụ quan sát thời gian bạn nán lại ngắm món ăn nào để bưng tiếp",
+      "requiredAnalogy": "vừa rót nước vừa dùng",
       "bannedJargons": [
-        "Recommendation engine",
-        "Collaborative filtering",
-        "Học tăng cường"
+        "streaming"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế phát trực tuyến bằng lời thường ngày. Liên hệ trực tiếp tình huống “chị xem được video đào tạo khi máy chưa tải hết”. Dùng hình ảnh vừa rót nước vừa dùng hoặc ví dụ tương đương."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "difficulty": "MEDIUM",
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-12T02:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
   },
@@ -3090,19 +2892,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_048",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Tấn công lừa đảo (Phishing Email)",
-    "question": "Kẻ gian giả mạo email phòng nhân sự bắt nhân viên đổi mật khẩu, cơ chế lừa đảo này tinh vi ở chỗ nào?",
+    "topic": "Vùng đệm video",
+    "question": "Bạn ơi, tại sao video của mình vẫn chạy vài giây sau khi mất mạng vậy?",
     "criteria": {
-      "requiredAnalogy": "Kẻ trộm giả danh thợ sửa khóa đến xin in lại chìa nhà bạn",
+      "requiredAnalogy": "bể chứa nước dùng lúc yếu dòng",
       "bannedJargons": [
-        "Phishing",
-        "Spoofing domain",
-        "Social engineering",
-        "Malicious link"
+        "buffering"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế vùng đệm video bằng lời thường ngày. Liên hệ trực tiếp tình huống “video của chị vẫn chạy vài giây sau khi mất mạng”. Dùng hình ảnh bể chứa nước dùng lúc yếu dòng hoặc ví dụ tương đương."
     },
-    "difficulty": "EASY",
+    "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-12T03:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -3111,18 +2910,14 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_049",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Băng thông Internet (Bandwidth)",
-    "question": "Băng thông mạng 100Mbps với tốc độ mạng khác nhau thế nào, sao phòng họp trực tuyến đông người là hình bị giật lag?",
+    "topic": "Khử tiếng ồn",
+    "question": "Bạn ơi, tại sao đồng nghiệp nghe rõ mình nhưng ít nghe tiếng quạt vậy?",
     "criteria": {
-      "requiredAnalogy": "Đường cao tốc nhiều làn xe bị ùn ứ vào giờ tan tầm",
+      "requiredAnalogy": "tách tiếng người khỏi tiếng nền",
       "bannedJargons": [
-        "Bandwidth",
-        "Latency",
-        "Ping",
-        "Packet loss",
-        "Throughput"
+        "noise cancellation"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế khử tiếng ồn bằng lời thường ngày. Liên hệ trực tiếp tình huống “đồng nghiệp nghe rõ chị nhưng ít nghe tiếng quạt”. Dùng hình ảnh tách tiếng người khỏi tiếng nền hoặc ví dụ tương đương."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
@@ -3133,20 +2928,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_050",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Cân bằng tải (Load Balancer)",
-    "question": "Ngày trả lương hàng nghìn nhân viên cùng vào app chấm công làm server bị treo, Load Balancer giúp phân chia thế nào hả em?",
+    "topic": "Phản hồi âm thanh",
+    "question": "Bạn ơi, tại sao hai máy cùng bật loa trong phòng họp hay gây tiếng vọng vậy?",
     "criteria": {
-      "requiredAnalogy": "Trưởng quầy lễ tân điều phối khách hàng sang các cửa phục vụ vắng vẻ",
+      "requiredAnalogy": "tiếng loa quay lại micro",
       "bannedJargons": [
-        "Load Balancer",
-        "Reverse Proxy",
-        "Round Robin",
-        "Throughput"
+        "audio feedback"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế phản hồi âm thanh bằng lời thường ngày. Liên hệ trực tiếp tình huống “hai máy cùng bật loa trong phòng họp hay gây tiếng vọng”. Dùng hình ảnh tiếng loa quay lại micro hoặc ví dụ tương đương."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "difficulty": "MEDIUM",
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-12T05:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
   },
@@ -3154,20 +2946,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_051",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Docker Container",
-    "question": "Mấy bạn IT bảo 'đóng gói ứng dụng vào container chạy đâu cũng được', container này có giống thùng carton đóng đồ văn phòng không?",
+    "topic": "Cảm biến ánh sáng",
+    "question": "Bạn ơi, tại sao màn hình của mình tự sáng hơn khi ra sân vậy?",
     "criteria": {
-      "requiredAnalogy": "Căn phòng làm việc thu nhỏ có sẵn bàn ghế máy tính mang đi đâu cắm điện là chạy",
+      "requiredAnalogy": "đèn tự điều chỉnh theo trời sáng tối",
       "bannedJargons": [
-        "Docker",
-        "Image",
-        "Kernel",
-        "Ảo hóa cấp hệ điều hành",
-        "Cgroup"
+        "ambient light sensor"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế cảm biến ánh sáng bằng lời thường ngày. Liên hệ trực tiếp tình huống “màn hình của chị tự sáng hơn khi ra sân”. Dùng hình ảnh đèn tự điều chỉnh theo trời sáng tối hoặc ví dụ tương đương."
     },
-    "difficulty": "EASY",
+    "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-12T06:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -3176,17 +2964,14 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_052",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Thử nghiệm A/B Testing",
-    "question": "Phòng Marketing bảo đang chạy A/B testing cho nút ứng tuyển việc làm, cách này hoạt động ra sao hả em?",
+    "topic": "Cảm biến chuyển động",
+    "question": "Bạn ơi, tại sao đèn hành lang tự bật khi mình đi ngang vậy?",
     "criteria": {
-      "requiredAnalogy": "Thử bày hai mẫu áo khác nhau ở hai cửa hàng xem mẫu nào bán chạy hơn",
+      "requiredAnalogy": "chuông cửa báo khi có người tới",
       "bannedJargons": [
-        "A/B Testing",
-        "Mẫu ngẫu nhiên",
-        "Độ tin cậy thống kê",
-        "Conversion rate"
+        "motion sensor"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế cảm biến chuyển động bằng lời thường ngày. Liên hệ trực tiếp tình huống “đèn hành lang tự bật khi chị đi ngang”. Dùng hình ảnh chuông cửa báo khi có người tới hoặc ví dụ tương đương."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
@@ -3197,21 +2982,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_053",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Đăng nhập một lần (Single Sign-On - SSO)",
-    "question": "Tại sao em đăng nhập tài khoản Google một cái là vào được luôn 10 phần mềm khác của công ty mà không cần gõ mật khẩu lại?",
+    "topic": "Định hướng màn hình",
+    "question": "Bạn ơi, tại sao mình xoay điện thoại thì bảng tính cũng xoay theo vậy?",
     "criteria": {
-      "requiredAnalogy": "Thẻ đeo ra vào đa năng quét được tất cả các cửa phòng ban",
+      "requiredAnalogy": "quả dọi chỉ hướng xuống",
       "bannedJargons": [
-        "SSO",
-        "SAML",
-        "OAuth 2.0",
-        "Identity Provider",
-        "JWT"
+        "accelerometer"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế định hướng màn hình bằng lời thường ngày. Liên hệ trực tiếp tình huống “chị xoay điện thoại thì bảng tính cũng xoay theo”. Dùng hình ảnh quả dọi chỉ hướng xuống hoặc ví dụ tương đương."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "difficulty": "MEDIUM",
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-12T08:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
   },
@@ -3219,19 +3000,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_054",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Trí tuệ nhân tạo lọc CV (AI Screening)",
-    "question": "Công ty em định dùng AI lọc 1000 hồ sơ ứng viên, AI nó đọc chữ hay nó nhìn từ khóa kiểu gì hả em?",
+    "topic": "Định vị trong nhà",
+    "question": "Bạn ơi, tại sao bản đồ chỉ chỗ mình kém chính xác hơn khi vào hầm vậy?",
     "criteria": {
-      "requiredAnalogy": "Chiếc kính lọc so khớp các kỹ năng yêu cầu với thành tích ứng viên",
+      "requiredAnalogy": "tín hiệu bị mái che chắn",
       "bannedJargons": [
-        "NLP",
-        "Vector embedding",
-        "Cosine similarity",
-        "Keyword matching"
+        "indoor positioning"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế định vị trong nhà bằng lời thường ngày. Liên hệ trực tiếp tình huống “bản đồ chỉ chỗ chị kém chính xác hơn khi vào hầm”. Dùng hình ảnh tín hiệu bị mái che chắn hoặc ví dụ tương đương."
     },
-    "difficulty": "EASY",
+    "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-12T09:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -3240,16 +3018,14 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_055",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Thuật toán gợi ý TikTok",
-    "question": "Tại sao em xem một video nấu ăn mà cả buổi tối lướt toàn video ẩm thực, thuật toán theo dõi sở thích em kiểu gì?",
+    "topic": "Ước lượng thời gian đến",
+    "question": "Bạn ơi, tại sao giờ xe đón nhân viên liên tục thay đổi dù điểm đón giữ nguyên vậy?",
     "criteria": {
-      "requiredAnalogy": "Người phục vụ quan sát thời gian bạn nán lại ngắm món ăn nào để bưng tiếp",
+      "requiredAnalogy": "quãng đường chia cho tốc độ dự kiến",
       "bannedJargons": [
-        "Recommendation engine",
-        "Collaborative filtering",
-        "Học tăng cường"
+        "estimated time of arrival"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế ước lượng thời gian đến bằng lời thường ngày. Liên hệ trực tiếp tình huống “giờ xe đón nhân viên liên tục thay đổi dù điểm đón giữ nguyên”. Dùng hình ảnh quãng đường chia cho tốc độ dự kiến hoặc ví dụ tương đương."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
@@ -3260,20 +3036,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_056",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Tấn công lừa đảo (Phishing Email)",
-    "question": "Kẻ gian giả mạo email phòng nhân sự bắt nhân viên đổi mật khẩu, cơ chế lừa đảo này tinh vi ở chỗ nào?",
+    "topic": "Đổi tuyến đường",
+    "question": "Bạn ơi, tại sao bản đồ đề xuất mình đi đường xa hơn khi có kẹt xe vậy?",
     "criteria": {
-      "requiredAnalogy": "Kẻ trộm giả danh thợ sửa khóa đến xin in lại chìa nhà bạn",
+      "requiredAnalogy": "chọn lối vòng tránh chỗ đông",
       "bannedJargons": [
-        "Phishing",
-        "Spoofing domain",
-        "Social engineering",
-        "Malicious link"
+        "routing"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế đổi tuyến đường bằng lời thường ngày. Liên hệ trực tiếp tình huống “bản đồ đề xuất chị đi đường xa hơn khi có kẹt xe”. Dùng hình ảnh chọn lối vòng tránh chỗ đông hoặc ví dụ tương đương."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "difficulty": "MEDIUM",
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-12T11:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
   },
@@ -3281,20 +3054,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_057",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Băng thông Internet (Bandwidth)",
-    "question": "Băng thông mạng 100Mbps với tốc độ mạng khác nhau thế nào, sao phòng họp trực tuyến đông người là hình bị giật lag?",
+    "topic": "Pin và mức tiêu thụ",
+    "question": "Bạn ơi, tại sao máy mình nhanh hết pin hơn khi họp có hình vậy?",
     "criteria": {
-      "requiredAnalogy": "Đường cao tốc nhiều làn xe bị ùn ứ vào giờ tan tầm",
+      "requiredAnalogy": "bình nước có nhiều vòi đang mở",
       "bannedJargons": [
-        "Bandwidth",
-        "Latency",
-        "Ping",
-        "Packet loss",
-        "Throughput"
+        "power consumption"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế pin và mức tiêu thụ bằng lời thường ngày. Liên hệ trực tiếp tình huống “máy chị nhanh hết pin hơn khi họp có hình”. Dùng hình ảnh bình nước có nhiều vòi đang mở hoặc ví dụ tương đương."
     },
-    "difficulty": "EASY",
+    "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-12T12:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -3303,17 +3072,14 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_058",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Cân bằng tải (Load Balancer)",
-    "question": "Ngày trả lương hàng nghìn nhân viên cùng vào app chấm công làm server bị treo, Load Balancer giúp phân chia thế nào hả em?",
+    "topic": "Chế độ tiết kiệm pin",
+    "question": "Bạn ơi, tại sao mình bật tiết kiệm pin thì thư mới có lúc báo muộn vậy?",
     "criteria": {
-      "requiredAnalogy": "Trưởng quầy lễ tân điều phối khách hàng sang các cửa phục vụ vắng vẻ",
+      "requiredAnalogy": "tắt bớt đèn phòng trống",
       "bannedJargons": [
-        "Load Balancer",
-        "Reverse Proxy",
-        "Round Robin",
-        "Throughput"
+        "power saving mode"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế chế độ tiết kiệm pin bằng lời thường ngày. Liên hệ trực tiếp tình huống “chị bật tiết kiệm pin thì thư mới có lúc báo muộn”. Dùng hình ảnh tắt bớt đèn phòng trống hoặc ví dụ tương đương."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
@@ -3324,21 +3090,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_059",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Docker Container",
-    "question": "Mấy bạn IT bảo 'đóng gói ứng dụng vào container chạy đâu cũng được', container này có giống thùng carton đóng đồ văn phòng không?",
+    "topic": "Ghép nối thiết bị",
+    "question": "Bạn ơi, tại sao tai nghe nhớ máy của mình sau lần kết nối đầu vậy?",
     "criteria": {
-      "requiredAnalogy": "Căn phòng làm việc thu nhỏ có sẵn bàn ghế máy tính mang đi đâu cắm điện là chạy",
+      "requiredAnalogy": "hai người nhận đúng tên nhau",
       "bannedJargons": [
-        "Docker",
-        "Image",
-        "Kernel",
-        "Ảo hóa cấp hệ điều hành",
-        "Cgroup"
+        "pairing"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế ghép nối thiết bị bằng lời thường ngày. Liên hệ trực tiếp tình huống “tai nghe nhớ máy của chị sau lần kết nối đầu”. Dùng hình ảnh hai người nhận đúng tên nhau hoặc ví dụ tương đương."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "difficulty": "MEDIUM",
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-12T14:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
   },
@@ -3346,19 +3108,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_060",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Thử nghiệm A/B Testing",
-    "question": "Phòng Marketing bảo đang chạy A/B testing cho nút ứng tuyển việc làm, cách này hoạt động ra sao hả em?",
+    "topic": "Giới hạn khoảng cách kết nối",
+    "question": "Bạn ơi, tại sao mình đi xa máy tính thì tai nghe bắt đầu đứt tiếng vậy?",
     "criteria": {
-      "requiredAnalogy": "Thử bày hai mẫu áo khác nhau ở hai cửa hàng xem mẫu nào bán chạy hơn",
+      "requiredAnalogy": "tiếng gọi nhỏ dần khi đi xa",
       "bannedJargons": [
-        "A/B Testing",
-        "Mẫu ngẫu nhiên",
-        "Độ tin cậy thống kê",
-        "Conversion rate"
+        "signal attenuation"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế giới hạn khoảng cách kết nối bằng lời thường ngày. Liên hệ trực tiếp tình huống “chị đi xa máy tính thì tai nghe bắt đầu đứt tiếng”. Dùng hình ảnh tiếng gọi nhỏ dần khi đi xa hoặc ví dụ tương đương."
     },
-    "difficulty": "EASY",
+    "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-12T15:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -3367,18 +3126,14 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_061",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Đăng nhập một lần (Single Sign-On - SSO)",
-    "question": "Tại sao em đăng nhập tài khoản Google một cái là vào được luôn 10 phần mềm khác của công ty mà không cần gõ mật khẩu lại?",
+    "topic": "Phân trang",
+    "question": "Bạn ơi, tại sao hệ thống chỉ hiện từng nhóm hồ sơ thay vì cả danh sách vậy?",
     "criteria": {
-      "requiredAnalogy": "Thẻ đeo ra vào đa năng quét được tất cả các cửa phòng ban",
+      "requiredAnalogy": "chia tập hồ sơ thành từng xấp",
       "bannedJargons": [
-        "SSO",
-        "SAML",
-        "OAuth 2.0",
-        "Identity Provider",
-        "JWT"
+        "pagination"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế phân trang bằng lời thường ngày. Liên hệ trực tiếp tình huống “hệ thống chỉ hiện từng nhóm hồ sơ thay vì cả danh sách”. Dùng hình ảnh chia tập hồ sơ thành từng xấp hoặc ví dụ tương đương."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
@@ -3389,20 +3144,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_062",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Trí tuệ nhân tạo lọc CV (AI Screening)",
-    "question": "Công ty em định dùng AI lọc 1000 hồ sơ ứng viên, AI nó đọc chữ hay nó nhìn từ khóa kiểu gì hả em?",
+    "topic": "Tải theo nhu cầu",
+    "question": "Bạn ơi, tại sao mình cuộn xuống thì ảnh nhân viên mới hiện dần vậy?",
     "criteria": {
-      "requiredAnalogy": "Chiếc kính lọc so khớp các kỹ năng yêu cầu với thành tích ứng viên",
+      "requiredAnalogy": "lấy đúng ngăn hồ sơ đang dùng",
       "bannedJargons": [
-        "NLP",
-        "Vector embedding",
-        "Cosine similarity",
-        "Keyword matching"
+        "lazy loading"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế tải theo nhu cầu bằng lời thường ngày. Liên hệ trực tiếp tình huống “chị cuộn xuống thì ảnh nhân viên mới hiện dần”. Dùng hình ảnh lấy đúng ngăn hồ sơ đang dùng hoặc ví dụ tương đương."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "difficulty": "MEDIUM",
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-12T17:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
   },
@@ -3410,18 +3162,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_063",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Thuật toán gợi ý TikTok",
-    "question": "Tại sao em xem một video nấu ăn mà cả buổi tối lướt toàn video ẩm thực, thuật toán theo dõi sở thích em kiểu gì?",
+    "topic": "Thông báo đẩy",
+    "question": "Bạn ơi, tại sao mình đóng ứng dụng rồi vẫn nhận thông báo nghỉ phép vậy?",
     "criteria": {
-      "requiredAnalogy": "Người phục vụ quan sát thời gian bạn nán lại ngắm món ăn nào để bưng tiếp",
+      "requiredAnalogy": "người đưa tin chủ động gõ cửa",
       "bannedJargons": [
-        "Recommendation engine",
-        "Collaborative filtering",
-        "Học tăng cường"
+        "push notification"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế thông báo đẩy bằng lời thường ngày. Liên hệ trực tiếp tình huống “chị đóng ứng dụng rồi vẫn nhận thông báo nghỉ phép”. Dùng hình ảnh người đưa tin chủ động gõ cửa hoặc ví dụ tương đương."
     },
-    "difficulty": "EASY",
+    "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-12T18:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -3430,17 +3180,14 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_064",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Tấn công lừa đảo (Phishing Email)",
-    "question": "Kẻ gian giả mạo email phòng nhân sự bắt nhân viên đổi mật khẩu, cơ chế lừa đảo này tinh vi ở chỗ nào?",
+    "topic": "Thăm dò định kỳ",
+    "question": "Bạn ơi, tại sao bảng chấm công của mình chỉ đổi sau mỗi vài phút vậy?",
     "criteria": {
-      "requiredAnalogy": "Kẻ trộm giả danh thợ sửa khóa đến xin in lại chìa nhà bạn",
+      "requiredAnalogy": "cứ năm phút ra xem hộp thư",
       "bannedJargons": [
-        "Phishing",
-        "Spoofing domain",
-        "Social engineering",
-        "Malicious link"
+        "polling"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế thăm dò định kỳ bằng lời thường ngày. Liên hệ trực tiếp tình huống “bảng chấm công của chị chỉ đổi sau mỗi vài phút”. Dùng hình ảnh cứ năm phút ra xem hộp thư hoặc ví dụ tương đương."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
@@ -3451,21 +3198,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_065",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Băng thông Internet (Bandwidth)",
-    "question": "Băng thông mạng 100Mbps với tốc độ mạng khác nhau thế nào, sao phòng họp trực tuyến đông người là hình bị giật lag?",
+    "topic": "Lập lịch tự động",
+    "question": "Bạn ơi, tại sao bảng tổng hợp tự gửi vào sáng thứ hai vậy?",
     "criteria": {
-      "requiredAnalogy": "Đường cao tốc nhiều làn xe bị ùn ứ vào giờ tan tầm",
+      "requiredAnalogy": "đồng hồ báo thức có việc đi kèm",
       "bannedJargons": [
-        "Bandwidth",
-        "Latency",
-        "Ping",
-        "Packet loss",
-        "Throughput"
+        "scheduler"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế lập lịch tự động bằng lời thường ngày. Liên hệ trực tiếp tình huống “bảng tổng hợp tự gửi vào sáng thứ hai”. Dùng hình ảnh đồng hồ báo thức có việc đi kèm hoặc ví dụ tương đương."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "difficulty": "MEDIUM",
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-12T20:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
   },
@@ -3473,19 +3216,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_066",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Cân bằng tải (Load Balancer)",
-    "question": "Ngày trả lương hàng nghìn nhân viên cùng vào app chấm công làm server bị treo, Load Balancer giúp phân chia thế nào hả em?",
+    "topic": "Điều kiện kích hoạt",
+    "question": "Bạn ơi, tại sao mình chỉ nhận cảnh báo khi số chỗ trống xuống dưới mức đặt trước vậy?",
     "criteria": {
-      "requiredAnalogy": "Trưởng quầy lễ tân điều phối khách hàng sang các cửa phục vụ vắng vẻ",
+      "requiredAnalogy": "chuông reo khi nước chạm vạch",
       "bannedJargons": [
-        "Load Balancer",
-        "Reverse Proxy",
-        "Round Robin",
-        "Throughput"
+        "trigger"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế điều kiện kích hoạt bằng lời thường ngày. Liên hệ trực tiếp tình huống “chị chỉ nhận cảnh báo khi số chỗ trống xuống dưới mức đặt trước”. Dùng hình ảnh chuông reo khi nước chạm vạch hoặc ví dụ tương đương."
     },
-    "difficulty": "EASY",
+    "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-12T21:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -3494,18 +3234,14 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_067",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Docker Container",
-    "question": "Mấy bạn IT bảo 'đóng gói ứng dụng vào container chạy đâu cũng được', container này có giống thùng carton đóng đồ văn phòng không?",
+    "topic": "Tổng hợp theo nhóm",
+    "question": "Bạn ơi, tại sao mình xem được tổng người từng phòng từ một danh sách chung vậy?",
     "criteria": {
-      "requiredAnalogy": "Căn phòng làm việc thu nhỏ có sẵn bàn ghế máy tính mang đi đâu cắm điện là chạy",
+      "requiredAnalogy": "chia hàng vào rổ rồi đếm",
       "bannedJargons": [
-        "Docker",
-        "Image",
-        "Kernel",
-        "Ảo hóa cấp hệ điều hành",
-        "Cgroup"
+        "group by"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế tổng hợp theo nhóm bằng lời thường ngày. Liên hệ trực tiếp tình huống “chị xem được tổng người từng phòng từ một danh sách chung”. Dùng hình ảnh chia hàng vào rổ rồi đếm hoặc ví dụ tương đương."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
@@ -3516,20 +3252,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_068",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Thử nghiệm A/B Testing",
-    "question": "Phòng Marketing bảo đang chạy A/B testing cho nút ứng tuyển việc làm, cách này hoạt động ra sao hả em?",
+    "topic": "Trung bình có trọng số",
+    "question": "Bạn ơi, tại sao lấy trung bình lương hai phòng rồi chia đều có thể sai khi số người khác nhau vậy?",
     "criteria": {
-      "requiredAnalogy": "Thử bày hai mẫu áo khác nhau ở hai cửa hàng xem mẫu nào bán chạy hơn",
+      "requiredAnalogy": "gộp các rổ có số quả khác nhau",
       "bannedJargons": [
-        "A/B Testing",
-        "Mẫu ngẫu nhiên",
-        "Độ tin cậy thống kê",
-        "Conversion rate"
+        "weighted average"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế trung bình có trọng số bằng lời thường ngày. Liên hệ trực tiếp tình huống “lấy trung bình lương hai phòng rồi chia đều có thể sai khi số người khác nhau”. Dùng hình ảnh gộp các rổ có số quả khác nhau hoặc ví dụ tương đương."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "difficulty": "MEDIUM",
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-12T23:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
   },
@@ -3537,20 +3270,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_069",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Đăng nhập một lần (Single Sign-On - SSO)",
-    "question": "Tại sao em đăng nhập tài khoản Google một cái là vào được luôn 10 phần mềm khác của công ty mà không cần gõ mật khẩu lại?",
+    "topic": "Trung vị",
+    "question": "Bạn ơi, tại sao một mức lương rất cao kéo trung bình lên nhưng ít ảnh hưởng mức ở giữa vậy?",
     "criteria": {
-      "requiredAnalogy": "Thẻ đeo ra vào đa năng quét được tất cả các cửa phòng ban",
+      "requiredAnalogy": "người đứng giữa hàng theo chiều cao",
       "bannedJargons": [
-        "SSO",
-        "SAML",
-        "OAuth 2.0",
-        "Identity Provider",
-        "JWT"
+        "median"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế trung vị bằng lời thường ngày. Liên hệ trực tiếp tình huống “một mức lương rất cao kéo trung bình lên nhưng ít ảnh hưởng mức ở giữa”. Dùng hình ảnh người đứng giữa hàng theo chiều cao hoặc ví dụ tương đương."
     },
-    "difficulty": "EASY",
+    "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-13T00:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -3559,17 +3288,14 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_070",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Trí tuệ nhân tạo lọc CV (AI Screening)",
-    "question": "Công ty em định dùng AI lọc 1000 hồ sơ ứng viên, AI nó đọc chữ hay nó nhìn từ khóa kiểu gì hả em?",
+    "topic": "Ngoại lệ dữ liệu",
+    "question": "Bạn ơi, tại sao một ca làm dài 80 giờ cần được kiểm tra trước khi tính tổng vậy?",
     "criteria": {
-      "requiredAnalogy": "Chiếc kính lọc so khớp các kỹ năng yêu cầu với thành tích ứng viên",
+      "requiredAnalogy": "một hạt khác màu trong rổ",
       "bannedJargons": [
-        "NLP",
-        "Vector embedding",
-        "Cosine similarity",
-        "Keyword matching"
+        "outlier"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế ngoại lệ dữ liệu bằng lời thường ngày. Liên hệ trực tiếp tình huống “một ca làm dài 80 giờ cần được kiểm tra trước khi tính tổng”. Dùng hình ảnh một hạt khác màu trong rổ hoặc ví dụ tương đương."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
@@ -3580,19 +3306,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_071",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Thuật toán gợi ý TikTok",
-    "question": "Tại sao em xem một video nấu ăn mà cả buổi tối lướt toàn video ẩm thực, thuật toán theo dõi sở thích em kiểu gì?",
+    "topic": "Dữ liệu khuyết",
+    "question": "Bạn ơi, tại sao ô chấm công trống chưa đủ để kết luận nhân viên nghỉ vậy?",
     "criteria": {
-      "requiredAnalogy": "Người phục vụ quan sát thời gian bạn nán lại ngắm món ăn nào để bưng tiếp",
+      "requiredAnalogy": "ô sổ chưa ghi khác với ghi số không",
       "bannedJargons": [
-        "Recommendation engine",
-        "Collaborative filtering",
-        "Học tăng cường"
+        "missing value"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế dữ liệu khuyết bằng lời thường ngày. Liên hệ trực tiếp tình huống “ô chấm công trống chưa đủ để kết luận nhân viên nghỉ”. Dùng hình ảnh ô sổ chưa ghi khác với ghi số không hoặc ví dụ tương đương."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "difficulty": "MEDIUM",
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-13T02:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
   },
@@ -3600,19 +3324,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_072",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Tấn công lừa đảo (Phishing Email)",
-    "question": "Kẻ gian giả mạo email phòng nhân sự bắt nhân viên đổi mật khẩu, cơ chế lừa đảo này tinh vi ở chỗ nào?",
+    "topic": "Làm tròn số",
+    "question": "Bạn ơi, tại sao mình cộng các khoản đã làm tròn lại lệch với làm tròn tổng vậy?",
     "criteria": {
-      "requiredAnalogy": "Kẻ trộm giả danh thợ sửa khóa đến xin in lại chìa nhà bạn",
+      "requiredAnalogy": "chia tiền lẻ rồi cộng lại",
       "bannedJargons": [
-        "Phishing",
-        "Spoofing domain",
-        "Social engineering",
-        "Malicious link"
+        "rounding"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế làm tròn số bằng lời thường ngày. Liên hệ trực tiếp tình huống “chị cộng các khoản đã làm tròn lại lệch với làm tròn tổng”. Dùng hình ảnh chia tiền lẻ rồi cộng lại hoặc ví dụ tương đương."
     },
-    "difficulty": "EASY",
+    "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-13T03:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -3621,18 +3342,14 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_073",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Băng thông Internet (Bandwidth)",
-    "question": "Băng thông mạng 100Mbps với tốc độ mạng khác nhau thế nào, sao phòng họp trực tuyến đông người là hình bị giật lag?",
+    "topic": "Đổi đơn vị",
+    "question": "Bạn ơi, tại sao hai báo cáo cùng thời lượng mà một bên ghi phút một bên ghi giờ lại khó cộng trực tiếp vậy?",
     "criteria": {
-      "requiredAnalogy": "Đường cao tốc nhiều làn xe bị ùn ứ vào giờ tan tầm",
+      "requiredAnalogy": "đổi thước đo trước khi so",
       "bannedJargons": [
-        "Bandwidth",
-        "Latency",
-        "Ping",
-        "Packet loss",
-        "Throughput"
+        "unit conversion"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế đổi đơn vị bằng lời thường ngày. Liên hệ trực tiếp tình huống “hai báo cáo cùng thời lượng mà một bên ghi phút một bên ghi giờ lại khó cộng trực tiếp”. Dùng hình ảnh đổi thước đo trước khi so hoặc ví dụ tương đương."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
@@ -3643,20 +3360,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_074",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Cân bằng tải (Load Balancer)",
-    "question": "Ngày trả lương hàng nghìn nhân viên cùng vào app chấm công làm server bị treo, Load Balancer giúp phân chia thế nào hả em?",
+    "topic": "Tỷ lệ phần trăm",
+    "question": "Bạn ơi, tại sao phòng ít người nghỉ hơn vẫn có thể có tỷ lệ nghỉ cao hơn vậy?",
     "criteria": {
-      "requiredAnalogy": "Trưởng quầy lễ tân điều phối khách hàng sang các cửa phục vụ vắng vẻ",
+      "requiredAnalogy": "so phần được chọn với cả rổ",
       "bannedJargons": [
-        "Load Balancer",
-        "Reverse Proxy",
-        "Round Robin",
-        "Throughput"
+        "percentage"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế tỷ lệ phần trăm bằng lời thường ngày. Liên hệ trực tiếp tình huống “phòng ít người nghỉ hơn vẫn có thể có tỷ lệ nghỉ cao hơn”. Dùng hình ảnh so phần được chọn với cả rổ hoặc ví dụ tương đương."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "difficulty": "MEDIUM",
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-13T05:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
   },
@@ -3664,20 +3378,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_075",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Docker Container",
-    "question": "Mấy bạn IT bảo 'đóng gói ứng dụng vào container chạy đâu cũng được', container này có giống thùng carton đóng đồ văn phòng không?",
+    "topic": "Cỡ mẫu",
+    "question": "Bạn ơi, tại sao hỏi ba người chưa đủ để kết luận cả công ty hài lòng vậy?",
     "criteria": {
-      "requiredAnalogy": "Căn phòng làm việc thu nhỏ có sẵn bàn ghế máy tính mang đi đâu cắm điện là chạy",
+      "requiredAnalogy": "nếm vài hạt trong cả nồi",
       "bannedJargons": [
-        "Docker",
-        "Image",
-        "Kernel",
-        "Ảo hóa cấp hệ điều hành",
-        "Cgroup"
+        "sample size"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế cỡ mẫu bằng lời thường ngày. Liên hệ trực tiếp tình huống “hỏi ba người chưa đủ để kết luận cả công ty hài lòng”. Dùng hình ảnh nếm vài hạt trong cả nồi hoặc ví dụ tương đương."
     },
-    "difficulty": "EASY",
+    "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-13T06:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -3686,17 +3396,14 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_076",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Thử nghiệm A/B Testing",
-    "question": "Phòng Marketing bảo đang chạy A/B testing cho nút ứng tuyển việc làm, cách này hoạt động ra sao hả em?",
+    "topic": "Thiên lệch chọn mẫu",
+    "question": "Bạn ơi, tại sao chỉ hỏi người làm ca sáng dễ bỏ sót ý kiến ca tối vậy?",
     "criteria": {
-      "requiredAnalogy": "Thử bày hai mẫu áo khác nhau ở hai cửa hàng xem mẫu nào bán chạy hơn",
+      "requiredAnalogy": "chỉ lấy quả ở mép vườn",
       "bannedJargons": [
-        "A/B Testing",
-        "Mẫu ngẫu nhiên",
-        "Độ tin cậy thống kê",
-        "Conversion rate"
+        "sampling bias"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế thiên lệch chọn mẫu bằng lời thường ngày. Liên hệ trực tiếp tình huống “chỉ hỏi người làm ca sáng dễ bỏ sót ý kiến ca tối”. Dùng hình ảnh chỉ lấy quả ở mép vườn hoặc ví dụ tương đương."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
@@ -3707,21 +3414,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_077",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Đăng nhập một lần (Single Sign-On - SSO)",
-    "question": "Tại sao em đăng nhập tài khoản Google một cái là vào được luôn 10 phần mềm khác của công ty mà không cần gõ mật khẩu lại?",
+    "topic": "Tương quan và nguyên nhân",
+    "question": "Bạn ơi, tại sao doanh số tăng đúng tháng đào tạo chưa chứng minh khóa học làm doanh số tăng vậy?",
     "criteria": {
-      "requiredAnalogy": "Thẻ đeo ra vào đa năng quét được tất cả các cửa phòng ban",
+      "requiredAnalogy": "hai chiếc đồng hồ cùng chạy",
       "bannedJargons": [
-        "SSO",
-        "SAML",
-        "OAuth 2.0",
-        "Identity Provider",
-        "JWT"
+        "correlation"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế tương quan và nguyên nhân bằng lời thường ngày. Liên hệ trực tiếp tình huống “doanh số tăng đúng tháng đào tạo chưa chứng minh khóa học làm doanh số tăng”. Dùng hình ảnh hai chiếc đồng hồ cùng chạy hoặc ví dụ tương đương."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "difficulty": "MEDIUM",
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-13T08:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
   },
@@ -3729,19 +3432,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_078",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Trí tuệ nhân tạo lọc CV (AI Screening)",
-    "question": "Công ty em định dùng AI lọc 1000 hồ sơ ứng viên, AI nó đọc chữ hay nó nhìn từ khóa kiểu gì hả em?",
+    "topic": "Dự báo theo mùa",
+    "question": "Bạn ơi, tại sao mình nên so tuyển dụng dịp Tết với cùng kỳ thay vì tháng liền trước vậy?",
     "criteria": {
-      "requiredAnalogy": "Chiếc kính lọc so khớp các kỹ năng yêu cầu với thành tích ứng viên",
+      "requiredAnalogy": "so cùng vụ qua nhiều năm",
       "bannedJargons": [
-        "NLP",
-        "Vector embedding",
-        "Cosine similarity",
-        "Keyword matching"
+        "seasonality"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế dự báo theo mùa bằng lời thường ngày. Liên hệ trực tiếp tình huống “chị nên so tuyển dụng dịp Tết với cùng kỳ thay vì tháng liền trước”. Dùng hình ảnh so cùng vụ qua nhiều năm hoặc ví dụ tương đương."
     },
-    "difficulty": "EASY",
+    "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-13T09:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -3750,18 +3450,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_079",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Thuật toán gợi ý TikTok",
-    "question": "Tại sao em xem một video nấu ăn mà cả buổi tối lướt toàn video ẩm thực, thuật toán theo dõi sở thích em kiểu gì?",
+    "topic": "Trung bình trượt",
+    "question": "Bạn ơi, tại sao đồ thị trung bình bảy ngày ít nhấp nhô hơn số đơn mỗi ngày vậy?",
     "criteria": {
-      "requiredAnalogy": "Người phục vụ quan sát thời gian bạn nán lại ngắm món ăn nào để bưng tiếp",
+      "requiredAnalogy": "cửa sổ trượt qua từng nhóm ngày",
       "bannedJargons": [
-        "Recommendation engine",
-        "Collaborative filtering",
-        "Học tăng cường"
+        "moving average"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế trung bình trượt bằng lời thường ngày. Liên hệ trực tiếp tình huống “đồ thị trung bình bảy ngày ít nhấp nhô hơn số đơn mỗi ngày”. Dùng hình ảnh cửa sổ trượt qua từng nhóm ngày hoặc ví dụ tương đương. Nêu thêm một giới hạn của cách giải thích."
     },
-    "difficulty": "MEDIUM",
+    "difficulty": "HARD",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-13T10:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -3770,20 +3468,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_080",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Tấn công lừa đảo (Phishing Email)",
-    "question": "Kẻ gian giả mạo email phòng nhân sự bắt nhân viên đổi mật khẩu, cơ chế lừa đảo này tinh vi ở chỗ nào?",
+    "topic": "Đồ thị tích lũy",
+    "question": "Bạn ơi, tại sao tổng số hồ sơ đã nhận cứ tăng dù số hồ sơ mới mỗi ngày giảm vậy?",
     "criteria": {
-      "requiredAnalogy": "Kẻ trộm giả danh thợ sửa khóa đến xin in lại chìa nhà bạn",
+      "requiredAnalogy": "ống tiết kiệm chỉ bỏ thêm tiền",
       "bannedJargons": [
-        "Phishing",
-        "Spoofing domain",
-        "Social engineering",
-        "Malicious link"
+        "cumulative sum"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế đồ thị tích lũy bằng lời thường ngày. Liên hệ trực tiếp tình huống “tổng số hồ sơ đã nhận cứ tăng dù số hồ sơ mới mỗi ngày giảm”. Dùng hình ảnh ống tiết kiệm chỉ bỏ thêm tiền hoặc ví dụ tương đương. Nêu thêm một giới hạn của cách giải thích."
     },
     "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-13T11:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
   },
@@ -3791,20 +3486,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_081",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Băng thông Internet (Bandwidth)",
-    "question": "Băng thông mạng 100Mbps với tốc độ mạng khác nhau thế nào, sao phòng họp trực tuyến đông người là hình bị giật lag?",
+    "topic": "Ghép bảng",
+    "question": "Bạn ơi, tại sao mình cần mã nhân viên để ghép bảng lương với bảng công vậy?",
     "criteria": {
-      "requiredAnalogy": "Đường cao tốc nhiều làn xe bị ùn ứ vào giờ tan tầm",
+      "requiredAnalogy": "ghép hai nửa phiếu cùng số",
       "bannedJargons": [
-        "Bandwidth",
-        "Latency",
-        "Ping",
-        "Packet loss",
-        "Throughput"
+        "table join"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế ghép bảng bằng lời thường ngày. Liên hệ trực tiếp tình huống “chị cần mã nhân viên để ghép bảng lương với bảng công”. Dùng hình ảnh ghép hai nửa phiếu cùng số hoặc ví dụ tương đương. Nêu thêm một giới hạn của cách giải thích."
     },
-    "difficulty": "EASY",
+    "difficulty": "HARD",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-13T12:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -3813,19 +3504,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_082",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Cân bằng tải (Load Balancer)",
-    "question": "Ngày trả lương hàng nghìn nhân viên cùng vào app chấm công làm server bị treo, Load Balancer giúp phân chia thế nào hả em?",
+    "topic": "Quan hệ một nhiều",
+    "question": "Bạn ơi, tại sao một nhân viên xuất hiện nhiều dòng sau khi ghép với lịch sử nghỉ vậy?",
     "criteria": {
-      "requiredAnalogy": "Trưởng quầy lễ tân điều phối khách hàng sang các cửa phục vụ vắng vẻ",
+      "requiredAnalogy": "một bìa kẹp nhiều phiếu",
       "bannedJargons": [
-        "Load Balancer",
-        "Reverse Proxy",
-        "Round Robin",
-        "Throughput"
+        "one to many"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế quan hệ một nhiều bằng lời thường ngày. Liên hệ trực tiếp tình huống “một nhân viên xuất hiện nhiều dòng sau khi ghép với lịch sử nghỉ”. Dùng hình ảnh một bìa kẹp nhiều phiếu hoặc ví dụ tương đương. Nêu thêm một giới hạn của cách giải thích."
     },
-    "difficulty": "MEDIUM",
+    "difficulty": "HARD",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-13T13:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -3834,21 +3522,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_083",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Docker Container",
-    "question": "Mấy bạn IT bảo 'đóng gói ứng dụng vào container chạy đâu cũng được', container này có giống thùng carton đóng đồ văn phòng không?",
+    "topic": "Khóa chỉnh sửa",
+    "question": "Bạn ơi, tại sao mình phải chờ đồng nghiệp sửa xong mới đổi được hồ sơ vậy?",
     "criteria": {
-      "requiredAnalogy": "Căn phòng làm việc thu nhỏ có sẵn bàn ghế máy tính mang đi đâu cắm điện là chạy",
+      "requiredAnalogy": "một người giữ bút ghi sổ",
       "bannedJargons": [
-        "Docker",
-        "Image",
-        "Kernel",
-        "Ảo hóa cấp hệ điều hành",
-        "Cgroup"
+        "locking"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế khóa chỉnh sửa bằng lời thường ngày. Liên hệ trực tiếp tình huống “chị phải chờ đồng nghiệp sửa xong mới đổi được hồ sơ”. Dùng hình ảnh một người giữ bút ghi sổ hoặc ví dụ tương đương. Nêu thêm một giới hạn của cách giải thích."
     },
     "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-13T14:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
   },
@@ -3856,19 +3540,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_084",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Thử nghiệm A/B Testing",
-    "question": "Phòng Marketing bảo đang chạy A/B testing cho nút ứng tuyển việc làm, cách này hoạt động ra sao hả em?",
+    "topic": "Xung đột đồng bộ",
+    "question": "Bạn ơi, tại sao hai người cùng sửa lịch ngoại tuyến thì phần mềm hỏi giữ bản nào vậy?",
     "criteria": {
-      "requiredAnalogy": "Thử bày hai mẫu áo khác nhau ở hai cửa hàng xem mẫu nào bán chạy hơn",
+      "requiredAnalogy": "hai bản chép cùng một trang bị sửa khác nhau",
       "bannedJargons": [
-        "A/B Testing",
-        "Mẫu ngẫu nhiên",
-        "Độ tin cậy thống kê",
-        "Conversion rate"
+        "sync conflict"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế xung đột đồng bộ bằng lời thường ngày. Liên hệ trực tiếp tình huống “hai người cùng sửa lịch ngoại tuyến thì phần mềm hỏi giữ bản nào”. Dùng hình ảnh hai bản chép cùng một trang bị sửa khác nhau hoặc ví dụ tương đương. Nêu thêm một giới hạn của cách giải thích."
     },
-    "difficulty": "EASY",
+    "difficulty": "HARD",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-13T15:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -3877,20 +3558,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_085",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Đăng nhập một lần (Single Sign-On - SSO)",
-    "question": "Tại sao em đăng nhập tài khoản Google một cái là vào được luôn 10 phần mềm khác của công ty mà không cần gõ mật khẩu lại?",
+    "topic": "Hoàn tác",
+    "question": "Bạn ơi, tại sao mình bấm hoàn tác thì thay đổi mới nhất biến mất trước vậy?",
     "criteria": {
-      "requiredAnalogy": "Thẻ đeo ra vào đa năng quét được tất cả các cửa phòng ban",
+      "requiredAnalogy": "lần ngược từng bước chân",
       "bannedJargons": [
-        "SSO",
-        "SAML",
-        "OAuth 2.0",
-        "Identity Provider",
-        "JWT"
+        "undo stack"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế hoàn tác bằng lời thường ngày. Liên hệ trực tiếp tình huống “chị bấm hoàn tác thì thay đổi mới nhất biến mất trước”. Dùng hình ảnh lần ngược từng bước chân hoặc ví dụ tương đương. Nêu thêm một giới hạn của cách giải thích."
     },
-    "difficulty": "MEDIUM",
+    "difficulty": "HARD",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-13T16:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -3899,20 +3576,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_086",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Trí tuệ nhân tạo lọc CV (AI Screening)",
-    "question": "Công ty em định dùng AI lọc 1000 hồ sơ ứng viên, AI nó đọc chữ hay nó nhìn từ khóa kiểu gì hả em?",
+    "topic": "Xóa mềm",
+    "question": "Bạn ơi, tại sao mình có thể khôi phục hồ sơ vừa chuyển vào thùng rác vậy?",
     "criteria": {
-      "requiredAnalogy": "Chiếc kính lọc so khớp các kỹ năng yêu cầu với thành tích ứng viên",
+      "requiredAnalogy": "đưa giấy vào giỏ chờ hủy",
       "bannedJargons": [
-        "NLP",
-        "Vector embedding",
-        "Cosine similarity",
-        "Keyword matching"
+        "soft delete"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế xóa mềm bằng lời thường ngày. Liên hệ trực tiếp tình huống “chị có thể khôi phục hồ sơ vừa chuyển vào thùng rác”. Dùng hình ảnh đưa giấy vào giỏ chờ hủy hoặc ví dụ tương đương. Nêu thêm một giới hạn của cách giải thích."
     },
     "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-13T17:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
   },
@@ -3920,18 +3594,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_087",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Thuật toán gợi ý TikTok",
-    "question": "Tại sao em xem một video nấu ăn mà cả buổi tối lướt toàn video ẩm thực, thuật toán theo dõi sở thích em kiểu gì?",
+    "topic": "Nhật ký hoạt động",
+    "question": "Bạn ơi, tại sao mình biết ai đổi lịch trực và đổi lúc nào vậy?",
     "criteria": {
-      "requiredAnalogy": "Người phục vụ quan sát thời gian bạn nán lại ngắm món ăn nào để bưng tiếp",
+      "requiredAnalogy": "sổ ghi từng lượt ra vào",
       "bannedJargons": [
-        "Recommendation engine",
-        "Collaborative filtering",
-        "Học tăng cường"
+        "audit log"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế nhật ký hoạt động bằng lời thường ngày. Liên hệ trực tiếp tình huống “chị biết ai đổi lịch trực và đổi lúc nào”. Dùng hình ảnh sổ ghi từng lượt ra vào hoặc ví dụ tương đương. Nêu thêm một giới hạn của cách giải thích."
     },
-    "difficulty": "EASY",
+    "difficulty": "HARD",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-13T18:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -3940,19 +3612,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_088",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Tấn công lừa đảo (Phishing Email)",
-    "question": "Kẻ gian giả mạo email phòng nhân sự bắt nhân viên đổi mật khẩu, cơ chế lừa đảo này tinh vi ở chỗ nào?",
+    "topic": "Hạn sử dụng liên kết",
+    "question": "Bạn ơi, tại sao đường dẫn mình gửi hôm qua mở được mà hôm nay lại hết hạn vậy?",
     "criteria": {
-      "requiredAnalogy": "Kẻ trộm giả danh thợ sửa khóa đến xin in lại chìa nhà bạn",
+      "requiredAnalogy": "vé vào cửa có ngày hết hạn",
       "bannedJargons": [
-        "Phishing",
-        "Spoofing domain",
-        "Social engineering",
-        "Malicious link"
+        "expiration time"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế hạn sử dụng liên kết bằng lời thường ngày. Liên hệ trực tiếp tình huống “đường dẫn chị gửi hôm qua mở được mà hôm nay lại hết hạn”. Dùng hình ảnh vé vào cửa có ngày hết hạn hoặc ví dụ tương đương. Nêu thêm một giới hạn của cách giải thích."
     },
-    "difficulty": "MEDIUM",
+    "difficulty": "HARD",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-13T19:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -3961,21 +3630,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_089",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Băng thông Internet (Bandwidth)",
-    "question": "Băng thông mạng 100Mbps với tốc độ mạng khác nhau thế nào, sao phòng họp trực tuyến đông người là hình bị giật lag?",
+    "topic": "Mẫu biểu",
+    "question": "Bạn ơi, tại sao mình tạo đơn mới mà bố cục giống hệt đơn trước vậy?",
     "criteria": {
-      "requiredAnalogy": "Đường cao tốc nhiều làn xe bị ùn ứ vào giờ tan tầm",
+      "requiredAnalogy": "khuôn đúc dùng nhiều lần",
       "bannedJargons": [
-        "Bandwidth",
-        "Latency",
-        "Ping",
-        "Packet loss",
-        "Throughput"
+        "template"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế mẫu biểu bằng lời thường ngày. Liên hệ trực tiếp tình huống “chị tạo đơn mới mà bố cục giống hệt đơn trước”. Dùng hình ảnh khuôn đúc dùng nhiều lần hoặc ví dụ tương đương. Nêu thêm một giới hạn của cách giải thích."
     },
     "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-13T20:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
   },
@@ -3983,19 +3648,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_090",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Cân bằng tải (Load Balancer)",
-    "question": "Ngày trả lương hàng nghìn nhân viên cùng vào app chấm công làm server bị treo, Load Balancer giúp phân chia thế nào hả em?",
+    "topic": "Trộn thư",
+    "question": "Bạn ơi, tại sao mình gửi được thư mời riêng cho từng nhân viên từ một bảng tên vậy?",
     "criteria": {
-      "requiredAnalogy": "Trưởng quầy lễ tân điều phối khách hàng sang các cửa phục vụ vắng vẻ",
+      "requiredAnalogy": "điền nhiều tên vào cùng một mẫu",
       "bannedJargons": [
-        "Load Balancer",
-        "Reverse Proxy",
-        "Round Robin",
-        "Throughput"
+        "mail merge"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế trộn thư bằng lời thường ngày. Liên hệ trực tiếp tình huống “chị gửi được thư mời riêng cho từng nhân viên từ một bảng tên”. Dùng hình ảnh điền nhiều tên vào cùng một mẫu hoặc ví dụ tương đương. Nêu thêm một giới hạn của cách giải thích."
     },
-    "difficulty": "EASY",
+    "difficulty": "HARD",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-13T21:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -4004,20 +3666,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_091",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Docker Container",
-    "question": "Mấy bạn IT bảo 'đóng gói ứng dụng vào container chạy đâu cũng được', container này có giống thùng carton đóng đồ văn phòng không?",
+    "topic": "Định dạng ngày",
+    "question": "Bạn ơi, tại sao hai máy hiểu ngày 03/04 thành hai ngày khác nhau vậy?",
     "criteria": {
-      "requiredAnalogy": "Căn phòng làm việc thu nhỏ có sẵn bàn ghế máy tính mang đi đâu cắm điện là chạy",
+      "requiredAnalogy": "thống nhất cách ghi trên lịch",
       "bannedJargons": [
-        "Docker",
-        "Image",
-        "Kernel",
-        "Ảo hóa cấp hệ điều hành",
-        "Cgroup"
+        "date format"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế định dạng ngày bằng lời thường ngày. Liên hệ trực tiếp tình huống “hai máy hiểu ngày 03/04 thành hai ngày khác nhau”. Dùng hình ảnh thống nhất cách ghi trên lịch hoặc ví dụ tương đương. Nêu thêm một giới hạn của cách giải thích."
     },
-    "difficulty": "MEDIUM",
+    "difficulty": "HARD",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-13T22:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -4026,20 +3684,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_092",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Thử nghiệm A/B Testing",
-    "question": "Phòng Marketing bảo đang chạy A/B testing cho nút ứng tuyển việc làm, cách này hoạt động ra sao hả em?",
+    "topic": "Mã hóa ký tự",
+    "question": "Bạn ơi, tại sao mình mở cùng tệp trên máy khác thì tên tiếng Việt bị lỗi dấu vậy?",
     "criteria": {
-      "requiredAnalogy": "Thử bày hai mẫu áo khác nhau ở hai cửa hàng xem mẫu nào bán chạy hơn",
+      "requiredAnalogy": "bảng tra số thành chữ",
       "bannedJargons": [
-        "A/B Testing",
-        "Mẫu ngẫu nhiên",
-        "Độ tin cậy thống kê",
-        "Conversion rate"
+        "character encoding"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế mã hóa ký tự bằng lời thường ngày. Liên hệ trực tiếp tình huống “chị mở cùng tệp trên máy khác thì tên tiếng Việt bị lỗi dấu”. Dùng hình ảnh bảng tra số thành chữ hoặc ví dụ tương đương. Nêu thêm một giới hạn của cách giải thích."
     },
     "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-13T23:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
   },
@@ -4047,20 +3702,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_093",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Đăng nhập một lần (Single Sign-On - SSO)",
-    "question": "Tại sao em đăng nhập tài khoản Google một cái là vào được luôn 10 phần mềm khác của công ty mà không cần gõ mật khẩu lại?",
+    "topic": "Dữ liệu dạng văn bản",
+    "question": "Bạn ơi, tại sao bảng tính làm mất số không đầu mã nhân viên vậy?",
     "criteria": {
-      "requiredAnalogy": "Thẻ đeo ra vào đa năng quét được tất cả các cửa phòng ban",
+      "requiredAnalogy": "số áo là tên chứ không dùng để tính",
       "bannedJargons": [
-        "SSO",
-        "SAML",
-        "OAuth 2.0",
-        "Identity Provider",
-        "JWT"
+        "data type"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế dữ liệu dạng văn bản bằng lời thường ngày. Liên hệ trực tiếp tình huống “bảng tính làm mất số không đầu mã nhân viên”. Dùng hình ảnh số áo là tên chứ không dùng để tính hoặc ví dụ tương đương. Nêu thêm một giới hạn của cách giải thích."
     },
-    "difficulty": "EASY",
+    "difficulty": "HARD",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-14T00:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -4069,19 +3720,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_094",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Trí tuệ nhân tạo lọc CV (AI Screening)",
-    "question": "Công ty em định dùng AI lọc 1000 hồ sơ ứng viên, AI nó đọc chữ hay nó nhìn từ khóa kiểu gì hả em?",
+    "topic": "Giới hạn dung lượng",
+    "question": "Bạn ơi, tại sao mình còn mạng nhưng không tải thêm được hồ sơ lên kho đã đầy vậy?",
     "criteria": {
-      "requiredAnalogy": "Chiếc kính lọc so khớp các kỹ năng yêu cầu với thành tích ứng viên",
+      "requiredAnalogy": "tủ có số ngăn hữu hạn",
       "bannedJargons": [
-        "NLP",
-        "Vector embedding",
-        "Cosine similarity",
-        "Keyword matching"
+        "storage quota"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế giới hạn dung lượng bằng lời thường ngày. Liên hệ trực tiếp tình huống “chị còn mạng nhưng không tải thêm được hồ sơ lên kho đã đầy”. Dùng hình ảnh tủ có số ngăn hữu hạn hoặc ví dụ tương đương. Nêu thêm một giới hạn của cách giải thích."
     },
-    "difficulty": "MEDIUM",
+    "difficulty": "HARD",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-14T01:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -4090,19 +3738,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_095",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Thuật toán gợi ý TikTok",
-    "question": "Tại sao em xem một video nấu ăn mà cả buổi tối lướt toàn video ẩm thực, thuật toán theo dõi sở thích em kiểu gì?",
+    "topic": "Chia nhỏ tệp",
+    "question": "Bạn ơi, tại sao mình tải tiếp được phần tài liệu còn thiếu sau khi mạng ngắt vậy?",
     "criteria": {
-      "requiredAnalogy": "Người phục vụ quan sát thời gian bạn nán lại ngắm món ăn nào để bưng tiếp",
+      "requiredAnalogy": "chia kiện hàng thành nhiều gói nhỏ",
       "bannedJargons": [
-        "Recommendation engine",
-        "Collaborative filtering",
-        "Học tăng cường"
+        "chunking"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế chia nhỏ tệp bằng lời thường ngày. Liên hệ trực tiếp tình huống “chị tải tiếp được phần tài liệu còn thiếu sau khi mạng ngắt”. Dùng hình ảnh chia kiện hàng thành nhiều gói nhỏ hoặc ví dụ tương đương. Nêu thêm một giới hạn của cách giải thích."
     },
     "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-14T02:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
   },
@@ -4110,19 +3756,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_096",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Tấn công lừa đảo (Phishing Email)",
-    "question": "Kẻ gian giả mạo email phòng nhân sự bắt nhân viên đổi mật khẩu, cơ chế lừa đảo này tinh vi ở chỗ nào?",
+    "topic": "Kiểm tra tính toàn vẹn",
+    "question": "Bạn ơi, tại sao máy phát hiện tệp hồ sơ bị thay đổi khi chuyển giữa hai nơi vậy?",
     "criteria": {
-      "requiredAnalogy": "Kẻ trộm giả danh thợ sửa khóa đến xin in lại chìa nhà bạn",
+      "requiredAnalogy": "đối chiếu số kiểm trên phiếu",
       "bannedJargons": [
-        "Phishing",
-        "Spoofing domain",
-        "Social engineering",
-        "Malicious link"
+        "checksum"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế kiểm tra tính toàn vẹn bằng lời thường ngày. Liên hệ trực tiếp tình huống “máy phát hiện tệp hồ sơ bị thay đổi khi chuyển giữa hai nơi”. Dùng hình ảnh đối chiếu số kiểm trên phiếu hoặc ví dụ tương đương. Nêu thêm một giới hạn của cách giải thích."
     },
-    "difficulty": "EASY",
+    "difficulty": "HARD",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-14T03:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -4131,20 +3774,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_097",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Băng thông Internet (Bandwidth)",
-    "question": "Băng thông mạng 100Mbps với tốc độ mạng khác nhau thế nào, sao phòng họp trực tuyến đông người là hình bị giật lag?",
+    "topic": "Dự phòng dịch vụ",
+    "question": "Bạn ơi, tại sao một máy chủ dừng mà cổng nhân sự vẫn hoạt động vậy?",
     "criteria": {
-      "requiredAnalogy": "Đường cao tốc nhiều làn xe bị ùn ứ vào giờ tan tầm",
+      "requiredAnalogy": "quầy thứ hai mở khi quầy đầu đóng",
       "bannedJargons": [
-        "Bandwidth",
-        "Latency",
-        "Ping",
-        "Packet loss",
-        "Throughput"
+        "failover"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế dự phòng dịch vụ bằng lời thường ngày. Liên hệ trực tiếp tình huống “một máy chủ dừng mà cổng nhân sự vẫn hoạt động”. Dùng hình ảnh quầy thứ hai mở khi quầy đầu đóng hoặc ví dụ tương đương. Nêu thêm một giới hạn của cách giải thích."
     },
-    "difficulty": "MEDIUM",
+    "difficulty": "HARD",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-14T04:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -4153,20 +3792,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_098",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Cân bằng tải (Load Balancer)",
-    "question": "Ngày trả lương hàng nghìn nhân viên cùng vào app chấm công làm server bị treo, Load Balancer giúp phân chia thế nào hả em?",
+    "topic": "Nút thắt xử lý",
+    "question": "Bạn ơi, tại sao thêm máy nhập liệu vẫn không làm nhanh bước duyệt của một người vậy?",
     "criteria": {
-      "requiredAnalogy": "Trưởng quầy lễ tân điều phối khách hàng sang các cửa phục vụ vắng vẻ",
+      "requiredAnalogy": "cửa hẹp trên đường rộng",
       "bannedJargons": [
-        "Load Balancer",
-        "Reverse Proxy",
-        "Round Robin",
-        "Throughput"
+        "bottleneck"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế nút thắt xử lý bằng lời thường ngày. Liên hệ trực tiếp tình huống “thêm máy nhập liệu vẫn không làm nhanh bước duyệt của một người”. Dùng hình ảnh cửa hẹp trên đường rộng hoặc ví dụ tương đương. Nêu thêm một giới hạn của cách giải thích."
     },
     "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-14T05:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
   },
@@ -4174,20 +3810,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_099",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Docker Container",
-    "question": "Mấy bạn IT bảo 'đóng gói ứng dụng vào container chạy đâu cũng được', container này có giống thùng carton đóng đồ văn phòng không?",
+    "topic": "Phân chia tải",
+    "question": "Bạn ơi, tại sao nhân viên cùng vào một địa chỉ mà được nhiều máy phục vụ vậy?",
     "criteria": {
-      "requiredAnalogy": "Căn phòng làm việc thu nhỏ có sẵn bàn ghế máy tính mang đi đâu cắm điện là chạy",
+      "requiredAnalogy": "chia khách sang nhiều quầy",
       "bannedJargons": [
-        "Docker",
-        "Image",
-        "Kernel",
-        "Ảo hóa cấp hệ điều hành",
-        "Cgroup"
+        "load balancing"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế phân chia tải bằng lời thường ngày. Liên hệ trực tiếp tình huống “nhân viên cùng vào một địa chỉ mà được nhiều máy phục vụ”. Dùng hình ảnh chia khách sang nhiều quầy hoặc ví dụ tương đương. Nêu thêm một giới hạn của cách giải thích."
     },
-    "difficulty": "EASY",
+    "difficulty": "HARD",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-14T06:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -4196,19 +3828,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "non_tech_100",
     "personaId": "non_tech",
     "personaName": "Chị Mai (Nhân sự)",
-    "topic": "Thử nghiệm A/B Testing",
-    "question": "Phòng Marketing bảo đang chạy A/B testing cho nút ứng tuyển việc làm, cách này hoạt động ra sao hả em?",
+    "topic": "Thử lại có giãn cách",
+    "question": "Bạn ơi, tại sao ứng dụng chờ lâu dần trước khi gửi lại yêu cầu lỗi vậy?",
     "criteria": {
-      "requiredAnalogy": "Thử bày hai mẫu áo khác nhau ở hai cửa hàng xem mẫu nào bán chạy hơn",
+      "requiredAnalogy": "đợi đám đông thưa rồi quay lại",
       "bannedJargons": [
-        "A/B Testing",
-        "Mẫu ngẫu nhiên",
-        "Độ tin cậy thống kê",
-        "Conversion rate"
+        "exponential backoff"
       ],
-      "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế thử lại có giãn cách bằng lời thường ngày. Liên hệ trực tiếp tình huống “ứng dụng chờ lâu dần trước khi gửi lại yêu cầu lỗi”. Dùng hình ảnh đợi đám đông thưa rồi quay lại hoặc ví dụ tương đương. Nêu thêm một giới hạn của cách giải thích."
     },
-    "difficulty": "MEDIUM",
+    "difficulty": "HARD",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-14T07:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -4589,18 +4218,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_019",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Nhà màng nông nghiệp",
-    "question": "Trồng dưa lưới trong cái mùng lưới kín mít cả sào đất, sao không có sâu bọ mà dưa vẫn thụ phấn ra trái được?",
+    "topic": "Đồng bộ",
+    "question": "Cháu ơi, sao bác thêm một luống rau trên điện thoại mà máy tính ở nhà cũng thấy vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Căn nhà kính bảo vệ cách ly khỏi muỗi rầy và thả đàn ong nuôi thụ phấn",
+      "requiredAnalogy": "hai cuốn sổ chép lại thay đổi",
       "bannedJargons": [
-        "Nhà màng công nghệ cao",
-        "Thụ phấn nhân tạo",
-        "Kiểm soát vi khí hậu"
+        "synchronization"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế đồng bộ bằng lời thường ngày. Liên hệ trực tiếp tình huống “bác thêm một luống rau trên điện thoại mà máy tính ở nhà cũng thấy”. Dùng hình ảnh hai cuốn sổ chép lại thay đổi hoặc ví dụ tương đương."
     },
-    "difficulty": "MEDIUM",
+    "difficulty": "EASY",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-10T22:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -4609,19 +4236,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_020",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Mã vạch QR truy xuất xoài cát",
-    "question": "Trái xoài cát Hòa Lộc dán con tem bé tí, người ta lấy máy soi vô là biết vườn bác Năm trồng, con tem đó ghi cái gì?",
+    "topic": "Bộ nhớ đệm",
+    "question": "Cháu ơi, sao bác mở lại bản đồ vườn nhanh hơn lần đầu vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Căn cước công dân gắn liền lai lịch của từng trái xoài",
+      "requiredAnalogy": "để đồ hay dùng ngay trên bàn",
       "bannedJargons": [
-        "Mã ma trận QR",
-        "Dữ liệu đám mây",
-        "Truy xuất nguồn gốc Blockchain"
+        "cache"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế bộ nhớ đệm bằng lời thường ngày. Liên hệ trực tiếp tình huống “bác mở lại bản đồ vườn nhanh hơn lần đầu”. Dùng hình ảnh để đồ hay dùng ngay trên bàn hoặc ví dụ tương đương."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "difficulty": "EASY",
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-10T23:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
   },
@@ -4629,17 +4254,14 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_021",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Máy cày tự lái",
-    "question": "Bác nghe nói bên nước ngoài máy cày chạy phăm phăm ngoài đồng không cần tài xế ngồi lái, làm sao nó không ủi sập bờ bao?",
+    "topic": "Nén dữ liệu",
+    "question": "Cháu ơi, sao ảnh chụp vườn gửi qua mạng nhẹ hơn ảnh gốc vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Đôi mắt trên trời cầm dây cương điều khiển máy cày theo luống",
+      "requiredAnalogy": "ghi ba lần đỏ thay cho đỏ đỏ đỏ",
       "bannedJargons": [
-        "GPS tự hành",
-        "Hệ thống lái tự động",
-        "Cảm biến LiDAR",
-        "Actuator"
+        "compression"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế nén dữ liệu bằng lời thường ngày. Liên hệ trực tiếp tình huống “ảnh chụp vườn gửi qua mạng nhẹ hơn ảnh gốc”. Dùng hình ảnh ghi ba lần đỏ thay cho đỏ đỏ đỏ hoặc ví dụ tương đương."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
@@ -4650,18 +4272,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_022",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Đèn LED trồng thanh long",
-    "question": "Ban đêm người ta thắp cả nghìn bóng đèn vàng ngoài vườn thanh long để làm chi, cây ngủ không được sao trổ bông?",
+    "topic": "Sao lưu",
+    "question": "Cháu ơi, sao bác cần giữ thêm một bản sổ thu hoạch ở nơi khác vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Đánh lừa cây ban đêm vẫn là ban ngày mùa hè để cây đua nhau trổ bông",
+      "requiredAnalogy": "bản sao cất ở tủ khác",
       "bannedJargons": [
-        "Quang chu kỳ",
-        "Sắc tố Phytochrome",
-        "Quang phổ ánh sáng"
+        "backup"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế sao lưu bằng lời thường ngày. Liên hệ trực tiếp tình huống “bác cần giữ thêm một bản sổ thu hoạch ở nơi khác”. Dùng hình ảnh bản sao cất ở tủ khác hoặc ví dụ tương đương."
     },
-    "difficulty": "MEDIUM",
+    "difficulty": "EASY",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-11T01:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -4670,19 +4290,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_023",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Vi sinh xử lý đáy ao tôm",
-    "question": "Đáy ao tôm đen sì bùn thối, tạt men vi sinh xuống mấy hôm nước trong veo trở lại, vi sinh nó làm chi dưới đáy?",
+    "topic": "Phân quyền",
+    "question": "Cháu ơi, sao người mua xem được giá mà không đổi được giá của bác vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Đội quân dọn rác tí hon ăn sạch thức ăn thừa và phân tôm",
+      "requiredAnalogy": "chìa khóa riêng từng phòng",
       "bannedJargons": [
-        "Chế phẩm sinh học probiotic",
-        "Vi khuẩn Bacillus",
-        "Phân giải hữu cơ"
+        "authorization"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế phân quyền bằng lời thường ngày. Liên hệ trực tiếp tình huống “người mua xem được giá mà không đổi được giá của bác”. Dùng hình ảnh chìa khóa riêng từng phòng hoặc ví dụ tương đương."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "difficulty": "EASY",
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-11T02:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
   },
@@ -4690,16 +4308,14 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_024",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Tủ sấy bơm nhiệt",
-    "question": "Sấy chuối sấy nhãn không cần phơi nắng mà chuối dẻo quẹo thơm lừng, cái máy sấy đó làm việc ra sao?",
+    "topic": "Lịch sử phiên bản",
+    "question": "Cháu ơi, sao bác tìm lại được giá cũ sau khi sửa bảng giá vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Chiếc máy hút hết hơi ẩm trong chuối rồi thổi luồng gió khô ấm gom lại",
+      "requiredAnalogy": "các bản nháp có đánh số",
       "bannedJargons": [
-        "Bơm nhiệt Heat Pump",
-        "Độ ẩm tương đối",
-        "Ngưng tụ tách ẩm"
+        "version control"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế lịch sử phiên bản bằng lời thường ngày. Liên hệ trực tiếp tình huống “bác tìm lại được giá cũ sau khi sửa bảng giá”. Dùng hình ảnh các bản nháp có đánh số hoặc ví dụ tương đương."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
@@ -4710,18 +4326,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_025",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Máy đo độ mặn của nước",
-    "question": "Bác Năm nhúng hai cái đầu kim vô nước sông là màn hình hiện số đo độ mặn, sao kim sắt lại biết nước mặn hay ngọt?",
+    "topic": "Hàng đợi",
+    "question": "Cháu ơi, sao bác gửi nhiều lệnh tưới mà máy xử lý lần lượt vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Nước mặn dẫn điện nhanh hơn nước ngọt giống như đường phẳng xe chạy mau",
+      "requiredAnalogy": "xếp hàng mua vé",
       "bannedJargons": [
-        "Độ dẫn điện EC",
-        "Ion Natri Clorua",
-        "Độ dẫn điện dung dịch"
+        "queue"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế hàng đợi bằng lời thường ngày. Liên hệ trực tiếp tình huống “bác gửi nhiều lệnh tưới mà máy xử lý lần lượt”. Dùng hình ảnh xếp hàng mua vé hoặc ví dụ tương đương."
     },
-    "difficulty": "MEDIUM",
+    "difficulty": "EASY",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-11T04:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -4730,20 +4344,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_026",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Giống lúa biến đổi gen",
-    "question": "Mấy nhà khoa học lai tạo giống lúa chịu mặn chịu phèn kiểu gì mà nước mặn vô rễ lúa không bị quéo đọt vậy cháu?",
+    "topic": "Xử lý song song",
+    "question": "Cháu ơi, sao nhiều máy cùng phân loại trái cây lại nhanh hơn một máy vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Cấy thêm lớp áo giáp chống muối vào hạt mầm",
+      "requiredAnalogy": "nhiều người cùng chia việc",
       "bannedJargons": [
-        "CRISPR",
-        "Biến đổi gen GMO",
-        "Chuỗi ADN",
-        "Đột biến gen"
+        "parallel processing"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế xử lý song song bằng lời thường ngày. Liên hệ trực tiếp tình huống “nhiều máy cùng phân loại trái cây lại nhanh hơn một máy”. Dùng hình ảnh nhiều người cùng chia việc hoặc ví dụ tương đương."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "difficulty": "EASY",
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-11T05:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
   },
@@ -4751,16 +4362,14 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_027",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Nhà màng nông nghiệp",
-    "question": "Trồng dưa lưới trong cái mùng lưới kín mít cả sào đất, sao không có sâu bọ mà dưa vẫn thụ phấn ra trái được?",
+    "topic": "Độ trễ",
+    "question": "Cháu ơi, sao bác bấm mở van từ xa mà vài giây sau van mới mở vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Căn nhà kính bảo vệ cách ly khỏi muỗi rầy và thả đàn ong nuôi thụ phấn",
+      "requiredAnalogy": "thời gian lá thư đi đường",
       "bannedJargons": [
-        "Nhà màng công nghệ cao",
-        "Thụ phấn nhân tạo",
-        "Kiểm soát vi khí hậu"
+        "latency"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế độ trễ bằng lời thường ngày. Liên hệ trực tiếp tình huống “bác bấm mở van từ xa mà vài giây sau van mới mở”. Dùng hình ảnh thời gian lá thư đi đường hoặc ví dụ tương đương."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
@@ -4771,18 +4380,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_028",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Mã vạch QR truy xuất xoài cát",
-    "question": "Trái xoài cát Hòa Lộc dán con tem bé tí, người ta lấy máy soi vô là biết vườn bác Năm trồng, con tem đó ghi cái gì?",
+    "topic": "Băng thông",
+    "question": "Cháu ơi, sao nhiều camera cùng gửi hình thì mạng ở trại chậm đi vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Căn cước công dân gắn liền lai lịch của từng trái xoài",
+      "requiredAnalogy": "đường có nhiều làn xe",
       "bannedJargons": [
-        "Mã ma trận QR",
-        "Dữ liệu đám mây",
-        "Truy xuất nguồn gốc Blockchain"
+        "bandwidth"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế băng thông bằng lời thường ngày. Liên hệ trực tiếp tình huống “nhiều camera cùng gửi hình thì mạng ở trại chậm đi”. Dùng hình ảnh đường có nhiều làn xe hoặc ví dụ tương đương."
     },
-    "difficulty": "MEDIUM",
+    "difficulty": "EASY",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-11T07:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -4791,20 +4398,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_029",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Máy cày tự lái",
-    "question": "Bác nghe nói bên nước ngoài máy cày chạy phăm phăm ngoài đồng không cần tài xế ngồi lái, làm sao nó không ủi sập bờ bao?",
+    "topic": "Chế độ ngoại tuyến",
+    "question": "Cháu ơi, sao bác ghi sản lượng ngoài đồng mất mạng mà tối mới gửi đi được vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Đôi mắt trên trời cầm dây cương điều khiển máy cày theo luống",
+      "requiredAnalogy": "ghi sổ trước rồi nộp sau",
       "bannedJargons": [
-        "GPS tự hành",
-        "Hệ thống lái tự động",
-        "Cảm biến LiDAR",
-        "Actuator"
+        "offline mode"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế chế độ ngoại tuyến bằng lời thường ngày. Liên hệ trực tiếp tình huống “bác ghi sản lượng ngoài đồng mất mạng mà tối mới gửi đi được”. Dùng hình ảnh ghi sổ trước rồi nộp sau hoặc ví dụ tương đương."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "difficulty": "EASY",
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-11T08:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
   },
@@ -4812,16 +4416,14 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_030",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Đèn LED trồng thanh long",
-    "question": "Ban đêm người ta thắp cả nghìn bóng đèn vàng ngoài vườn thanh long để làm chi, cây ngủ không được sao trổ bông?",
+    "topic": "Dấu thời gian",
+    "question": "Cháu ơi, sao máy biết lần cuối bác tưới cây là lúc nào vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Đánh lừa cây ban đêm vẫn là ban ngày mùa hè để cây đua nhau trổ bông",
+      "requiredAnalogy": "dấu ngày trên phong bì",
       "bannedJargons": [
-        "Quang chu kỳ",
-        "Sắc tố Phytochrome",
-        "Quang phổ ánh sáng"
+        "timestamp"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế dấu thời gian bằng lời thường ngày. Liên hệ trực tiếp tình huống “máy biết lần cuối bác tưới cây là lúc nào”. Dùng hình ảnh dấu ngày trên phong bì hoặc ví dụ tương đương."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
@@ -4832,18 +4434,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_031",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Vi sinh xử lý đáy ao tôm",
-    "question": "Đáy ao tôm đen sì bùn thối, tạt men vi sinh xuống mấy hôm nước trong veo trở lại, vi sinh nó làm chi dưới đáy?",
+    "topic": "Múi giờ",
+    "question": "Cháu ơi, sao khách ở xa thấy giờ hẹn khác giờ trên máy bác vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Đội quân dọn rác tí hon ăn sạch thức ăn thừa và phân tôm",
+      "requiredAnalogy": "hai đồng hồ chỉ cùng một thời điểm",
       "bannedJargons": [
-        "Chế phẩm sinh học probiotic",
-        "Vi khuẩn Bacillus",
-        "Phân giải hữu cơ"
+        "time zone"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế múi giờ bằng lời thường ngày. Liên hệ trực tiếp tình huống “khách ở xa thấy giờ hẹn khác giờ trên máy bác”. Dùng hình ảnh hai đồng hồ chỉ cùng một thời điểm hoặc ví dụ tương đương."
     },
-    "difficulty": "MEDIUM",
+    "difficulty": "EASY",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-11T10:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -4852,19 +4452,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_032",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Tủ sấy bơm nhiệt",
-    "question": "Sấy chuối sấy nhãn không cần phơi nắng mà chuối dẻo quẹo thơm lừng, cái máy sấy đó làm việc ra sao?",
+    "topic": "Lọc dữ liệu",
+    "question": "Cháu ơi, sao bác chỉ thấy lô xoài chín mà các lô khác không mất vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Chiếc máy hút hết hơi ẩm trong chuối rồi thổi luồng gió khô ấm gom lại",
+      "requiredAnalogy": "cái rây giữ đúng cỡ hạt",
       "bannedJargons": [
-        "Bơm nhiệt Heat Pump",
-        "Độ ẩm tương đối",
-        "Ngưng tụ tách ẩm"
+        "filtering"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế lọc dữ liệu bằng lời thường ngày. Liên hệ trực tiếp tình huống “bác chỉ thấy lô xoài chín mà các lô khác không mất”. Dùng hình ảnh cái rây giữ đúng cỡ hạt hoặc ví dụ tương đương."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "difficulty": "EASY",
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-11T11:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
   },
@@ -4872,16 +4470,14 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_033",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Máy đo độ mặn của nước",
-    "question": "Bác Năm nhúng hai cái đầu kim vô nước sông là màn hình hiện số đo độ mặn, sao kim sắt lại biết nước mặn hay ngọt?",
+    "topic": "Sắp xếp",
+    "question": "Cháu ơi, sao bác xếp theo cân nặng thì các sọt đổi chỗ trên màn hình vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Nước mặn dẫn điện nhanh hơn nước ngọt giống như đường phẳng xe chạy mau",
+      "requiredAnalogy": "xếp sách theo chiều cao",
       "bannedJargons": [
-        "Độ dẫn điện EC",
-        "Ion Natri Clorua",
-        "Độ dẫn điện dung dịch"
+        "sorting"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế sắp xếp bằng lời thường ngày. Liên hệ trực tiếp tình huống “bác xếp theo cân nặng thì các sọt đổi chỗ trên màn hình”. Dùng hình ảnh xếp sách theo chiều cao hoặc ví dụ tương đương."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
@@ -4892,19 +4488,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_034",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Giống lúa biến đổi gen",
-    "question": "Mấy nhà khoa học lai tạo giống lúa chịu mặn chịu phèn kiểu gì mà nước mặn vô rễ lúa không bị quéo đọt vậy cháu?",
+    "topic": "Tìm gần đúng",
+    "question": "Cháu ơi, sao bác gõ sai một chữ mà vẫn thấy tên giống lúa vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Cấy thêm lớp áo giáp chống muối vào hạt mầm",
+      "requiredAnalogy": "đoán chữ còn thiếu trong ô chữ",
       "bannedJargons": [
-        "CRISPR",
-        "Biến đổi gen GMO",
-        "Chuỗi ADN",
-        "Đột biến gen"
+        "fuzzy search"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế tìm gần đúng bằng lời thường ngày. Liên hệ trực tiếp tình huống “bác gõ sai một chữ mà vẫn thấy tên giống lúa”. Dùng hình ảnh đoán chữ còn thiếu trong ô chữ hoặc ví dụ tương đương."
     },
-    "difficulty": "MEDIUM",
+    "difficulty": "EASY",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-11T13:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -4913,19 +4506,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_035",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Nhà màng nông nghiệp",
-    "question": "Trồng dưa lưới trong cái mùng lưới kín mít cả sào đất, sao không có sâu bọ mà dưa vẫn thụ phấn ra trái được?",
+    "topic": "Chỉ mục",
+    "question": "Cháu ơi, sao máy tra mã lô nhanh hơn đọc từng dòng ghi chú vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Căn nhà kính bảo vệ cách ly khỏi muỗi rầy và thả đàn ong nuôi thụ phấn",
+      "requiredAnalogy": "mục lục cuối sách",
       "bannedJargons": [
-        "Nhà màng công nghệ cao",
-        "Thụ phấn nhân tạo",
-        "Kiểm soát vi khí hậu"
+        "indexing"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế chỉ mục bằng lời thường ngày. Liên hệ trực tiếp tình huống “máy tra mã lô nhanh hơn đọc từng dòng ghi chú”. Dùng hình ảnh mục lục cuối sách hoặc ví dụ tương đương."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "difficulty": "EASY",
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-11T14:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
   },
@@ -4933,16 +4524,14 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_036",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Mã vạch QR truy xuất xoài cát",
-    "question": "Trái xoài cát Hòa Lộc dán con tem bé tí, người ta lấy máy soi vô là biết vườn bác Năm trồng, con tem đó ghi cái gì?",
+    "topic": "Mã định danh",
+    "question": "Cháu ơi, sao hai lô cùng giống bưởi vẫn cần mã riêng vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Căn cước công dân gắn liền lai lịch của từng trái xoài",
+      "requiredAnalogy": "số báo danh",
       "bannedJargons": [
-        "Mã ma trận QR",
-        "Dữ liệu đám mây",
-        "Truy xuất nguồn gốc Blockchain"
+        "unique identifier"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế mã định danh bằng lời thường ngày. Liên hệ trực tiếp tình huống “hai lô cùng giống bưởi vẫn cần mã riêng”. Dùng hình ảnh số báo danh hoặc ví dụ tương đương."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
@@ -4953,19 +4542,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_037",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Máy cày tự lái",
-    "question": "Bác nghe nói bên nước ngoài máy cày chạy phăm phăm ngoài đồng không cần tài xế ngồi lái, làm sao nó không ủi sập bờ bao?",
+    "topic": "Loại bản trùng",
+    "question": "Cháu ơi, sao bác quét cùng một phiếu hai lần mà kho chỉ cộng một lần vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Đôi mắt trên trời cầm dây cương điều khiển máy cày theo luống",
+      "requiredAnalogy": "kiểm lại số vé trước khi đếm",
       "bannedJargons": [
-        "GPS tự hành",
-        "Hệ thống lái tự động",
-        "Cảm biến LiDAR",
-        "Actuator"
+        "deduplication"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế loại bản trùng bằng lời thường ngày. Liên hệ trực tiếp tình huống “bác quét cùng một phiếu hai lần mà kho chỉ cộng một lần”. Dùng hình ảnh kiểm lại số vé trước khi đếm hoặc ví dụ tương đương."
     },
-    "difficulty": "MEDIUM",
+    "difficulty": "EASY",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-11T16:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -4974,19 +4560,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_038",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Đèn LED trồng thanh long",
-    "question": "Ban đêm người ta thắp cả nghìn bóng đèn vàng ngoài vườn thanh long để làm chi, cây ngủ không được sao trổ bông?",
+    "topic": "Trường bắt buộc",
+    "question": "Cháu ơi, sao bác chưa ghi số cân thì máy không lưu phiếu vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Đánh lừa cây ban đêm vẫn là ban ngày mùa hè để cây đua nhau trổ bông",
+      "requiredAnalogy": "phiếu thiếu ô ký tên",
       "bannedJargons": [
-        "Quang chu kỳ",
-        "Sắc tố Phytochrome",
-        "Quang phổ ánh sáng"
+        "mandatory field"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế trường bắt buộc bằng lời thường ngày. Liên hệ trực tiếp tình huống “bác chưa ghi số cân thì máy không lưu phiếu”. Dùng hình ảnh phiếu thiếu ô ký tên hoặc ví dụ tương đương."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "difficulty": "EASY",
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-11T17:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
   },
@@ -4994,16 +4578,14 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_039",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Vi sinh xử lý đáy ao tôm",
-    "question": "Đáy ao tôm đen sì bùn thối, tạt men vi sinh xuống mấy hôm nước trong veo trở lại, vi sinh nó làm chi dưới đáy?",
+    "topic": "Giá trị mặc định",
+    "question": "Cháu ơi, sao máy tự chọn đơn vị cân dù bác chưa chọn vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Đội quân dọn rác tí hon ăn sạch thức ăn thừa và phân tôm",
+      "requiredAnalogy": "ô được điền sẵn bằng bút chì",
       "bannedJargons": [
-        "Chế phẩm sinh học probiotic",
-        "Vi khuẩn Bacillus",
-        "Phân giải hữu cơ"
+        "default value"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế giá trị mặc định bằng lời thường ngày. Liên hệ trực tiếp tình huống “máy tự chọn đơn vị cân dù bác chưa chọn”. Dùng hình ảnh ô được điền sẵn bằng bút chì hoặc ví dụ tương đương."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
@@ -5014,18 +4596,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_040",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Tủ sấy bơm nhiệt",
-    "question": "Sấy chuối sấy nhãn không cần phơi nắng mà chuối dẻo quẹo thơm lừng, cái máy sấy đó làm việc ra sao?",
+    "topic": "Tự động hoàn thành",
+    "question": "Cháu ơi, sao bác gõ hai chữ mà máy gợi ý tên phân bón từng mua vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Chiếc máy hút hết hơi ẩm trong chuối rồi thổi luồng gió khô ấm gom lại",
+      "requiredAnalogy": "đoán phần cuối câu quen thuộc",
       "bannedJargons": [
-        "Bơm nhiệt Heat Pump",
-        "Độ ẩm tương đối",
-        "Ngưng tụ tách ẩm"
+        "autocomplete"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế tự động hoàn thành bằng lời thường ngày. Liên hệ trực tiếp tình huống “bác gõ hai chữ mà máy gợi ý tên phân bón từng mua”. Dùng hình ảnh đoán phần cuối câu quen thuộc hoặc ví dụ tương đương."
     },
-    "difficulty": "MEDIUM",
+    "difficulty": "EASY",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-11T19:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -5034,19 +4614,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_041",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Máy đo độ mặn của nước",
-    "question": "Bác Năm nhúng hai cái đầu kim vô nước sông là màn hình hiện số đo độ mặn, sao kim sắt lại biết nước mặn hay ngọt?",
+    "topic": "Nhận dạng chữ",
+    "question": "Cháu ơi, sao bác chụp hóa đơn mà máy đọc ra số tiền vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Nước mặn dẫn điện nhanh hơn nước ngọt giống như đường phẳng xe chạy mau",
+      "requiredAnalogy": "đọc rồi chép lại chữ trên ảnh",
       "bannedJargons": [
-        "Độ dẫn điện EC",
-        "Ion Natri Clorua",
-        "Độ dẫn điện dung dịch"
+        "OCR"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế nhận dạng chữ bằng lời thường ngày. Liên hệ trực tiếp tình huống “bác chụp hóa đơn mà máy đọc ra số tiền”. Dùng hình ảnh đọc rồi chép lại chữ trên ảnh hoặc ví dụ tương đương."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "difficulty": "EASY",
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-11T20:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
   },
@@ -5054,17 +4632,14 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_042",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Giống lúa biến đổi gen",
-    "question": "Mấy nhà khoa học lai tạo giống lúa chịu mặn chịu phèn kiểu gì mà nước mặn vô rễ lúa không bị quéo đọt vậy cháu?",
+    "topic": "Nhận dạng giọng nói",
+    "question": "Cháu ơi, sao bác đọc tên giống cây mà điện thoại tự ghi lại vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Cấy thêm lớp áo giáp chống muối vào hạt mầm",
+      "requiredAnalogy": "nghe rồi ghi lời đọc",
       "bannedJargons": [
-        "CRISPR",
-        "Biến đổi gen GMO",
-        "Chuỗi ADN",
-        "Đột biến gen"
+        "speech recognition"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế nhận dạng giọng nói bằng lời thường ngày. Liên hệ trực tiếp tình huống “bác đọc tên giống cây mà điện thoại tự ghi lại”. Dùng hình ảnh nghe rồi ghi lời đọc hoặc ví dụ tương đương."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
@@ -5075,18 +4650,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_043",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Nhà màng nông nghiệp",
-    "question": "Trồng dưa lưới trong cái mùng lưới kín mít cả sào đất, sao không có sâu bọ mà dưa vẫn thụ phấn ra trái được?",
+    "topic": "Tổng hợp giọng nói",
+    "question": "Cháu ơi, sao máy đọc được dự báo bằng giọng nói cho bác nghe vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Căn nhà kính bảo vệ cách ly khỏi muỗi rầy và thả đàn ong nuôi thụ phấn",
+      "requiredAnalogy": "ghép lời từ âm đọc",
       "bannedJargons": [
-        "Nhà màng công nghệ cao",
-        "Thụ phấn nhân tạo",
-        "Kiểm soát vi khí hậu"
+        "text to speech"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế tổng hợp giọng nói bằng lời thường ngày. Liên hệ trực tiếp tình huống “máy đọc được dự báo bằng giọng nói cho bác nghe”. Dùng hình ảnh ghép lời từ âm đọc hoặc ví dụ tương đương."
     },
-    "difficulty": "MEDIUM",
+    "difficulty": "EASY",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-11T22:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -5095,19 +4668,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_044",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Mã vạch QR truy xuất xoài cát",
-    "question": "Trái xoài cát Hòa Lộc dán con tem bé tí, người ta lấy máy soi vô là biết vườn bác Năm trồng, con tem đó ghi cái gì?",
+    "topic": "Điểm ảnh",
+    "question": "Cháu ơi, sao bác phóng to ảnh sâu trên lá lại thấy hình vuông nhỏ vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Căn cước công dân gắn liền lai lịch của từng trái xoài",
+      "requiredAnalogy": "tranh ghép ô vuông",
       "bannedJargons": [
-        "Mã ma trận QR",
-        "Dữ liệu đám mây",
-        "Truy xuất nguồn gốc Blockchain"
+        "pixel"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế điểm ảnh bằng lời thường ngày. Liên hệ trực tiếp tình huống “bác phóng to ảnh sâu trên lá lại thấy hình vuông nhỏ”. Dùng hình ảnh tranh ghép ô vuông hoặc ví dụ tương đương."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "difficulty": "EASY",
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-11T23:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
   },
@@ -5115,17 +4686,14 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_045",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Máy cày tự lái",
-    "question": "Bác nghe nói bên nước ngoài máy cày chạy phăm phăm ngoài đồng không cần tài xế ngồi lái, làm sao nó không ủi sập bờ bao?",
+    "topic": "Độ phân giải",
+    "question": "Cháu ơi, sao hai camera cùng nhìn ruộng mà chỉ một cái thấy rõ từng lá vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Đôi mắt trên trời cầm dây cương điều khiển máy cày theo luống",
+      "requiredAnalogy": "lưới ô nhỏ giữ nhiều chi tiết",
       "bannedJargons": [
-        "GPS tự hành",
-        "Hệ thống lái tự động",
-        "Cảm biến LiDAR",
-        "Actuator"
+        "resolution"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế độ phân giải bằng lời thường ngày. Liên hệ trực tiếp tình huống “hai camera cùng nhìn ruộng mà chỉ một cái thấy rõ từng lá”. Dùng hình ảnh lưới ô nhỏ giữ nhiều chi tiết hoặc ví dụ tương đương."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
@@ -5136,18 +4704,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_046",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Đèn LED trồng thanh long",
-    "question": "Ban đêm người ta thắp cả nghìn bóng đèn vàng ngoài vườn thanh long để làm chi, cây ngủ không được sao trổ bông?",
+    "topic": "Cắt ảnh",
+    "question": "Cháu ơi, sao bác đưa ảnh ruộng lên khung vuông thì hai bên bị mất vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Đánh lừa cây ban đêm vẫn là ban ngày mùa hè để cây đua nhau trổ bông",
+      "requiredAnalogy": "khung giấy che mép tranh",
       "bannedJargons": [
-        "Quang chu kỳ",
-        "Sắc tố Phytochrome",
-        "Quang phổ ánh sáng"
+        "cropping"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế cắt ảnh bằng lời thường ngày. Liên hệ trực tiếp tình huống “bác đưa ảnh ruộng lên khung vuông thì hai bên bị mất”. Dùng hình ảnh khung giấy che mép tranh hoặc ví dụ tương đương."
     },
-    "difficulty": "MEDIUM",
+    "difficulty": "EASY",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-12T01:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -5156,19 +4722,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_047",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Vi sinh xử lý đáy ao tôm",
-    "question": "Đáy ao tôm đen sì bùn thối, tạt men vi sinh xuống mấy hôm nước trong veo trở lại, vi sinh nó làm chi dưới đáy?",
+    "topic": "Phát trực tuyến",
+    "question": "Cháu ơi, sao bác xem được buổi hướng dẫn khi người ta vẫn đang quay vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Đội quân dọn rác tí hon ăn sạch thức ăn thừa và phân tôm",
+      "requiredAnalogy": "vừa rót nước vừa dùng",
       "bannedJargons": [
-        "Chế phẩm sinh học probiotic",
-        "Vi khuẩn Bacillus",
-        "Phân giải hữu cơ"
+        "streaming"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế phát trực tuyến bằng lời thường ngày. Liên hệ trực tiếp tình huống “bác xem được buổi hướng dẫn khi người ta vẫn đang quay”. Dùng hình ảnh vừa rót nước vừa dùng hoặc ví dụ tương đương."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "difficulty": "MEDIUM",
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-12T02:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
   },
@@ -5176,18 +4740,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_048",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Tủ sấy bơm nhiệt",
-    "question": "Sấy chuối sấy nhãn không cần phơi nắng mà chuối dẻo quẹo thơm lừng, cái máy sấy đó làm việc ra sao?",
+    "topic": "Vùng đệm video",
+    "question": "Cháu ơi, sao mạng chập chờn mà đoạn phim của bác vẫn chạy một lúc vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Chiếc máy hút hết hơi ẩm trong chuối rồi thổi luồng gió khô ấm gom lại",
+      "requiredAnalogy": "bể chứa nước dùng lúc yếu dòng",
       "bannedJargons": [
-        "Bơm nhiệt Heat Pump",
-        "Độ ẩm tương đối",
-        "Ngưng tụ tách ẩm"
+        "buffering"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế vùng đệm video bằng lời thường ngày. Liên hệ trực tiếp tình huống “mạng chập chờn mà đoạn phim của bác vẫn chạy một lúc”. Dùng hình ảnh bể chứa nước dùng lúc yếu dòng hoặc ví dụ tương đương."
     },
-    "difficulty": "EASY",
+    "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-12T03:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -5196,16 +4758,14 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_049",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Máy đo độ mặn của nước",
-    "question": "Bác Năm nhúng hai cái đầu kim vô nước sông là màn hình hiện số đo độ mặn, sao kim sắt lại biết nước mặn hay ngọt?",
+    "topic": "Khử tiếng ồn",
+    "question": "Cháu ơi, sao cháu nghe bác nói mà ít nghe tiếng máy bơm bên cạnh vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Nước mặn dẫn điện nhanh hơn nước ngọt giống như đường phẳng xe chạy mau",
+      "requiredAnalogy": "tách tiếng người khỏi tiếng nền",
       "bannedJargons": [
-        "Độ dẫn điện EC",
-        "Ion Natri Clorua",
-        "Độ dẫn điện dung dịch"
+        "noise cancellation"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế khử tiếng ồn bằng lời thường ngày. Liên hệ trực tiếp tình huống “cháu nghe bác nói mà ít nghe tiếng máy bơm bên cạnh”. Dùng hình ảnh tách tiếng người khỏi tiếng nền hoặc ví dụ tương đương."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
@@ -5216,20 +4776,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_050",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Giống lúa biến đổi gen",
-    "question": "Mấy nhà khoa học lai tạo giống lúa chịu mặn chịu phèn kiểu gì mà nước mặn vô rễ lúa không bị quéo đọt vậy cháu?",
+    "topic": "Phản hồi âm thanh",
+    "question": "Cháu ơi, sao bác để điện thoại gần loa lúc gọi thì nghe tiếng mình lặp lại vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Cấy thêm lớp áo giáp chống muối vào hạt mầm",
+      "requiredAnalogy": "tiếng loa quay lại micro",
       "bannedJargons": [
-        "CRISPR",
-        "Biến đổi gen GMO",
-        "Chuỗi ADN",
-        "Đột biến gen"
+        "audio feedback"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế phản hồi âm thanh bằng lời thường ngày. Liên hệ trực tiếp tình huống “bác để điện thoại gần loa lúc gọi thì nghe tiếng mình lặp lại”. Dùng hình ảnh tiếng loa quay lại micro hoặc ví dụ tương đương."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "difficulty": "MEDIUM",
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-12T05:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
   },
@@ -5237,18 +4794,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_051",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Nhà màng nông nghiệp",
-    "question": "Trồng dưa lưới trong cái mùng lưới kín mít cả sào đất, sao không có sâu bọ mà dưa vẫn thụ phấn ra trái được?",
+    "topic": "Cảm biến ánh sáng",
+    "question": "Cháu ơi, sao đèn ngoài vườn tự bật khi trời tối vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Căn nhà kính bảo vệ cách ly khỏi muỗi rầy và thả đàn ong nuôi thụ phấn",
+      "requiredAnalogy": "đèn tự điều chỉnh theo trời sáng tối",
       "bannedJargons": [
-        "Nhà màng công nghệ cao",
-        "Thụ phấn nhân tạo",
-        "Kiểm soát vi khí hậu"
+        "ambient light sensor"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế cảm biến ánh sáng bằng lời thường ngày. Liên hệ trực tiếp tình huống “đèn ngoài vườn tự bật khi trời tối”. Dùng hình ảnh đèn tự điều chỉnh theo trời sáng tối hoặc ví dụ tương đương."
     },
-    "difficulty": "EASY",
+    "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-12T06:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -5257,16 +4812,14 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_052",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Mã vạch QR truy xuất xoài cát",
-    "question": "Trái xoài cát Hòa Lộc dán con tem bé tí, người ta lấy máy soi vô là biết vườn bác Năm trồng, con tem đó ghi cái gì?",
+    "topic": "Cảm biến chuyển động",
+    "question": "Cháu ơi, sao camera ở kho tự ghi khi có người đi qua vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Căn cước công dân gắn liền lai lịch của từng trái xoài",
+      "requiredAnalogy": "chuông cửa báo khi có người tới",
       "bannedJargons": [
-        "Mã ma trận QR",
-        "Dữ liệu đám mây",
-        "Truy xuất nguồn gốc Blockchain"
+        "motion sensor"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế cảm biến chuyển động bằng lời thường ngày. Liên hệ trực tiếp tình huống “camera ở kho tự ghi khi có người đi qua”. Dùng hình ảnh chuông cửa báo khi có người tới hoặc ví dụ tương đương."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
@@ -5277,20 +4830,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_053",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Máy cày tự lái",
-    "question": "Bác nghe nói bên nước ngoài máy cày chạy phăm phăm ngoài đồng không cần tài xế ngồi lái, làm sao nó không ủi sập bờ bao?",
+    "topic": "Định hướng màn hình",
+    "question": "Cháu ơi, sao bác nghiêng máy thì ảnh đồng ruộng tự xoay vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Đôi mắt trên trời cầm dây cương điều khiển máy cày theo luống",
+      "requiredAnalogy": "quả dọi chỉ hướng xuống",
       "bannedJargons": [
-        "GPS tự hành",
-        "Hệ thống lái tự động",
-        "Cảm biến LiDAR",
-        "Actuator"
+        "accelerometer"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế định hướng màn hình bằng lời thường ngày. Liên hệ trực tiếp tình huống “bác nghiêng máy thì ảnh đồng ruộng tự xoay”. Dùng hình ảnh quả dọi chỉ hướng xuống hoặc ví dụ tương đương."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "difficulty": "MEDIUM",
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-12T08:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
   },
@@ -5298,18 +4848,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_054",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Đèn LED trồng thanh long",
-    "question": "Ban đêm người ta thắp cả nghìn bóng đèn vàng ngoài vườn thanh long để làm chi, cây ngủ không được sao trổ bông?",
+    "topic": "Định vị trong nhà",
+    "question": "Cháu ơi, sao bác đứng trong nhà kho thì chấm vị trí hay nhảy vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Đánh lừa cây ban đêm vẫn là ban ngày mùa hè để cây đua nhau trổ bông",
+      "requiredAnalogy": "tín hiệu bị mái che chắn",
       "bannedJargons": [
-        "Quang chu kỳ",
-        "Sắc tố Phytochrome",
-        "Quang phổ ánh sáng"
+        "indoor positioning"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế định vị trong nhà bằng lời thường ngày. Liên hệ trực tiếp tình huống “bác đứng trong nhà kho thì chấm vị trí hay nhảy”. Dùng hình ảnh tín hiệu bị mái che chắn hoặc ví dụ tương đương."
     },
-    "difficulty": "EASY",
+    "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-12T09:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -5318,16 +4866,14 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_055",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Vi sinh xử lý đáy ao tôm",
-    "question": "Đáy ao tôm đen sì bùn thối, tạt men vi sinh xuống mấy hôm nước trong veo trở lại, vi sinh nó làm chi dưới đáy?",
+    "topic": "Ước lượng thời gian đến",
+    "question": "Cháu ơi, sao xe chở trái cây đi cùng đường mà giờ đến dự kiến thay đổi vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Đội quân dọn rác tí hon ăn sạch thức ăn thừa và phân tôm",
+      "requiredAnalogy": "quãng đường chia cho tốc độ dự kiến",
       "bannedJargons": [
-        "Chế phẩm sinh học probiotic",
-        "Vi khuẩn Bacillus",
-        "Phân giải hữu cơ"
+        "estimated time of arrival"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế ước lượng thời gian đến bằng lời thường ngày. Liên hệ trực tiếp tình huống “xe chở trái cây đi cùng đường mà giờ đến dự kiến thay đổi”. Dùng hình ảnh quãng đường chia cho tốc độ dự kiến hoặc ví dụ tương đương."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
@@ -5338,19 +4884,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_056",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Tủ sấy bơm nhiệt",
-    "question": "Sấy chuối sấy nhãn không cần phơi nắng mà chuối dẻo quẹo thơm lừng, cái máy sấy đó làm việc ra sao?",
+    "topic": "Đổi tuyến đường",
+    "question": "Cháu ơi, sao xe chở rau được chỉ đi đường vòng khi cầu bị chặn vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Chiếc máy hút hết hơi ẩm trong chuối rồi thổi luồng gió khô ấm gom lại",
+      "requiredAnalogy": "chọn lối vòng tránh chỗ đông",
       "bannedJargons": [
-        "Bơm nhiệt Heat Pump",
-        "Độ ẩm tương đối",
-        "Ngưng tụ tách ẩm"
+        "routing"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế đổi tuyến đường bằng lời thường ngày. Liên hệ trực tiếp tình huống “xe chở rau được chỉ đi đường vòng khi cầu bị chặn”. Dùng hình ảnh chọn lối vòng tránh chỗ đông hoặc ví dụ tương đương."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "difficulty": "MEDIUM",
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-12T11:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
   },
@@ -5358,18 +4902,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_057",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Máy đo độ mặn của nước",
-    "question": "Bác Năm nhúng hai cái đầu kim vô nước sông là màn hình hiện số đo độ mặn, sao kim sắt lại biết nước mặn hay ngọt?",
+    "topic": "Pin và mức tiêu thụ",
+    "question": "Cháu ơi, sao camera dùng pin nhanh hết hơn khi quay liên tục vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Nước mặn dẫn điện nhanh hơn nước ngọt giống như đường phẳng xe chạy mau",
+      "requiredAnalogy": "bình nước có nhiều vòi đang mở",
       "bannedJargons": [
-        "Độ dẫn điện EC",
-        "Ion Natri Clorua",
-        "Độ dẫn điện dung dịch"
+        "power consumption"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế pin và mức tiêu thụ bằng lời thường ngày. Liên hệ trực tiếp tình huống “camera dùng pin nhanh hết hơn khi quay liên tục”. Dùng hình ảnh bình nước có nhiều vòi đang mở hoặc ví dụ tương đương."
     },
-    "difficulty": "EASY",
+    "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-12T12:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -5378,17 +4920,14 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_058",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Giống lúa biến đổi gen",
-    "question": "Mấy nhà khoa học lai tạo giống lúa chịu mặn chịu phèn kiểu gì mà nước mặn vô rễ lúa không bị quéo đọt vậy cháu?",
+    "topic": "Chế độ tiết kiệm pin",
+    "question": "Cháu ơi, sao máy bác bật tiết kiệm pin thì bản đồ ít cập nhật hơn vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Cấy thêm lớp áo giáp chống muối vào hạt mầm",
+      "requiredAnalogy": "tắt bớt đèn phòng trống",
       "bannedJargons": [
-        "CRISPR",
-        "Biến đổi gen GMO",
-        "Chuỗi ADN",
-        "Đột biến gen"
+        "power saving mode"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế chế độ tiết kiệm pin bằng lời thường ngày. Liên hệ trực tiếp tình huống “máy bác bật tiết kiệm pin thì bản đồ ít cập nhật hơn”. Dùng hình ảnh tắt bớt đèn phòng trống hoặc ví dụ tương đương."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
@@ -5399,19 +4938,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_059",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Nhà màng nông nghiệp",
-    "question": "Trồng dưa lưới trong cái mùng lưới kín mít cả sào đất, sao không có sâu bọ mà dưa vẫn thụ phấn ra trái được?",
+    "topic": "Ghép nối thiết bị",
+    "question": "Cháu ơi, sao loa ở vườn tự nối lại đúng điện thoại của bác vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Căn nhà kính bảo vệ cách ly khỏi muỗi rầy và thả đàn ong nuôi thụ phấn",
+      "requiredAnalogy": "hai người nhận đúng tên nhau",
       "bannedJargons": [
-        "Nhà màng công nghệ cao",
-        "Thụ phấn nhân tạo",
-        "Kiểm soát vi khí hậu"
+        "pairing"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế ghép nối thiết bị bằng lời thường ngày. Liên hệ trực tiếp tình huống “loa ở vườn tự nối lại đúng điện thoại của bác”. Dùng hình ảnh hai người nhận đúng tên nhau hoặc ví dụ tương đương."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "difficulty": "MEDIUM",
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-12T14:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
   },
@@ -5419,18 +4956,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_060",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Mã vạch QR truy xuất xoài cát",
-    "question": "Trái xoài cát Hòa Lộc dán con tem bé tí, người ta lấy máy soi vô là biết vườn bác Năm trồng, con tem đó ghi cái gì?",
+    "topic": "Giới hạn khoảng cách kết nối",
+    "question": "Cháu ơi, sao bác mang loa ra xa điện thoại thì nhạc hay ngắt vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Căn cước công dân gắn liền lai lịch của từng trái xoài",
+      "requiredAnalogy": "tiếng gọi nhỏ dần khi đi xa",
       "bannedJargons": [
-        "Mã ma trận QR",
-        "Dữ liệu đám mây",
-        "Truy xuất nguồn gốc Blockchain"
+        "signal attenuation"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế giới hạn khoảng cách kết nối bằng lời thường ngày. Liên hệ trực tiếp tình huống “bác mang loa ra xa điện thoại thì nhạc hay ngắt”. Dùng hình ảnh tiếng gọi nhỏ dần khi đi xa hoặc ví dụ tương đương."
     },
-    "difficulty": "EASY",
+    "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-12T15:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -5439,17 +4974,14 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_061",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Máy cày tự lái",
-    "question": "Bác nghe nói bên nước ngoài máy cày chạy phăm phăm ngoài đồng không cần tài xế ngồi lái, làm sao nó không ủi sập bờ bao?",
+    "topic": "Phân trang",
+    "question": "Cháu ơi, sao bác phải bấm xem tiếp mới thấy lô cũ vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Đôi mắt trên trời cầm dây cương điều khiển máy cày theo luống",
+      "requiredAnalogy": "chia tập hồ sơ thành từng xấp",
       "bannedJargons": [
-        "GPS tự hành",
-        "Hệ thống lái tự động",
-        "Cảm biến LiDAR",
-        "Actuator"
+        "pagination"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế phân trang bằng lời thường ngày. Liên hệ trực tiếp tình huống “bác phải bấm xem tiếp mới thấy lô cũ”. Dùng hình ảnh chia tập hồ sơ thành từng xấp hoặc ví dụ tương đương."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
@@ -5460,19 +4992,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_062",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Đèn LED trồng thanh long",
-    "question": "Ban đêm người ta thắp cả nghìn bóng đèn vàng ngoài vườn thanh long để làm chi, cây ngủ không được sao trổ bông?",
+    "topic": "Tải theo nhu cầu",
+    "question": "Cháu ơi, sao bác kéo bản đồ tới đâu thì ảnh ruộng hiện thêm tới đó vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Đánh lừa cây ban đêm vẫn là ban ngày mùa hè để cây đua nhau trổ bông",
+      "requiredAnalogy": "lấy đúng ngăn hồ sơ đang dùng",
       "bannedJargons": [
-        "Quang chu kỳ",
-        "Sắc tố Phytochrome",
-        "Quang phổ ánh sáng"
+        "lazy loading"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế tải theo nhu cầu bằng lời thường ngày. Liên hệ trực tiếp tình huống “bác kéo bản đồ tới đâu thì ảnh ruộng hiện thêm tới đó”. Dùng hình ảnh lấy đúng ngăn hồ sơ đang dùng hoặc ví dụ tương đương."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "difficulty": "MEDIUM",
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-12T17:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
   },
@@ -5480,18 +5010,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_063",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Vi sinh xử lý đáy ao tôm",
-    "question": "Đáy ao tôm đen sì bùn thối, tạt men vi sinh xuống mấy hôm nước trong veo trở lại, vi sinh nó làm chi dưới đáy?",
+    "topic": "Thông báo đẩy",
+    "question": "Cháu ơi, sao bác đóng ứng dụng vẫn nhận được cảnh báo kho vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Đội quân dọn rác tí hon ăn sạch thức ăn thừa và phân tôm",
+      "requiredAnalogy": "người đưa tin chủ động gõ cửa",
       "bannedJargons": [
-        "Chế phẩm sinh học probiotic",
-        "Vi khuẩn Bacillus",
-        "Phân giải hữu cơ"
+        "push notification"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế thông báo đẩy bằng lời thường ngày. Liên hệ trực tiếp tình huống “bác đóng ứng dụng vẫn nhận được cảnh báo kho”. Dùng hình ảnh người đưa tin chủ động gõ cửa hoặc ví dụ tương đương."
     },
-    "difficulty": "EASY",
+    "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-12T18:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -5500,16 +5028,14 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_064",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Tủ sấy bơm nhiệt",
-    "question": "Sấy chuối sấy nhãn không cần phơi nắng mà chuối dẻo quẹo thơm lừng, cái máy sấy đó làm việc ra sao?",
+    "topic": "Thăm dò định kỳ",
+    "question": "Cháu ơi, sao máy bác cập nhật độ ẩm theo từng khoảng đều nhau vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Chiếc máy hút hết hơi ẩm trong chuối rồi thổi luồng gió khô ấm gom lại",
+      "requiredAnalogy": "cứ năm phút ra xem hộp thư",
       "bannedJargons": [
-        "Bơm nhiệt Heat Pump",
-        "Độ ẩm tương đối",
-        "Ngưng tụ tách ẩm"
+        "polling"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế thăm dò định kỳ bằng lời thường ngày. Liên hệ trực tiếp tình huống “máy bác cập nhật độ ẩm theo từng khoảng đều nhau”. Dùng hình ảnh cứ năm phút ra xem hộp thư hoặc ví dụ tương đương."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
@@ -5520,19 +5046,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_065",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Máy đo độ mặn của nước",
-    "question": "Bác Năm nhúng hai cái đầu kim vô nước sông là màn hình hiện số đo độ mặn, sao kim sắt lại biết nước mặn hay ngọt?",
+    "topic": "Lập lịch tự động",
+    "question": "Cháu ơi, sao hệ thống tự bật tưới theo giờ bác đã chọn vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Nước mặn dẫn điện nhanh hơn nước ngọt giống như đường phẳng xe chạy mau",
+      "requiredAnalogy": "đồng hồ báo thức có việc đi kèm",
       "bannedJargons": [
-        "Độ dẫn điện EC",
-        "Ion Natri Clorua",
-        "Độ dẫn điện dung dịch"
+        "scheduler"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế lập lịch tự động bằng lời thường ngày. Liên hệ trực tiếp tình huống “hệ thống tự bật tưới theo giờ bác đã chọn”. Dùng hình ảnh đồng hồ báo thức có việc đi kèm hoặc ví dụ tương đương."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "difficulty": "MEDIUM",
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-12T20:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
   },
@@ -5540,19 +5064,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_066",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Giống lúa biến đổi gen",
-    "question": "Mấy nhà khoa học lai tạo giống lúa chịu mặn chịu phèn kiểu gì mà nước mặn vô rễ lúa không bị quéo đọt vậy cháu?",
+    "topic": "Điều kiện kích hoạt",
+    "question": "Cháu ơi, sao bác chỉ nhận tin khi bể nước xuống dưới một vạch vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Cấy thêm lớp áo giáp chống muối vào hạt mầm",
+      "requiredAnalogy": "chuông reo khi nước chạm vạch",
       "bannedJargons": [
-        "CRISPR",
-        "Biến đổi gen GMO",
-        "Chuỗi ADN",
-        "Đột biến gen"
+        "trigger"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế điều kiện kích hoạt bằng lời thường ngày. Liên hệ trực tiếp tình huống “bác chỉ nhận tin khi bể nước xuống dưới một vạch”. Dùng hình ảnh chuông reo khi nước chạm vạch hoặc ví dụ tương đương."
     },
-    "difficulty": "EASY",
+    "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-12T21:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -5561,16 +5082,14 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_067",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Nhà màng nông nghiệp",
-    "question": "Trồng dưa lưới trong cái mùng lưới kín mít cả sào đất, sao không có sâu bọ mà dưa vẫn thụ phấn ra trái được?",
+    "topic": "Tổng hợp theo nhóm",
+    "question": "Cháu ơi, sao bác tính được sản lượng từng vườn từ một sổ chung vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Căn nhà kính bảo vệ cách ly khỏi muỗi rầy và thả đàn ong nuôi thụ phấn",
+      "requiredAnalogy": "chia hàng vào rổ rồi đếm",
       "bannedJargons": [
-        "Nhà màng công nghệ cao",
-        "Thụ phấn nhân tạo",
-        "Kiểm soát vi khí hậu"
+        "group by"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế tổng hợp theo nhóm bằng lời thường ngày. Liên hệ trực tiếp tình huống “bác tính được sản lượng từng vườn từ một sổ chung”. Dùng hình ảnh chia hàng vào rổ rồi đếm hoặc ví dụ tương đương."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
@@ -5581,19 +5100,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_068",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Mã vạch QR truy xuất xoài cát",
-    "question": "Trái xoài cát Hòa Lộc dán con tem bé tí, người ta lấy máy soi vô là biết vườn bác Năm trồng, con tem đó ghi cái gì?",
+    "topic": "Trung bình có trọng số",
+    "question": "Cháu ơi, sao giá bán bình quân hai lô không thể luôn lấy hai đơn giá cộng lại chia đôi vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Căn cước công dân gắn liền lai lịch của từng trái xoài",
+      "requiredAnalogy": "gộp các rổ có số quả khác nhau",
       "bannedJargons": [
-        "Mã ma trận QR",
-        "Dữ liệu đám mây",
-        "Truy xuất nguồn gốc Blockchain"
+        "weighted average"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế trung bình có trọng số bằng lời thường ngày. Liên hệ trực tiếp tình huống “giá bán bình quân hai lô không thể luôn lấy hai đơn giá cộng lại chia đôi”. Dùng hình ảnh gộp các rổ có số quả khác nhau hoặc ví dụ tương đương."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "difficulty": "MEDIUM",
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-12T23:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
   },
@@ -5601,19 +5118,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_069",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Máy cày tự lái",
-    "question": "Bác nghe nói bên nước ngoài máy cày chạy phăm phăm ngoài đồng không cần tài xế ngồi lái, làm sao nó không ủi sập bờ bao?",
+    "topic": "Trung vị",
+    "question": "Cháu ơi, sao một trái quá nặng kéo cân nặng trung bình lên mà ít đổi mức ở giữa vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Đôi mắt trên trời cầm dây cương điều khiển máy cày theo luống",
+      "requiredAnalogy": "người đứng giữa hàng theo chiều cao",
       "bannedJargons": [
-        "GPS tự hành",
-        "Hệ thống lái tự động",
-        "Cảm biến LiDAR",
-        "Actuator"
+        "median"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế trung vị bằng lời thường ngày. Liên hệ trực tiếp tình huống “một trái quá nặng kéo cân nặng trung bình lên mà ít đổi mức ở giữa”. Dùng hình ảnh người đứng giữa hàng theo chiều cao hoặc ví dụ tương đương."
     },
-    "difficulty": "EASY",
+    "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-13T00:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -5622,16 +5136,14 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_070",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Đèn LED trồng thanh long",
-    "question": "Ban đêm người ta thắp cả nghìn bóng đèn vàng ngoài vườn thanh long để làm chi, cây ngủ không được sao trổ bông?",
+    "topic": "Ngoại lệ dữ liệu",
+    "question": "Cháu ơi, sao một cây báo cao hơn cả nhà kho cần kiểm tra trước khi lấy trung bình vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Đánh lừa cây ban đêm vẫn là ban ngày mùa hè để cây đua nhau trổ bông",
+      "requiredAnalogy": "một hạt khác màu trong rổ",
       "bannedJargons": [
-        "Quang chu kỳ",
-        "Sắc tố Phytochrome",
-        "Quang phổ ánh sáng"
+        "outlier"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế ngoại lệ dữ liệu bằng lời thường ngày. Liên hệ trực tiếp tình huống “một cây báo cao hơn cả nhà kho cần kiểm tra trước khi lấy trung bình”. Dùng hình ảnh một hạt khác màu trong rổ hoặc ví dụ tương đương."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
@@ -5642,19 +5154,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_071",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Vi sinh xử lý đáy ao tôm",
-    "question": "Đáy ao tôm đen sì bùn thối, tạt men vi sinh xuống mấy hôm nước trong veo trở lại, vi sinh nó làm chi dưới đáy?",
+    "topic": "Dữ liệu khuyết",
+    "question": "Cháu ơi, sao máy không gửi số liệu chưa chắc là ruộng không có mưa vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Đội quân dọn rác tí hon ăn sạch thức ăn thừa và phân tôm",
+      "requiredAnalogy": "ô sổ chưa ghi khác với ghi số không",
       "bannedJargons": [
-        "Chế phẩm sinh học probiotic",
-        "Vi khuẩn Bacillus",
-        "Phân giải hữu cơ"
+        "missing value"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế dữ liệu khuyết bằng lời thường ngày. Liên hệ trực tiếp tình huống “máy không gửi số liệu chưa chắc là ruộng không có mưa”. Dùng hình ảnh ô sổ chưa ghi khác với ghi số không hoặc ví dụ tương đương."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "difficulty": "MEDIUM",
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-13T02:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
   },
@@ -5662,18 +5172,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_072",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Tủ sấy bơm nhiệt",
-    "question": "Sấy chuối sấy nhãn không cần phơi nắng mà chuối dẻo quẹo thơm lừng, cái máy sấy đó làm việc ra sao?",
+    "topic": "Làm tròn số",
+    "question": "Cháu ơi, sao bác cộng từng lần cân làm tròn lại lệch với cân chung vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Chiếc máy hút hết hơi ẩm trong chuối rồi thổi luồng gió khô ấm gom lại",
+      "requiredAnalogy": "chia tiền lẻ rồi cộng lại",
       "bannedJargons": [
-        "Bơm nhiệt Heat Pump",
-        "Độ ẩm tương đối",
-        "Ngưng tụ tách ẩm"
+        "rounding"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế làm tròn số bằng lời thường ngày. Liên hệ trực tiếp tình huống “bác cộng từng lần cân làm tròn lại lệch với cân chung”. Dùng hình ảnh chia tiền lẻ rồi cộng lại hoặc ví dụ tương đương."
     },
-    "difficulty": "EASY",
+    "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-13T03:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -5682,16 +5190,14 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_073",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Máy đo độ mặn của nước",
-    "question": "Bác Năm nhúng hai cái đầu kim vô nước sông là màn hình hiện số đo độ mặn, sao kim sắt lại biết nước mặn hay ngọt?",
+    "topic": "Đổi đơn vị",
+    "question": "Cháu ơi, sao số đo bằng gam cần đổi trước khi cộng với số ký vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Nước mặn dẫn điện nhanh hơn nước ngọt giống như đường phẳng xe chạy mau",
+      "requiredAnalogy": "đổi thước đo trước khi so",
       "bannedJargons": [
-        "Độ dẫn điện EC",
-        "Ion Natri Clorua",
-        "Độ dẫn điện dung dịch"
+        "unit conversion"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế đổi đơn vị bằng lời thường ngày. Liên hệ trực tiếp tình huống “số đo bằng gam cần đổi trước khi cộng với số ký”. Dùng hình ảnh đổi thước đo trước khi so hoặc ví dụ tương đương."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
@@ -5702,20 +5208,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_074",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Giống lúa biến đổi gen",
-    "question": "Mấy nhà khoa học lai tạo giống lúa chịu mặn chịu phèn kiểu gì mà nước mặn vô rễ lúa không bị quéo đọt vậy cháu?",
+    "topic": "Tỷ lệ phần trăm",
+    "question": "Cháu ơi, sao vườn ít trái hỏng hơn vẫn có thể có tỷ lệ hỏng cao hơn vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Cấy thêm lớp áo giáp chống muối vào hạt mầm",
+      "requiredAnalogy": "so phần được chọn với cả rổ",
       "bannedJargons": [
-        "CRISPR",
-        "Biến đổi gen GMO",
-        "Chuỗi ADN",
-        "Đột biến gen"
+        "percentage"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế tỷ lệ phần trăm bằng lời thường ngày. Liên hệ trực tiếp tình huống “vườn ít trái hỏng hơn vẫn có thể có tỷ lệ hỏng cao hơn”. Dùng hình ảnh so phần được chọn với cả rổ hoặc ví dụ tương đương."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "difficulty": "MEDIUM",
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-13T05:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
   },
@@ -5723,18 +5226,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_075",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Nhà màng nông nghiệp",
-    "question": "Trồng dưa lưới trong cái mùng lưới kín mít cả sào đất, sao không có sâu bọ mà dưa vẫn thụ phấn ra trái được?",
+    "topic": "Cỡ mẫu",
+    "question": "Cháu ơi, sao xem ba quả chưa đủ để đánh giá cả vườn vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Căn nhà kính bảo vệ cách ly khỏi muỗi rầy và thả đàn ong nuôi thụ phấn",
+      "requiredAnalogy": "nếm vài hạt trong cả nồi",
       "bannedJargons": [
-        "Nhà màng công nghệ cao",
-        "Thụ phấn nhân tạo",
-        "Kiểm soát vi khí hậu"
+        "sample size"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế cỡ mẫu bằng lời thường ngày. Liên hệ trực tiếp tình huống “xem ba quả chưa đủ để đánh giá cả vườn”. Dùng hình ảnh nếm vài hạt trong cả nồi hoặc ví dụ tương đương."
     },
-    "difficulty": "EASY",
+    "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-13T06:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -5743,16 +5244,14 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_076",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Mã vạch QR truy xuất xoài cát",
-    "question": "Trái xoài cát Hòa Lộc dán con tem bé tí, người ta lấy máy soi vô là biết vườn bác Năm trồng, con tem đó ghi cái gì?",
+    "topic": "Thiên lệch chọn mẫu",
+    "question": "Cháu ơi, sao chỉ cân quả ở hàng ngoài dễ cho kết quả lệch vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Căn cước công dân gắn liền lai lịch của từng trái xoài",
+      "requiredAnalogy": "chỉ lấy quả ở mép vườn",
       "bannedJargons": [
-        "Mã ma trận QR",
-        "Dữ liệu đám mây",
-        "Truy xuất nguồn gốc Blockchain"
+        "sampling bias"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế thiên lệch chọn mẫu bằng lời thường ngày. Liên hệ trực tiếp tình huống “chỉ cân quả ở hàng ngoài dễ cho kết quả lệch”. Dùng hình ảnh chỉ lấy quả ở mép vườn hoặc ví dụ tương đương."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
@@ -5763,20 +5262,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_077",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Máy cày tự lái",
-    "question": "Bác nghe nói bên nước ngoài máy cày chạy phăm phăm ngoài đồng không cần tài xế ngồi lái, làm sao nó không ủi sập bờ bao?",
+    "topic": "Tương quan và nguyên nhân",
+    "question": "Cháu ơi, sao vườn có nhiều ong cho nhiều trái chưa đủ chứng minh ong là nguyên nhân duy nhất vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Đôi mắt trên trời cầm dây cương điều khiển máy cày theo luống",
+      "requiredAnalogy": "hai chiếc đồng hồ cùng chạy",
       "bannedJargons": [
-        "GPS tự hành",
-        "Hệ thống lái tự động",
-        "Cảm biến LiDAR",
-        "Actuator"
+        "correlation"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế tương quan và nguyên nhân bằng lời thường ngày. Liên hệ trực tiếp tình huống “vườn có nhiều ong cho nhiều trái chưa đủ chứng minh ong là nguyên nhân duy nhất”. Dùng hình ảnh hai chiếc đồng hồ cùng chạy hoặc ví dụ tương đương."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "difficulty": "MEDIUM",
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-13T08:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
   },
@@ -5784,18 +5280,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_078",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Đèn LED trồng thanh long",
-    "question": "Ban đêm người ta thắp cả nghìn bóng đèn vàng ngoài vườn thanh long để làm chi, cây ngủ không được sao trổ bông?",
+    "topic": "Dự báo theo mùa",
+    "question": "Cháu ơi, sao bác nên so sản lượng với cùng vụ năm ngoái thay vì tháng trước vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Đánh lừa cây ban đêm vẫn là ban ngày mùa hè để cây đua nhau trổ bông",
+      "requiredAnalogy": "so cùng vụ qua nhiều năm",
       "bannedJargons": [
-        "Quang chu kỳ",
-        "Sắc tố Phytochrome",
-        "Quang phổ ánh sáng"
+        "seasonality"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế dự báo theo mùa bằng lời thường ngày. Liên hệ trực tiếp tình huống “bác nên so sản lượng với cùng vụ năm ngoái thay vì tháng trước”. Dùng hình ảnh so cùng vụ qua nhiều năm hoặc ví dụ tương đương."
     },
-    "difficulty": "EASY",
+    "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-13T09:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -5804,18 +5298,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_079",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Vi sinh xử lý đáy ao tôm",
-    "question": "Đáy ao tôm đen sì bùn thối, tạt men vi sinh xuống mấy hôm nước trong veo trở lại, vi sinh nó làm chi dưới đáy?",
+    "topic": "Trung bình trượt",
+    "question": "Cháu ơi, sao đường giá trung bình bảy ngày mượt hơn giá từng buổi chợ vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Đội quân dọn rác tí hon ăn sạch thức ăn thừa và phân tôm",
+      "requiredAnalogy": "cửa sổ trượt qua từng nhóm ngày",
       "bannedJargons": [
-        "Chế phẩm sinh học probiotic",
-        "Vi khuẩn Bacillus",
-        "Phân giải hữu cơ"
+        "moving average"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế trung bình trượt bằng lời thường ngày. Liên hệ trực tiếp tình huống “đường giá trung bình bảy ngày mượt hơn giá từng buổi chợ”. Dùng hình ảnh cửa sổ trượt qua từng nhóm ngày hoặc ví dụ tương đương. Nêu thêm một giới hạn của cách giải thích."
     },
-    "difficulty": "MEDIUM",
+    "difficulty": "HARD",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-13T10:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -5824,19 +5316,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_080",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Tủ sấy bơm nhiệt",
-    "question": "Sấy chuối sấy nhãn không cần phơi nắng mà chuối dẻo quẹo thơm lừng, cái máy sấy đó làm việc ra sao?",
+    "topic": "Đồ thị tích lũy",
+    "question": "Cháu ơi, sao tổng số cân đã hái vẫn tăng dù hôm nay hái ít hơn hôm qua vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Chiếc máy hút hết hơi ẩm trong chuối rồi thổi luồng gió khô ấm gom lại",
+      "requiredAnalogy": "ống tiết kiệm chỉ bỏ thêm tiền",
       "bannedJargons": [
-        "Bơm nhiệt Heat Pump",
-        "Độ ẩm tương đối",
-        "Ngưng tụ tách ẩm"
+        "cumulative sum"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế đồ thị tích lũy bằng lời thường ngày. Liên hệ trực tiếp tình huống “tổng số cân đã hái vẫn tăng dù hôm nay hái ít hơn hôm qua”. Dùng hình ảnh ống tiết kiệm chỉ bỏ thêm tiền hoặc ví dụ tương đương. Nêu thêm một giới hạn của cách giải thích."
     },
     "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-13T11:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
   },
@@ -5844,18 +5334,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_081",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Máy đo độ mặn của nước",
-    "question": "Bác Năm nhúng hai cái đầu kim vô nước sông là màn hình hiện số đo độ mặn, sao kim sắt lại biết nước mặn hay ngọt?",
+    "topic": "Ghép bảng",
+    "question": "Cháu ơi, sao bác cần mã lô để ghép phiếu cân với phiếu giao vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Nước mặn dẫn điện nhanh hơn nước ngọt giống như đường phẳng xe chạy mau",
+      "requiredAnalogy": "ghép hai nửa phiếu cùng số",
       "bannedJargons": [
-        "Độ dẫn điện EC",
-        "Ion Natri Clorua",
-        "Độ dẫn điện dung dịch"
+        "table join"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế ghép bảng bằng lời thường ngày. Liên hệ trực tiếp tình huống “bác cần mã lô để ghép phiếu cân với phiếu giao”. Dùng hình ảnh ghép hai nửa phiếu cùng số hoặc ví dụ tương đương. Nêu thêm một giới hạn của cách giải thích."
     },
-    "difficulty": "EASY",
+    "difficulty": "HARD",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-13T12:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -5864,19 +5352,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_082",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Giống lúa biến đổi gen",
-    "question": "Mấy nhà khoa học lai tạo giống lúa chịu mặn chịu phèn kiểu gì mà nước mặn vô rễ lúa không bị quéo đọt vậy cháu?",
+    "topic": "Quan hệ một nhiều",
+    "question": "Cháu ơi, sao một vườn xuất hiện nhiều dòng sau khi ghép với sổ thu hoạch vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Cấy thêm lớp áo giáp chống muối vào hạt mầm",
+      "requiredAnalogy": "một bìa kẹp nhiều phiếu",
       "bannedJargons": [
-        "CRISPR",
-        "Biến đổi gen GMO",
-        "Chuỗi ADN",
-        "Đột biến gen"
+        "one to many"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế quan hệ một nhiều bằng lời thường ngày. Liên hệ trực tiếp tình huống “một vườn xuất hiện nhiều dòng sau khi ghép với sổ thu hoạch”. Dùng hình ảnh một bìa kẹp nhiều phiếu hoặc ví dụ tương đương. Nêu thêm một giới hạn của cách giải thích."
     },
-    "difficulty": "MEDIUM",
+    "difficulty": "HARD",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-13T13:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -5885,19 +5370,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_083",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Nhà màng nông nghiệp",
-    "question": "Trồng dưa lưới trong cái mùng lưới kín mít cả sào đất, sao không có sâu bọ mà dưa vẫn thụ phấn ra trái được?",
+    "topic": "Khóa chỉnh sửa",
+    "question": "Cháu ơi, sao bác phải đợi người ở kho cập nhật xong mới sửa phiếu vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Căn nhà kính bảo vệ cách ly khỏi muỗi rầy và thả đàn ong nuôi thụ phấn",
+      "requiredAnalogy": "một người giữ bút ghi sổ",
       "bannedJargons": [
-        "Nhà màng công nghệ cao",
-        "Thụ phấn nhân tạo",
-        "Kiểm soát vi khí hậu"
+        "locking"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế khóa chỉnh sửa bằng lời thường ngày. Liên hệ trực tiếp tình huống “bác phải đợi người ở kho cập nhật xong mới sửa phiếu”. Dùng hình ảnh một người giữ bút ghi sổ hoặc ví dụ tương đương. Nêu thêm một giới hạn của cách giải thích."
     },
     "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-13T14:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
   },
@@ -5905,18 +5388,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_084",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Mã vạch QR truy xuất xoài cát",
-    "question": "Trái xoài cát Hòa Lộc dán con tem bé tí, người ta lấy máy soi vô là biết vườn bác Năm trồng, con tem đó ghi cái gì?",
+    "topic": "Xung đột đồng bộ",
+    "question": "Cháu ơi, sao hai máy cùng sửa số cân khi mất mạng thì hệ thống hỏi lại vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Căn cước công dân gắn liền lai lịch của từng trái xoài",
+      "requiredAnalogy": "hai bản chép cùng một trang bị sửa khác nhau",
       "bannedJargons": [
-        "Mã ma trận QR",
-        "Dữ liệu đám mây",
-        "Truy xuất nguồn gốc Blockchain"
+        "sync conflict"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế xung đột đồng bộ bằng lời thường ngày. Liên hệ trực tiếp tình huống “hai máy cùng sửa số cân khi mất mạng thì hệ thống hỏi lại”. Dùng hình ảnh hai bản chép cùng một trang bị sửa khác nhau hoặc ví dụ tương đương. Nêu thêm một giới hạn của cách giải thích."
     },
-    "difficulty": "EASY",
+    "difficulty": "HARD",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-13T15:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -5925,19 +5406,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_085",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Máy cày tự lái",
-    "question": "Bác nghe nói bên nước ngoài máy cày chạy phăm phăm ngoài đồng không cần tài xế ngồi lái, làm sao nó không ủi sập bờ bao?",
+    "topic": "Hoàn tác",
+    "question": "Cháu ơi, sao bác bấm quay lại thì lần sửa giá cuối được bỏ trước vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Đôi mắt trên trời cầm dây cương điều khiển máy cày theo luống",
+      "requiredAnalogy": "lần ngược từng bước chân",
       "bannedJargons": [
-        "GPS tự hành",
-        "Hệ thống lái tự động",
-        "Cảm biến LiDAR",
-        "Actuator"
+        "undo stack"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế hoàn tác bằng lời thường ngày. Liên hệ trực tiếp tình huống “bác bấm quay lại thì lần sửa giá cuối được bỏ trước”. Dùng hình ảnh lần ngược từng bước chân hoặc ví dụ tương đương. Nêu thêm một giới hạn của cách giải thích."
     },
-    "difficulty": "MEDIUM",
+    "difficulty": "HARD",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-13T16:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -5946,19 +5424,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_086",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Đèn LED trồng thanh long",
-    "question": "Ban đêm người ta thắp cả nghìn bóng đèn vàng ngoài vườn thanh long để làm chi, cây ngủ không được sao trổ bông?",
+    "topic": "Xóa mềm",
+    "question": "Cháu ơi, sao bác có thể lấy lại phiếu vừa đưa vào mục đã xóa vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Đánh lừa cây ban đêm vẫn là ban ngày mùa hè để cây đua nhau trổ bông",
+      "requiredAnalogy": "đưa giấy vào giỏ chờ hủy",
       "bannedJargons": [
-        "Quang chu kỳ",
-        "Sắc tố Phytochrome",
-        "Quang phổ ánh sáng"
+        "soft delete"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế xóa mềm bằng lời thường ngày. Liên hệ trực tiếp tình huống “bác có thể lấy lại phiếu vừa đưa vào mục đã xóa”. Dùng hình ảnh đưa giấy vào giỏ chờ hủy hoặc ví dụ tương đương. Nêu thêm một giới hạn của cách giải thích."
     },
     "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-13T17:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
   },
@@ -5966,18 +5442,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_087",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Vi sinh xử lý đáy ao tôm",
-    "question": "Đáy ao tôm đen sì bùn thối, tạt men vi sinh xuống mấy hôm nước trong veo trở lại, vi sinh nó làm chi dưới đáy?",
+    "topic": "Nhật ký hoạt động",
+    "question": "Cháu ơi, sao bác biết máy bơm được bật lúc nào và bởi ai vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Đội quân dọn rác tí hon ăn sạch thức ăn thừa và phân tôm",
+      "requiredAnalogy": "sổ ghi từng lượt ra vào",
       "bannedJargons": [
-        "Chế phẩm sinh học probiotic",
-        "Vi khuẩn Bacillus",
-        "Phân giải hữu cơ"
+        "audit log"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế nhật ký hoạt động bằng lời thường ngày. Liên hệ trực tiếp tình huống “bác biết máy bơm được bật lúc nào và bởi ai”. Dùng hình ảnh sổ ghi từng lượt ra vào hoặc ví dụ tương đương. Nêu thêm một giới hạn của cách giải thích."
     },
-    "difficulty": "EASY",
+    "difficulty": "HARD",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-13T18:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -5986,18 +5460,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_088",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Tủ sấy bơm nhiệt",
-    "question": "Sấy chuối sấy nhãn không cần phơi nắng mà chuối dẻo quẹo thơm lừng, cái máy sấy đó làm việc ra sao?",
+    "topic": "Hạn sử dụng liên kết",
+    "question": "Cháu ơi, sao khách không xem được phiếu qua đường dẫn cũ dù phiếu vẫn còn vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Chiếc máy hút hết hơi ẩm trong chuối rồi thổi luồng gió khô ấm gom lại",
+      "requiredAnalogy": "vé vào cửa có ngày hết hạn",
       "bannedJargons": [
-        "Bơm nhiệt Heat Pump",
-        "Độ ẩm tương đối",
-        "Ngưng tụ tách ẩm"
+        "expiration time"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế hạn sử dụng liên kết bằng lời thường ngày. Liên hệ trực tiếp tình huống “khách không xem được phiếu qua đường dẫn cũ dù phiếu vẫn còn”. Dùng hình ảnh vé vào cửa có ngày hết hạn hoặc ví dụ tương đương. Nêu thêm một giới hạn của cách giải thích."
     },
-    "difficulty": "MEDIUM",
+    "difficulty": "HARD",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-13T19:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -6006,19 +5478,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_089",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Máy đo độ mặn của nước",
-    "question": "Bác Năm nhúng hai cái đầu kim vô nước sông là màn hình hiện số đo độ mặn, sao kim sắt lại biết nước mặn hay ngọt?",
+    "topic": "Mẫu biểu",
+    "question": "Cháu ơi, sao bác tạo phiếu giao mới mà các ô vẫn nằm đúng chỗ vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Nước mặn dẫn điện nhanh hơn nước ngọt giống như đường phẳng xe chạy mau",
+      "requiredAnalogy": "khuôn đúc dùng nhiều lần",
       "bannedJargons": [
-        "Độ dẫn điện EC",
-        "Ion Natri Clorua",
-        "Độ dẫn điện dung dịch"
+        "template"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế mẫu biểu bằng lời thường ngày. Liên hệ trực tiếp tình huống “bác tạo phiếu giao mới mà các ô vẫn nằm đúng chỗ”. Dùng hình ảnh khuôn đúc dùng nhiều lần hoặc ví dụ tương đương. Nêu thêm một giới hạn của cách giải thích."
     },
     "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-13T20:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
   },
@@ -6026,19 +5496,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_090",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Giống lúa biến đổi gen",
-    "question": "Mấy nhà khoa học lai tạo giống lúa chịu mặn chịu phèn kiểu gì mà nước mặn vô rễ lúa không bị quéo đọt vậy cháu?",
+    "topic": "Trộn thư",
+    "question": "Cháu ơi, sao bác in được nhãn riêng cho từng lô từ một bảng chung vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Cấy thêm lớp áo giáp chống muối vào hạt mầm",
+      "requiredAnalogy": "điền nhiều tên vào cùng một mẫu",
       "bannedJargons": [
-        "CRISPR",
-        "Biến đổi gen GMO",
-        "Chuỗi ADN",
-        "Đột biến gen"
+        "mail merge"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế trộn thư bằng lời thường ngày. Liên hệ trực tiếp tình huống “bác in được nhãn riêng cho từng lô từ một bảng chung”. Dùng hình ảnh điền nhiều tên vào cùng một mẫu hoặc ví dụ tương đương. Nêu thêm một giới hạn của cách giải thích."
     },
-    "difficulty": "EASY",
+    "difficulty": "HARD",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-13T21:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -6047,18 +5514,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_091",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Nhà màng nông nghiệp",
-    "question": "Trồng dưa lưới trong cái mùng lưới kín mít cả sào đất, sao không có sâu bọ mà dưa vẫn thụ phấn ra trái được?",
+    "topic": "Định dạng ngày",
+    "question": "Cháu ơi, sao phần mềm nhập ngày thu hoạch lại đảo tháng với ngày vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Căn nhà kính bảo vệ cách ly khỏi muỗi rầy và thả đàn ong nuôi thụ phấn",
+      "requiredAnalogy": "thống nhất cách ghi trên lịch",
       "bannedJargons": [
-        "Nhà màng công nghệ cao",
-        "Thụ phấn nhân tạo",
-        "Kiểm soát vi khí hậu"
+        "date format"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế định dạng ngày bằng lời thường ngày. Liên hệ trực tiếp tình huống “phần mềm nhập ngày thu hoạch lại đảo tháng với ngày”. Dùng hình ảnh thống nhất cách ghi trên lịch hoặc ví dụ tương đương. Nêu thêm một giới hạn của cách giải thích."
     },
-    "difficulty": "MEDIUM",
+    "difficulty": "HARD",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-13T22:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -6067,19 +5532,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_092",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Mã vạch QR truy xuất xoài cát",
-    "question": "Trái xoài cát Hòa Lộc dán con tem bé tí, người ta lấy máy soi vô là biết vườn bác Năm trồng, con tem đó ghi cái gì?",
+    "topic": "Mã hóa ký tự",
+    "question": "Cháu ơi, sao bác mở bảng tên giống lúa trên máy khác thì chữ bị méo vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Căn cước công dân gắn liền lai lịch của từng trái xoài",
+      "requiredAnalogy": "bảng tra số thành chữ",
       "bannedJargons": [
-        "Mã ma trận QR",
-        "Dữ liệu đám mây",
-        "Truy xuất nguồn gốc Blockchain"
+        "character encoding"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế mã hóa ký tự bằng lời thường ngày. Liên hệ trực tiếp tình huống “bác mở bảng tên giống lúa trên máy khác thì chữ bị méo”. Dùng hình ảnh bảng tra số thành chữ hoặc ví dụ tương đương. Nêu thêm một giới hạn của cách giải thích."
     },
     "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-13T23:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
   },
@@ -6087,19 +5550,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_093",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Máy cày tự lái",
-    "question": "Bác nghe nói bên nước ngoài máy cày chạy phăm phăm ngoài đồng không cần tài xế ngồi lái, làm sao nó không ủi sập bờ bao?",
+    "topic": "Dữ liệu dạng văn bản",
+    "question": "Cháu ơi, sao máy tính bỏ mất số không đầu mã lô vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Đôi mắt trên trời cầm dây cương điều khiển máy cày theo luống",
+      "requiredAnalogy": "số áo là tên chứ không dùng để tính",
       "bannedJargons": [
-        "GPS tự hành",
-        "Hệ thống lái tự động",
-        "Cảm biến LiDAR",
-        "Actuator"
+        "data type"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế dữ liệu dạng văn bản bằng lời thường ngày. Liên hệ trực tiếp tình huống “máy tính bỏ mất số không đầu mã lô”. Dùng hình ảnh số áo là tên chứ không dùng để tính hoặc ví dụ tương đương. Nêu thêm một giới hạn của cách giải thích."
     },
-    "difficulty": "EASY",
+    "difficulty": "HARD",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-14T00:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -6108,18 +5568,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_094",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Đèn LED trồng thanh long",
-    "question": "Ban đêm người ta thắp cả nghìn bóng đèn vàng ngoài vườn thanh long để làm chi, cây ngủ không được sao trổ bông?",
+    "topic": "Giới hạn dung lượng",
+    "question": "Cháu ơi, sao camera vẫn chạy mà thẻ đầy thì không lưu thêm được vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Đánh lừa cây ban đêm vẫn là ban ngày mùa hè để cây đua nhau trổ bông",
+      "requiredAnalogy": "tủ có số ngăn hữu hạn",
       "bannedJargons": [
-        "Quang chu kỳ",
-        "Sắc tố Phytochrome",
-        "Quang phổ ánh sáng"
+        "storage quota"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế giới hạn dung lượng bằng lời thường ngày. Liên hệ trực tiếp tình huống “camera vẫn chạy mà thẻ đầy thì không lưu thêm được”. Dùng hình ảnh tủ có số ngăn hữu hạn hoặc ví dụ tương đương. Nêu thêm một giới hạn của cách giải thích."
     },
-    "difficulty": "MEDIUM",
+    "difficulty": "HARD",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-14T01:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -6128,19 +5586,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_095",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Vi sinh xử lý đáy ao tôm",
-    "question": "Đáy ao tôm đen sì bùn thối, tạt men vi sinh xuống mấy hôm nước trong veo trở lại, vi sinh nó làm chi dưới đáy?",
+    "topic": "Chia nhỏ tệp",
+    "question": "Cháu ơi, sao bác gửi tiếp đoạn phim bị dở mà không phải gửi từ đầu vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Đội quân dọn rác tí hon ăn sạch thức ăn thừa và phân tôm",
+      "requiredAnalogy": "chia kiện hàng thành nhiều gói nhỏ",
       "bannedJargons": [
-        "Chế phẩm sinh học probiotic",
-        "Vi khuẩn Bacillus",
-        "Phân giải hữu cơ"
+        "chunking"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế chia nhỏ tệp bằng lời thường ngày. Liên hệ trực tiếp tình huống “bác gửi tiếp đoạn phim bị dở mà không phải gửi từ đầu”. Dùng hình ảnh chia kiện hàng thành nhiều gói nhỏ hoặc ví dụ tương đương. Nêu thêm một giới hạn của cách giải thích."
     },
     "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-14T02:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
   },
@@ -6148,18 +5604,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_096",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Tủ sấy bơm nhiệt",
-    "question": "Sấy chuối sấy nhãn không cần phơi nắng mà chuối dẻo quẹo thơm lừng, cái máy sấy đó làm việc ra sao?",
+    "topic": "Kiểm tra tính toàn vẹn",
+    "question": "Cháu ơi, sao máy báo bản sao sổ kho bị lỗi dù tên tệp giống hệt vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Chiếc máy hút hết hơi ẩm trong chuối rồi thổi luồng gió khô ấm gom lại",
+      "requiredAnalogy": "đối chiếu số kiểm trên phiếu",
       "bannedJargons": [
-        "Bơm nhiệt Heat Pump",
-        "Độ ẩm tương đối",
-        "Ngưng tụ tách ẩm"
+        "checksum"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế kiểm tra tính toàn vẹn bằng lời thường ngày. Liên hệ trực tiếp tình huống “máy báo bản sao sổ kho bị lỗi dù tên tệp giống hệt”. Dùng hình ảnh đối chiếu số kiểm trên phiếu hoặc ví dụ tương đương. Nêu thêm một giới hạn của cách giải thích."
     },
-    "difficulty": "EASY",
+    "difficulty": "HARD",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-14T03:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -6168,18 +5622,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_097",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Máy đo độ mặn của nước",
-    "question": "Bác Năm nhúng hai cái đầu kim vô nước sông là màn hình hiện số đo độ mặn, sao kim sắt lại biết nước mặn hay ngọt?",
+    "topic": "Dự phòng dịch vụ",
+    "question": "Cháu ơi, sao một máy hỏng mà bảng theo dõi vườn vẫn chạy vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Nước mặn dẫn điện nhanh hơn nước ngọt giống như đường phẳng xe chạy mau",
+      "requiredAnalogy": "quầy thứ hai mở khi quầy đầu đóng",
       "bannedJargons": [
-        "Độ dẫn điện EC",
-        "Ion Natri Clorua",
-        "Độ dẫn điện dung dịch"
+        "failover"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế dự phòng dịch vụ bằng lời thường ngày. Liên hệ trực tiếp tình huống “một máy hỏng mà bảng theo dõi vườn vẫn chạy”. Dùng hình ảnh quầy thứ hai mở khi quầy đầu đóng hoặc ví dụ tương đương. Nêu thêm một giới hạn của cách giải thích."
     },
-    "difficulty": "MEDIUM",
+    "difficulty": "HARD",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-14T04:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -6188,20 +5640,17 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_098",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Giống lúa biến đổi gen",
-    "question": "Mấy nhà khoa học lai tạo giống lúa chịu mặn chịu phèn kiểu gì mà nước mặn vô rễ lúa không bị quéo đọt vậy cháu?",
+    "topic": "Nút thắt xử lý",
+    "question": "Cháu ơi, sao thêm người hái vẫn không tăng lượng đóng thùng khi chỉ có một bàn cân vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Cấy thêm lớp áo giáp chống muối vào hạt mầm",
+      "requiredAnalogy": "cửa hẹp trên đường rộng",
       "bannedJargons": [
-        "CRISPR",
-        "Biến đổi gen GMO",
-        "Chuỗi ADN",
-        "Đột biến gen"
+        "bottleneck"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế nút thắt xử lý bằng lời thường ngày. Liên hệ trực tiếp tình huống “thêm người hái vẫn không tăng lượng đóng thùng khi chỉ có một bàn cân”. Dùng hình ảnh cửa hẹp trên đường rộng hoặc ví dụ tương đương. Nêu thêm một giới hạn của cách giải thích."
     },
     "difficulty": "HARD",
-    "timeLimitSeconds": 45,
+    "timeLimitSeconds": 60,
     "createdAt": "2026-11-14T05:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
   },
@@ -6209,18 +5658,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_099",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Nhà màng nông nghiệp",
-    "question": "Trồng dưa lưới trong cái mùng lưới kín mít cả sào đất, sao không có sâu bọ mà dưa vẫn thụ phấn ra trái được?",
+    "topic": "Phân chia tải",
+    "question": "Cháu ơi, sao nhiều người cùng xem giá qua một địa chỉ mà máy vẫn chia việc được vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Căn nhà kính bảo vệ cách ly khỏi muỗi rầy và thả đàn ong nuôi thụ phấn",
+      "requiredAnalogy": "chia khách sang nhiều quầy",
       "bannedJargons": [
-        "Nhà màng công nghệ cao",
-        "Thụ phấn nhân tạo",
-        "Kiểm soát vi khí hậu"
+        "load balancing"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế phân chia tải bằng lời thường ngày. Liên hệ trực tiếp tình huống “nhiều người cùng xem giá qua một địa chỉ mà máy vẫn chia việc được”. Dùng hình ảnh chia khách sang nhiều quầy hoặc ví dụ tương đương. Nêu thêm một giới hạn của cách giải thích."
     },
-    "difficulty": "EASY",
+    "difficulty": "HARD",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-14T06:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -6229,18 +5676,16 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "farmer_100",
     "personaId": "farmer",
     "personaName": "Bác Năm (Nông dân)",
-    "topic": "Mã vạch QR truy xuất xoài cát",
-    "question": "Trái xoài cát Hòa Lộc dán con tem bé tí, người ta lấy máy soi vô là biết vườn bác Năm trồng, con tem đó ghi cái gì?",
+    "topic": "Thử lại có giãn cách",
+    "question": "Cháu ơi, sao máy ngoài đồng không gửi số liệu liên tục ngay khi mất kết nối vậy cháu?",
     "criteria": {
-      "requiredAnalogy": "Căn cước công dân gắn liền lai lịch của từng trái xoài",
+      "requiredAnalogy": "đợi đám đông thưa rồi quay lại",
       "bannedJargons": [
-        "Mã ma trận QR",
-        "Dữ liệu đám mây",
-        "Truy xuất nguồn gốc Blockchain"
+        "exponential backoff"
       ],
-      "rubricGuide": "Giải thích cho Bác Năm (Nông dân) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế thử lại có giãn cách bằng lời thường ngày. Liên hệ trực tiếp tình huống “máy ngoài đồng không gửi số liệu liên tục ngay khi mất kết nối”. Dùng hình ảnh đợi đám đông thưa rồi quay lại hoặc ví dụ tương đương. Nêu thêm một giới hạn của cách giải thích."
     },
-    "difficulty": "MEDIUM",
+    "difficulty": "HARD",
     "timeLimitSeconds": 60,
     "createdAt": "2026-11-14T07:32:33.458Z",
     "updatedAt": "2026-11-14T07:32:33.458Z"
@@ -6249,2069 +5694,2111 @@ export const INITIAL_PERSONA_DRILL_QUESTIONS: PersonaDrillQuestion[] = [
     "id": "investor_001",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Công nghệ Blockchain",
-    "question": "Đừng nói thuật ngữ sổ cái phân tán hay mật mã học rườm rà. Trong 1 câu, Blockchain giải quyết bài toán niềm tin và chi phí trung gian thế nào?",
+    "topic": "Bộ nhớ Stack vs Heap",
+    "question": "Trong C/C++, tại sao biến cục bộ cấp phát trên Stack lại giải phóng cực nhanh, còn cấp phát trên Heap lại tốn tài nguyên và dễ phân mảnh? Nói thẳng cơ chế bên dưới con trỏ ESP xem nào!",
     "criteria": {
-      "requiredAnalogy": "Cuốn sổ nhật ký chung cả làng cùng ghi chép không ai tẩy xóa được",
+      "requiredAnalogy": "Xếp chồng khay cơm tự động lấy ra vào so với việc đi tìm khoảng đất trống tự do trong kho",
       "bannedJargons": [
-        "Sổ cái phân tán DLT",
-        "Consensus",
-        "Proof of Work",
-        "Smart contract",
-        "Băm mật mã"
+        "Stack pointer",
+        "Heap fragmentation",
+        "malloc",
+        "free",
+        "LIFO"
       ],
-      "rubricGuide": "Giải thích đúng bản chất bằng lăng kính của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Sổ cái phân tán DLT, Consensus, Proof of Work, Smart contract, Băm mật mã], sử dụng phép ẩn dụ trực quan."
+      "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Stack pointer, Heap fragmentation, malloc, free, LIFO], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
     },
-    "difficulty": "EASY",
+    "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T03:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_002",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Mô hình LLM sinh văn bản",
-    "question": "Các bạn startup AI suốt ngày khoe mô hình ngôn ngữ lớn. Về bản chất, nó có tư duy thật sự hay chỉ là cỗ máy đoán từ tiếp theo?",
+    "topic": "Bộ nhớ đệm CPU Cache (L1/L2/L3)",
+    "question": "Tại sao đọc tuần tự một mảng trong RAM lại nhanh hơn gấp nhiều lần duyệt danh sách liên kết ngẫu nhiên? Bản chất dòng nạp dữ liệu vào Cache Line diễn ra thế nào?",
     "criteria": {
-      "requiredAnalogy": "Chiếc kính vạn hoa đoán trước chữ cái phù hợp nhất dựa trên kho sách khổng lồ",
+      "requiredAnalogy": "Kéo cả ngăn kéo tài liệu về mặt bàn làm việc thay vì mỗi lần tìm giấy lại chạy sang phòng lưu trữ",
       "bannedJargons": [
-        "Large Language Model",
-        "Next-token prediction",
-        "Attention mechanism",
-        "Transformer",
-        "Hallucination"
+        "Spatial locality",
+        "Temporal locality",
+        "Cache hit",
+        "Cache miss"
       ],
-      "rubricGuide": "Giải thích đúng bản chất bằng lăng kính của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Large Language Model, Next-token prediction, Attention mechanism, Transformer, Hallucination], sử dụng phép ẩn dụ trực quan."
+      "rubricGuide": "Giải thích cơ chế của Bộ nhớ đệm CPU Cache (L1/L2/L3) bằng lời dễ hiểu. Liên hệ với hình ảnh “Kéo cả ngăn kéo tài liệu về mặt bàn làm việc thay vì mỗi lần tìm giấy lại chạy sang phòng lưu trữ” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
-    "difficulty": "MEDIUM",
-    "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T04:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "difficulty": "HARD",
+    "timeLimitSeconds": 45,
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_003",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Vector Search & Embedding",
-    "question": "Tại sao các bạn đòi đầu tư hàng triệu đô vào cơ sở dữ liệu Vector? Nó khác gì việc tìm kiếm từ khóa thông thường trong MySQL?",
+    "topic": "Con trỏ và Ô nhớ (Pointers)",
+    "question": "Nhiều sinh viên học con trỏ cứ nói lý thuyết trừu tượng. Dưới góc độ phần cứng 64-bit, con trỏ thực chất chứa cái gì và khi giải tham chiếu (*) thì CPU làm gì?",
     "criteria": {
-      "requiredAnalogy": "Sắp xếp hàng hóa theo mùi vị và ý nghĩa thay vì theo bảng chữ cái",
+      "requiredAnalogy": "Tờ giấy ghi số phòng khách sạn giúp ta đi thẳng tới mở cửa căn phòng đó",
       "bannedJargons": [
-        "Vector Database",
-        "Embedding space",
-        "Khoảng cách Cosine",
-        "High-dimensional"
+        "Dereference",
+        "Địa chỉ ô nhớ hex",
+        "64-bit address",
+        "Pointer arithmetic",
+        "Segment"
       ],
-      "rubricGuide": "Giải thích đúng bản chất bằng lăng kính của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Vector Database, Embedding space, Khoảng cách Cosine, High-dimensional], sử dụng phép ẩn dụ trực quan."
+      "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Dereference, Địa chỉ ô nhớ hex, 64-bit address, Pointer arithmetic, Segment], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
-    "createdAt": "2026-11-10T05:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "difficulty": "EASY",
+    "timeLimitSeconds": 60,
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_004",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Điện toán lượng tử (Quantum)",
-    "question": "Điện toán lượng tử sẽ phá vỡ toàn bộ hệ thống mã hóa ngân hàng hiện nay ra sao? Đừng nói về chồng chập lượng tử, hãy nói cơ chế thực tế.",
+    "topic": "Hiện tượng Rò rỉ bộ nhớ (Memory Leak)",
+    "question": "Một tiến trình chạy nền bị memory leak sau 3 ngày thì sập server. Cơ chế rò rỉ này diễn ra ở đâu khi bạn mất tham chiếu nhưng RAM vẫn bị chiếm dụng?",
     "criteria": {
-      "requiredAnalogy": "Thử cùng lúc hàng triệu chìa khóa vào ổ khóa thay vì thử từng chiếc một",
+      "requiredAnalogy": "Mượn sách thư viện mang về phòng giấu đi nhưng làm mất chìa khóa phòng khiến không ai mượn lại được sách đó",
       "bannedJargons": [
-        "Qubit",
-        "Chồng chập Superposition",
-        "Rối lượng tử Entanglement",
-        "Thuật toán Shor"
+        "Dangling pointer",
+        "Garbage collection",
+        "Out of memory",
+        "Deallocation"
       ],
-      "rubricGuide": "Giải thích đúng bản chất bằng lăng kính của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Qubit, Chồng chập Superposition, Rối lượng tử Entanglement, Thuật toán Shor], sử dụng phép ẩn dụ trực quan."
+      "rubricGuide": "Giải thích cơ chế của Hiện tượng Rò rỉ bộ nhớ (Memory Leak) bằng lời dễ hiểu. Liên hệ với hình ảnh “Mượn sách thư viện mang về phòng giấu đi nhưng làm mất chìa khóa phòng khiến không ai mượn lại được sách đó” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
-    "difficulty": "EASY",
+    "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T06:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_005",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Zero Trust Security",
-    "question": "Các công ty an ninh mạng bán giải pháp 'Zero Trust'. Mô hình này khác gì mô hình bảo mật tường lửa truyền thống?",
+    "topic": "Bộ nhớ ảo và Phân trang (Virtual Memory)",
+    "question": "Chương trình của bạn đòi 16GB RAM trong khi máy chỉ có 8GB vật lý mà vẫn chạy được. Hệ điều hành đánh lừa CPU bằng cơ chế bảng phân trang ra sao?",
     "criteria": {
-      "requiredAnalogy": "Kiểm tra thẻ căn cước tại từng cánh cửa phòng thay vì chỉ gác cổng tòa nhà",
+      "requiredAnalogy": "Mục lục cuốn từ điển khổng lồ giúp người đọc lật đúng trang cần tìm dù sách được cất rải rác ở nhiều ngăn kệ",
       "bannedJargons": [
-        "Zero Trust Architecture",
-        "Least Privilege",
-        "Micro-segmentation",
-        "Identity Federation"
+        "Virtual memory",
+        "Page table",
+        "MMU",
+        "Physical memory",
+        "Paging"
       ],
-      "rubricGuide": "Giải thích đúng bản chất bằng lăng kính của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Zero Trust Architecture, Least Privilege, Micro-segmentation, Identity Federation], sử dụng phép ẩn dụ trực quan."
+      "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Virtual memory, Page table, MMU, Physical memory, Paging], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
     },
-    "difficulty": "MEDIUM",
+    "difficulty": "HARD",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T07:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_006",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Lãi suất kép (Compound Interest)",
-    "question": "Tại sao Einstein gọi lãi suất kép là kỳ quan thứ 8? Cơ chế nhân đôi tài sản theo thời gian vận hành như thế nào?",
+    "topic": "Hiện tượng Lỗi trang (Page Fault & Thrashing)",
+    "question": "Khi RAM bị đầy, CPU liên tục gặp Page Fault khiến máy đơ cứng (Thrashing). Điều gì đang xảy ra giữa RAM và ổ cứng khiến hệ thống nghẽn hoàn toàn?",
     "criteria": {
-      "requiredAnalogy": "Hòn tuyết lăn từ đỉnh núi càng lăn càng to ra theo cấp số nhân",
+      "requiredAnalogy": "Bàn làm việc quá chật, vừa cất tập hồ sơ này xuống gầm bàn lại phải cúi xuống lôi tập khác lên liên tục",
       "bannedJargons": [
-        "Compound interest",
-        "Lũy thừa",
-        "Quy tắc 72",
-        "Giá trị tương lai FV"
+        "Swap file",
+        "Disk I/O",
+        "Interrupt 14"
       ],
-      "rubricGuide": "Giải thích đúng bản chất bằng lăng kính của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Compound interest, Lũy thừa, Quy tắc 72, Giá trị tương lai FV], sử dụng phép ẩn dụ trực quan."
+      "rubricGuide": "Giải thích cơ chế của Hiện tượng Lỗi trang (Page Fault & Thrashing) bằng lời dễ hiểu. Liên hệ với hình ảnh “Bàn làm việc quá chật, vừa cất tập hồ sơ này xuống gầm bàn lại phải cúi xuống lôi tập khác lên liên tục” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
-    "createdAt": "2026-11-10T08:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "difficulty": "MEDIUM",
+    "timeLimitSeconds": 60,
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_007",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Lạm phát (Inflation)",
-    "question": "Chính phủ in thêm tiền thì tại sao bát phở của người dân lại tăng giá? Cơ chế pha loãng giá trị tiền tệ nằm ở đâu?",
+    "topic": "Thanh ghi CPU (Registers)",
+    "question": "Tại sao CPU không thực thi tính toán trực tiếp trên thanh RAM mà bắt buộc phải nạp vào các Register? Sự chênh lệch tốc độ ở đây giải quyết bài toán gì?",
     "criteria": {
-      "requiredAnalogy": "Nồi canh thêm nước mà không thêm thịt làm vị canh bị nhạt đi",
+      "requiredAnalogy": "Bàn tay đang cầm sẵn cây bút viết ngay lập tức thay vì mỗi chữ lại cúi xuống mở balo lấy bút",
       "bannedJargons": [
-        "Lạm phát tiền tệ",
-        "Cung tiền M2",
-        "Sức mua Purchasing power",
-        "Chỉ số CPI"
+        "Clock cycle",
+        "ALU",
+        "Bus truyền dữ liệu",
+        "Latency nanosecond"
       ],
-      "rubricGuide": "Giải thích đúng bản chất bằng lăng kính của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Lạm phát tiền tệ, Cung tiền M2, Sức mua Purchasing power, Chỉ số CPI], sử dụng phép ẩn dụ trực quan."
+      "rubricGuide": "Giải thích cơ chế của Thanh ghi CPU (Registers) bằng lời dễ hiểu. Liên hệ với hình ảnh “Bàn tay đang cầm sẵn cây bút viết ngay lập tức thay vì mỗi chữ lại cúi xuống mở balo lấy bút” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T09:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_008",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Hiệu ứng mạng lưới (Network Effect)",
-    "question": "Startup của bạn tuyên bố có Network Effect. Tại sao càng nhiều người dùng thì rào cản phòng thủ kinh doanh lại càng vững chắc?",
+    "topic": "Chuyển đổi ngữ cảnh CPU (Context Switching)",
+    "question": "Bạn mở 1000 luồng (threads) cùng lúc thì CPU chạy chậm đi trông thấy dù chip có nhiều nhân. Chi phí chuyển đổi ngữ cảnh CPU ngốn tài nguyên vào khâu nào?",
     "criteria": {
-      "requiredAnalogy": "Bữa tiệc càng đông bạn bè tham gia thì càng không ai muốn bỏ về",
+      "requiredAnalogy": "Một người thợ đang dở tay làm việc này phải ghi chép lại trạng thái ra sổ rồi dọn bàn sang làm việc khác",
       "bannedJargons": [
-        "Network effects",
-        "Metcalfe's Law",
-        "Switching costs",
-        "Moat kinh doanh"
+        "Context switch",
+        "PCB Process Control Block",
+        "Register saving",
+        "CPU overhead",
+        "Time slicing"
       ],
-      "rubricGuide": "Giải thích đúng bản chất bằng lăng kính của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Network effects, Metcalfe's Law, Switching costs, Moat kinh doanh], sử dụng phép ẩn dụ trực quan."
+      "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Context switch, PCB Process Control Block, Register saving, CPU overhead, Time slicing], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
     },
-    "difficulty": "MEDIUM",
-    "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T10:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "difficulty": "HARD",
+    "timeLimitSeconds": 45,
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_009",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Đòn bẩy tài chính (Leverage)",
-    "question": "Dùng đòn bẩy tài chính để khuếch đại lợi nhuận thì rủi ro cháy tài khoản diễn ra theo cơ chế đòn bẩy ngược như thế nào?",
+    "topic": "Cơ chế Ngắt phần cứng (Hardware Interrupt)",
+    "question": "Khi bạn gõ một phím trên bàn phím, CPU đang chạy vòng lặp nặng sẽ tạm dừng thế nào để xử lý ký tự đó? Cơ chế ngắt ngầm diễn ra ra sao?",
     "criteria": {
-      "requiredAnalogy": "Cây gậy bập bênh nâng được tảng đá nặng nhưng sơ sẩy là đập trúng chân",
+      "requiredAnalogy": "Chuông cửa reo làm gián đoạn người đang đọc sách để ra mở cửa rồi quay lại đọc tiếp đúng trang cũ",
       "bannedJargons": [
-        "Financial leverage",
-        "Margin call",
-        "Hệ số nợ D/E",
-        "Thanh lý tài sản"
+        "Interrupt request IRQ",
+        "ISR Interrupt Service Routine",
+        "Vector ngắt",
+        "Polling"
       ],
-      "rubricGuide": "Giải thích đúng bản chất bằng lăng kính của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Financial leverage, Margin call, Hệ số nợ D/E, Thanh lý tài sản], sử dụng phép ẩn dụ trực quan."
+      "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Interrupt request IRQ, ISR Interrupt Service Routine, Vector ngắt, Polling], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
-    "createdAt": "2026-11-10T11:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "difficulty": "MEDIUM",
+    "timeLimitSeconds": 60,
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_010",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Bong bóng tài sản (Asset Bubble)",
-    "question": "Lịch sử từ hoa Tulip đến Dot-com hay Crypto: cơ chế tâm lý bầy đàn thổi phồng quả bóng định giá đến lúc nổ tung là gì?",
+    "topic": "Căn chỉnh bộ nhớ (Data Alignment & Padding)",
+    "question": "Một struct chỉ gồm 1 biến char (1 byte) và 1 biến int (4 byte) nhưng tại sao `sizeof` lại ra 8 byte thay vì 5 byte? CPU ép kiểu bộ nhớ để làm gì?",
     "criteria": {
-      "requiredAnalogy": "Trò chơi chuyền bom nổ chậm ai cũng mong có kẻ ngốc hơn mua lại",
+      "requiredAnalogy": "Thùng xe tải chia sẵn các khoang 4 ô, kiện hàng nhỏ 1 ô vẫn phải chiếm trọn khoang để bốc dỡ 1 lần",
       "bannedJargons": [
-        "Greater Fool Theory",
-        "FOMO",
-        "Đầu cơ bong bóng",
-        "Thanh khoản bốc hơi"
+        "Data alignment",
+        "Padding byte",
+        "Word boundary",
+        "Memory bus 64-bit"
       ],
-      "rubricGuide": "Giải thích đúng bản chất bằng lăng kính của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Greater Fool Theory, FOMO, Đầu cơ bong bóng, Thanh khoản bốc hơi], sử dụng phép ẩn dụ trực quan."
+      "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Data alignment, Padding byte, Word boundary, Memory bus 64-bit], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
     },
-    "difficulty": "EASY",
-    "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T12:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "difficulty": "HARD",
+    "timeLimitSeconds": 45,
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_011",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Định giá P/E và dòng tiền DCF",
-    "question": "Một startup AI doanh thu 0 đồng nhưng định giá 100 triệu USD. Cơ chế chiết khấu dòng tiền tương lai về hiện tại giải thích mức giá này thế nào?",
+    "topic": "Tiến trình (Process) vs Luồng (Thread)",
+    "question": "Nhiều người nói luồng nhẹ hơn tiến trình. Về mặt kiến trúc bộ nhớ, tiến trình và luồng chia sẻ những vùng nhớ nào và độc lập ở vùng nhớ nào?",
     "criteria": {
-      "requiredAnalogy": "Cân đong giá trị của mớ trứng vàng mà con ngỗng sẽ đẻ ra trong mười năm tới",
+      "requiredAnalogy": "Các công nhân trong cùng một xưởng dùng chung kho bãi nhưng mỗi người có một bàn tay và sổ tay ghi chép riêng",
       "bannedJargons": [
-        "Discounted Cash Flow",
-        "WACC",
-        "Bội số P/E",
-        "Giá trị hiện tại ròng NPV"
+        "Process",
+        "Thread",
+        "Shared memory",
+        "Stack riêng",
+        "Heap chung"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Process, Thread, Shared memory, Stack riêng, Heap chung], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
-    "createdAt": "2026-11-10T14:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "difficulty": "EASY",
+    "timeLimitSeconds": 60,
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_012",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Quy luật hiệu suất giảm dần",
-    "question": "Đổ thêm gấp đôi ngân sách quảng cáo nhưng lượng khách mới chỉ tăng 10%. Quy luật hiệu suất biên giảm dần vận hành ra sao?",
+    "topic": "Điều kiện tương tranh (Race Condition)",
+    "question": "Hai luồng cùng chạy lệnh `counter++` 1000 lần, nhưng kết quả cuối cùng lại chỉ được 1500 thay vì 2000. Lỗi tranh chấp đọc-sửa-ghi diễn ra ở tầng vi xử lý thế nào?",
     "criteria": {
-      "requiredAnalogy": "Vắt miếng chanh lần đầu ra nhiều nước, vắt thêm lần thứ năm chỉ ra vài giọt đắng",
+      "requiredAnalogy": "Hai người cùng nhìn thấy tài khoản còn 1 triệu và cùng rút tiền tại hai cây ATM trong cùng một giây",
       "bannedJargons": [
-        "Diminishing returns",
-        "Năng suất biên Marginal product",
-        "Tối ưu hóa nguồn lực"
+        "Race condition",
+        "Critical section",
+        "Atomic",
+        "Read-modify-write",
+        "Thread unsafety"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Race condition, Critical section, Atomic, Read-modify-write, Thread unsafety], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
     },
-    "difficulty": "EASY",
+    "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T15:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_013",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Kinh tế theo quy mô (Economies of Scale)",
-    "question": "Tại sao một nhà máy sản xuất 1 triệu xe điện lại có giá thành rẻ hơn gấp 3 lần xưởng sản xuất 1000 xe?",
+    "topic": "Khóa chết (Deadlock)",
+    "question": "Hệ thống bị treo cứng vô thời hạn vì Deadlock. Trình bày ngắn gọn kịch bản hai luồng giữ tài nguyên của nhau khiến cả hai cùng đứng im chờ đợi!",
     "criteria": {
-      "requiredAnalogy": "Mua sỉ nguyên vật liệu và chia đều tiền thuê mặt bằng cho cả triệu sản phẩm",
+      "requiredAnalogy": "Hai xe đi vào con hẻm hẹp đối đầu nhau, không xe nào chịu lùi lại nhường đường",
       "bannedJargons": [
-        "Economies of scale",
-        "Chi phí cố định Fixed cost",
-        "Chi phí biến đổi Variable cost"
+        "Circular wait",
+        "Hold and wait",
+        "Mutual exclusion",
+        "Coffman conditions"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế của Khóa chết (Deadlock) bằng lời dễ hiểu. Liên hệ với hình ảnh “Hai xe đi vào con hẻm hẹp đối đầu nhau, không xe nào chịu lùi lại nhường đường” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
-    "difficulty": "MEDIUM",
+    "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T16:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_014",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Bảo hiểm rủi ro (Hedging)",
-    "question": "Các quỹ đầu tư dùng hợp đồng tương lai để phòng hộ rủi ro tỷ giá. Cơ chế mua bảo hiểm tài chính này vận hành thế nào?",
+    "topic": "Khóa Mutex vs Semaphore",
+    "question": "Khi nào lập trình viên dùng Mutex và khi nào bắt buộc phải dùng Semaphore đếm? Bản chất khác biệt quyền sở hữu chìa khóa ở đây là gì?",
     "criteria": {
-      "requiredAnalogy": "Mua vé cá cược cho cả hai đội bóng để đội nào thắng bạn cũng không mất tiền",
+      "requiredAnalogy": "Chìa khóa duy nhất của phòng vệ sinh ai vào thì cầm khóa so với số thẻ gửi xe cho phép tối đa 10 xe vào bãi",
       "bannedJargons": [
-        "Hedging",
-        "Hợp đồng phái sinh Derivative",
-        "Quyền chọn Options",
-        "Futures"
+        "Counting semaphore",
+        "Lock ownership",
+        "Signaling",
+        "Binary semaphore"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế của Khóa Mutex vs Semaphore bằng lời dễ hiểu. Liên hệ với hình ảnh “Chìa khóa duy nhất của phòng vệ sinh ai vào thì cầm khóa so với số thẻ gửi xe cho phép tối đa 10 xe vào bãi” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
-    "createdAt": "2026-11-10T17:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "difficulty": "MEDIUM",
+    "timeLimitSeconds": 60,
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_015",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Khủng hoảng thanh khoản (Liquidity Crunch)",
-    "question": "Một công ty có nhiều đất đai tài sản nhưng tại sao vẫn phá sản trong 24 giờ vì khủng hoảng thanh khoản?",
+    "topic": "Khóa Lạc quan vs Bi quan (Optimistic vs Pessimistic Lock)",
+    "question": "Trong ứng dụng đặt vé xem phim có 10.000 người tranh mua 100 vé, bạn chọn khóa Bi quan hay Lạc quan? Đánh đổi giữa chi phí khóa và xung đột giao dịch là gì?",
     "criteria": {
-      "requiredAnalogy": "Người sở hữu cả tòa lâu đài giữa sa mạc nhưng chết khát vì không có lấy một ngụm nước",
+      "requiredAnalogy": "Khóa cửa cẩn thận trước khi làm việc so với việc cứ làm rồi lúc nộp bài mới kiểm tra xem có ai nộp trùng không",
       "bannedJargons": [
-        "Liquidity crunch",
-        "Dòng tiền Cash flow",
-        "Khả năng thanh toán tức thời",
-        "Bank run"
+        "Pessimistic lock",
+        "Optimistic lock",
+        "Version column",
+        "Row-level lock",
+        "Collision"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Pessimistic lock, Optimistic lock, Version column, Row-level lock, Collision], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
     },
-    "difficulty": "EASY",
+    "difficulty": "HARD",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T18:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_016",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Độc quyền tự nhiên (Natural Monopoly)",
-    "question": "Tại sao mạng lưới đường ống cấp nước sinh hoạt hay lưới điện quốc gia lại luôn dẫn đến độc quyền tự nhiên?",
+    "topic": "Lời gọi hệ thống (System Call)",
+    "question": "Khi ứng dụng người dùng muốn ghi một tệp xuống ổ đĩa, tại sao không thể ghi trực tiếp mà phải chuyển từ User Mode sang Kernel Mode qua Syscall?",
     "criteria": {
-      "requiredAnalogy": "Không ai rỗi hơi đào nát con đường để chôn thêm 10 đường ống nước cạnh tranh nhau",
+      "requiredAnalogy": "Công dân muốn đóng dấu giấy tờ đất đai phải qua ô cửa hành chính của cơ quan công quyền thay vì tự tiện vào kho lục sổ",
       "bannedJargons": [
-        "Natural monopoly",
-        "Rào cản gia nhập thị trường",
-        "Chi phí hạ tầng khổng lồ"
+        "System call",
+        "Ring 0",
+        "Trap interrupt"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế của Lời gọi hệ thống (System Call) bằng lời dễ hiểu. Liên hệ với hình ảnh “Công dân muốn đóng dấu giấy tờ đất đai phải qua ô cửa hành chính của cơ quan công quyền thay vì tự tiện vào kho lục sổ” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T19:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_017",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Mô hình kinh doanh Freemium",
-    "question": "Cho người dùng xài miễn phí 95% tính năng, làm sao 5% khách hàng trả phí có thể nuôi sống cả bộ máy nghìn nhân sự?",
+    "topic": "Bể luồng (Thread Pool)",
+    "question": "Tại sao máy chủ web không tạo luồng mới cho mỗi request đến mà phải duy trì Thread Pool cố định? Lợi ích tái sử dụng tài nguyên là gì?",
     "criteria": {
-      "requiredAnalogy": "Mời cả làng vào ăn thử kẹo miễn phí để tìm ra những vị khách sộp mua trọn gói đặc biệt",
+      "requiredAnalogy": "Biệt đội 10 tài xế trực sẵn thay vì mỗi lần có đơn hàng lại đi tuyển dụng ký hợp đồng với một tài xế mới",
       "bannedJargons": [
-        "Freemium",
-        "Tỷ lệ chuyển đổi Conversion",
-        "Customer Acquisition Cost CAC",
-        "LTV"
+        "Worker thread",
+        "Task queue",
+        "Overhead khởi tạo",
+        "Exhaustion"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế của Bể luồng (Thread Pool) bằng lời dễ hiểu. Liên hệ với hình ảnh “Biệt đội 10 tài xế trực sẵn thay vì mỗi lần có đơn hàng lại đi tuyển dụng ký hợp đồng với một tài xế mới” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
-    "createdAt": "2026-11-10T20:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "difficulty": "EASY",
+    "timeLimitSeconds": 60,
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_018",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Chi phí cơ hội (Opportunity Cost)",
-    "question": "Khi quyết định rót 5 triệu USD vào dự án này, chi phí cơ hội thực sự mà quỹ đầu tư phải đánh đổi là gì?",
+    "topic": "Cơ chế Không đồng bộ (Async I/O & Event Loop)",
+    "question": "Node.js chỉ chạy trên 1 luồng chính nhưng tại sao lại xử lý được hàng chục nghìn kết nối đồng thời? Cơ chế Event Loop đẩy tác vụ nặng đi đâu?",
     "criteria": {
-      "requiredAnalogy": "Con đường bạn đã chọn đồng nghĩa với việc từ bỏ mọi cánh đồng màu mỡ ở con đường khác",
+      "requiredAnalogy": "Người phục vụ quán cà phê ghi order rồi chuyển ngay vào bếp rồi quay ra tiếp khách khác chứ không đứng chờ pha cà phê",
       "bannedJargons": [
-        "Opportunity cost",
-        "Suất sinh lời phi rủi ro",
-        "Hurdle rate",
-        "Discount rate"
+        "Non-blocking I/O",
+        "Epoll",
+        "Libuv",
+        "Callback queue"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế của Cơ chế Không đồng bộ (Async I/O & Event Loop) bằng lời dễ hiểu. Liên hệ với hình ảnh “Người phục vụ quán cà phê ghi order rồi chuyển ngay vào bếp rồi quay ra tiếp khách khác chứ không đứng chờ pha cà phê” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
-    "difficulty": "EASY",
-    "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T21:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "difficulty": "HARD",
+    "timeLimitSeconds": 45,
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_019",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Định giá P/E và dòng tiền DCF",
-    "question": "Một startup AI doanh thu 0 đồng nhưng định giá 100 triệu USD. Cơ chế chiết khấu dòng tiền tương lai về hiện tại giải thích mức giá này thế nào?",
+    "topic": "Tiến trình Zombie và Orphan",
+    "question": "Tiến trình con kết thúc nhưng tiến trình cha không gọi hàm `wait()` thì biến thành Zombie. Zombie này chiếm tài nguyên gì trong bảng tiến trình của HĐH?",
     "criteria": {
-      "requiredAnalogy": "Cân đong giá trị của mớ trứng vàng mà con ngỗng sẽ đẻ ra trong mười năm tới",
+      "requiredAnalogy": "Học sinh đã tốt nghiệp rời trường nhưng tên vẫn còn trong sổ điểm danh khiến giáo viên không thêm được học sinh mới",
       "bannedJargons": [
-        "Discounted Cash Flow",
-        "WACC",
-        "Bội số P/E",
-        "Giá trị hiện tại ròng NPV"
+        "Zombie process",
+        "Orphan process",
+        "Process table",
+        "PID exhaustion",
+        "Wait syscall"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Zombie process, Orphan process, Process table, PID exhaustion, Wait syscall], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-10T22:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_020",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Quy luật hiệu suất giảm dần",
-    "question": "Đổ thêm gấp đôi ngân sách quảng cáo nhưng lượng khách mới chỉ tăng 10%. Quy luật hiệu suất biên giảm dần vận hành ra sao?",
+    "topic": "Cơ chế Compare-And-Swap (CAS)",
+    "question": "Lập trình không khóa (Lock-free) dùng lệnh nguyên tử CAS ở mức phần cứng. CPU so sánh giá trị cũ và ghi giá trị mới mà không cần khóa luồng ra sao?",
     "criteria": {
-      "requiredAnalogy": "Vắt miếng chanh lần đầu ra nhiều nước, vắt thêm lần thứ năm chỉ ra vài giọt đắng",
+      "requiredAnalogy": "Đổi tiền với điều kiện tờ tiền cũ trên bàn phải đúng số seri đã ghi nhớ, nếu ai vừa tráo tiền thì thu tay về thử lại",
       "bannedJargons": [
-        "Diminishing returns",
-        "Năng suất biên Marginal product",
-        "Tối ưu hóa nguồn lực"
+        "Compare-and-swap",
+        "Atomic instruction",
+        "Hardware lock",
+        "ABA problem"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế của Cơ chế Compare-And-Swap (CAS) bằng lời dễ hiểu. Liên hệ với hình ảnh “Đổi tiền với điều kiện tờ tiền cũ trên bàn phải đúng số seri đã ghi nhớ, nếu ai vừa tráo tiền thì thu tay về thử lại” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-10T23:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_021",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Kinh tế theo quy mô (Economies of Scale)",
-    "question": "Tại sao một nhà máy sản xuất 1 triệu xe điện lại có giá thành rẻ hơn gấp 3 lần xưởng sản xuất 1000 xe?",
+    "topic": "Bắt tay 3 bước TCP (3-Way Handshake)",
+    "question": "Tại sao để thiết lập kết nối tin cậy thì hai máy bắt buộc phải bắt tay 3 bước SYN, SYN-ACK, ACK mà 2 bước là chưa đủ an toàn?",
     "criteria": {
-      "requiredAnalogy": "Mua sỉ nguyên vật liệu và chia đều tiền thuê mặt bằng cho cả triệu sản phẩm",
+      "requiredAnalogy": "Thử bộ đàm: 'Nghe rõ không?' - 'Nghe rõ, bạn nghe tôi không?' - 'Tôi nghe rõ, bắt đầu nói chuyện!'",
       "bannedJargons": [
-        "Economies of scale",
-        "Chi phí cố định Fixed cost",
-        "Chi phí biến đổi Variable cost"
+        "Sequence number",
+        "3-way handshake",
+        "Full duplex"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế của Bắt tay 3 bước TCP (3-Way Handshake) bằng lời dễ hiểu. Liên hệ với hình ảnh “Thử bộ đàm: 'Nghe rõ không?' - 'Nghe rõ, bạn nghe tôi không?' - 'Tôi nghe rõ, bắt đầu nói chuyện!'” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T00:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_022",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Bảo hiểm rủi ro (Hedging)",
-    "question": "Các quỹ đầu tư dùng hợp đồng tương lai để phòng hộ rủi ro tỷ giá. Cơ chế mua bảo hiểm tài chính này vận hành thế nào?",
+    "topic": "Giao thức TCP vs UDP",
+    "question": "Tại sao các ứng dụng livestream hay game đối kháng trực tuyến chuộng UDP hơn TCP? Sự đánh đổi giữa kiểm tra toàn vẹn và độ trễ gói tin là gì?",
     "criteria": {
-      "requiredAnalogy": "Mua vé cá cược cho cả hai đội bóng để đội nào thắng bạn cũng không mất tiền",
+      "requiredAnalogy": "Bắn súng liên thanh không quan tâm đạn rơi đâu so với việc gửi thư bảo đảm có chữ ký người nhận từng lá",
       "bannedJargons": [
-        "Hedging",
-        "Hợp đồng phái sinh Derivative",
-        "Quyền chọn Options",
-        "Futures"
+        "Retransmission",
+        "Packet loss",
+        "Checksum"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế của Giao thức TCP vs UDP bằng lời dễ hiểu. Liên hệ với hình ảnh “Bắn súng liên thanh không quan tâm đạn rơi đâu so với việc gửi thư bảo đảm có chữ ký người nhận từng lá” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
-    "difficulty": "MEDIUM",
+    "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T01:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_023",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Khủng hoảng thanh khoản (Liquidity Crunch)",
-    "question": "Một công ty có nhiều đất đai tài sản nhưng tại sao vẫn phá sản trong 24 giờ vì khủng hoảng thanh khoản?",
+    "topic": "Bắt tay bảo mật TLS/HTTPS (TLS Handshake)",
+    "question": "Trình duyệt và máy chủ dùng mã hóa bất đối xứng để làm gì trong pha bắt tay TLS trước khi chuyển sang mã hóa đối xứng để truyền dữ liệu?",
     "criteria": {
-      "requiredAnalogy": "Người sở hữu cả tòa lâu đài giữa sa mạc nhưng chết khát vì không có lấy một ngụm nước",
+      "requiredAnalogy": "Dùng ổ khóa công khai gửi chìa khóa két sắt an toàn cho nhau, rồi sau đó mở khóa két sắt làm việc nhanh hơn",
       "bannedJargons": [
-        "Liquidity crunch",
-        "Dòng tiền Cash flow",
-        "Khả năng thanh toán tức thời",
-        "Bank run"
+        "TLS handshake",
+        "Asymmetric encryption",
+        "Symmetric key",
+        "RSA",
+        "Session key"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [TLS handshake, Asymmetric encryption, Symmetric key, RSA, Session key], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
     },
     "difficulty": "HARD",
-    "timeLimitSeconds": 45,
-    "createdAt": "2026-11-11T02:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "timeLimitSeconds": 60,
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_024",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Độc quyền tự nhiên (Natural Monopoly)",
-    "question": "Tại sao mạng lưới đường ống cấp nước sinh hoạt hay lưới điện quốc gia lại luôn dẫn đến độc quyền tự nhiên?",
+    "topic": "Phân giải tên miền DNS (DNS Resolution)",
+    "question": "Khi gõ một URL vào trình duyệt, nếu máy tính chưa có cache, luồng truy vấn đệ quy từ Root DNS Server xuống Authoritative Server diễn ra thế nào?",
     "criteria": {
-      "requiredAnalogy": "Không ai rỗi hơi đào nát con đường để chôn thêm 10 đường ống nước cạnh tranh nhau",
+      "requiredAnalogy": "Hỏi đường qua từng cấp: hỏi bưu điện quốc gia chỉ về bưu điện tỉnh, tỉnh chỉ về huyện, huyện chỉ về số nhà",
       "bannedJargons": [
-        "Natural monopoly",
-        "Rào cản gia nhập thị trường",
-        "Chi phí hạ tầng khổng lồ"
+        "DNS resolution",
+        "Root server",
+        "TLD server",
+        "Recursive query",
+        "Authoritative DNS"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [DNS resolution, Root server, TLD server, Recursive query, Authoritative DNS], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
     },
-    "difficulty": "EASY",
+    "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T03:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_025",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Mô hình kinh doanh Freemium",
-    "question": "Cho người dùng xài miễn phí 95% tính năng, làm sao 5% khách hàng trả phí có thể nuôi sống cả bộ máy nghìn nhân sự?",
+    "topic": "Multiplexing trong HTTP/2 & HTTP/3",
+    "question": "HTTP/1.1 bị nghẽn nghẽn đầu hàng (Head-of-Line Blocking) khi tải nhiều ảnh. HTTP/2 giải quyết bằng cách dồn nhiều luồng dữ liệu vào 1 kết nối TCP ra sao?",
     "criteria": {
-      "requiredAnalogy": "Mời cả làng vào ăn thử kẹo miễn phí để tìm ra những vị khách sộp mua trọn gói đặc biệt",
+      "requiredAnalogy": "Một đoàn tàu chở chung nhiều toa hàng đánh số thay vì mỗi kiện hàng phải thuê riêng một chuyến xe tải",
       "bannedJargons": [
-        "Freemium",
-        "Tỷ lệ chuyển đổi Conversion",
-        "Customer Acquisition Cost CAC",
-        "LTV"
+        "Multiplexing",
+        "Binary framing",
+        "Stream ID",
+        "QUIC UDP"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế của Multiplexing trong HTTP/2 & HTTP/3 bằng lời dễ hiểu. Liên hệ với hình ảnh “Một đoàn tàu chở chung nhiều toa hàng đánh số thay vì mỗi kiện hàng phải thuê riêng một chuyến xe tải” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
-    "difficulty": "MEDIUM",
-    "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T04:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "difficulty": "HARD",
+    "timeLimitSeconds": 45,
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_026",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Chi phí cơ hội (Opportunity Cost)",
-    "question": "Khi quyết định rót 5 triệu USD vào dự án này, chi phí cơ hội thực sự mà quỹ đầu tư phải đánh đổi là gì?",
+    "topic": "Giao tiếp WebSocket hai chiều",
+    "question": "Tại sao ứng dụng chat thời gian thực không nên dùng HTTP Polling liên tục mà phải nâng cấp lên WebSocket? Bản chất kết nối socket mở liên tục là gì?",
     "criteria": {
-      "requiredAnalogy": "Con đường bạn đã chọn đồng nghĩa với việc từ bỏ mọi cánh đồng màu mỡ ở con đường khác",
+      "requiredAnalogy": "Nhấc máy nối đường dây điện thoại nói chuyện trực tiếp thay vì cứ 5 giây lại chạy sang gõ cửa hỏi xem có tin mới không",
       "bannedJargons": [
-        "Opportunity cost",
-        "Suất sinh lời phi rủi ro",
-        "Hurdle rate",
-        "Discount rate"
+        "Upgrade header",
+        "Full-duplex socket",
+        "Overhead"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế của Giao tiếp WebSocket hai chiều bằng lời dễ hiểu. Liên hệ với hình ảnh “Nhấc máy nối đường dây điện thoại nói chuyện trực tiếp thay vì cứ 5 giây lại chạy sang gõ cửa hỏi xem có tin mới không” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
-    "createdAt": "2026-11-11T05:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "difficulty": "EASY",
+    "timeLimitSeconds": 60,
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_027",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Định giá P/E và dòng tiền DCF",
-    "question": "Một startup AI doanh thu 0 đồng nhưng định giá 100 triệu USD. Cơ chế chiết khấu dòng tiền tương lai về hiện tại giải thích mức giá này thế nào?",
+    "topic": "Điều khiển tắc nghẽn TCP (Congestion Control)",
+    "question": "Khi đường truyền mạng bị quá tải và rớt gói tin, thuật toán TCP giảm tốc độ bơm dữ liệu bằng cửa sổ trượt (Congestion Window) thế nào?",
     "criteria": {
-      "requiredAnalogy": "Cân đong giá trị của mớ trứng vàng mà con ngỗng sẽ đẻ ra trong mười năm tới",
+      "requiredAnalogy": "Thấy đường bắt đầu tắc xe thì cảnh sát giao thông bóp hẹp làn xe vào cao tốc để tránh ùn ứ toàn tuyến",
       "bannedJargons": [
-        "Discounted Cash Flow",
-        "WACC",
-        "Bội số P/E",
-        "Giá trị hiện tại ròng NPV"
+        "Slow start",
+        "Fast retransmit",
+        "TCP Reno",
+        "AIMD"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế của Điều khiển tắc nghẽn TCP (Congestion Control) bằng lời dễ hiểu. Liên hệ với hình ảnh “Thấy đường bắt đầu tắc xe thì cảnh sát giao thông bóp hẹp làn xe vào cao tốc để tránh ùn ứ toàn tuyến” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
-    "difficulty": "EASY",
+    "difficulty": "HARD",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T06:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_028",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Quy luật hiệu suất giảm dần",
-    "question": "Đổ thêm gấp đôi ngân sách quảng cáo nhưng lượng khách mới chỉ tăng 10%. Quy luật hiệu suất biên giảm dần vận hành ra sao?",
+    "topic": "Mạng phân phối nội dung CDN",
+    "question": "Máy chủ gốc đặt tại Mỹ nhưng người dùng Việt Nam xem video tải cực nhanh. Các máy chủ Edge Server của CDN lưu trữ và phản hồi nội dung tĩnh ra sao?",
     "criteria": {
-      "requiredAnalogy": "Vắt miếng chanh lần đầu ra nhiều nước, vắt thêm lần thứ năm chỉ ra vài giọt đắng",
+      "requiredAnalogy": "Mở các cửa hàng đại lý tạp hóa ở từng khu phố để người mua không phải chạy thẳng đến nhà máy sản xuất",
       "bannedJargons": [
-        "Diminishing returns",
-        "Năng suất biên Marginal product",
-        "Tối ưu hóa nguồn lực"
+        "Point of presence PoP",
+        "Origin server",
+        "Anycast routing"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế của Mạng phân phối nội dung CDN bằng lời dễ hiểu. Liên hệ với hình ảnh “Mở các cửa hàng đại lý tạp hóa ở từng khu phố để người mua không phải chạy thẳng đến nhà máy sản xuất” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
-    "difficulty": "MEDIUM",
+    "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T07:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_029",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Kinh tế theo quy mô (Economies of Scale)",
-    "question": "Tại sao một nhà máy sản xuất 1 triệu xe điện lại có giá thành rẻ hơn gấp 3 lần xưởng sản xuất 1000 xe?",
+    "topic": "Tường lửa kiểm tra gói tin (Firewall)",
+    "question": "Tường lửa trạng thái (Stateful Firewall) khác gì tường lửa không trạng thái (Stateless)? Tại sao nó phân biệt được gói tin trả lời hợp lệ với đợt tấn công từ ngoài?",
     "criteria": {
-      "requiredAnalogy": "Mua sỉ nguyên vật liệu và chia đều tiền thuê mặt bằng cho cả triệu sản phẩm",
+      "requiredAnalogy": "Bảo vệ nhớ mặt người vừa đi ra ngoài mua đồ để cho vào lại mà không cần kiểm tra lại căn cước từ đầu",
       "bannedJargons": [
-        "Economies of scale",
-        "Chi phí cố định Fixed cost",
-        "Chi phí biến đổi Variable cost"
+        "Stateful inspection",
+        "Stateless firewall",
+        "Connection tracking",
+        "TCP flags",
+        "IP table"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Stateful inspection, Stateless firewall, Connection tracking, TCP flags, IP table], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
-    "createdAt": "2026-11-11T08:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "difficulty": "MEDIUM",
+    "timeLimitSeconds": 60,
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_030",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Bảo hiểm rủi ro (Hedging)",
-    "question": "Các quỹ đầu tư dùng hợp đồng tương lai để phòng hộ rủi ro tỷ giá. Cơ chế mua bảo hiểm tài chính này vận hành thế nào?",
+    "topic": "Giao thức phân giải địa chỉ ARP",
+    "question": "Trong mạng nội bộ LAN, máy tính biết IP đích nhưng card mạng chỉ nói chuyện bằng địa chỉ MAC. Giao thức ARP gửi gói tin hỏi địa chỉ vật lý ra sao?",
     "criteria": {
-      "requiredAnalogy": "Mua vé cá cược cho cả hai đội bóng để đội nào thắng bạn cũng không mất tiền",
+      "requiredAnalogy": "Cầm loa phát thanh trong hội trường: 'Ai tên Nguyễn Văn A thì giơ tay lên cho tôi biết số ghế!'",
       "bannedJargons": [
-        "Hedging",
-        "Hợp đồng phái sinh Derivative",
-        "Quyền chọn Options",
-        "Futures"
+        "ARP request",
+        "Broadcast",
+        "MAC address",
+        "ARP table cache",
+        "Unicast reply"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [ARP request, Broadcast, MAC address, ARP table cache, Unicast reply], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
     },
-    "difficulty": "EASY",
+    "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T09:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_031",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Khủng hoảng thanh khoản (Liquidity Crunch)",
-    "question": "Một công ty có nhiều đất đai tài sản nhưng tại sao vẫn phá sản trong 24 giờ vì khủng hoảng thanh khoản?",
+    "topic": "Cấu trúc chỉ mục B-Tree trong SQL",
+    "question": "Tại sao chỉ mục trong MySQL/PostgreSQL lại dùng cây B-Tree hoặc B+Tree chứ không dùng cây nhị phân BST? Số lượng tầng cây ảnh hưởng tới số lần đọc đĩa ra sao?",
     "criteria": {
-      "requiredAnalogy": "Người sở hữu cả tòa lâu đài giữa sa mạc nhưng chết khát vì không có lấy một ngụm nước",
+      "requiredAnalogy": "Mục lục bách khoa toàn thư chia nhiều nhánh rẽ lớn giúp tìm trúng trang sách chỉ sau 3-4 lần lật",
       "bannedJargons": [
-        "Liquidity crunch",
-        "Dòng tiền Cash flow",
-        "Khả năng thanh toán tức thời",
-        "Bank run"
+        "Binary search tree",
+        "Branching factor",
+        "Disk I/O seeks"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế của Cấu trúc chỉ mục B-Tree trong SQL bằng lời dễ hiểu. Liên hệ với hình ảnh “Mục lục bách khoa toàn thư chia nhiều nhánh rẽ lớn giúp tìm trúng trang sách chỉ sau 3-4 lần lật” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
-    "difficulty": "MEDIUM",
+    "difficulty": "HARD",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T10:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_032",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Độc quyền tự nhiên (Natural Monopoly)",
-    "question": "Tại sao mạng lưới đường ống cấp nước sinh hoạt hay lưới điện quốc gia lại luôn dẫn đến độc quyền tự nhiên?",
+    "topic": "Tính chất ACID trong giao dịch CSDL",
+    "question": "Khi chuyển tiền ngân hàng, nếu đang trừ tiền tài khoản A mà sập nguồn thì thuộc tính Nguyên tử (Atomicity) trong ACID hoàn tác dữ liệu thế nào?",
     "criteria": {
-      "requiredAnalogy": "Không ai rỗi hơi đào nát con đường để chôn thêm 10 đường ống nước cạnh tranh nhau",
+      "requiredAnalogy": "Đổi hàng tận tay: đưa tiền thì nhận bánh, nếu bánh rơi vỡ thì tiền phải trả lại nguyên vẹn không sứt mẻ",
       "bannedJargons": [
-        "Natural monopoly",
-        "Rào cản gia nhập thị trường",
-        "Chi phí hạ tầng khổng lồ"
+        "Rollback",
+        "Commit",
+        "Transaction log"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế của Tính chất ACID trong giao dịch CSDL bằng lời dễ hiểu. Liên hệ với hình ảnh “Đổi hàng tận tay: đưa tiền thì nhận bánh, nếu bánh rơi vỡ thì tiền phải trả lại nguyên vẹn không sứt mẻ” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
-    "createdAt": "2026-11-11T11:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "difficulty": "EASY",
+    "timeLimitSeconds": 60,
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_033",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Mô hình kinh doanh Freemium",
-    "question": "Cho người dùng xài miễn phí 95% tính năng, làm sao 5% khách hàng trả phí có thể nuôi sống cả bộ máy nghìn nhân sự?",
+    "topic": "Cấp độ cô lập giao dịch (Isolation Levels)",
+    "question": "Hiện tượng Đọc dữ liệu rác (Dirty Read) và Đọc bóng ma (Phantom Read) xảy ra ở cấp độ cô lập nào? Bản chất xung đột đọc-ghi giữa các Transaction là gì?",
     "criteria": {
-      "requiredAnalogy": "Mời cả làng vào ăn thử kẹo miễn phí để tìm ra những vị khách sộp mua trọn gói đặc biệt",
+      "requiredAnalogy": "Nhìn trộm bài thi của bạn khi bạn chưa kịp nộp, sau đó bạn xóa đi sửa lại khiến mình chép phải đáp án sai",
       "bannedJargons": [
-        "Freemium",
-        "Tỷ lệ chuyển đổi Conversion",
-        "Customer Acquisition Cost CAC",
-        "LTV"
+        "Read uncommitted",
+        "Repeatable read",
+        "Serializable"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế của Cấp độ cô lập giao dịch (Isolation Levels) bằng lời dễ hiểu. Liên hệ với hình ảnh “Nhìn trộm bài thi của bạn khi bạn chưa kịp nộp, sau đó bạn xóa đi sửa lại khiến mình chép phải đáp án sai” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
-    "difficulty": "EASY",
+    "difficulty": "HARD",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T12:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_034",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Chi phí cơ hội (Opportunity Cost)",
-    "question": "Khi quyết định rót 5 triệu USD vào dự án này, chi phí cơ hội thực sự mà quỹ đầu tư phải đánh đổi là gì?",
+    "topic": "Cơ chế MVCC trong PostgreSQL",
+    "question": "Trong PostgreSQL, người đọc dữ liệu không bao giờ khóa người ghi dữ liệu. Cơ chế lưu trữ đa phiên bản dòng (MVCC) tạo bản sao dữ liệu mới ra sao?",
     "criteria": {
-      "requiredAnalogy": "Con đường bạn đã chọn đồng nghĩa với việc từ bỏ mọi cánh đồng màu mỡ ở con đường khác",
+      "requiredAnalogy": "Chụp bức ảnh trạng thái cuốn sổ tại đúng thời điểm bắt đầu đọc để người khác viết tiếp vào trang mới mà không ảnh hưởng",
       "bannedJargons": [
-        "Opportunity cost",
-        "Suất sinh lời phi rủi ro",
-        "Hurdle rate",
-        "Discount rate"
+        "xmin",
+        "xmax",
+        "Tuple version",
+        "Vacuum cleanup"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế của Cơ chế MVCC trong PostgreSQL bằng lời dễ hiểu. Liên hệ với hình ảnh “Chụp bức ảnh trạng thái cuốn sổ tại đúng thời điểm bắt đầu đọc để người khác viết tiếp vào trang mới mà không ảnh hưởng” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
-    "difficulty": "MEDIUM",
-    "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T13:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "difficulty": "HARD",
+    "timeLimitSeconds": 45,
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_035",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Định giá P/E và dòng tiền DCF",
-    "question": "Một startup AI doanh thu 0 đồng nhưng định giá 100 triệu USD. Cơ chế chiết khấu dòng tiền tương lai về hiện tại giải thích mức giá này thế nào?",
+    "topic": "Nhật ký ghi trước (WAL - Write-Ahead Logging)",
+    "question": "Tại sao cơ sở dữ liệu không ghi trực tiếp dữ liệu vào bảng chính trên ổ đĩa mà lại bắt buộc phải ghi tuần tự vào tệp WAL trước?",
     "criteria": {
-      "requiredAnalogy": "Cân đong giá trị của mớ trứng vàng mà con ngỗng sẽ đẻ ra trong mười năm tới",
+      "requiredAnalogy": "Ghi nhanh biên lai vào cuốn sổ tay bỏ túi trước rồi cuối ngày mới thong thả chép vào sổ cái kế toán lớn",
       "bannedJargons": [
-        "Discounted Cash Flow",
-        "WACC",
-        "Bội số P/E",
-        "Giá trị hiện tại ròng NPV"
+        "Write-Ahead Logging",
+        "Sequential write",
+        "Random I/O",
+        "Crash recovery"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế của Nhật ký ghi trước (WAL - Write-Ahead Logging) bằng lời dễ hiểu. Liên hệ với hình ảnh “Ghi nhanh biên lai vào cuốn sổ tay bỏ túi trước rồi cuối ngày mới thong thả chép vào sổ cái kế toán lớn” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
-    "createdAt": "2026-11-11T14:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "difficulty": "MEDIUM",
+    "timeLimitSeconds": 60,
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_036",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Quy luật hiệu suất giảm dần",
-    "question": "Đổ thêm gấp đôi ngân sách quảng cáo nhưng lượng khách mới chỉ tăng 10%. Quy luật hiệu suất biên giảm dần vận hành ra sao?",
+    "topic": "SQL Relational vs NoSQL Document",
+    "question": "Khi nào một kỹ sư nên chọn CSDL Quan hệ nghiêm ngặt và khi nào nên chọn NoSQL Document? Sự đánh đổi giữa ràng buộc Schema và tốc độ mở rộng ngang là gì?",
     "criteria": {
-      "requiredAnalogy": "Vắt miếng chanh lần đầu ra nhiều nước, vắt thêm lần thứ năm chỉ ra vài giọt đắng",
+      "requiredAnalogy": "Bảng tính Excel có hàng cột khuôn mẫu chặt chẽ so với tập kẹp hồ sơ chứa các tờ tài liệu tự do tùy biến",
       "bannedJargons": [
-        "Diminishing returns",
-        "Năng suất biên Marginal product",
-        "Tối ưu hóa nguồn lực"
+        "Relational DB",
+        "Document store",
+        "Schema migration",
+        "Horizontal scaling"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế của SQL Relational vs NoSQL Document bằng lời dễ hiểu. Liên hệ với hình ảnh “Bảng tính Excel có hàng cột khuôn mẫu chặt chẽ so với tập kẹp hồ sơ chứa các tờ tài liệu tự do tùy biến” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T15:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_037",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Kinh tế theo quy mô (Economies of Scale)",
-    "question": "Tại sao một nhà máy sản xuất 1 triệu xe điện lại có giá thành rẻ hơn gấp 3 lần xưởng sản xuất 1000 xe?",
+    "topic": "Phân mảnh CSDL (Database Sharding)",
+    "question": "Một bảng chứa 1 tỷ bản ghi khiến server quá tải. Kỹ thuật Database Sharding chia nhỏ dữ liệu ra 10 server vật lý dựa trên Shard Key thế nào?",
     "criteria": {
-      "requiredAnalogy": "Mua sỉ nguyên vật liệu và chia đều tiền thuê mặt bằng cho cả triệu sản phẩm",
+      "requiredAnalogy": "Chia hồ sơ công dân thành nhiều tủ theo chữ cái đầu của họ để nhiều nhân viên cùng tra cứu một lúc",
       "bannedJargons": [
-        "Economies of scale",
-        "Chi phí cố định Fixed cost",
-        "Chi phí biến đổi Variable cost"
+        "Horizontal partitioning",
+        "Router proxy",
+        "Cross-shard query"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế của Phân mảnh CSDL (Database Sharding) bằng lời dễ hiểu. Liên hệ với hình ảnh “Chia hồ sơ công dân thành nhiều tủ theo chữ cái đầu của họ để nhiều nhân viên cùng tra cứu một lúc” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T16:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_038",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Bảo hiểm rủi ro (Hedging)",
-    "question": "Các quỹ đầu tư dùng hợp đồng tương lai để phòng hộ rủi ro tỷ giá. Cơ chế mua bảo hiểm tài chính này vận hành thế nào?",
+    "topic": "Sao chép CSDL & Độ trễ Replication Lag",
+    "question": "Bạn vừa cập nhật mật khẩu trên node Master, nhưng ngay lập tức đăng nhập lại đọc từ node Slave thì bị báo sai mật khẩu. Hiện tượng Replication Lag này là gì?",
     "criteria": {
-      "requiredAnalogy": "Mua vé cá cược cho cả hai đội bóng để đội nào thắng bạn cũng không mất tiền",
+      "requiredAnalogy": "Tổng kho vừa xuất hàng nhưng người quản lý chi nhánh chưa nhận được điện thoại thông báo nên tưởng vẫn còn hàng",
       "bannedJargons": [
-        "Hedging",
-        "Hợp đồng phái sinh Derivative",
-        "Quyền chọn Options",
-        "Futures"
+        "Master-slave",
+        "Asynchronous replication",
+        "Read replica",
+        "Eventual consistency"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế của Sao chép CSDL & Độ trễ Replication Lag bằng lời dễ hiểu. Liên hệ với hình ảnh “Tổng kho vừa xuất hàng nhưng người quản lý chi nhánh chưa nhận được điện thoại thông báo nên tưởng vẫn còn hàng” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
-    "createdAt": "2026-11-11T17:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "difficulty": "MEDIUM",
+    "timeLimitSeconds": 60,
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_039",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Khủng hoảng thanh khoản (Liquidity Crunch)",
-    "question": "Một công ty có nhiều đất đai tài sản nhưng tại sao vẫn phá sản trong 24 giờ vì khủng hoảng thanh khoản?",
+    "topic": "Lưu trữ dạng LSM-Tree trong Cassandra/RocksDB",
+    "question": "Tại sao các cơ sở dữ liệu ghi tốc độ cao lại dùng LSM-Tree (Log-Structured Merge-tree) thay vì B-Tree? Tối ưu ghi tuần tự trên đĩa ra sao?",
     "criteria": {
-      "requiredAnalogy": "Người sở hữu cả tòa lâu đài giữa sa mạc nhưng chết khát vì không có lấy một ngụm nước",
+      "requiredAnalogy": "Ghi giấy note dán tạm lên bảng rồi định kỳ tổng hợp gom các tờ cùng chủ đề lại thành tệp sổ ngăn nắp",
       "bannedJargons": [
-        "Liquidity crunch",
-        "Dòng tiền Cash flow",
-        "Khả năng thanh toán tức thời",
-        "Bank run"
+        "MemTable",
+        "SSTable",
+        "Compaction",
+        "Sequential write"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế của Lưu trữ dạng LSM-Tree trong Cassandra/RocksDB bằng lời dễ hiểu. Liên hệ với hình ảnh “Ghi giấy note dán tạm lên bảng rồi định kỳ tổng hợp gom các tờ cùng chủ đề lại thành tệp sổ ngăn nắp” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
-    "difficulty": "EASY",
-    "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T18:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "difficulty": "HARD",
+    "timeLimitSeconds": 45,
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_040",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Độc quyền tự nhiên (Natural Monopoly)",
-    "question": "Tại sao mạng lưới đường ống cấp nước sinh hoạt hay lưới điện quốc gia lại luôn dẫn đến độc quyền tự nhiên?",
+    "topic": "Khóa ngoại và Ràng buộc toàn vẹn",
+    "question": "Nhiều hệ thống triệu người dùng bỏ ràng buộc khóa ngoại (Foreign Keys) ở tầng CSDL và kiểm tra ở tầng code. Tại sao họ lại đánh đổi sự an toàn dữ liệu lấy hiệu năng?",
     "criteria": {
-      "requiredAnalogy": "Không ai rỗi hơi đào nát con đường để chôn thêm 10 đường ống nước cạnh tranh nhau",
+      "requiredAnalogy": "Không thuê bảo vệ đứng chặn cửa kiểm tra thẻ người ra vào từng bước để dòng người đi qua cửa nhanh hơn",
       "bannedJargons": [
-        "Natural monopoly",
-        "Rào cản gia nhập thị trường",
-        "Chi phí hạ tầng khổng lồ"
+        "Foreign key",
+        "Cascading delete",
+        "Referential integrity",
+        "Locking overhead",
+        "Application layer validation"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Foreign key, Cascading delete, Referential integrity, Locking overhead, Application layer validation], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T19:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_041",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Mô hình kinh doanh Freemium",
-    "question": "Cho người dùng xài miễn phí 95% tính năng, làm sao 5% khách hàng trả phí có thể nuôi sống cả bộ máy nghìn nhân sự?",
+    "topic": "Bảng băm và Xử lý xung đột (Hash Table)",
+    "question": "Bảng băm có thời gian tìm kiếm trung bình O(1). Nhưng nếu hai chìa khóa khác nhau băm ra cùng một vị trí ô nhớ (Collision) thì giải quyết bằng kỹ thuật gì?",
     "criteria": {
-      "requiredAnalogy": "Mời cả làng vào ăn thử kẹo miễn phí để tìm ra những vị khách sộp mua trọn gói đặc biệt",
+      "requiredAnalogy": "Nhiều người có cùng số ngăn tủ đồ thì xếp chung vào một hàng dài trong cùng ngăn đó",
       "bannedJargons": [
-        "Freemium",
-        "Tỷ lệ chuyển đổi Conversion",
-        "Customer Acquisition Cost CAC",
-        "LTV"
+        "Hash collision",
+        "Chaining linked list",
+        "Open addressing",
+        "Hash function",
+        "Load factor"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Hash collision, Chaining linked list, Open addressing, Hash function, Load factor], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
-    "createdAt": "2026-11-11T20:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "difficulty": "EASY",
+    "timeLimitSeconds": 60,
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_042",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Chi phí cơ hội (Opportunity Cost)",
-    "question": "Khi quyết định rót 5 triệu USD vào dự án này, chi phí cơ hội thực sự mà quỹ đầu tư phải đánh đổi là gì?",
+    "topic": "Độ phức tạp thuật toán Big-O",
+    "question": "Khi kích thước dữ liệu tăng từ 1.000 lên 1.000.000 phần tử, thuật toán O(N) và thuật toán O(N^2) khác biệt nhau thế nào về thời gian thực thi?",
     "criteria": {
-      "requiredAnalogy": "Con đường bạn đã chọn đồng nghĩa với việc từ bỏ mọi cánh đồng màu mỡ ở con đường khác",
+      "requiredAnalogy": "Đọc lần lượt từng trang sách so với việc mỗi trang sách lại phải so sánh với tất cả các trang còn lại",
       "bannedJargons": [
-        "Opportunity cost",
-        "Suất sinh lời phi rủi ro",
-        "Hurdle rate",
-        "Discount rate"
+        "Big-O notation",
+        "Time complexity",
+        "Quadratic growth",
+        "Polynomial",
+        "Asymptotic analysis"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Big-O notation, Time complexity, Quadratic growth, Polynomial, Asymptotic analysis], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T21:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_043",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Định giá P/E và dòng tiền DCF",
-    "question": "Một startup AI doanh thu 0 đồng nhưng định giá 100 triệu USD. Cơ chế chiết khấu dòng tiền tương lai về hiện tại giải thích mức giá này thế nào?",
+    "topic": "Sắp xếp QuickSort vs MergeSort",
+    "question": "Cả hai đều có độ phức tạp O(N log N), tại sao trong thực tế QuickSort thường chạy nhanh hơn MergeSort nhưng MergeSort lại được chọn khi cần tính ổn định (Stable)?",
     "criteria": {
-      "requiredAnalogy": "Cân đong giá trị của mớ trứng vàng mà con ngỗng sẽ đẻ ra trong mười năm tới",
+      "requiredAnalogy": "Chia bài thành hai phần nhỏ rồi dồn vào chỗ cũ so với việc phải trải thêm một chiếc bàn mới để ghép bài",
       "bannedJargons": [
-        "Discounted Cash Flow",
-        "WACC",
-        "Bội số P/E",
-        "Giá trị hiện tại ròng NPV"
+        "QuickSort pivot",
+        "MergeSort auxiliary memory",
+        "Cache locality",
+        "Stable sort",
+        "O(N) space"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [QuickSort pivot, MergeSort auxiliary memory, Cache locality, Stable sort, O(N) space], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
     },
-    "difficulty": "MEDIUM",
-    "timeLimitSeconds": 60,
-    "createdAt": "2026-11-11T22:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "difficulty": "HARD",
+    "timeLimitSeconds": 45,
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_044",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Quy luật hiệu suất giảm dần",
-    "question": "Đổ thêm gấp đôi ngân sách quảng cáo nhưng lượng khách mới chỉ tăng 10%. Quy luật hiệu suất biên giảm dần vận hành ra sao?",
+    "topic": "Hàng đợi ưu tiên & Binary Heap",
+    "question": "Làm thế nào một Binary Heap có thể luôn lấy ra phần tử lớn nhất trong thời gian O(1) và chèn phần tử mới trong thời gian O(log N)?",
     "criteria": {
-      "requiredAnalogy": "Vắt miếng chanh lần đầu ra nhiều nước, vắt thêm lần thứ năm chỉ ra vài giọt đắng",
+      "requiredAnalogy": "Kim tự tháp xếp người đứng đầu ở đỉnh cao nhất, mỗi khi có người mới chỉ so tài với người cấp trên trực tiếp",
       "bannedJargons": [
-        "Diminishing returns",
-        "Năng suất biên Marginal product",
-        "Tối ưu hóa nguồn lực"
+        "Priority queue",
+        "Heapify",
+        "Complete binary tree"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế của Hàng đợi ưu tiên & Binary Heap bằng lời dễ hiểu. Liên hệ với hình ảnh “Kim tự tháp xếp người đứng đầu ở đỉnh cao nhất, mỗi khi có người mới chỉ so tài với người cấp trên trực tiếp” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
-    "createdAt": "2026-11-11T23:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "difficulty": "MEDIUM",
+    "timeLimitSeconds": 60,
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_045",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Kinh tế theo quy mô (Economies of Scale)",
-    "question": "Tại sao một nhà máy sản xuất 1 triệu xe điện lại có giá thành rẻ hơn gấp 3 lần xưởng sản xuất 1000 xe?",
+    "topic": "Cây tiền tố Trie (Prefix Tree)",
+    "question": "Tính năng gợi ý tự động hoàn thành từ (Autocomplete) của Google dựa trên cấu trúc cây Trie ra sao để tìm kiếm cực nhanh theo tiền tố?",
     "criteria": {
-      "requiredAnalogy": "Mua sỉ nguyên vật liệu và chia đều tiền thuê mặt bằng cho cả triệu sản phẩm",
+      "requiredAnalogy": "Cây gia phả các chữ cái ghép thành từ, đi theo từng nhánh chữ cái là tới từ cần tìm",
       "bannedJargons": [
-        "Economies of scale",
-        "Chi phí cố định Fixed cost",
-        "Chi phí biến đổi Variable cost"
+        "Prefix tree",
+        "Node transition",
+        "Alphabet branch"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế của Cây tiền tố Trie (Prefix Tree) bằng lời dễ hiểu. Liên hệ với hình ảnh “Cây gia phả các chữ cái ghép thành từ, đi theo từng nhánh chữ cái là tới từ cần tìm” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
-    "difficulty": "EASY",
+    "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T00:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_046",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Bảo hiểm rủi ro (Hedging)",
-    "question": "Các quỹ đầu tư dùng hợp đồng tương lai để phòng hộ rủi ro tỷ giá. Cơ chế mua bảo hiểm tài chính này vận hành thế nào?",
+    "topic": "Thuật toán tìm đường ngắn nhất Dijkstra",
+    "question": "Thuật toán Dijkstra tìm đường đi ngắn nhất trên bản đồ giao thông vận hành theo cơ chế tham lam (Greedy) thế nào mà không bỏ sót đường tối ưu?",
     "criteria": {
-      "requiredAnalogy": "Mua vé cá cược cho cả hai đội bóng để đội nào thắng bạn cũng không mất tiền",
+      "requiredAnalogy": "Vệt dầu loang trên mặt nước lan dần ra xung quanh, điểm nào chạm dầu trước thì đó là khoảng cách gần nhất",
       "bannedJargons": [
-        "Hedging",
-        "Hợp đồng phái sinh Derivative",
-        "Quyền chọn Options",
-        "Futures"
+        "Greedy approach",
+        "Relaxation",
+        "Shortest path",
+        "Edge weights"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế của Thuật toán tìm đường ngắn nhất Dijkstra bằng lời dễ hiểu. Liên hệ với hình ảnh “Vệt dầu loang trên mặt nước lan dần ra xung quanh, điểm nào chạm dầu trước thì đó là khoảng cách gần nhất” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
-    "difficulty": "MEDIUM",
+    "difficulty": "HARD",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T01:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_047",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Khủng hoảng thanh khoản (Liquidity Crunch)",
-    "question": "Một công ty có nhiều đất đai tài sản nhưng tại sao vẫn phá sản trong 24 giờ vì khủng hoảng thanh khoản?",
+    "topic": "Quy hoạch động (Dynamic Programming)",
+    "question": "Tại sao giải thuật đệ quy tính số Fibonacci thứ 50 lại chạy mất nhiều phút, nhưng dùng Quy hoạch động (Memoization) chỉ mất 1 phần nghìn giây?",
     "criteria": {
-      "requiredAnalogy": "Người sở hữu cả tòa lâu đài giữa sa mạc nhưng chết khát vì không có lấy một ngụm nước",
+      "requiredAnalogy": "Làm tính nhẩm nếu đã ghi kết quả bài toán con ra nháp thì gặp lại chỉ việc đọc đáp án chứ không tính lại từ đầu",
       "bannedJargons": [
-        "Liquidity crunch",
-        "Dòng tiền Cash flow",
-        "Khả năng thanh toán tức thời",
-        "Bank run"
+        "Dynamic programming",
+        "Overlapping subproblems",
+        "Optimal substructure",
+        "Call stack"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế của Quy hoạch động (Dynamic Programming) bằng lời dễ hiểu. Liên hệ với hình ảnh “Làm tính nhẩm nếu đã ghi kết quả bài toán con ra nháp thì gặp lại chỉ việc đọc đáp án chứ không tính lại từ đầu” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
-    "createdAt": "2026-11-12T02:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "difficulty": "EASY",
+    "timeLimitSeconds": 60,
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_048",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Độc quyền tự nhiên (Natural Monopoly)",
-    "question": "Tại sao mạng lưới đường ống cấp nước sinh hoạt hay lưới điện quốc gia lại luôn dẫn đến độc quyền tự nhiên?",
+    "topic": "Cây nhị phân cân bằng (Red-Black / AVL Tree)",
+    "question": "Nếu chèn dữ liệu đã sắp xếp tăng dần vào cây nhị phân thông thường thì cây bị biến thành danh sách liên kết O(N). Cây tự cân bằng giải quyết bằng phép xoay cây thế nào?",
     "criteria": {
-      "requiredAnalogy": "Không ai rỗi hơi đào nát con đường để chôn thêm 10 đường ống nước cạnh tranh nhau",
+      "requiredAnalogy": "Chiếc cân đòn tự động nhấc nhánh dài sang nhánh ngắn để hai bên luôn giữ thế thăng bằng",
       "bannedJargons": [
-        "Natural monopoly",
-        "Rào cản gia nhập thị trường",
-        "Chi phí hạ tầng khổng lồ"
+        "Red-Black tree",
+        "AVL tree",
+        "Tree rotation",
+        "Balanced tree",
+        "Degenerate tree"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Red-Black tree, AVL tree, Tree rotation, Balanced tree, Degenerate tree], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
     },
-    "difficulty": "EASY",
+    "difficulty": "HARD",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T03:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_049",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Mô hình kinh doanh Freemium",
-    "question": "Cho người dùng xài miễn phí 95% tính năng, làm sao 5% khách hàng trả phí có thể nuôi sống cả bộ máy nghìn nhân sự?",
+    "topic": "Đồ thị (Ma trận kề vs Danh sách kề)",
+    "question": "Mạng xã hội có 10 triệu người dùng, mỗi người kết bạn với 200 người. Tại sao lưu đồ thị bằng Danh sách kề lại tiết kiệm RAM gấp vạn lần Ma trận kề?",
     "criteria": {
-      "requiredAnalogy": "Mời cả làng vào ăn thử kẹo miễn phí để tìm ra những vị khách sộp mua trọn gói đặc biệt",
+      "requiredAnalogy": "Mỗi người ghi tên bạn bè vào danh bạ riêng thay vì lập bảng lưới khổng lồ hàng triệu dòng cột toàn ô trống",
       "bannedJargons": [
-        "Freemium",
-        "Tỷ lệ chuyển đổi Conversion",
-        "Customer Acquisition Cost CAC",
-        "LTV"
+        "Adjacency matrix",
+        "Adjacency list",
+        "Sparse graph",
+        "Space complexity O(V^2)",
+        "Memory footprint"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Adjacency matrix, Adjacency list, Sparse graph, Space complexity O(V^2), Memory footprint], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T04:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_050",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Chi phí cơ hội (Opportunity Cost)",
-    "question": "Khi quyết định rót 5 triệu USD vào dự án này, chi phí cơ hội thực sự mà quỹ đầu tư phải đánh đổi là gì?",
+    "topic": "Bộ lọc xác suất Bloom Filter",
+    "question": "Bộ lọc Bloom Filter kiểm tra cực nhanh xem một username có tồn tại hay không mà ngốn cực ít RAM. Cơ chế băm bit mảng và khả năng sai số dương (False Positive) là gì?",
     "criteria": {
-      "requiredAnalogy": "Con đường bạn đã chọn đồng nghĩa với việc từ bỏ mọi cánh đồng màu mỡ ở con đường khác",
+      "requiredAnalogy": "Dùng vài chiếc lưới lọc mắt thưa: nếu con cá không lọt chiếc nào thì chắc chắn không có, nhưng nếu lọt thì chưa chắc chắn 100%",
       "bannedJargons": [
-        "Opportunity cost",
-        "Suất sinh lời phi rủi ro",
-        "Hurdle rate",
-        "Discount rate"
+        "Bit array",
+        "Hash functions",
+        "Probabilistic data structure"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế của Bộ lọc xác suất Bloom Filter bằng lời dễ hiểu. Liên hệ với hình ảnh “Dùng vài chiếc lưới lọc mắt thưa: nếu con cá không lọt chiếc nào thì chắc chắn không có, nhưng nếu lọt thì chưa chắc chắn 100%” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-12T05:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_051",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Định giá P/E và dòng tiền DCF",
-    "question": "Một startup AI doanh thu 0 đồng nhưng định giá 100 triệu USD. Cơ chế chiết khấu dòng tiền tương lai về hiện tại giải thích mức giá này thế nào?",
+    "topic": "Tính Đa hình và Bảng hàm ảo (vtable)",
+    "question": "Khi gọi một phương thức đa hình qua con trỏ lớp cha trong C++, chương trình tìm đến đúng hàm của lớp con ở Runtime thông qua vtable và vptr thế nào?",
     "criteria": {
-      "requiredAnalogy": "Cân đong giá trị của mớ trứng vàng mà con ngỗng sẽ đẻ ra trong mười năm tới",
+      "requiredAnalogy": "Danh thiếp có ghi bảng hướng dẫn số máy nhánh để máy tự bấm số chuyển tiếp cuộc gọi đến đúng người phụ trách",
       "bannedJargons": [
-        "Discounted Cash Flow",
-        "WACC",
-        "Bội số P/E",
-        "Giá trị hiện tại ròng NPV"
+        "Virtual function",
+        "Dynamic dispatch",
+        "Late binding"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế của Tính Đa hình và Bảng hàm ảo (vtable) bằng lời dễ hiểu. Liên hệ với hình ảnh “Danh thiếp có ghi bảng hướng dẫn số máy nhánh để máy tự bấm số chuyển tiếp cuộc gọi đến đúng người phụ trách” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
-    "difficulty": "EASY",
-    "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T06:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "difficulty": "HARD",
+    "timeLimitSeconds": 45,
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_052",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Quy luật hiệu suất giảm dần",
-    "question": "Đổ thêm gấp đôi ngân sách quảng cáo nhưng lượng khách mới chỉ tăng 10%. Quy luật hiệu suất biên giảm dần vận hành ra sao?",
+    "topic": "Kế thừa (Inheritance) vs Thành phần (Composition)",
+    "question": "Tại sao các chuyên gia phần mềm luôn khuyên 'Ưu tiên Composition hơn Inheritance'? Việc kế thừa sâu nhiều tầng gây ra thảm họa gắn kết cứng (Tight Coupling) ra sao?",
     "criteria": {
-      "requiredAnalogy": "Vắt miếng chanh lần đầu ra nhiều nước, vắt thêm lần thứ năm chỉ ra vài giọt đắng",
+      "requiredAnalogy": "Lắp ráp chiếc xe từ các phụ tùng độc lập thay vì đúc nguyên khối một chiếc xe gắn chặt không thể tháo rời",
       "bannedJargons": [
-        "Diminishing returns",
-        "Năng suất biên Marginal product",
-        "Tối ưu hóa nguồn lực"
+        "Is-a vs Has-a",
+        "Fragile base class"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế của Kế thừa (Inheritance) vs Thành phần (Composition) bằng lời dễ hiểu. Liên hệ với hình ảnh “Lắp ráp chiếc xe từ các phụ tùng độc lập thay vì đúc nguyên khối một chiếc xe gắn chặt không thể tháo rời” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
-    "difficulty": "MEDIUM",
+    "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T07:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_053",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Kinh tế theo quy mô (Economies of Scale)",
-    "question": "Tại sao một nhà máy sản xuất 1 triệu xe điện lại có giá thành rẻ hơn gấp 3 lần xưởng sản xuất 1000 xe?",
+    "topic": "Singleton Pattern & Đa luồng",
+    "question": "Nhiều lập trình viên viết Singleton nhưng khi chạy đa luồng thì tạo ra 2 instance khác nhau. Kỹ thuật Double-Checked Locking giải quyết bài toán hiệu năng và an toàn luồng thế nào?",
     "criteria": {
-      "requiredAnalogy": "Mua sỉ nguyên vật liệu và chia đều tiền thuê mặt bằng cho cả triệu sản phẩm",
+      "requiredAnalogy": "Khóa cửa buồng bỏ phiếu: kiểm tra bên ngoài không ai mới bước vào khóa chốt trong để bỏ phiếu",
       "bannedJargons": [
-        "Economies of scale",
-        "Chi phí cố định Fixed cost",
-        "Chi phí biến đổi Variable cost"
+        "Singleton pattern",
+        "Thread safety",
+        "Volatile keyword",
+        "Lazy initialization"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế của Singleton Pattern & Đa luồng bằng lời dễ hiểu. Liên hệ với hình ảnh “Khóa cửa buồng bỏ phiếu: kiểm tra bên ngoài không ai mới bước vào khóa chốt trong để bỏ phiếu” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-12T08:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_054",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Bảo hiểm rủi ro (Hedging)",
-    "question": "Các quỹ đầu tư dùng hợp đồng tương lai để phòng hộ rủi ro tỷ giá. Cơ chế mua bảo hiểm tài chính này vận hành thế nào?",
+    "topic": "Dependency Injection (DI & IoC)",
+    "question": "Tại sao lớp nghiệp vụ không nên tự tạo `new DatabaseConnection()` bên trong nó mà phải được tiêm từ ngoài vào? Lợi ích khi viết Unit Test là gì?",
     "criteria": {
-      "requiredAnalogy": "Mua vé cá cược cho cả hai đội bóng để đội nào thắng bạn cũng không mất tiền",
+      "requiredAnalogy": "Thiết bị dùng cổng cắm điện tiêu chuẩn thay vì hàn chặt dây nguồn vào cột điện ngoài đường",
       "bannedJargons": [
-        "Hedging",
-        "Hợp đồng phái sinh Derivative",
-        "Quyền chọn Options",
-        "Futures"
+        "Dependency injection",
+        "Inversion of control IoC",
+        "Coupling",
+        "Mocking unit test",
+        "Container"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Dependency injection, Inversion of control IoC, Coupling, Mocking unit test, Container], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T09:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_055",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Khủng hoảng thanh khoản (Liquidity Crunch)",
-    "question": "Một công ty có nhiều đất đai tài sản nhưng tại sao vẫn phá sản trong 24 giờ vì khủng hoảng thanh khoản?",
+    "topic": "Observer Pattern (Publish-Subscribe)",
+    "question": "Khi trạng thái của đối tượng thay đổi, làm sao để thông báo cho hàng chục đối tượng khác mà không cần biết đối tượng đó là ai?",
     "criteria": {
-      "requiredAnalogy": "Người sở hữu cả tòa lâu đài giữa sa mạc nhưng chết khát vì không có lấy một ngụm nước",
+      "requiredAnalogy": "Tòa soạn báo gửi ấn phẩm mới tới danh sách hòm thư của những người đã đăng ký theo dõi",
       "bannedJargons": [
-        "Liquidity crunch",
-        "Dòng tiền Cash flow",
-        "Khả năng thanh toán tức thời",
-        "Bank run"
+        "Observer pattern",
+        "Subject",
+        "Publish subscribe",
+        "Event listener",
+        "Loose coupling"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Observer pattern, Subject, Publish subscribe, Event listener, Loose coupling], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
     },
-    "difficulty": "MEDIUM",
+    "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T10:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_056",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Độc quyền tự nhiên (Natural Monopoly)",
-    "question": "Tại sao mạng lưới đường ống cấp nước sinh hoạt hay lưới điện quốc gia lại luôn dẫn đến độc quyền tự nhiên?",
+    "topic": "Nguyên lý Đơn trách nhiệm (Single Responsibility)",
+    "question": "Một class vừa đọc file, vừa validate dữ liệu, vừa ghi vào CSDL thì vi phạm nguyên lý Single Responsibility. Hậu quả khi cần sửa đổi hoặc mở rộng tính năng là gì?",
     "criteria": {
-      "requiredAnalogy": "Không ai rỗi hơi đào nát con đường để chôn thêm 10 đường ống nước cạnh tranh nhau",
+      "requiredAnalogy": "Một chiếc dao xếp đa năng làm được đủ thứ nhưng mỗi việc đều làm vụng về và hỏng một lưỡi là vứt cả con dao",
       "bannedJargons": [
-        "Natural monopoly",
-        "Rào cản gia nhập thị trường",
-        "Chi phí hạ tầng khổng lồ"
+        "SOLID",
+        "God class",
+        "Refactoring",
+        "Cohesion"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế của Nguyên lý Đơn trách nhiệm (Single Responsibility) bằng lời dễ hiểu. Liên hệ với hình ảnh “Một chiếc dao xếp đa năng làm được đủ thứ nhưng mỗi việc đều làm vụng về và hỏng một lưỡi là vứt cả con dao” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
-    "createdAt": "2026-11-12T11:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "difficulty": "EASY",
+    "timeLimitSeconds": 60,
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_057",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Mô hình kinh doanh Freemium",
-    "question": "Cho người dùng xài miễn phí 95% tính năng, làm sao 5% khách hàng trả phí có thể nuôi sống cả bộ máy nghìn nhân sự?",
+    "topic": "Nguyên lý Liskov Substitution (LSP)",
+    "question": "Tại sao lớp `HinhVuong` kế thừa từ `HinhChuNhat` lại vi phạm nguyên lý Liskov khi hàm set chiều rộng vô tình làm đổi luôn chiều cao?",
     "criteria": {
-      "requiredAnalogy": "Mời cả làng vào ăn thử kẹo miễn phí để tìm ra những vị khách sộp mua trọn gói đặc biệt",
+      "requiredAnalogy": "Cắm một chiếc phích cắm đồ chơi vào ổ điện thật làm nổ cầu chì vì nó không hoạt động đúng chuẩn cam kết của phích cắm",
       "bannedJargons": [
-        "Freemium",
-        "Tỷ lệ chuyển đổi Conversion",
-        "Customer Acquisition Cost CAC",
-        "LTV"
+        "Liskov substitution",
+        "Subtype polymorphism",
+        "Invariance",
+        "Behavioral subtyping",
+        "Contract violation"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Liskov substitution, Subtype polymorphism, Invariance, Behavioral subtyping, Contract violation], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
     },
-    "difficulty": "EASY",
+    "difficulty": "HARD",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T12:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_058",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Chi phí cơ hội (Opportunity Cost)",
-    "question": "Khi quyết định rót 5 triệu USD vào dự án này, chi phí cơ hội thực sự mà quỹ đầu tư phải đánh đổi là gì?",
+    "topic": "Factory Method Pattern",
+    "question": "Khi nào lập trình viên cần bọc việc khởi tạo đối tượng vào một Factory Method thay vì gọi hàm khởi tạo `new` trực tiếp trong mã nguồn?",
     "criteria": {
-      "requiredAnalogy": "Con đường bạn đã chọn đồng nghĩa với việc từ bỏ mọi cánh đồng màu mỡ ở con đường khác",
+      "requiredAnalogy": "Đến tiệm pizza gọi món theo tên trên thực đơn để bếp tự chế biến bánh thay vì khách phải tự vào bếp nhào bột nướng bánh",
       "bannedJargons": [
-        "Opportunity cost",
-        "Suất sinh lời phi rủi ro",
-        "Hurdle rate",
-        "Discount rate"
+        "Factory pattern",
+        "Instantiation",
+        "Coupling",
+        "Polymorphism",
+        "Encapsulation"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Factory pattern, Instantiation, Coupling, Polymorphism, Encapsulation], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T13:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_059",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Định giá P/E và dòng tiền DCF",
-    "question": "Một startup AI doanh thu 0 đồng nhưng định giá 100 triệu USD. Cơ chế chiết khấu dòng tiền tương lai về hiện tại giải thích mức giá này thế nào?",
+    "topic": "Thu gom rác tự động (Garbage Collection)",
+    "question": "Bộ thu gom rác trong Java hay V8 JavaScript dùng thuật toán Mark-and-Sweep. Nó bắt đầu quét từ GC Roots để phát hiện vùng nhớ mồ côi ra sao?",
     "criteria": {
-      "requiredAnalogy": "Cân đong giá trị của mớ trứng vàng mà con ngỗng sẽ đẻ ra trong mười năm tới",
+      "requiredAnalogy": "Người dọn nhà đi từ cửa chính dán nhãn vào tất cả đồ đạc đang nối với nhau, đồ nào không dán nhãn sẽ bị vứt ra xe rác",
       "bannedJargons": [
-        "Discounted Cash Flow",
-        "WACC",
-        "Bội số P/E",
-        "Giá trị hiện tại ròng NPV"
+        "Garbage collector",
+        "Reachability",
+        "Stop the world"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế của Thu gom rác tự động (Garbage Collection) bằng lời dễ hiểu. Liên hệ với hình ảnh “Người dọn nhà đi từ cửa chính dán nhãn vào tất cả đồ đạc đang nối với nhau, đồ nào không dán nhãn sẽ bị vứt ra xe rác” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-12T14:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_060",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Quy luật hiệu suất giảm dần",
-    "question": "Đổ thêm gấp đôi ngân sách quảng cáo nhưng lượng khách mới chỉ tăng 10%. Quy luật hiệu suất biên giảm dần vận hành ra sao?",
+    "topic": "Adapter Pattern vs Decorator Pattern",
+    "question": "Cả hai đều bọc đối tượng khác bên trong. Nhưng Adapter làm nhiệm vụ gì với giao diện, còn Decorator bổ sung điều gì cho hành vi của đối tượng?",
     "criteria": {
-      "requiredAnalogy": "Vắt miếng chanh lần đầu ra nhiều nước, vắt thêm lần thứ năm chỉ ra vài giọt đắng",
+      "requiredAnalogy": "Đầu chuyển chân cắm điện 3 chấu sang 2 chấu so với việc mặc thêm áo khoác ấm cho cơ thể",
       "bannedJargons": [
-        "Diminishing returns",
-        "Năng suất biên Marginal product",
-        "Tối ưu hóa nguồn lực"
+        "Adapter pattern",
+        "Decorator pattern",
+        "Wrapper",
+        "Interface incompatibility",
+        "Dynamic extension"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Adapter pattern, Decorator pattern, Wrapper, Interface incompatibility, Dynamic extension], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
     },
-    "difficulty": "EASY",
+    "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T15:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_061",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Kinh tế theo quy mô (Economies of Scale)",
-    "question": "Tại sao một nhà máy sản xuất 1 triệu xe điện lại có giá thành rẻ hơn gấp 3 lần xưởng sản xuất 1000 xe?",
+    "topic": "Định lý CAP trong Hệ thống phân tán",
+    "question": "Khi đường truyền mạng giữa 2 trung tâm dữ liệu bị đứt (Partition), tại sao hệ thống chỉ có thể chọn Tính nhất quán (Consistency) hoặc Tính sẵn sàng (Availability) mà không thể có cả hai?",
     "criteria": {
-      "requiredAnalogy": "Mua sỉ nguyên vật liệu và chia đều tiền thuê mặt bằng cho cả triệu sản phẩm",
+      "requiredAnalogy": "Hai chi nhánh mất liên lạc điện thoại: hoặc đóng cửa ngừng bán hàng, hoặc bán đại rồi chấp nhận có lúc bán hớ trùng hàng",
       "bannedJargons": [
-        "Economies of scale",
-        "Chi phí cố định Fixed cost",
-        "Chi phí biến đổi Variable cost"
+        "CAP theorem",
+        "Network partition",
+        "Split-brain"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế của Định lý CAP trong Hệ thống phân tán bằng lời dễ hiểu. Liên hệ với hình ảnh “Hai chi nhánh mất liên lạc điện thoại: hoặc đóng cửa ngừng bán hàng, hoặc bán đại rồi chấp nhận có lúc bán hớ trùng hàng” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
-    "difficulty": "MEDIUM",
-    "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T16:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "difficulty": "HARD",
+    "timeLimitSeconds": 45,
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_062",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Bảo hiểm rủi ro (Hedging)",
-    "question": "Các quỹ đầu tư dùng hợp đồng tương lai để phòng hộ rủi ro tỷ giá. Cơ chế mua bảo hiểm tài chính này vận hành thế nào?",
+    "topic": "Hàng đợi thông điệp (Message Queue & Backpressure)",
+    "question": "Khi có đợt Flash Sale triệu request ập tới, làm sao Message Queue (Kafka/RabbitMQ) bảo vệ các dịch vụ xử lý backend không bị sập nguồn vì nghẽn tải?",
     "criteria": {
-      "requiredAnalogy": "Mua vé cá cược cho cả hai đội bóng để đội nào thắng bạn cũng không mất tiền",
+      "requiredAnalogy": "Hồ chứa nước thủy điện xả nước điều hòa từ từ giúp hạ lưu không bị lũ quét làm vỡ đê",
       "bannedJargons": [
-        "Hedging",
-        "Hợp đồng phái sinh Derivative",
-        "Quyền chọn Options",
-        "Futures"
+        "Backpressure",
+        "Buffer",
+        "Consumer lag"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế của Hàng đợi thông điệp (Message Queue & Backpressure) bằng lời dễ hiểu. Liên hệ với hình ảnh “Hồ chứa nước thủy điện xả nước điều hòa từ từ giúp hạ lưu không bị lũ quét làm vỡ đê” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
-    "createdAt": "2026-11-12T17:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "difficulty": "EASY",
+    "timeLimitSeconds": 60,
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_063",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Khủng hoảng thanh khoản (Liquidity Crunch)",
-    "question": "Một công ty có nhiều đất đai tài sản nhưng tại sao vẫn phá sản trong 24 giờ vì khủng hoảng thanh khoản?",
+    "topic": "Microservices vs Monolith",
+    "question": "Nhiều công ty vội vàng đập Monolith ra thành 50 Microservices rồi nếm quả đắng về độ trễ mạng và tính nhất quán phân tán. Đánh đổi kỹ thuật thực sự ở đây là gì?",
     "criteria": {
-      "requiredAnalogy": "Người sở hữu cả tòa lâu đài giữa sa mạc nhưng chết khát vì không có lấy một ngụm nước",
+      "requiredAnalogy": "Một gia đình cùng nấu cơm trong một bếp so với việc mỗi món ăn phải đặt làm ở một nhà hàng khác nhau qua bưu điện",
       "bannedJargons": [
-        "Liquidity crunch",
-        "Dòng tiền Cash flow",
-        "Khả năng thanh toán tức thời",
-        "Bank run"
+        "Network latency",
+        "Distributed transaction",
+        "IPC overhead"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế của Microservices vs Monolith bằng lời dễ hiểu. Liên hệ với hình ảnh “Một gia đình cùng nấu cơm trong một bếp so với việc mỗi món ăn phải đặt làm ở một nhà hàng khác nhau qua bưu điện” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
-    "difficulty": "EASY",
+    "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T18:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_064",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Độc quyền tự nhiên (Natural Monopoly)",
-    "question": "Tại sao mạng lưới đường ống cấp nước sinh hoạt hay lưới điện quốc gia lại luôn dẫn đến độc quyền tự nhiên?",
+    "topic": "Cân bằng tải (Consistent Hashing)",
+    "question": "Khi một cụm Cache có 10 server, nếu 1 server bị chết, tại sao thuật toán băm thông thường `hash(key) % N` làm mất 90% cache, còn Consistent Hashing lại giữ được phần lớn dữ liệu?",
     "criteria": {
-      "requiredAnalogy": "Không ai rỗi hơi đào nát con đường để chôn thêm 10 đường ống nước cạnh tranh nhau",
+      "requiredAnalogy": "Xếp các bàn ăn thành một vòng tròn, người khách chỉ cần đi vòng theo chiều kim đồng hồ đến bàn gần nhất",
       "bannedJargons": [
-        "Natural monopoly",
-        "Rào cản gia nhập thị trường",
-        "Chi phí hạ tầng khổng lồ"
+        "Hash ring",
+        "Virtual nodes",
+        "Cache stampede",
+        "Modulo hashing"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế của Cân bằng tải (Consistent Hashing) bằng lời dễ hiểu. Liên hệ với hình ảnh “Xếp các bàn ăn thành một vòng tròn, người khách chỉ cần đi vòng theo chiều kim đồng hồ đến bàn gần nhất” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
-    "difficulty": "MEDIUM",
-    "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T19:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "difficulty": "HARD",
+    "timeLimitSeconds": 45,
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_065",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Mô hình kinh doanh Freemium",
-    "question": "Cho người dùng xài miễn phí 95% tính năng, làm sao 5% khách hàng trả phí có thể nuôi sống cả bộ máy nghìn nhân sự?",
+    "topic": "Đồng thuận phân tán Raft (Leader Election)",
+    "question": "Làm thế nào một cụm server phân tán 5 node tự bầu ra được một Leader mới khi node Leader cũ bị đứt kết nối mạng mà không bị hiện tượng hai đầu gấu (Split-brain)?",
     "criteria": {
-      "requiredAnalogy": "Mời cả làng vào ăn thử kẹo miễn phí để tìm ra những vị khách sộp mua trọn gói đặc biệt",
+      "requiredAnalogy": "Cuộc bỏ phiếu quá bán của các ủy viên: ai nhận được trên 50% số phiếu ủng hộ đầu tiên sẽ trở thành tổ trưởng",
       "bannedJargons": [
-        "Freemium",
-        "Tỷ lệ chuyển đổi Conversion",
-        "Customer Acquisition Cost CAC",
-        "LTV"
+        "Raft consensus",
+        "Leader election",
+        "Heartbeat timeout",
+        "Quorum majority"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế của Đồng thuận phân tán Raft (Leader Election) bằng lời dễ hiểu. Liên hệ với hình ảnh “Cuộc bỏ phiếu quá bán của các ủy viên: ai nhận được trên 50% số phiếu ủng hộ đầu tiên sẽ trở thành tổ trưởng” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-12T20:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_066",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Chi phí cơ hội (Opportunity Cost)",
-    "question": "Khi quyết định rót 5 triệu USD vào dự án này, chi phí cơ hội thực sự mà quỹ đầu tư phải đánh đổi là gì?",
+    "topic": "Giới hạn tần suất gọi API (Rate Limiting: Token Bucket)",
+    "question": "Thuật toán Thùng Token (Token Bucket) cho phép xử lý các đợt lưu lượng tăng vọt (Bursty Traffic) trong khi vẫn khống chế tốc độ trung bình thế nào?",
     "criteria": {
-      "requiredAnalogy": "Con đường bạn đã chọn đồng nghĩa với việc từ bỏ mọi cánh đồng màu mỡ ở con đường khác",
+      "requiredAnalogy": "Chiếc thùng nhỏ liên tục được nhỏ giọt đồng xu, khách muốn vào cổng phải lấy một đồng xu từ thùng ra",
       "bannedJargons": [
-        "Opportunity cost",
-        "Suất sinh lời phi rủi ro",
-        "Hurdle rate",
-        "Discount rate"
+        "Rate limiting",
+        "Leaky bucket",
+        "Burst capacity",
+        "HTTP 429"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế của Giới hạn tần suất gọi API (Rate Limiting: Token Bucket) bằng lời dễ hiểu. Liên hệ với hình ảnh “Chiếc thùng nhỏ liên tục được nhỏ giọt đồng xu, khách muốn vào cổng phải lấy một đồng xu từ thùng ra” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
-    "difficulty": "EASY",
+    "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T21:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_067",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Định giá P/E và dòng tiền DCF",
-    "question": "Một startup AI doanh thu 0 đồng nhưng định giá 100 triệu USD. Cơ chế chiết khấu dòng tiền tương lai về hiện tại giải thích mức giá này thế nào?",
+    "topic": "Mẫu ngắt mạch (Circuit Breaker Pattern)",
+    "question": "Khi một dịch vụ thanh toán bên thứ ba bị sập, Circuit Breaker ngắt kết nối (Open State) tức thì để bảo vệ máy chủ của bạn khỏi cạn kiệt tài nguyên ra sao?",
     "criteria": {
-      "requiredAnalogy": "Cân đong giá trị của mớ trứng vàng mà con ngỗng sẽ đẻ ra trong mười năm tới",
+      "requiredAnalogy": "Cầu dao điện tự động nhảy ngắt nguồn khi trong nhà có thiết bị chập điện để bảo vệ cả mạng lưới",
       "bannedJargons": [
-        "Discounted Cash Flow",
-        "WACC",
-        "Bội số P/E",
-        "Giá trị hiện tại ròng NPV"
+        "Fail-fast",
+        "Fallback response",
+        "Timeout cascade",
+        "Half-open state"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế của Mẫu ngắt mạch (Circuit Breaker Pattern) bằng lời dễ hiểu. Liên hệ với hình ảnh “Cầu dao điện tự động nhảy ngắt nguồn khi trong nhà có thiết bị chập điện để bảo vệ cả mạng lưới” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
-    "difficulty": "MEDIUM",
+    "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-12T22:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_068",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Quy luật hiệu suất giảm dần",
-    "question": "Đổ thêm gấp đôi ngân sách quảng cáo nhưng lượng khách mới chỉ tăng 10%. Quy luật hiệu suất biên giảm dần vận hành ra sao?",
+    "topic": "Tính khả trùng lặp (Idempotency trong REST API)",
+    "question": "Khách hàng bấm nút Thanh toán 3 lần do mạng lag. Thiết kế API Idempotent dùng Idempotency Key thế nào để tiền chỉ bị trừ đúng 1 lần duy nhất?",
     "criteria": {
-      "requiredAnalogy": "Vắt miếng chanh lần đầu ra nhiều nước, vắt thêm lần thứ năm chỉ ra vài giọt đắng",
+      "requiredAnalogy": "Chiếc vé có mã vạch duy nhất: quét qua cổng lần đầu thì mở cửa, quét lần 2 máy chỉ báo vé đã qua cổng",
       "bannedJargons": [
-        "Diminishing returns",
-        "Năng suất biên Marginal product",
-        "Tối ưu hóa nguồn lực"
+        "Unique constraint",
+        "Duplicate payment",
+        "POST request idempotency",
+        "Deduplication"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế của Tính khả trùng lặp (Idempotency trong REST API) bằng lời dễ hiểu. Liên hệ với hình ảnh “Chiếc vé có mã vạch duy nhất: quét qua cổng lần đầu thì mở cửa, quét lần 2 máy chỉ báo vé đã qua cổng” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
-    "createdAt": "2026-11-12T23:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "difficulty": "MEDIUM",
+    "timeLimitSeconds": 60,
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_069",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Kinh tế theo quy mô (Economies of Scale)",
-    "question": "Tại sao một nhà máy sản xuất 1 triệu xe điện lại có giá thành rẻ hơn gấp 3 lần xưởng sản xuất 1000 xe?",
+    "topic": "Khóa phân tán (Distributed Lock qua Redis)",
+    "question": "Nhiều máy chủ cùng muốn thực thi một tác vụ định kỳ độc quyền. Thuật toán khóa phân tán trên Redis (SETNX with TTL) ngăn ngừa deadlock khi server giữ khóa bị sập ra sao?",
     "criteria": {
-      "requiredAnalogy": "Mua sỉ nguyên vật liệu và chia đều tiền thuê mặt bằng cho cả triệu sản phẩm",
+      "requiredAnalogy": "Chiếc phòng họp có bảng cắm chìa khóa hẹn giờ: ai cắm chìa thì được dùng, nếu người đó ngất đi thì sau 5 phút khóa tự nhả",
       "bannedJargons": [
-        "Economies of scale",
-        "Chi phí cố định Fixed cost",
-        "Chi phí biến đổi Variable cost"
+        "Distributed lock",
+        "Redlock",
+        "Lock expiration TTL",
+        "Race condition"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế của Khóa phân tán (Distributed Lock qua Redis) bằng lời dễ hiểu. Liên hệ với hình ảnh “Chiếc phòng họp có bảng cắm chìa khóa hẹn giờ: ai cắm chìa thì được dùng, nếu người đó ngất đi thì sau 5 phút khóa tự nhả” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
-    "difficulty": "EASY",
-    "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T00:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "difficulty": "HARD",
+    "timeLimitSeconds": 45,
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_070",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Bảo hiểm rủi ro (Hedging)",
-    "question": "Các quỹ đầu tư dùng hợp đồng tương lai để phòng hộ rủi ro tỷ giá. Cơ chế mua bảo hiểm tài chính này vận hành thế nào?",
+    "topic": "Kiến trúc CQRS & Event Sourcing",
+    "question": "Tại sao các sàn giao dịch chứng khoán lại tách biệt đường ghi lệnh (Command) và đường đọc dữ liệu (Query), đồng thời lưu trạng thái dưới dạng chuỗi sự kiện?",
     "criteria": {
-      "requiredAnalogy": "Mua vé cá cược cho cả hai đội bóng để đội nào thắng bạn cũng không mất tiền",
+      "requiredAnalogy": "Sổ nhật ký giao dịch ngân hàng chỉ ghi chép từng lần nạp rút tiền, số dư tài khoản chỉ là phép cộng dồn tất cả nhật ký lại",
       "bannedJargons": [
-        "Hedging",
-        "Hợp đồng phái sinh Derivative",
-        "Quyền chọn Options",
-        "Futures"
+        "CQRS",
+        "Event sourcing",
+        "Command and query",
+        "Immutable log",
+        "State projection"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [CQRS, Event sourcing, Command and query, Immutable log, State projection], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
     },
-    "difficulty": "MEDIUM",
+    "difficulty": "HARD",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T01:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_071",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Khủng hoảng thanh khoản (Liquidity Crunch)",
-    "question": "Một công ty có nhiều đất đai tài sản nhưng tại sao vẫn phá sản trong 24 giờ vì khủng hoảng thanh khoản?",
+    "topic": "Chiến lược Caching: Cache-Aside vs Write-Through",
+    "question": "Khi cập nhật dữ liệu, ứng dụng nên xóa Cache trước hay cập nhật CSDL trước? Kịch bản nào dẫn tới dữ liệu trong Cache bị lệch pha vĩnh viễn với CSDL?",
     "criteria": {
-      "requiredAnalogy": "Người sở hữu cả tòa lâu đài giữa sa mạc nhưng chết khát vì không có lấy một ngụm nước",
+      "requiredAnalogy": "Xóa tờ giấy ghi chú trên bảng để lần sau ai cần thì chép lại từ sổ cái thay vì tự sửa cả 2 nơi cùng lúc",
       "bannedJargons": [
-        "Liquidity crunch",
-        "Dòng tiền Cash flow",
-        "Khả năng thanh toán tức thời",
-        "Bank run"
+        "Cache-aside",
+        "Write-through",
+        "Cache invalidation",
+        "Stale data",
+        "Race condition"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Cache-aside, Write-through, Cache invalidation, Stale data, Race condition], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-13T02:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_072",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Độc quyền tự nhiên (Natural Monopoly)",
-    "question": "Tại sao mạng lưới đường ống cấp nước sinh hoạt hay lưới điện quốc gia lại luôn dẫn đến độc quyền tự nhiên?",
+    "topic": "Hiện tượng Cache Stampede / Bão bộ nhớ đệm",
+    "question": "Một khóa Cache chứa thông tin trang chủ vừa hết hạn (TTL) đúng lúc có 50.000 request ập đến. Toàn bộ request dội thẳng vào MySQL làm sập server theo cơ chế nào?",
     "criteria": {
-      "requiredAnalogy": "Không ai rỗi hơi đào nát con đường để chôn thêm 10 đường ống nước cạnh tranh nhau",
+      "requiredAnalogy": "Tấm rào chắn ở cửa vừa rút ra thì đám đông cùng lúc ùa qua đè bẹp nhân viên bán vé bên trong",
       "bannedJargons": [
-        "Natural monopoly",
-        "Rào cản gia nhập thị trường",
-        "Chi phí hạ tầng khổng lồ"
+        "Cache stampede",
+        "Thundering herd",
+        "Mutex lock on cache",
+        "TTL expiration",
+        "Database crash"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Cache stampede, Thundering herd, Mutex lock on cache, TTL expiration, Database crash], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
     },
-    "difficulty": "EASY",
-    "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T03:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "difficulty": "HARD",
+    "timeLimitSeconds": 45,
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_073",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Mô hình kinh doanh Freemium",
-    "question": "Cho người dùng xài miễn phí 95% tính năng, làm sao 5% khách hàng trả phí có thể nuôi sống cả bộ máy nghìn nhân sự?",
+    "topic": "Hiện tượng Cache Penetration (Xuyên thủng Cache)",
+    "question": "Hacker liên tục gửi request truy vấn các ID không tồn tại (-1, 99999999) khiến Cache luôn miss và database phải quét liên tục. Bạn chặn đứng bằng kỹ thuật gì?",
     "criteria": {
-      "requiredAnalogy": "Mời cả làng vào ăn thử kẹo miễn phí để tìm ra những vị khách sộp mua trọn gói đặc biệt",
+      "requiredAnalogy": "Gắn biển báo trước cửa 'Ở đây không có món này' để khách không phải đi vào tận bếp hỏi đầu bếp",
       "bannedJargons": [
-        "Freemium",
-        "Tỷ lệ chuyển đổi Conversion",
-        "Customer Acquisition Cost CAC",
-        "LTV"
+        "Cache penetration",
+        "Bloom filter",
+        "Cache null value",
+        "Key existence",
+        "Denial of service"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Cache penetration, Bloom filter, Cache null value, Key existence, Denial of service], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T04:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_074",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Chi phí cơ hội (Opportunity Cost)",
-    "question": "Khi quyết định rót 5 triệu USD vào dự án này, chi phí cơ hội thực sự mà quỹ đầu tư phải đánh đổi là gì?",
+    "topic": "Thuật toán giải phóng Cache: LRU vs LFU",
+    "question": "Khi bộ nhớ RAM của Redis bị đầy, thuật toán LRU (Least Recently Used) dùng cấu trúc dữ liệu gì để đẩy phần tử lâu nhất không được đọc ra ngoài trong O(1)?",
     "criteria": {
-      "requiredAnalogy": "Con đường bạn đã chọn đồng nghĩa với việc từ bỏ mọi cánh đồng màu mỡ ở con đường khác",
+      "requiredAnalogy": "Xếp đĩa thức ăn: đĩa nào vừa ăn xong để lên trên cùng, đĩa dưới đáy lâu ngày không ai đụng sẽ bị mang đi rửa bỏ",
       "bannedJargons": [
-        "Opportunity cost",
-        "Suất sinh lời phi rủi ro",
-        "Hurdle rate",
-        "Discount rate"
+        "LRU cache",
+        "LFU",
+        "Doubly linked list",
+        "Hash map",
+        "Eviction policy"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [LRU cache, LFU, Doubly linked list, Hash map, Eviction policy], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
-    "createdAt": "2026-11-13T05:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "difficulty": "MEDIUM",
+    "timeLimitSeconds": 60,
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_075",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Định giá P/E và dòng tiền DCF",
-    "question": "Một startup AI doanh thu 0 đồng nhưng định giá 100 triệu USD. Cơ chế chiết khấu dòng tiền tương lai về hiện tại giải thích mức giá này thế nào?",
+    "topic": "Thời gian sống của dữ liệu (TTL)",
+    "question": "Tại sao không nên đặt cùng một giá trị TTL cố định (ví dụ chính xác 60 phút) cho tất cả các bản ghi Cache mà phải thêm một độ lệch ngẫu nhiên (Jitter)?",
     "criteria": {
-      "requiredAnalogy": "Cân đong giá trị của mớ trứng vàng mà con ngỗng sẽ đẻ ra trong mười năm tới",
+      "requiredAnalogy": "Tan học lệch giờ giữa các khối lớp để học sinh không ùa ra cổng cùng một giây gây kẹt cứng cổng trường",
       "bannedJargons": [
-        "Discounted Cash Flow",
-        "WACC",
-        "Bội số P/E",
-        "Giá trị hiện tại ròng NPV"
+        "TTL Time to live",
+        "Cache expiration",
+        "Simultaneous expiry",
+        "Random delta"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế của Thời gian sống của dữ liệu (TTL) bằng lời dễ hiểu. Liên hệ với hình ảnh “Tan học lệch giờ giữa các khối lớp để học sinh không ùa ra cổng cùng một giây gây kẹt cứng cổng trường” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T06:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_076",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Quy luật hiệu suất giảm dần",
-    "question": "Đổ thêm gấp đôi ngân sách quảng cáo nhưng lượng khách mới chỉ tăng 10%. Quy luật hiệu suất biên giảm dần vận hành ra sao?",
+    "topic": "Nén dữ liệu truyền thông & Protobuf",
+    "question": "Tại sao giao tiếp nội bộ giữa các microservices dùng Protocol Buffers (gRPC) lại truyền dữ liệu nhanh và tốn ít băng thông hơn JSON gấp nhiều lần?",
     "criteria": {
-      "requiredAnalogy": "Vắt miếng chanh lần đầu ra nhiều nước, vắt thêm lần thứ năm chỉ ra vài giọt đắng",
+      "requiredAnalogy": "Gửi tin nhắn bằng mật mã nhị phân viết tắt gọn gàng thay vì viết một bức thư văn bản dài dòng có dấu phẩy ngoặc kép",
       "bannedJargons": [
-        "Diminishing returns",
-        "Năng suất biên Marginal product",
-        "Tối ưu hóa nguồn lực"
+        "Protobuf",
+        "Binary serialization",
+        "Payload size",
+        "Schema compilation"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế của Nén dữ liệu truyền thông & Protobuf bằng lời dễ hiểu. Liên hệ với hình ảnh “Gửi tin nhắn bằng mật mã nhị phân viết tắt gọn gàng thay vì viết một bức thư văn bản dài dòng có dấu phẩy ngoặc kép” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T07:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_077",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Kinh tế theo quy mô (Economies of Scale)",
-    "question": "Tại sao một nhà máy sản xuất 1 triệu xe điện lại có giá thành rẻ hơn gấp 3 lần xưởng sản xuất 1000 xe?",
+    "topic": "Vấn đề truy vấn N+1 (N+1 Query Problem)",
+    "question": "Khi dùng các ORM như Hibernate hay Prisma, tại sao một lệnh lấy 100 bài viết kèm tên tác giả lại âm thầm bắn ra 101 câu lệnh SQL xuống database?",
     "criteria": {
-      "requiredAnalogy": "Mua sỉ nguyên vật liệu và chia đều tiền thuê mặt bằng cho cả triệu sản phẩm",
+      "requiredAnalogy": "Đi chợ mua 10 món đồ thì mỗi món lại bắt xe đi về một lần thay vì gom tất cả vào một giỏ hàng mua 1 chuyến",
       "bannedJargons": [
-        "Economies of scale",
-        "Chi phí cố định Fixed cost",
-        "Chi phí biến đổi Variable cost"
+        "N+1 query",
+        "ORM lazy loading",
+        "Eager loading",
+        "JOIN query",
+        "Database roundtrip"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [N+1 query, ORM lazy loading, Eager loading, JOIN query, Database roundtrip], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
-    "createdAt": "2026-11-13T08:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "difficulty": "EASY",
+    "timeLimitSeconds": 60,
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_078",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Bảo hiểm rủi ro (Hedging)",
-    "question": "Các quỹ đầu tư dùng hợp đồng tương lai để phòng hộ rủi ro tỷ giá. Cơ chế mua bảo hiểm tài chính này vận hành thế nào?",
+    "topic": "Lập chỉ mục phủ (Covering Index)",
+    "question": "Khi nào một câu lệnh `SELECT colA, colB FROM table WHERE colA = ?` đạt trạng thái Covering Index giúp database không cần chạm vào bảng dữ liệu chính?",
     "criteria": {
-      "requiredAnalogy": "Mua vé cá cược cho cả hai đội bóng để đội nào thắng bạn cũng không mất tiền",
+      "requiredAnalogy": "Thông tin cần tìm đã ghi đầy đủ ngay trên bìa cuốn sách, người đọc không cần lật vào các trang bên trong",
       "bannedJargons": [
-        "Hedging",
-        "Hợp đồng phái sinh Derivative",
-        "Quyền chọn Options",
-        "Futures"
+        "Index-only scan",
+        "Table lookup",
+        "Clustered index",
+        "I/O elimination"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế của Lập chỉ mục phủ (Covering Index) bằng lời dễ hiểu. Liên hệ với hình ảnh “Thông tin cần tìm đã ghi đầy đủ ngay trên bìa cuốn sách, người đọc không cần lật vào các trang bên trong” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
-    "difficulty": "EASY",
-    "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T09:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "difficulty": "HARD",
+    "timeLimitSeconds": 45,
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_079",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Khủng hoảng thanh khoản (Liquidity Crunch)",
-    "question": "Một công ty có nhiều đất đai tài sản nhưng tại sao vẫn phá sản trong 24 giờ vì khủng hoảng thanh khoản?",
+    "topic": "Phân vị độ trễ P99 và P99.9 (Tail Latency)",
+    "question": "Độ trễ trung bình của API là 50ms nghe rất tốt, nhưng tại sao các kiến trúc sư hệ thống lại đặc biệt quan tâm đến chỉ số P99 = 2000ms?",
     "criteria": {
-      "requiredAnalogy": "Người sở hữu cả tòa lâu đài giữa sa mạc nhưng chết khát vì không có lấy một ngụm nước",
+      "requiredAnalogy": "Bệnh viện khám bệnh trung bình 5 phút một người nhưng 1% ca bệnh nặng bị kẹt lại phòng cấp cứu suốt 3 tiếng",
       "bannedJargons": [
-        "Liquidity crunch",
-        "Dòng tiền Cash flow",
-        "Khả năng thanh toán tức thời",
-        "Bank run"
+        "P99 latency",
+        "Tail latency",
+        "Percentile",
+        "Average latency bias",
+        "SLA violation"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [P99 latency, Tail latency, Percentile, Average latency bias, SLA violation], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T10:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_080",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Độc quyền tự nhiên (Natural Monopoly)",
-    "question": "Tại sao mạng lưới đường ống cấp nước sinh hoạt hay lưới điện quốc gia lại luôn dẫn đến độc quyền tự nhiên?",
+    "topic": "Bộ nhớ đệm trang của nhân (Linux Page Cache)",
+    "question": "Khi bạn ghi file bằng hàm `write()`, hệ điều hành không ghi ngay xuống đĩa cứng mà lưu vào Page Cache dưới dạng Dirty Pages. Lợi ích và rủi ro mất điện là gì?",
     "criteria": {
-      "requiredAnalogy": "Không ai rỗi hơi đào nát con đường để chôn thêm 10 đường ống nước cạnh tranh nhau",
+      "requiredAnalogy": "Viết nháp lên bảng tạm rồi để đó làm việc tiếp, nếu đột ngột mất điện trước khi kịp chép vào sổ thì trang nháp bay mất",
       "bannedJargons": [
-        "Natural monopoly",
-        "Rào cản gia nhập thị trường",
-        "Chi phí hạ tầng khổng lồ"
+        "fsync syscall",
+        "Flush to disk",
+        "Asynchronous I/O"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế của Bộ nhớ đệm trang của nhân (Linux Page Cache) bằng lời dễ hiểu. Liên hệ với hình ảnh “Viết nháp lên bảng tạm rồi để đó làm việc tiếp, nếu đột ngột mất điện trước khi kịp chép vào sổ thì trang nháp bay mất” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
     "difficulty": "HARD",
-    "timeLimitSeconds": 45,
-    "createdAt": "2026-11-13T11:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.458Z"
+    "timeLimitSeconds": 60,
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_081",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Mô hình kinh doanh Freemium",
-    "question": "Cho người dùng xài miễn phí 95% tính năng, làm sao 5% khách hàng trả phí có thể nuôi sống cả bộ máy nghìn nhân sự?",
+    "topic": "Tấn công tiêm nhiễm SQL (SQL Injection)",
+    "question": "Hacker nhập chuỗi `' OR '1'='1` vào ô đăng nhập để vượt qua bảo mật. Kỹ thuật Prepared Statements tham số hóa câu truy vấn triệt tiêu lỗ hổng này ra sao?",
     "criteria": {
-      "requiredAnalogy": "Mời cả làng vào ăn thử kẹo miễn phí để tìm ra những vị khách sộp mua trọn gói đặc biệt",
+      "requiredAnalogy": "Bỏ bức thư vào phong bì niêm phong chuyển đi nguyên vẹn thay vì đọc to nội dung thư cho người khác chêm từ vào",
       "bannedJargons": [
-        "Freemium",
-        "Tỷ lệ chuyển đổi Conversion",
-        "Customer Acquisition Cost CAC",
-        "LTV"
+        "SQL injection",
+        "Prepared statement",
+        "Parameterized query",
+        "Input sanitization",
+        "Syntax escape"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [SQL injection, Prepared statement, Parameterized query, Input sanitization, Syntax escape], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T12:32:33.458Z",
-    "updatedAt": "2026-11-14T07:32:33.459Z"
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_082",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Chi phí cơ hội (Opportunity Cost)",
-    "question": "Khi quyết định rót 5 triệu USD vào dự án này, chi phí cơ hội thực sự mà quỹ đầu tư phải đánh đổi là gì?",
+    "topic": "Tấn công giả mạo yêu cầu (CSRF)",
+    "question": "Lừa người dùng bấm vào một đường link độc hại khiến trình duyệt tự động gửi kèm Cookie phiên để chuyển tiền. Cơ chế SameSite Cookie bảo vệ ra sao?",
     "criteria": {
-      "requiredAnalogy": "Con đường bạn đã chọn đồng nghĩa với việc từ bỏ mọi cánh đồng màu mỡ ở con đường khác",
+      "requiredAnalogy": "Kẻ gian lừa đóng dấu sẵn vào phong bì của bạn rồi gửi đi, giải pháp là yêu cầu mật mã bí mật dùng 1 lần trong từng phong bì",
       "bannedJargons": [
-        "Opportunity cost",
-        "Suất sinh lời phi rủi ro",
-        "Hurdle rate",
-        "Discount rate"
+        "CSRF",
+        "Cross-site request forgery",
+        "Anti-CSRF token",
+        "Session hijacking"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế của Tấn công giả mạo yêu cầu (CSRF) bằng lời dễ hiểu. Liên hệ với hình ảnh “Kẻ gian lừa đóng dấu sẵn vào phong bì của bạn rồi gửi đi, giải pháp là yêu cầu mật mã bí mật dùng 1 lần trong từng phong bì” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T13:32:33.459Z",
-    "updatedAt": "2026-11-14T07:32:33.459Z"
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_083",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Định giá P/E và dòng tiền DCF",
-    "question": "Một startup AI doanh thu 0 đồng nhưng định giá 100 triệu USD. Cơ chế chiết khấu dòng tiền tương lai về hiện tại giải thích mức giá này thế nào?",
+    "topic": "Tấn công chèn mã kịch bản (XSS)",
+    "question": "Người dùng nhập mã độc `<script>stealCookie()</script>` vào ô bình luận bài viết. Khi hiển thị ra màn hình người khác, tại sao phải mã hóa thực thể HTML (Escape)?",
     "criteria": {
-      "requiredAnalogy": "Cân đong giá trị của mớ trứng vàng mà con ngỗng sẽ đẻ ra trong mười năm tới",
+      "requiredAnalogy": "In dòng chữ chứa lệnh nguy hiểm thành bức tranh vô hại để người xem chỉ ngắm chứ không thể bấm nút kích hoạt",
       "bannedJargons": [
-        "Discounted Cash Flow",
-        "WACC",
-        "Bội số P/E",
-        "Giá trị hiện tại ròng NPV"
+        "XSS",
+        "Cross-site scripting",
+        "DOM XSS",
+        "HTML escaping",
+        "Content Security Policy CSP"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [XSS, Cross-site scripting, DOM XSS, HTML escaping, Content Security Policy CSP], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
-    "createdAt": "2026-11-13T14:32:33.459Z",
-    "updatedAt": "2026-11-14T07:32:33.459Z"
+    "difficulty": "EASY",
+    "timeLimitSeconds": 60,
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_084",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Quy luật hiệu suất giảm dần",
-    "question": "Đổ thêm gấp đôi ngân sách quảng cáo nhưng lượng khách mới chỉ tăng 10%. Quy luật hiệu suất biên giảm dần vận hành ra sao?",
+    "topic": "Tấn công tràn bộ đệm (Buffer Overflow)",
+    "question": "Trong ngôn ngữ C, ghi một chuỗi 100 byte vào mảng khai báo 50 byte làm tràn dữ liệu đè lên địa chỉ quay về (Return Address) của Stack Frame thế nào?",
     "criteria": {
-      "requiredAnalogy": "Vắt miếng chanh lần đầu ra nhiều nước, vắt thêm lần thứ năm chỉ ra vài giọt đắng",
+      "requiredAnalogy": "Rót nước tràn ly làm ướt tờ giấy ghi địa chỉ đường về nhà để bên cạnh, kẻ gian thay vào đó bằng địa chỉ nhà hắn",
       "bannedJargons": [
-        "Diminishing returns",
-        "Năng suất biên Marginal product",
-        "Tối ưu hóa nguồn lực"
+        "Buffer overflow",
+        "Stack smashing",
+        "Canary",
+        "Memory corruption"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế của Tấn công tràn bộ đệm (Buffer Overflow) bằng lời dễ hiểu. Liên hệ với hình ảnh “Rót nước tràn ly làm ướt tờ giấy ghi địa chỉ đường về nhà để bên cạnh, kẻ gian thay vào đó bằng địa chỉ nhà hắn” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
-    "difficulty": "EASY",
-    "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T15:32:33.459Z",
-    "updatedAt": "2026-11-14T07:32:33.459Z"
+    "difficulty": "HARD",
+    "timeLimitSeconds": 45,
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_085",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Kinh tế theo quy mô (Economies of Scale)",
-    "question": "Tại sao một nhà máy sản xuất 1 triệu xe điện lại có giá thành rẻ hơn gấp 3 lần xưởng sản xuất 1000 xe?",
+    "topic": "Băm mật khẩu với Muối (Password Hashing with Salt)",
+    "question": "Tại sao không bao giờ được dùng MD5 hay SHA256 thô để lưu mật khẩu người dùng mà bắt buộc phải thêm Salt và dùng các thuật toán chậm như Bcrypt/Argon2?",
     "criteria": {
-      "requiredAnalogy": "Mua sỉ nguyên vật liệu và chia đều tiền thuê mặt bằng cho cả triệu sản phẩm",
+      "requiredAnalogy": "Rắc thêm một nhúm hạt tiêu ngẫu nhiên vào món ăn khiến kẻ gian không thể dùng thực đơn có sẵn để đoán vị",
       "bannedJargons": [
-        "Economies of scale",
-        "Chi phí cố định Fixed cost",
-        "Chi phí biến đổi Variable cost"
+        "Password salt",
+        "Rainbow table",
+        "Rainbow hash",
+        "Key stretching"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế của Băm mật khẩu với Muối (Password Hashing with Salt) bằng lời dễ hiểu. Liên hệ với hình ảnh “Rắc thêm một nhúm hạt tiêu ngẫu nhiên vào món ăn khiến kẻ gian không thể dùng thực đơn có sẵn để đoán vị” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
-    "difficulty": "MEDIUM",
+    "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T16:32:33.459Z",
-    "updatedAt": "2026-11-14T07:32:33.459Z"
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_086",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Bảo hiểm rủi ro (Hedging)",
-    "question": "Các quỹ đầu tư dùng hợp đồng tương lai để phòng hộ rủi ro tỷ giá. Cơ chế mua bảo hiểm tài chính này vận hành thế nào?",
+    "topic": "Tấn công từ chối dịch vụ (DDoS: SYN Flood)",
+    "question": "Kẻ tấn công gửi hàng triệu gói tin SYN nhưng không bao giờ gửi lại gói ACK cuối cùng. Hàng đợi kết nối nửa mở (SYN Queue) của server bị tê liệt ra sao?",
     "criteria": {
-      "requiredAnalogy": "Mua vé cá cược cho cả hai đội bóng để đội nào thắng bạn cũng không mất tiền",
+      "requiredAnalogy": "Hàng trăm người cùng gọi điện đặt bàn ăn trong nhà hàng rồi cúp máy làm người khác không thể gọi điện đặt bàn được",
       "bannedJargons": [
-        "Hedging",
-        "Hợp đồng phái sinh Derivative",
-        "Quyền chọn Options",
-        "Futures"
+        "SYN flood",
+        "SYN cookies",
+        "Half-open connection",
+        "TCP backlog queue",
+        "Denial of service"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [SYN flood, SYN cookies, Half-open connection, TCP backlog queue, Denial of service], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
     },
     "difficulty": "HARD",
     "timeLimitSeconds": 45,
-    "createdAt": "2026-11-13T17:32:33.459Z",
-    "updatedAt": "2026-11-14T07:32:33.459Z"
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_087",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Khủng hoảng thanh khoản (Liquidity Crunch)",
-    "question": "Một công ty có nhiều đất đai tài sản nhưng tại sao vẫn phá sản trong 24 giờ vì khủng hoảng thanh khoản?",
+    "topic": "Phân quyền RBAC vs ABAC",
+    "question": "Mô hình phân quyền theo vai trò (RBAC) bị hạn chế gì khi cần xét điều kiện 'Chỉ bác sĩ trực ca đêm mới được sửa hồ sơ bệnh án'? Mô hình ABAC giải quyết ra sao?",
     "criteria": {
-      "requiredAnalogy": "Người sở hữu cả tòa lâu đài giữa sa mạc nhưng chết khát vì không có lấy một ngụm nước",
+      "requiredAnalogy": "Phát thẻ ra vào theo chức danh so với việc kiểm tra cả chức danh, thời gian và địa điểm trước khi mở cửa",
       "bannedJargons": [
-        "Liquidity crunch",
-        "Dòng tiền Cash flow",
-        "Khả năng thanh toán tức thời",
-        "Bank run"
+        "Role-based",
+        "Attribute-based",
+        "Permission matrix"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế của Phân quyền RBAC vs ABAC bằng lời dễ hiểu. Liên hệ với hình ảnh “Phát thẻ ra vào theo chức danh so với việc kiểm tra cả chức danh, thời gian và địa điểm trước khi mở cửa” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
-    "difficulty": "EASY",
+    "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T18:32:33.459Z",
-    "updatedAt": "2026-11-14T07:32:33.459Z"
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_088",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Độc quyền tự nhiên (Natural Monopoly)",
-    "question": "Tại sao mạng lưới đường ống cấp nước sinh hoạt hay lưới điện quốc gia lại luôn dẫn đến độc quyền tự nhiên?",
+    "topic": "Xác thực phiên qua JWT (JSON Web Token)",
+    "question": "JSON Web Token (JWT) là Stateless: máy chủ không lưu Session vào RAM hay CSDL nhưng vẫn xác minh được tính hợp lệ của token qua chữ ký số HMAC/RSA ra sao?",
     "criteria": {
-      "requiredAnalogy": "Không ai rỗi hơi đào nát con đường để chôn thêm 10 đường ống nước cạnh tranh nhau",
+      "requiredAnalogy": "Chiếc vé có đóng con dấu chống giả của trưởng ga, nhân viên soát vé chỉ cần soi dấu mà không cần gọi điện về ga trung tâm",
       "bannedJargons": [
-        "Natural monopoly",
-        "Rào cản gia nhập thị trường",
-        "Chi phí hạ tầng khổng lồ"
+        "HMAC SHA256",
+        "Stateless session",
+        "Cryptographic signature",
+        "Payload tampered"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế của Xác thực phiên qua JWT (JSON Web Token) bằng lời dễ hiểu. Liên hệ với hình ảnh “Chiếc vé có đóng con dấu chống giả của trưởng ga, nhân viên soát vé chỉ cần soi dấu mà không cần gọi điện về ga trung tâm” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T19:32:33.459Z",
-    "updatedAt": "2026-11-14T07:32:33.459Z"
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_089",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Mô hình kinh doanh Freemium",
-    "question": "Cho người dùng xài miễn phí 95% tính năng, làm sao 5% khách hàng trả phí có thể nuôi sống cả bộ máy nghìn nhân sự?",
+    "topic": "Tấn công trung gian (Man-in-the-Middle) & SSL Pinning",
+    "question": "Ứng dụng mobile kết nối tới server ngân hàng. Kỹ thuật SSL Certificate Pinning ngăn chặn kẻ xấu cài chứng chỉ giả mạo vào thiết bị để nghe lén gói tin thế nào?",
     "criteria": {
-      "requiredAnalogy": "Mời cả làng vào ăn thử kẹo miễn phí để tìm ra những vị khách sộp mua trọn gói đặc biệt",
+      "requiredAnalogy": "Lưu sẵn dấu vân tay của đối tác tin cậy vào danh bạ, nếu người đưa thư có giấy giới thiệu nhưng sai vân tay thì tuyệt đối không mở cửa",
       "bannedJargons": [
-        "Freemium",
-        "Tỷ lệ chuyển đổi Conversion",
-        "Customer Acquisition Cost CAC",
-        "LTV"
+        "Man-in-the-middle",
+        "SSL pinning",
+        "Certificate authority CA",
+        "Proxy tool",
+        "Traffic interception"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Man-in-the-middle, SSL pinning, Certificate authority CA, Proxy tool, Traffic interception], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
     },
     "difficulty": "HARD",
-    "timeLimitSeconds": 45,
-    "createdAt": "2026-11-13T20:32:33.459Z",
-    "updatedAt": "2026-11-14T07:32:33.459Z"
+    "timeLimitSeconds": 60,
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_090",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Chi phí cơ hội (Opportunity Cost)",
-    "question": "Khi quyết định rót 5 triệu USD vào dự án này, chi phí cơ hội thực sự mà quỹ đầu tư phải đánh đổi là gì?",
+    "topic": "Nguyên tắc quyền hạn tối thiểu (Least Privilege)",
+    "question": "Tại sao container chạy web backend không bao giờ được cấp quyền root trên máy chủ Linux? Nếu hacker chiếm được vỏ shell thì hậu quả gì xảy ra?",
     "criteria": {
-      "requiredAnalogy": "Con đường bạn đã chọn đồng nghĩa với việc từ bỏ mọi cánh đồng màu mỡ ở con đường khác",
+      "requiredAnalogy": "Chỉ đưa nhân viên phục vụ chìa khóa mở tủ đồ dùng chứ không đưa chìa khóa két sắt hay chìa khóa cửa chính tòa nhà",
       "bannedJargons": [
-        "Opportunity cost",
-        "Suất sinh lời phi rủi ro",
-        "Hurdle rate",
-        "Discount rate"
+        "Least privilege",
+        "Root access",
+        "Privilege escalation",
+        "Container breakout",
+        "Security sandbox"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Least privilege, Root access, Privilege escalation, Container breakout, Security sandbox], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
     },
     "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T21:32:33.459Z",
-    "updatedAt": "2026-11-14T07:32:33.459Z"
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_091",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Định giá P/E và dòng tiền DCF",
-    "question": "Một startup AI doanh thu 0 đồng nhưng định giá 100 triệu USD. Cơ chế chiết khấu dòng tiền tương lai về hiện tại giải thích mức giá này thế nào?",
+    "topic": "Ảo hóa máy ảo (VM) vs Container (Docker)",
+    "question": "Máy ảo Virtual Machine chạy một hệ điều hành khách riêng biệt trên Hypervisor, còn Docker Container chia sẻ chung Linux Kernel của máy chủ. Khác biệt tài nguyên là gì?",
     "criteria": {
-      "requiredAnalogy": "Cân đong giá trị của mớ trứng vàng mà con ngỗng sẽ đẻ ra trong mười năm tới",
+      "requiredAnalogy": "Xây từng ngôi nhà riêng có móng tường riêng so với việc thuê các căn hộ trong cùng một tòa chung cư dùng chung đường nước",
       "bannedJargons": [
-        "Discounted Cash Flow",
-        "WACC",
-        "Bội số P/E",
-        "Giá trị hiện tại ròng NPV"
+        "Guest OS",
+        "Linux namespaces",
+        "Cgroups"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế của Ảo hóa máy ảo (VM) vs Container (Docker) bằng lời dễ hiểu. Liên hệ với hình ảnh “Xây từng ngôi nhà riêng có móng tường riêng so với việc thuê các căn hộ trong cùng một tòa chung cư dùng chung đường nước” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
-    "difficulty": "MEDIUM",
+    "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-13T22:32:33.459Z",
-    "updatedAt": "2026-11-14T07:32:33.459Z"
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_092",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Quy luật hiệu suất giảm dần",
-    "question": "Đổ thêm gấp đôi ngân sách quảng cáo nhưng lượng khách mới chỉ tăng 10%. Quy luật hiệu suất biên giảm dần vận hành ra sao?",
+    "topic": "Cơ chế lập lịch Pod trong Kubernetes",
+    "question": "Khi bạn triển khai 1 Pod mới trong cụm Kubernetes, bộ lập lịch K8s Scheduler tính toán tài nguyên CPU/RAM và ràng buộc Affinity để chọn Node phù hợp thế nào?",
     "criteria": {
-      "requiredAnalogy": "Vắt miếng chanh lần đầu ra nhiều nước, vắt thêm lần thứ năm chỉ ra vài giọt đắng",
+      "requiredAnalogy": "Người quản lý khách sạn nhìn sơ đồ các phòng còn giường trống và yêu cầu của khách để xếp phòng hợp lý nhất",
       "bannedJargons": [
-        "Diminishing returns",
-        "Năng suất biên Marginal product",
-        "Tối ưu hóa nguồn lực"
+        "Node affinity",
+        "Resource requests",
+        "Tolerations",
+        "Pod placement"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế của Cơ chế lập lịch Pod trong Kubernetes bằng lời dễ hiểu. Liên hệ với hình ảnh “Người quản lý khách sạn nhìn sơ đồ các phòng còn giường trống và yêu cầu của khách để xếp phòng hợp lý nhất” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
-    "createdAt": "2026-11-13T23:32:33.459Z",
-    "updatedAt": "2026-11-14T07:32:33.459Z"
+    "difficulty": "MEDIUM",
+    "timeLimitSeconds": 60,
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_093",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Kinh tế theo quy mô (Economies of Scale)",
-    "question": "Tại sao một nhà máy sản xuất 1 triệu xe điện lại có giá thành rẻ hơn gấp 3 lần xưởng sản xuất 1000 xe?",
+    "topic": "Điện toán không máy chủ (Serverless: Cold Start)",
+    "question": "Tại sao request đầu tiên gọi tới một hàm AWS Lambda hay Cloudflare Worker lại mất vài giây (Cold Start), nhưng các request tiếp theo lại phản hồi trong vài chục mili-giây?",
     "criteria": {
-      "requiredAnalogy": "Mua sỉ nguyên vật liệu và chia đều tiền thuê mặt bằng cho cả triệu sản phẩm",
+      "requiredAnalogy": "Bật bếp ga đun ấm nước lạnh từ đầu mất thời gian so với việc nước đã sôi sẵn chỉ cần rót vào phích",
       "bannedJargons": [
-        "Economies of scale",
-        "Chi phí cố định Fixed cost",
-        "Chi phí biến đổi Variable cost"
+        "Serverless",
+        "MicroVM initialization",
+        "Container reuse"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế của Điện toán không máy chủ (Serverless: Cold Start) bằng lời dễ hiểu. Liên hệ với hình ảnh “Bật bếp ga đun ấm nước lạnh từ đầu mất thời gian so với việc nước đã sôi sẵn chỉ cần rót vào phích” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
-    "difficulty": "EASY",
+    "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-14T00:32:33.459Z",
-    "updatedAt": "2026-11-14T07:32:33.459Z"
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_094",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Bảo hiểm rủi ro (Hedging)",
-    "question": "Các quỹ đầu tư dùng hợp đồng tương lai để phòng hộ rủi ro tỷ giá. Cơ chế mua bảo hiểm tài chính này vận hành thế nào?",
+    "topic": "Hạ tầng dưới dạng mã (Infrastructure as Code)",
+    "question": "Thay vì vào giao diện web AWS bấm chuột tạo máy chủ, kỹ sư dùng Terraform để khai báo cấu hình. Lợi ích quản lý phiên bản và tính tái lập hạ tầng là gì?",
     "criteria": {
-      "requiredAnalogy": "Mua vé cá cược cho cả hai đội bóng để đội nào thắng bạn cũng không mất tiền",
+      "requiredAnalogy": "Bản vẽ thiết kế kiến trúc chuẩn xác có thể mang đi xây dựng 100 ngôi nhà giống hệt nhau ở bất kỳ đâu",
       "bannedJargons": [
-        "Hedging",
-        "Hợp đồng phái sinh Derivative",
-        "Quyền chọn Options",
-        "Futures"
+        "Infrastructure as Code",
+        "Declarative configuration",
+        "Drift detection",
+        "State file"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế của Hạ tầng dưới dạng mã (Infrastructure as Code) bằng lời dễ hiểu. Liên hệ với hình ảnh “Bản vẽ thiết kế kiến trúc chuẩn xác có thể mang đi xây dựng 100 ngôi nhà giống hệt nhau ở bất kỳ đâu” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
-    "difficulty": "MEDIUM",
+    "difficulty": "EASY",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-14T01:32:33.459Z",
-    "updatedAt": "2026-11-14T07:32:33.459Z"
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_095",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Khủng hoảng thanh khoản (Liquidity Crunch)",
-    "question": "Một công ty có nhiều đất đai tài sản nhưng tại sao vẫn phá sản trong 24 giờ vì khủng hoảng thanh khoản?",
+    "topic": "Tự động mở rộng quy mô (Horizontal Pod Autoscaling)",
+    "question": "Khi lượng người dùng tăng đột biến làm CPU vượt ngưỡng 80%, bộ tự động co giãn Horizontal Autoscaler sinh thêm các bản sao Pod mới để chia sẻ tải ra sao?",
     "criteria": {
-      "requiredAnalogy": "Người sở hữu cả tòa lâu đài giữa sa mạc nhưng chết khát vì không có lấy một ngụm nước",
+      "requiredAnalogy": "Thấy hành khách xếp hàng đông nghẽn bến xe, nhà xe lập tức điều thêm 5 chiếc xe buýt ra chạy tăng cường",
       "bannedJargons": [
-        "Liquidity crunch",
-        "Dòng tiền Cash flow",
-        "Khả năng thanh toán tức thời",
-        "Bank run"
+        "Horizontal Pod Autoscaling",
+        "HPA",
+        "Metrics server",
+        "Scale-out",
+        "Threshold"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Horizontal Pod Autoscaling, HPA, Metrics server, Scale-out, Threshold], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
-    "createdAt": "2026-11-14T02:32:33.459Z",
-    "updatedAt": "2026-11-14T07:32:33.459Z"
+    "difficulty": "EASY",
+    "timeLimitSeconds": 60,
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_096",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Độc quyền tự nhiên (Natural Monopoly)",
-    "question": "Tại sao mạng lưới đường ống cấp nước sinh hoạt hay lưới điện quốc gia lại luôn dẫn đến độc quyền tự nhiên?",
+    "topic": "Mạng ảo VPC & Mạng con riêng tư (Private Subnet)",
+    "question": "Tại sao máy chủ CSDL bắt buộc phải đặt trong Private Subnet không có IP công khai, và muốn ra ngoài Internet tải bản vá thì phải đi qua NAT Gateway?",
     "criteria": {
-      "requiredAnalogy": "Không ai rỗi hơi đào nát con đường để chôn thêm 10 đường ống nước cạnh tranh nhau",
+      "requiredAnalogy": "Kho chứa tiền đặt sâu trong phòng kín không có cửa ra đường lộ, muốn mua đồ dùng phải thông qua người bảo vệ trung gian",
       "bannedJargons": [
-        "Natural monopoly",
-        "Rào cản gia nhập thị trường",
-        "Chi phí hạ tầng khổng lồ"
+        "Virtual Private Cloud VPC",
+        "Public IP",
+        "Route table"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế của Mạng ảo VPC & Mạng con riêng tư (Private Subnet) bằng lời dễ hiểu. Liên hệ với hình ảnh “Kho chứa tiền đặt sâu trong phòng kín không có cửa ra đường lộ, muốn mua đồ dùng phải thông qua người bảo vệ trung gian” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
-    "difficulty": "EASY",
+    "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-14T03:32:33.459Z",
-    "updatedAt": "2026-11-14T07:32:33.459Z"
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_097",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Mô hình kinh doanh Freemium",
-    "question": "Cho người dùng xài miễn phí 95% tính năng, làm sao 5% khách hàng trả phí có thể nuôi sống cả bộ máy nghìn nhân sự?",
+    "topic": "3 Trụ cột Quan sát hệ thống (Observability)",
+    "question": "Hệ thống phân tán bị lỗi ngắt quãng. Phân biệt vai trò của Số liệu đo lường (Metrics), Nhật ký vết (Logs) và Truy vết phân tán (Distributed Traces) khi gỡ lỗi!",
     "criteria": {
-      "requiredAnalogy": "Mời cả làng vào ăn thử kẹo miễn phí để tìm ra những vị khách sộp mua trọn gói đặc biệt",
+      "requiredAnalogy": "Đồng hồ đo tốc độ xe (Metrics), nhật ký hành trình ghi từng chặng (Logs), và định vị GPS ghi lại toàn bộ chuyến đi (Traces)",
       "bannedJargons": [
-        "Freemium",
-        "Tỷ lệ chuyển đổi Conversion",
-        "Customer Acquisition Cost CAC",
-        "LTV"
+        "Observability",
+        "Structured logging",
+        "Distributed tracing",
+        "OpenTelemetry"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế của 3 Trụ cột Quan sát hệ thống (Observability) bằng lời dễ hiểu. Liên hệ với hình ảnh “Đồng hồ đo tốc độ xe (Metrics), nhật ký hành trình ghi từng chặng (Logs), và định vị GPS ghi lại toàn bộ chuyến đi (Traces)” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
     "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-14T04:32:33.459Z",
-    "updatedAt": "2026-11-14T07:32:33.459Z"
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_098",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Chi phí cơ hội (Opportunity Cost)",
-    "question": "Khi quyết định rót 5 triệu USD vào dự án này, chi phí cơ hội thực sự mà quỹ đầu tư phải đánh đổi là gì?",
+    "topic": "Lưu trữ khối (Block) vs Đối tượng (Object S3)",
+    "question": "Tại sao không nên lưu hàng triệu file video, ảnh đại diện vào ổ cứng SSD của máy chủ mà phải đẩy sang Object Storage như AWS S3 hay Cloudflare R2?",
     "criteria": {
-      "requiredAnalogy": "Con đường bạn đã chọn đồng nghĩa với việc từ bỏ mọi cánh đồng màu mỡ ở con đường khác",
+      "requiredAnalogy": "Gửi đồ đạc cồng kềnh vào kho gửi hàng chung có mã phiếu gửi thay vì nhét chật cứng tủ quần áo cá nhân trong phòng",
       "bannedJargons": [
-        "Opportunity cost",
-        "Suất sinh lời phi rủi ro",
-        "Hurdle rate",
-        "Discount rate"
+        "Block storage",
+        "IOPS",
+        "Flat namespace metadata"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế của Lưu trữ khối (Block) vs Đối tượng (Object S3) bằng lời dễ hiểu. Liên hệ với hình ảnh “Gửi đồ đạc cồng kềnh vào kho gửi hàng chung có mã phiếu gửi thay vì nhét chật cứng tủ quần áo cá nhân trong phòng” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
-    "difficulty": "HARD",
-    "timeLimitSeconds": 45,
-    "createdAt": "2026-11-14T05:32:33.459Z",
-    "updatedAt": "2026-11-14T07:32:33.459Z"
+    "difficulty": "EASY",
+    "timeLimitSeconds": 60,
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_099",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Định giá P/E và dòng tiền DCF",
-    "question": "Một startup AI doanh thu 0 đồng nhưng định giá 100 triệu USD. Cơ chế chiết khấu dòng tiền tương lai về hiện tại giải thích mức giá này thế nào?",
+    "topic": "Chiến lược triển khai Blue-Green vs Canary",
+    "question": "Khi cập nhật phiên bản mới cho hệ thống hàng triệu người dùng, chiến lược Canary Deployment điều hướng 5% lượng truy cập thử nghiệm trước ra sao?",
     "criteria": {
-      "requiredAnalogy": "Cân đong giá trị của mớ trứng vàng mà con ngỗng sẽ đẻ ra trong mười năm tới",
+      "requiredAnalogy": "Thả chú chim hoàng yến vào hầm mỏ trước để thử không khí độc, nếu an toàn mới cho toàn bộ đội thợ mỏ xuống làm việc",
       "bannedJargons": [
-        "Discounted Cash Flow",
-        "WACC",
-        "Bội số P/E",
-        "Giá trị hiện tại ròng NPV"
+        "Blue-green deployment",
+        "Traffic routing",
+        "Rollback",
+        "Zero-downtime"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế của Chiến lược triển khai Blue-Green vs Canary bằng lời dễ hiểu. Liên hệ với hình ảnh “Thả chú chim hoàng yến vào hầm mỏ trước để thử không khí độc, nếu an toàn mới cho toàn bộ đội thợ mỏ xuống làm việc” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
-    "difficulty": "EASY",
+    "difficulty": "MEDIUM",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-14T06:32:33.459Z",
-    "updatedAt": "2026-11-14T07:32:33.459Z"
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   },
   {
     "id": "investor_100",
     "personaId": "investor",
     "personaName": "Thầy Tuấn (Giảng viên IT)",
-    "topic": "Quy luật hiệu suất giảm dần",
-    "question": "Đổ thêm gấp đôi ngân sách quảng cáo nhưng lượng khách mới chỉ tăng 10%. Quy luật hiệu suất biên giảm dần vận hành ra sao?",
+    "topic": "Kiểm thử hỗn loạn (Chaos Engineering)",
+    "question": "Các công ty công nghệ lớn như Netflix chủ động chạy công cụ ngắt ngẫu nhiên các máy chủ đang hoạt động (Chaos Monkey) trên môi trường Production để làm gì?",
     "criteria": {
-      "requiredAnalogy": "Vắt miếng chanh lần đầu ra nhiều nước, vắt thêm lần thứ năm chỉ ra vài giọt đắng",
+      "requiredAnalogy": "Tập trận giả báo động cháy nổ bất ngờ để đảm bảo mọi người thuần thục lối thoát hiểm khi hỏa hoạn thật xảy ra",
       "bannedJargons": [
-        "Diminishing returns",
-        "Năng suất biên Marginal product",
-        "Tối ưu hóa nguồn lực"
+        "Chaos engineering",
+        "Fault tolerance",
+        "System resilience",
+        "Blast radius"
       ],
-      "rubricGuide": "Giải thích cho Thầy Tuấn (Giảng viên IT) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+      "rubricGuide": "Giải thích cơ chế của Kiểm thử hỗn loạn (Chaos Engineering) bằng lời dễ hiểu. Liên hệ với hình ảnh “Tập trận giả báo động cháy nổ bất ngờ để đảm bảo mọi người thuần thục lối thoát hiểm khi hỏa hoạn thật xảy ra” hoặc ví dụ tương đương. Nêu quan hệ nguyên nhân và kết quả, không chỉ nhắc lại tên thuật ngữ."
     },
-    "difficulty": "MEDIUM",
+    "difficulty": "HARD",
     "timeLimitSeconds": 60,
-    "createdAt": "2026-11-14T07:32:33.459Z",
-    "updatedAt": "2026-11-14T07:32:33.459Z"
+    "createdAt": "2026-11-15T08:00:00.000Z",
+    "updatedAt": "2026-11-15T08:00:00.000Z"
   }
 ];
 

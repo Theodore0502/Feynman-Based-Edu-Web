@@ -1,0 +1,1763 @@
+{
+  "child_10yo_059": [
+    "child_10yo_051",
+    {
+      "id": "child_10yo_059",
+      "difficulty": "HARD",
+      "timeLimitSeconds": 45,
+      "createdAt": "2026-11-12T14:32:33.457Z"
+    }
+  ],
+  "child_10yo_060": [
+    "child_10yo_052",
+    {
+      "id": "child_10yo_060",
+      "difficulty": "EASY",
+      "createdAt": "2026-11-12T15:32:33.457Z"
+    }
+  ],
+  "child_10yo_061": [
+    "child_10yo_053",
+    {
+      "id": "child_10yo_061",
+      "difficulty": "MEDIUM",
+      "timeLimitSeconds": 60,
+      "createdAt": "2026-11-12T16:32:33.457Z"
+    }
+  ],
+  "child_10yo_062": [
+    "child_10yo_054",
+    {
+      "id": "child_10yo_062",
+      "difficulty": "HARD",
+      "timeLimitSeconds": 45,
+      "createdAt": "2026-11-12T17:32:33.457Z"
+    }
+  ],
+  "child_10yo_063": [
+    "child_10yo_055",
+    {
+      "id": "child_10yo_063",
+      "difficulty": "EASY",
+      "createdAt": "2026-11-12T18:32:33.457Z"
+    }
+  ],
+  "child_10yo_064": [
+    "child_10yo_056",
+    {
+      "id": "child_10yo_064",
+      "difficulty": "MEDIUM",
+      "timeLimitSeconds": 60,
+      "createdAt": "2026-11-12T19:32:33.457Z"
+    }
+  ],
+  "child_10yo_065": [
+    "child_10yo_057",
+    {
+      "id": "child_10yo_065",
+      "difficulty": "HARD",
+      "timeLimitSeconds": 45,
+      "createdAt": "2026-11-12T20:32:33.457Z"
+    }
+  ],
+  "child_10yo_066": [
+    "child_10yo_058",
+    {
+      "id": "child_10yo_066",
+      "difficulty": "EASY",
+      "createdAt": "2026-11-12T21:32:33.457Z"
+    }
+  ],
+  "child_10yo_067": [
+    "child_10yo_051",
+    {
+      "id": "child_10yo_067",
+      "difficulty": "MEDIUM",
+      "createdAt": "2026-11-12T22:32:33.457Z"
+    }
+  ],
+  "child_10yo_068": [
+    "child_10yo_052",
+    {
+      "id": "child_10yo_068",
+      "difficulty": "HARD",
+      "timeLimitSeconds": 45,
+      "createdAt": "2026-11-12T23:32:33.457Z"
+    }
+  ],
+  "child_10yo_069": [
+    "child_10yo_053",
+    {
+      "id": "child_10yo_069",
+      "difficulty": "EASY",
+      "timeLimitSeconds": 60,
+      "createdAt": "2026-11-13T00:32:33.457Z"
+    }
+  ],
+  "child_10yo_070": [
+    "child_10yo_054",
+    {
+      "id": "child_10yo_070",
+      "difficulty": "MEDIUM",
+      "createdAt": "2026-11-13T01:32:33.457Z"
+    }
+  ],
+  "child_10yo_071": [
+    "child_10yo_055",
+    {
+      "id": "child_10yo_071",
+      "difficulty": "HARD",
+      "timeLimitSeconds": 45,
+      "createdAt": "2026-11-13T02:32:33.457Z"
+    }
+  ],
+  "child_10yo_072": [
+    "child_10yo_056",
+    {
+      "id": "child_10yo_072",
+      "difficulty": "EASY",
+      "timeLimitSeconds": 60,
+      "createdAt": "2026-11-13T03:32:33.457Z"
+    }
+  ],
+  "child_10yo_073": [
+    "child_10yo_057",
+    {
+      "id": "child_10yo_073",
+      "difficulty": "MEDIUM",
+      "createdAt": "2026-11-13T04:32:33.457Z"
+    }
+  ],
+  "child_10yo_074": [
+    "child_10yo_058",
+    {
+      "id": "child_10yo_074",
+      "difficulty": "HARD",
+      "timeLimitSeconds": 45,
+      "createdAt": "2026-11-13T05:32:33.457Z"
+    }
+  ],
+  "child_10yo_075": [
+    "child_10yo_051",
+    {
+      "id": "child_10yo_075",
+      "createdAt": "2026-11-13T06:32:33.457Z"
+    }
+  ],
+  "child_10yo_076": [
+    "child_10yo_052",
+    {
+      "id": "child_10yo_076",
+      "createdAt": "2026-11-13T07:32:33.457Z"
+    }
+  ],
+  "child_10yo_077": [
+    "child_10yo_053",
+    {
+      "id": "child_10yo_077",
+      "createdAt": "2026-11-13T08:32:33.457Z"
+    }
+  ],
+  "child_10yo_078": [
+    "child_10yo_054",
+    {
+      "id": "child_10yo_078",
+      "createdAt": "2026-11-13T09:32:33.457Z"
+    }
+  ],
+  "child_10yo_079": [
+    "child_10yo_055",
+    {
+      "id": "child_10yo_079",
+      "createdAt": "2026-11-13T10:32:33.457Z"
+    }
+  ],
+  "child_10yo_080": [
+    "child_10yo_056",
+    {
+      "id": "child_10yo_080",
+      "createdAt": "2026-11-13T11:32:33.457Z"
+    }
+  ],
+  "child_10yo_081": [
+    "child_10yo_057",
+    {
+      "id": "child_10yo_081",
+      "createdAt": "2026-11-13T12:32:33.457Z"
+    }
+  ],
+  "child_10yo_082": [
+    "child_10yo_058",
+    {
+      "id": "child_10yo_082",
+      "createdAt": "2026-11-13T13:32:33.457Z"
+    }
+  ],
+  "child_10yo_083": [
+    "child_10yo_051",
+    {
+      "id": "child_10yo_083",
+      "difficulty": "HARD",
+      "timeLimitSeconds": 45,
+      "createdAt": "2026-11-13T14:32:33.457Z"
+    }
+  ],
+  "child_10yo_084": [
+    "child_10yo_052",
+    {
+      "id": "child_10yo_084",
+      "difficulty": "EASY",
+      "createdAt": "2026-11-13T15:32:33.457Z"
+    }
+  ],
+  "child_10yo_085": [
+    "child_10yo_053",
+    {
+      "id": "child_10yo_085",
+      "difficulty": "MEDIUM",
+      "timeLimitSeconds": 60,
+      "createdAt": "2026-11-13T16:32:33.457Z"
+    }
+  ],
+  "child_10yo_086": [
+    "child_10yo_054",
+    {
+      "id": "child_10yo_086",
+      "difficulty": "HARD",
+      "timeLimitSeconds": 45,
+      "createdAt": "2026-11-13T17:32:33.457Z"
+    }
+  ],
+  "child_10yo_087": [
+    "child_10yo_055",
+    {
+      "id": "child_10yo_087",
+      "difficulty": "EASY",
+      "createdAt": "2026-11-13T18:32:33.457Z"
+    }
+  ],
+  "child_10yo_088": [
+    "child_10yo_056",
+    {
+      "id": "child_10yo_088",
+      "difficulty": "MEDIUM",
+      "timeLimitSeconds": 60,
+      "createdAt": "2026-11-13T19:32:33.457Z"
+    }
+  ],
+  "child_10yo_089": [
+    "child_10yo_057",
+    {
+      "id": "child_10yo_089",
+      "difficulty": "HARD",
+      "timeLimitSeconds": 45,
+      "createdAt": "2026-11-13T20:32:33.457Z"
+    }
+  ],
+  "child_10yo_090": [
+    "child_10yo_058",
+    {
+      "id": "child_10yo_090",
+      "difficulty": "EASY",
+      "createdAt": "2026-11-13T21:32:33.457Z"
+    }
+  ],
+  "child_10yo_091": [
+    "child_10yo_051",
+    {
+      "id": "child_10yo_091",
+      "difficulty": "MEDIUM",
+      "createdAt": "2026-11-13T22:32:33.457Z"
+    }
+  ],
+  "child_10yo_092": [
+    "child_10yo_052",
+    {
+      "id": "child_10yo_092",
+      "difficulty": "HARD",
+      "timeLimitSeconds": 45,
+      "createdAt": "2026-11-13T23:32:33.457Z"
+    }
+  ],
+  "child_10yo_093": [
+    "child_10yo_053",
+    {
+      "id": "child_10yo_093",
+      "difficulty": "EASY",
+      "timeLimitSeconds": 60,
+      "createdAt": "2026-11-14T00:32:33.457Z"
+    }
+  ],
+  "child_10yo_094": [
+    "child_10yo_054",
+    {
+      "id": "child_10yo_094",
+      "difficulty": "MEDIUM",
+      "createdAt": "2026-11-14T01:32:33.457Z"
+    }
+  ],
+  "child_10yo_095": [
+    "child_10yo_055",
+    {
+      "id": "child_10yo_095",
+      "difficulty": "HARD",
+      "timeLimitSeconds": 45,
+      "createdAt": "2026-11-14T02:32:33.457Z"
+    }
+  ],
+  "child_10yo_096": [
+    "child_10yo_056",
+    {
+      "id": "child_10yo_096",
+      "difficulty": "EASY",
+      "timeLimitSeconds": 60,
+      "createdAt": "2026-11-14T03:32:33.457Z"
+    }
+  ],
+  "child_10yo_097": [
+    "child_10yo_057",
+    {
+      "id": "child_10yo_097",
+      "difficulty": "MEDIUM",
+      "createdAt": "2026-11-14T04:32:33.457Z"
+    }
+  ],
+  "child_10yo_098": [
+    "child_10yo_058",
+    {
+      "id": "child_10yo_098",
+      "difficulty": "HARD",
+      "timeLimitSeconds": 45,
+      "createdAt": "2026-11-14T05:32:33.457Z"
+    }
+  ],
+  "child_10yo_099": [
+    "child_10yo_051",
+    {
+      "id": "child_10yo_099",
+      "createdAt": "2026-11-14T06:32:33.457Z"
+    }
+  ],
+  "child_10yo_100": [
+    "child_10yo_052",
+    {
+      "id": "child_10yo_100",
+      "createdAt": "2026-11-14T07:32:33.457Z"
+    }
+  ],
+  "non_tech_019": [
+    "non_tech_011",
+    {
+      "id": "non_tech_019",
+      "difficulty": "MEDIUM",
+      "timeLimitSeconds": 60,
+      "createdAt": "2026-11-10T22:32:33.457Z"
+    }
+  ],
+  "non_tech_020": [
+    "non_tech_012",
+    {
+      "id": "non_tech_020",
+      "difficulty": "HARD",
+      "timeLimitSeconds": 45,
+      "createdAt": "2026-11-10T23:32:33.457Z"
+    }
+  ],
+  "non_tech_021": [
+    "non_tech_013",
+    {
+      "id": "non_tech_021",
+      "difficulty": "EASY",
+      "createdAt": "2026-11-11T00:32:33.457Z"
+    }
+  ],
+  "non_tech_022": [
+    "non_tech_014",
+    {
+      "id": "non_tech_022",
+      "difficulty": "MEDIUM",
+      "timeLimitSeconds": 60,
+      "createdAt": "2026-11-11T01:32:33.457Z"
+    }
+  ],
+  "non_tech_023": [
+    "non_tech_015",
+    {
+      "id": "non_tech_023",
+      "difficulty": "HARD",
+      "timeLimitSeconds": 45,
+      "createdAt": "2026-11-11T02:32:33.457Z"
+    }
+  ],
+  "non_tech_024": [
+    "non_tech_016",
+    {
+      "id": "non_tech_024",
+      "difficulty": "EASY",
+      "createdAt": "2026-11-11T03:32:33.457Z"
+    }
+  ],
+  "non_tech_025": [
+    "non_tech_017",
+    {
+      "id": "non_tech_025",
+      "difficulty": "MEDIUM",
+      "timeLimitSeconds": 60,
+      "createdAt": "2026-11-11T04:32:33.457Z"
+    }
+  ],
+  "non_tech_026": [
+    "non_tech_018",
+    {
+      "id": "non_tech_026",
+      "difficulty": "HARD",
+      "timeLimitSeconds": 45,
+      "createdAt": "2026-11-11T05:32:33.457Z"
+    }
+  ],
+  "non_tech_027": [
+    "non_tech_011",
+    {
+      "id": "non_tech_027",
+      "difficulty": "EASY",
+      "timeLimitSeconds": 60,
+      "createdAt": "2026-11-11T06:32:33.457Z"
+    }
+  ],
+  "non_tech_028": [
+    "non_tech_012",
+    {
+      "id": "non_tech_028",
+      "difficulty": "MEDIUM",
+      "createdAt": "2026-11-11T07:32:33.457Z"
+    }
+  ],
+  "non_tech_029": [
+    "non_tech_013",
+    {
+      "id": "non_tech_029",
+      "difficulty": "HARD",
+      "timeLimitSeconds": 45,
+      "createdAt": "2026-11-11T08:32:33.457Z"
+    }
+  ],
+  "non_tech_030": [
+    "non_tech_014",
+    {
+      "id": "non_tech_030",
+      "difficulty": "EASY",
+      "timeLimitSeconds": 60,
+      "createdAt": "2026-11-11T09:32:33.457Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_031": [
+    "non_tech_015",
+    {
+      "id": "non_tech_031",
+      "difficulty": "MEDIUM",
+      "createdAt": "2026-11-11T10:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_032": [
+    "non_tech_016",
+    {
+      "id": "non_tech_032",
+      "difficulty": "HARD",
+      "timeLimitSeconds": 45,
+      "createdAt": "2026-11-11T11:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_033": [
+    "non_tech_017",
+    {
+      "id": "non_tech_033",
+      "difficulty": "EASY",
+      "timeLimitSeconds": 60,
+      "createdAt": "2026-11-11T12:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_034": [
+    "non_tech_018",
+    {
+      "id": "non_tech_034",
+      "difficulty": "MEDIUM",
+      "createdAt": "2026-11-11T13:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_035": [
+    "non_tech_011",
+    {
+      "id": "non_tech_035",
+      "createdAt": "2026-11-11T14:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_036": [
+    "non_tech_012",
+    {
+      "id": "non_tech_036",
+      "createdAt": "2026-11-11T15:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_037": [
+    "non_tech_013",
+    {
+      "id": "non_tech_037",
+      "createdAt": "2026-11-11T16:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_038": [
+    "non_tech_014",
+    {
+      "id": "non_tech_038",
+      "createdAt": "2026-11-11T17:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_039": [
+    "non_tech_015",
+    {
+      "id": "non_tech_039",
+      "createdAt": "2026-11-11T18:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_040": [
+    "non_tech_016",
+    {
+      "id": "non_tech_040",
+      "createdAt": "2026-11-11T19:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_041": [
+    "non_tech_017",
+    {
+      "id": "non_tech_041",
+      "createdAt": "2026-11-11T20:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_042": [
+    "non_tech_018",
+    {
+      "id": "non_tech_042",
+      "createdAt": "2026-11-11T21:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_043": [
+    "non_tech_011",
+    {
+      "id": "non_tech_043",
+      "difficulty": "MEDIUM",
+      "timeLimitSeconds": 60,
+      "createdAt": "2026-11-11T22:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_044": [
+    "non_tech_012",
+    {
+      "id": "non_tech_044",
+      "difficulty": "HARD",
+      "timeLimitSeconds": 45,
+      "createdAt": "2026-11-11T23:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_045": [
+    "non_tech_013",
+    {
+      "id": "non_tech_045",
+      "difficulty": "EASY",
+      "createdAt": "2026-11-12T00:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_046": [
+    "non_tech_014",
+    {
+      "id": "non_tech_046",
+      "difficulty": "MEDIUM",
+      "timeLimitSeconds": 60,
+      "createdAt": "2026-11-12T01:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_047": [
+    "non_tech_015",
+    {
+      "id": "non_tech_047",
+      "difficulty": "HARD",
+      "timeLimitSeconds": 45,
+      "createdAt": "2026-11-12T02:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_048": [
+    "non_tech_016",
+    {
+      "id": "non_tech_048",
+      "difficulty": "EASY",
+      "createdAt": "2026-11-12T03:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_049": [
+    "non_tech_017",
+    {
+      "id": "non_tech_049",
+      "difficulty": "MEDIUM",
+      "timeLimitSeconds": 60,
+      "createdAt": "2026-11-12T04:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_050": [
+    "non_tech_018",
+    {
+      "id": "non_tech_050",
+      "difficulty": "HARD",
+      "timeLimitSeconds": 45,
+      "createdAt": "2026-11-12T05:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_051": [
+    "non_tech_011",
+    {
+      "id": "non_tech_051",
+      "difficulty": "EASY",
+      "timeLimitSeconds": 60,
+      "createdAt": "2026-11-12T06:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_052": [
+    "non_tech_012",
+    {
+      "id": "non_tech_052",
+      "difficulty": "MEDIUM",
+      "createdAt": "2026-11-12T07:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_053": [
+    "non_tech_013",
+    {
+      "id": "non_tech_053",
+      "difficulty": "HARD",
+      "timeLimitSeconds": 45,
+      "createdAt": "2026-11-12T08:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_054": [
+    "non_tech_014",
+    {
+      "id": "non_tech_054",
+      "difficulty": "EASY",
+      "timeLimitSeconds": 60,
+      "createdAt": "2026-11-12T09:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_055": [
+    "non_tech_015",
+    {
+      "id": "non_tech_055",
+      "difficulty": "MEDIUM",
+      "createdAt": "2026-11-12T10:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_056": [
+    "non_tech_016",
+    {
+      "id": "non_tech_056",
+      "difficulty": "HARD",
+      "timeLimitSeconds": 45,
+      "createdAt": "2026-11-12T11:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_057": [
+    "non_tech_017",
+    {
+      "id": "non_tech_057",
+      "difficulty": "EASY",
+      "timeLimitSeconds": 60,
+      "createdAt": "2026-11-12T12:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_058": [
+    "non_tech_018",
+    {
+      "id": "non_tech_058",
+      "difficulty": "MEDIUM",
+      "createdAt": "2026-11-12T13:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_059": [
+    "non_tech_011",
+    {
+      "id": "non_tech_059",
+      "createdAt": "2026-11-12T14:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_060": [
+    "non_tech_012",
+    {
+      "id": "non_tech_060",
+      "createdAt": "2026-11-12T15:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_061": [
+    "non_tech_013",
+    {
+      "id": "non_tech_061",
+      "createdAt": "2026-11-12T16:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_062": [
+    "non_tech_014",
+    {
+      "id": "non_tech_062",
+      "createdAt": "2026-11-12T17:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_063": [
+    "non_tech_015",
+    {
+      "id": "non_tech_063",
+      "createdAt": "2026-11-12T18:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_064": [
+    "non_tech_016",
+    {
+      "id": "non_tech_064",
+      "createdAt": "2026-11-12T19:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_065": [
+    "non_tech_017",
+    {
+      "id": "non_tech_065",
+      "createdAt": "2026-11-12T20:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_066": [
+    "non_tech_018",
+    {
+      "id": "non_tech_066",
+      "createdAt": "2026-11-12T21:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_067": [
+    "non_tech_011",
+    {
+      "id": "non_tech_067",
+      "difficulty": "MEDIUM",
+      "timeLimitSeconds": 60,
+      "createdAt": "2026-11-12T22:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_068": [
+    "non_tech_012",
+    {
+      "id": "non_tech_068",
+      "difficulty": "HARD",
+      "timeLimitSeconds": 45,
+      "createdAt": "2026-11-12T23:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_069": [
+    "non_tech_013",
+    {
+      "id": "non_tech_069",
+      "difficulty": "EASY",
+      "createdAt": "2026-11-13T00:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_070": [
+    "non_tech_014",
+    {
+      "id": "non_tech_070",
+      "difficulty": "MEDIUM",
+      "timeLimitSeconds": 60,
+      "createdAt": "2026-11-13T01:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_071": [
+    "non_tech_015",
+    {
+      "id": "non_tech_071",
+      "difficulty": "HARD",
+      "timeLimitSeconds": 45,
+      "createdAt": "2026-11-13T02:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_072": [
+    "non_tech_016",
+    {
+      "id": "non_tech_072",
+      "difficulty": "EASY",
+      "createdAt": "2026-11-13T03:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_073": [
+    "non_tech_017",
+    {
+      "id": "non_tech_073",
+      "difficulty": "MEDIUM",
+      "timeLimitSeconds": 60,
+      "createdAt": "2026-11-13T04:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_074": [
+    "non_tech_018",
+    {
+      "id": "non_tech_074",
+      "difficulty": "HARD",
+      "timeLimitSeconds": 45,
+      "createdAt": "2026-11-13T05:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_075": [
+    "non_tech_011",
+    {
+      "id": "non_tech_075",
+      "difficulty": "EASY",
+      "timeLimitSeconds": 60,
+      "createdAt": "2026-11-13T06:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_076": [
+    "non_tech_012",
+    {
+      "id": "non_tech_076",
+      "difficulty": "MEDIUM",
+      "createdAt": "2026-11-13T07:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_077": [
+    "non_tech_013",
+    {
+      "id": "non_tech_077",
+      "difficulty": "HARD",
+      "timeLimitSeconds": 45,
+      "createdAt": "2026-11-13T08:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_078": [
+    "non_tech_014",
+    {
+      "id": "non_tech_078",
+      "difficulty": "EASY",
+      "timeLimitSeconds": 60,
+      "createdAt": "2026-11-13T09:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_079": [
+    "non_tech_015",
+    {
+      "id": "non_tech_079",
+      "difficulty": "MEDIUM",
+      "createdAt": "2026-11-13T10:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_080": [
+    "non_tech_016",
+    {
+      "id": "non_tech_080",
+      "difficulty": "HARD",
+      "timeLimitSeconds": 45,
+      "createdAt": "2026-11-13T11:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_081": [
+    "non_tech_017",
+    {
+      "id": "non_tech_081",
+      "difficulty": "EASY",
+      "timeLimitSeconds": 60,
+      "createdAt": "2026-11-13T12:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_082": [
+    "non_tech_018",
+    {
+      "id": "non_tech_082",
+      "difficulty": "MEDIUM",
+      "createdAt": "2026-11-13T13:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_083": [
+    "non_tech_011",
+    {
+      "id": "non_tech_083",
+      "createdAt": "2026-11-13T14:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_084": [
+    "non_tech_012",
+    {
+      "id": "non_tech_084",
+      "createdAt": "2026-11-13T15:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_085": [
+    "non_tech_013",
+    {
+      "id": "non_tech_085",
+      "createdAt": "2026-11-13T16:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_086": [
+    "non_tech_014",
+    {
+      "id": "non_tech_086",
+      "createdAt": "2026-11-13T17:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_087": [
+    "non_tech_015",
+    {
+      "id": "non_tech_087",
+      "createdAt": "2026-11-13T18:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_088": [
+    "non_tech_016",
+    {
+      "id": "non_tech_088",
+      "createdAt": "2026-11-13T19:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_089": [
+    "non_tech_017",
+    {
+      "id": "non_tech_089",
+      "createdAt": "2026-11-13T20:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_090": [
+    "non_tech_018",
+    {
+      "id": "non_tech_090",
+      "createdAt": "2026-11-13T21:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_091": [
+    "non_tech_011",
+    {
+      "id": "non_tech_091",
+      "difficulty": "MEDIUM",
+      "timeLimitSeconds": 60,
+      "createdAt": "2026-11-13T22:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_092": [
+    "non_tech_012",
+    {
+      "id": "non_tech_092",
+      "difficulty": "HARD",
+      "timeLimitSeconds": 45,
+      "createdAt": "2026-11-13T23:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_093": [
+    "non_tech_013",
+    {
+      "id": "non_tech_093",
+      "difficulty": "EASY",
+      "createdAt": "2026-11-14T00:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_094": [
+    "non_tech_014",
+    {
+      "id": "non_tech_094",
+      "difficulty": "MEDIUM",
+      "timeLimitSeconds": 60,
+      "createdAt": "2026-11-14T01:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_095": [
+    "non_tech_015",
+    {
+      "id": "non_tech_095",
+      "difficulty": "HARD",
+      "timeLimitSeconds": 45,
+      "createdAt": "2026-11-14T02:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_096": [
+    "non_tech_016",
+    {
+      "id": "non_tech_096",
+      "difficulty": "EASY",
+      "createdAt": "2026-11-14T03:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_097": [
+    "non_tech_017",
+    {
+      "id": "non_tech_097",
+      "difficulty": "MEDIUM",
+      "timeLimitSeconds": 60,
+      "createdAt": "2026-11-14T04:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_098": [
+    "non_tech_018",
+    {
+      "id": "non_tech_098",
+      "difficulty": "HARD",
+      "timeLimitSeconds": 45,
+      "createdAt": "2026-11-14T05:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_099": [
+    "non_tech_011",
+    {
+      "id": "non_tech_099",
+      "difficulty": "EASY",
+      "timeLimitSeconds": 60,
+      "createdAt": "2026-11-14T06:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "non_tech_100": [
+    "non_tech_012",
+    {
+      "id": "non_tech_100",
+      "difficulty": "MEDIUM",
+      "createdAt": "2026-11-14T07:32:33.458Z",
+      "updatedAt": "2026-11-14T07:32:33.458Z"
+    }
+  ],
+  "farmer_019": [
+    "farmer_011",
+    {
+      "id": "farmer_019",
+      "difficulty": "MEDIUM",
+      "timeLimitSeconds": 60,
+      "createdAt": "2026-11-10T22:32:33.458Z"
+    }
+  ],
+  "farmer_020": [
+    "farmer_012",
+    {
+      "id": "farmer_020",
+      "difficulty": "HARD",
+      "timeLimitSeconds": 45,
+      "createdAt": "2026-11-10T23:32:33.458Z"
+    }
+  ],
+  "farmer_021": [
+    "farmer_013",
+    {
+      "id": "farmer_021",
+      "difficulty": "EASY",
+      "createdAt": "2026-11-11T00:32:33.458Z"
+    }
+  ],
+  "farmer_022": [
+    "farmer_014",
+    {
+      "id": "farmer_022",
+      "difficulty": "MEDIUM",
+      "timeLimitSeconds": 60,
+      "createdAt": "2026-11-11T01:32:33.458Z"
+    }
+  ],
+  "farmer_023": [
+    "farmer_015",
+    {
+      "id": "farmer_023",
+      "difficulty": "HARD",
+      "timeLimitSeconds": 45,
+      "createdAt": "2026-11-11T02:32:33.458Z"
+    }
+  ],
+  "farmer_024": [
+    "farmer_016",
+    {
+      "id": "farmer_024",
+      "difficulty": "EASY",
+      "createdAt": "2026-11-11T03:32:33.458Z"
+    }
+  ],
+  "farmer_025": [
+    "farmer_017",
+    {
+      "id": "farmer_025",
+      "difficulty": "MEDIUM",
+      "timeLimitSeconds": 60,
+      "createdAt": "2026-11-11T04:32:33.458Z"
+    }
+  ],
+  "farmer_026": [
+    "farmer_018",
+    {
+      "id": "farmer_026",
+      "difficulty": "HARD",
+      "timeLimitSeconds": 45,
+      "createdAt": "2026-11-11T05:32:33.458Z"
+    }
+  ],
+  "farmer_027": [
+    "farmer_011",
+    {
+      "id": "farmer_027",
+      "difficulty": "EASY",
+      "timeLimitSeconds": 60,
+      "createdAt": "2026-11-11T06:32:33.458Z"
+    }
+  ],
+  "farmer_028": [
+    "farmer_012",
+    {
+      "id": "farmer_028",
+      "difficulty": "MEDIUM",
+      "createdAt": "2026-11-11T07:32:33.458Z"
+    }
+  ],
+  "farmer_029": [
+    "farmer_013",
+    {
+      "id": "farmer_029",
+      "difficulty": "HARD",
+      "timeLimitSeconds": 45,
+      "createdAt": "2026-11-11T08:32:33.458Z"
+    }
+  ],
+  "farmer_030": [
+    "farmer_014",
+    {
+      "id": "farmer_030",
+      "difficulty": "EASY",
+      "timeLimitSeconds": 60,
+      "createdAt": "2026-11-11T09:32:33.458Z"
+    }
+  ],
+  "farmer_031": [
+    "farmer_015",
+    {
+      "id": "farmer_031",
+      "difficulty": "MEDIUM",
+      "createdAt": "2026-11-11T10:32:33.458Z"
+    }
+  ],
+  "farmer_032": [
+    "farmer_016",
+    {
+      "id": "farmer_032",
+      "difficulty": "HARD",
+      "timeLimitSeconds": 45,
+      "createdAt": "2026-11-11T11:32:33.458Z"
+    }
+  ],
+  "farmer_033": [
+    "farmer_017",
+    {
+      "id": "farmer_033",
+      "difficulty": "EASY",
+      "timeLimitSeconds": 60,
+      "createdAt": "2026-11-11T12:32:33.458Z"
+    }
+  ],
+  "farmer_034": [
+    "farmer_018",
+    {
+      "id": "farmer_034",
+      "difficulty": "MEDIUM",
+      "createdAt": "2026-11-11T13:32:33.458Z"
+    }
+  ],
+  "farmer_035": [
+    "farmer_011",
+    {
+      "id": "farmer_035",
+      "createdAt": "2026-11-11T14:32:33.458Z"
+    }
+  ],
+  "farmer_036": [
+    "farmer_012",
+    {
+      "id": "farmer_036",
+      "createdAt": "2026-11-11T15:32:33.458Z"
+    }
+  ],
+  "farmer_037": [
+    "farmer_013",
+    {
+      "id": "farmer_037",
+      "createdAt": "2026-11-11T16:32:33.458Z"
+    }
+  ],
+  "farmer_038": [
+    "farmer_014",
+    {
+      "id": "farmer_038",
+      "createdAt": "2026-11-11T17:32:33.458Z"
+    }
+  ],
+  "farmer_039": [
+    "farmer_015",
+    {
+      "id": "farmer_039",
+      "createdAt": "2026-11-11T18:32:33.458Z"
+    }
+  ],
+  "farmer_040": [
+    "farmer_016",
+    {
+      "id": "farmer_040",
+      "createdAt": "2026-11-11T19:32:33.458Z"
+    }
+  ],
+  "farmer_041": [
+    "farmer_017",
+    {
+      "id": "farmer_041",
+      "createdAt": "2026-11-11T20:32:33.458Z"
+    }
+  ],
+  "farmer_042": [
+    "farmer_018",
+    {
+      "id": "farmer_042",
+      "createdAt": "2026-11-11T21:32:33.458Z"
+    }
+  ],
+  "farmer_043": [
+    "farmer_011",
+    {
+      "id": "farmer_043",
+      "difficulty": "MEDIUM",
+      "timeLimitSeconds": 60,
+      "createdAt": "2026-11-11T22:32:33.458Z"
+    }
+  ],
+  "farmer_044": [
+    "farmer_012",
+    {
+      "id": "farmer_044",
+      "difficulty": "HARD",
+      "timeLimitSeconds": 45,
+      "createdAt": "2026-11-11T23:32:33.458Z"
+    }
+  ],
+  "farmer_045": [
+    "farmer_013",
+    {
+      "id": "farmer_045",
+      "difficulty": "EASY",
+      "createdAt": "2026-11-12T00:32:33.458Z"
+    }
+  ],
+  "farmer_046": [
+    "farmer_014",
+    {
+      "id": "farmer_046",
+      "difficulty": "MEDIUM",
+      "timeLimitSeconds": 60,
+      "createdAt": "2026-11-12T01:32:33.458Z"
+    }
+  ],
+  "farmer_047": [
+    "farmer_015",
+    {
+      "id": "farmer_047",
+      "difficulty": "HARD",
+      "timeLimitSeconds": 45,
+      "createdAt": "2026-11-12T02:32:33.458Z"
+    }
+  ],
+  "farmer_048": [
+    "farmer_016",
+    {
+      "id": "farmer_048",
+      "difficulty": "EASY",
+      "createdAt": "2026-11-12T03:32:33.458Z"
+    }
+  ],
+  "farmer_049": [
+    "farmer_017",
+    {
+      "id": "farmer_049",
+      "difficulty": "MEDIUM",
+      "timeLimitSeconds": 60,
+      "createdAt": "2026-11-12T04:32:33.458Z"
+    }
+  ],
+  "farmer_050": [
+    "farmer_018",
+    {
+      "id": "farmer_050",
+      "difficulty": "HARD",
+      "timeLimitSeconds": 45,
+      "createdAt": "2026-11-12T05:32:33.458Z"
+    }
+  ],
+  "farmer_051": [
+    "farmer_011",
+    {
+      "id": "farmer_051",
+      "difficulty": "EASY",
+      "timeLimitSeconds": 60,
+      "createdAt": "2026-11-12T06:32:33.458Z"
+    }
+  ],
+  "farmer_052": [
+    "farmer_012",
+    {
+      "id": "farmer_052",
+      "difficulty": "MEDIUM",
+      "createdAt": "2026-11-12T07:32:33.458Z"
+    }
+  ],
+  "farmer_053": [
+    "farmer_013",
+    {
+      "id": "farmer_053",
+      "difficulty": "HARD",
+      "timeLimitSeconds": 45,
+      "createdAt": "2026-11-12T08:32:33.458Z"
+    }
+  ],
+  "farmer_054": [
+    "farmer_014",
+    {
+      "id": "farmer_054",
+      "difficulty": "EASY",
+      "timeLimitSeconds": 60,
+      "createdAt": "2026-11-12T09:32:33.458Z"
+    }
+  ],
+  "farmer_055": [
+    "farmer_015",
+    {
+      "id": "farmer_055",
+      "difficulty": "MEDIUM",
+      "createdAt": "2026-11-12T10:32:33.458Z"
+    }
+  ],
+  "farmer_056": [
+    "farmer_016",
+    {
+      "id": "farmer_056",
+      "difficulty": "HARD",
+      "timeLimitSeconds": 45,
+      "createdAt": "2026-11-12T11:32:33.458Z"
+    }
+  ],
+  "farmer_057": [
+    "farmer_017",
+    {
+      "id": "farmer_057",
+      "difficulty": "EASY",
+      "timeLimitSeconds": 60,
+      "createdAt": "2026-11-12T12:32:33.458Z"
+    }
+  ],
+  "farmer_058": [
+    "farmer_018",
+    {
+      "id": "farmer_058",
+      "difficulty": "MEDIUM",
+      "createdAt": "2026-11-12T13:32:33.458Z"
+    }
+  ],
+  "farmer_059": [
+    "farmer_011",
+    {
+      "id": "farmer_059",
+      "createdAt": "2026-11-12T14:32:33.458Z"
+    }
+  ],
+  "farmer_060": [
+    "farmer_012",
+    {
+      "id": "farmer_060",
+      "createdAt": "2026-11-12T15:32:33.458Z"
+    }
+  ],
+  "farmer_061": [
+    "farmer_013",
+    {
+      "id": "farmer_061",
+      "createdAt": "2026-11-12T16:32:33.458Z"
+    }
+  ],
+  "farmer_062": [
+    "farmer_014",
+    {
+      "id": "farmer_062",
+      "createdAt": "2026-11-12T17:32:33.458Z"
+    }
+  ],
+  "farmer_063": [
+    "farmer_015",
+    {
+      "id": "farmer_063",
+      "createdAt": "2026-11-12T18:32:33.458Z"
+    }
+  ],
+  "farmer_064": [
+    "farmer_016",
+    {
+      "id": "farmer_064",
+      "createdAt": "2026-11-12T19:32:33.458Z"
+    }
+  ],
+  "farmer_065": [
+    "farmer_017",
+    {
+      "id": "farmer_065",
+      "createdAt": "2026-11-12T20:32:33.458Z"
+    }
+  ],
+  "farmer_066": [
+    "farmer_018",
+    {
+      "id": "farmer_066",
+      "createdAt": "2026-11-12T21:32:33.458Z"
+    }
+  ],
+  "farmer_067": [
+    "farmer_011",
+    {
+      "id": "farmer_067",
+      "difficulty": "MEDIUM",
+      "timeLimitSeconds": 60,
+      "createdAt": "2026-11-12T22:32:33.458Z"
+    }
+  ],
+  "farmer_068": [
+    "farmer_012",
+    {
+      "id": "farmer_068",
+      "difficulty": "HARD",
+      "timeLimitSeconds": 45,
+      "createdAt": "2026-11-12T23:32:33.458Z"
+    }
+  ],
+  "farmer_069": [
+    "farmer_013",
+    {
+      "id": "farmer_069",
+      "difficulty": "EASY",
+      "createdAt": "2026-11-13T00:32:33.458Z"
+    }
+  ],
+  "farmer_070": [
+    "farmer_014",
+    {
+      "id": "farmer_070",
+      "difficulty": "MEDIUM",
+      "timeLimitSeconds": 60,
+      "createdAt": "2026-11-13T01:32:33.458Z"
+    }
+  ],
+  "farmer_071": [
+    "farmer_015",
+    {
+      "id": "farmer_071",
+      "difficulty": "HARD",
+      "timeLimitSeconds": 45,
+      "createdAt": "2026-11-13T02:32:33.458Z"
+    }
+  ],
+  "farmer_072": [
+    "farmer_016",
+    {
+      "id": "farmer_072",
+      "difficulty": "EASY",
+      "createdAt": "2026-11-13T03:32:33.458Z"
+    }
+  ],
+  "farmer_073": [
+    "farmer_017",
+    {
+      "id": "farmer_073",
+      "difficulty": "MEDIUM",
+      "timeLimitSeconds": 60,
+      "createdAt": "2026-11-13T04:32:33.458Z"
+    }
+  ],
+  "farmer_074": [
+    "farmer_018",
+    {
+      "id": "farmer_074",
+      "difficulty": "HARD",
+      "timeLimitSeconds": 45,
+      "createdAt": "2026-11-13T05:32:33.458Z"
+    }
+  ],
+  "farmer_075": [
+    "farmer_011",
+    {
+      "id": "farmer_075",
+      "difficulty": "EASY",
+      "timeLimitSeconds": 60,
+      "createdAt": "2026-11-13T06:32:33.458Z"
+    }
+  ],
+  "farmer_076": [
+    "farmer_012",
+    {
+      "id": "farmer_076",
+      "difficulty": "MEDIUM",
+      "createdAt": "2026-11-13T07:32:33.458Z"
+    }
+  ],
+  "farmer_077": [
+    "farmer_013",
+    {
+      "id": "farmer_077",
+      "difficulty": "HARD",
+      "timeLimitSeconds": 45,
+      "createdAt": "2026-11-13T08:32:33.458Z"
+    }
+  ],
+  "farmer_078": [
+    "farmer_014",
+    {
+      "id": "farmer_078",
+      "difficulty": "EASY",
+      "timeLimitSeconds": 60,
+      "createdAt": "2026-11-13T09:32:33.458Z"
+    }
+  ],
+  "farmer_079": [
+    "farmer_015",
+    {
+      "id": "farmer_079",
+      "difficulty": "MEDIUM",
+      "createdAt": "2026-11-13T10:32:33.458Z"
+    }
+  ],
+  "farmer_080": [
+    "farmer_016",
+    {
+      "id": "farmer_080",
+      "difficulty": "HARD",
+      "timeLimitSeconds": 45,
+      "createdAt": "2026-11-13T11:32:33.458Z"
+    }
+  ],
+  "farmer_081": [
+    "farmer_017",
+    {
+      "id": "farmer_081",
+      "difficulty": "EASY",
+      "timeLimitSeconds": 60,
+      "createdAt": "2026-11-13T12:32:33.458Z"
+    }
+  ],
+  "farmer_082": [
+    "farmer_018",
+    {
+      "id": "farmer_082",
+      "difficulty": "MEDIUM",
+      "createdAt": "2026-11-13T13:32:33.458Z"
+    }
+  ],
+  "farmer_083": [
+    "farmer_011",
+    {
+      "id": "farmer_083",
+      "createdAt": "2026-11-13T14:32:33.458Z"
+    }
+  ],
+  "farmer_084": [
+    "farmer_012",
+    {
+      "id": "farmer_084",
+      "createdAt": "2026-11-13T15:32:33.458Z"
+    }
+  ],
+  "farmer_085": [
+    "farmer_013",
+    {
+      "id": "farmer_085",
+      "createdAt": "2026-11-13T16:32:33.458Z"
+    }
+  ],
+  "farmer_086": [
+    "farmer_014",
+    {
+      "id": "farmer_086",
+      "createdAt": "2026-11-13T17:32:33.458Z"
+    }
+  ],
+  "farmer_087": [
+    "farmer_015",
+    {
+      "id": "farmer_087",
+      "createdAt": "2026-11-13T18:32:33.458Z"
+    }
+  ],
+  "farmer_088": [
+    "farmer_016",
+    {
+      "id": "farmer_088",
+      "createdAt": "2026-11-13T19:32:33.458Z"
+    }
+  ],
+  "farmer_089": [
+    "farmer_017",
+    {
+      "id": "farmer_089",
+      "createdAt": "2026-11-13T20:32:33.458Z"
+    }
+  ],
+  "farmer_090": [
+    "farmer_018",
+    {
+      "id": "farmer_090",
+      "createdAt": "2026-11-13T21:32:33.458Z"
+    }
+  ],
+  "farmer_091": [
+    "farmer_011",
+    {
+      "id": "farmer_091",
+      "difficulty": "MEDIUM",
+      "timeLimitSeconds": 60,
+      "createdAt": "2026-11-13T22:32:33.458Z"
+    }
+  ],
+  "farmer_092": [
+    "farmer_012",
+    {
+      "id": "farmer_092",
+      "difficulty": "HARD",
+      "timeLimitSeconds": 45,
+      "createdAt": "2026-11-13T23:32:33.458Z"
+    }
+  ],
+  "farmer_093": [
+    "farmer_013",
+    {
+      "id": "farmer_093",
+      "difficulty": "EASY",
+      "createdAt": "2026-11-14T00:32:33.458Z"
+    }
+  ],
+  "farmer_094": [
+    "farmer_014",
+    {
+      "id": "farmer_094",
+      "difficulty": "MEDIUM",
+      "timeLimitSeconds": 60,
+      "createdAt": "2026-11-14T01:32:33.458Z"
+    }
+  ],
+  "farmer_095": [
+    "farmer_015",
+    {
+      "id": "farmer_095",
+      "difficulty": "HARD",
+      "timeLimitSeconds": 45,
+      "createdAt": "2026-11-14T02:32:33.458Z"
+    }
+  ],
+  "farmer_096": [
+    "farmer_016",
+    {
+      "id": "farmer_096",
+      "difficulty": "EASY",
+      "createdAt": "2026-11-14T03:32:33.458Z"
+    }
+  ],
+  "farmer_097": [
+    "farmer_017",
+    {
+      "id": "farmer_097",
+      "difficulty": "MEDIUM",
+      "timeLimitSeconds": 60,
+      "createdAt": "2026-11-14T04:32:33.458Z"
+    }
+  ],
+  "farmer_098": [
+    "farmer_018",
+    {
+      "id": "farmer_098",
+      "difficulty": "HARD",
+      "timeLimitSeconds": 45,
+      "createdAt": "2026-11-14T05:32:33.458Z"
+    }
+  ],
+  "farmer_099": [
+    "farmer_011",
+    {
+      "id": "farmer_099",
+      "difficulty": "EASY",
+      "timeLimitSeconds": 60,
+      "createdAt": "2026-11-14T06:32:33.458Z"
+    }
+  ],
+  "farmer_100": [
+    "farmer_012",
+    {
+      "id": "farmer_100",
+      "difficulty": "MEDIUM",
+      "createdAt": "2026-11-14T07:32:33.458Z"
+    }
+  ]
+}

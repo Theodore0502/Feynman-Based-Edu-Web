@@ -98,7 +98,7 @@ export const LectureRow: React.FC<LectureRowProps> = ({
   // Helper để tạo URL query giữ đúng nguồn gốc môn học
   const buildStageParams = (extraParams?: Record<string, string>) => {
     const params = new URLSearchParams({
-      topic: lecture.title,
+      topic: lecture.id,
       ...extraParams,
     });
     if (domainSlug) params.set("domain", domainSlug);

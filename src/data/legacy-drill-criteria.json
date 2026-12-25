@@ -1,0 +1,726 @@
+{
+  "child_10yo_015": {
+    "requiredAnalogy": "Kẻ trộm tí hon đột nhập cướp xưởng đồ chơi",
+    "bannedJargons": [
+      "Virus",
+      "Tế bào chủ",
+      "Hệ miễn dịch",
+      "Nhân bản RNA",
+      "Protein gai"
+    ],
+    "rubricGuide": "Giải thích đúng bản chất bằng lăng kính của Bé Bắp (10 tuổi), tuyệt đối không dùng các từ cấm [Virus, Tế bào chủ, Hệ miễn dịch, Nhân bản RNA, Protein gai], sử dụng phép ẩn dụ trực quan."
+  },
+  "non_tech_002": {
+    "requiredAnalogy": "Tập giấy nhớ ghi sẵn thông tin trên bàn làm việc cho nhanh",
+    "bannedJargons": [
+      "Cache",
+      "In-memory",
+      "Redis",
+      "Invalidate",
+      "TTL Time to live"
+    ],
+    "rubricGuide": "Giải thích đúng bản chất bằng lăng kính của Chị Mai (Nhân sự), tuyệt đối không dùng các từ cấm [Cache, In-memory, Redis, Invalidate, TTL Time to live], sử dụng phép ẩn dụ trực quan."
+  },
+  "non_tech_012": {
+    "requiredAnalogy": "Thử bày hai mẫu áo khác nhau ở hai cửa hàng xem mẫu nào bán chạy hơn",
+    "bannedJargons": [
+      "A/B Testing",
+      "Mẫu ngẫu nhiên",
+      "Độ tin cậy thống kê",
+      "Conversion rate"
+    ],
+    "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+  },
+  "non_tech_018": {
+    "requiredAnalogy": "Trưởng quầy lễ tân điều phối khách hàng sang các cửa phục vụ vắng vẻ",
+    "bannedJargons": [
+      "Load Balancer",
+      "Reverse Proxy",
+      "Round Robin",
+      "Throughput"
+    ],
+    "rubricGuide": "Giải thích cho Chị Mai (Nhân sự) trong 1-2 câu súc tích, gắn liền thực tế, không dùng thuật ngữ kỹ thuật."
+  },
+  "investor_002": {
+    "requiredAnalogy": "Kéo cả ngăn kéo tài liệu về mặt bàn làm việc thay vì mỗi lần tìm giấy lại chạy sang phòng lưu trữ",
+    "bannedJargons": [
+      "Spatial locality",
+      "Temporal locality",
+      "Cache line",
+      "Cache hit",
+      "Cache miss"
+    ],
+    "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Spatial locality, Temporal locality, Cache line, Cache hit, Cache miss], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
+  },
+  "investor_004": {
+    "requiredAnalogy": "Mượn sách thư viện mang về phòng giấu đi nhưng làm mất chìa khóa phòng khiến không ai mượn lại được sách đó",
+    "bannedJargons": [
+      "Memory leak",
+      "Dangling pointer",
+      "Garbage collection",
+      "Out of memory",
+      "Deallocation"
+    ],
+    "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Memory leak, Dangling pointer, Garbage collection, Out of memory, Deallocation], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
+  },
+  "investor_006": {
+    "requiredAnalogy": "Bàn làm việc quá chật, vừa cất tập hồ sơ này xuống gầm bàn lại phải cúi xuống lôi tập khác lên liên tục",
+    "bannedJargons": [
+      "Page fault",
+      "Thrashing",
+      "Swap file",
+      "Disk I/O",
+      "Interrupt 14"
+    ],
+    "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Page fault, Thrashing, Swap file, Disk I/O, Interrupt 14], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
+  },
+  "investor_007": {
+    "requiredAnalogy": "Bàn tay đang cầm sẵn cây bút viết ngay lập tức thay vì mỗi chữ lại cúi xuống mở balo lấy bút",
+    "bannedJargons": [
+      "Register",
+      "Clock cycle",
+      "ALU",
+      "Bus truyền dữ liệu",
+      "Latency nanosecond"
+    ],
+    "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Register, Clock cycle, ALU, Bus truyền dữ liệu, Latency nanosecond], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
+  },
+  "investor_013": {
+    "requiredAnalogy": "Hai xe đi vào con hẻm hẹp đối đầu nhau, không xe nào chịu lùi lại nhường đường",
+    "bannedJargons": [
+      "Deadlock",
+      "Circular wait",
+      "Hold and wait",
+      "Mutual exclusion",
+      "Coffman conditions"
+    ],
+    "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Deadlock, Circular wait, Hold and wait, Mutual exclusion, Coffman conditions], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
+  },
+  "investor_014": {
+    "requiredAnalogy": "Chìa khóa duy nhất của phòng vệ sinh ai vào thì cầm khóa so với số thẻ gửi xe cho phép tối đa 10 xe vào bãi",
+    "bannedJargons": [
+      "Mutex",
+      "Counting semaphore",
+      "Lock ownership",
+      "Signaling",
+      "Binary semaphore"
+    ],
+    "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Mutex, Counting semaphore, Lock ownership, Signaling, Binary semaphore], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
+  },
+  "investor_016": {
+    "requiredAnalogy": "Công dân muốn đóng dấu giấy tờ đất đai phải qua ô cửa hành chính của cơ quan công quyền thay vì tự tiện vào kho lục sổ",
+    "bannedJargons": [
+      "System call",
+      "User mode",
+      "Kernel mode",
+      "Ring 0",
+      "Trap interrupt"
+    ],
+    "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [System call, User mode, Kernel mode, Ring 0, Trap interrupt], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
+  },
+  "investor_017": {
+    "requiredAnalogy": "Biệt đội 10 tài xế trực sẵn thay vì mỗi lần có đơn hàng lại đi tuyển dụng ký hợp đồng với một tài xế mới",
+    "bannedJargons": [
+      "Thread pool",
+      "Worker thread",
+      "Task queue",
+      "Overhead khởi tạo",
+      "Exhaustion"
+    ],
+    "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Thread pool, Worker thread, Task queue, Overhead khởi tạo, Exhaustion], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
+  },
+  "investor_018": {
+    "requiredAnalogy": "Người phục vụ quán cà phê ghi order rồi chuyển ngay vào bếp rồi quay ra tiếp khách khác chứ không đứng chờ pha cà phê",
+    "bannedJargons": [
+      "Event loop",
+      "Non-blocking I/O",
+      "Epoll",
+      "Libuv",
+      "Callback queue"
+    ],
+    "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Event loop, Non-blocking I/O, Epoll, Libuv, Callback queue], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
+  },
+  "investor_020": {
+    "requiredAnalogy": "Đổi tiền với điều kiện tờ tiền cũ trên bàn phải đúng số seri đã ghi nhớ, nếu ai vừa tráo tiền thì thu tay về thử lại",
+    "bannedJargons": [
+      "Compare-and-swap",
+      "Lock-free",
+      "Atomic instruction",
+      "Hardware lock",
+      "ABA problem"
+    ],
+    "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Compare-and-swap, Lock-free, Atomic instruction, Hardware lock, ABA problem], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
+  },
+  "investor_021": {
+    "requiredAnalogy": "Thử bộ đàm: 'Nghe rõ không?' - 'Nghe rõ, bạn nghe tôi không?' - 'Tôi nghe rõ, bắt đầu nói chuyện!'",
+    "bannedJargons": [
+      "SYN",
+      "ACK",
+      "Sequence number",
+      "3-way handshake",
+      "Full duplex"
+    ],
+    "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [SYN, ACK, Sequence number, 3-way handshake, Full duplex], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
+  },
+  "investor_022": {
+    "requiredAnalogy": "Bắn súng liên thanh không quan tâm đạn rơi đâu so với việc gửi thư bảo đảm có chữ ký người nhận từng lá",
+    "bannedJargons": [
+      "TCP",
+      "UDP",
+      "Retransmission",
+      "Packet loss",
+      "Checksum"
+    ],
+    "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [TCP, UDP, Retransmission, Packet loss, Checksum], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
+  },
+  "investor_025": {
+    "requiredAnalogy": "Một đoàn tàu chở chung nhiều toa hàng đánh số thay vì mỗi kiện hàng phải thuê riêng một chuyến xe tải",
+    "bannedJargons": [
+      "Multiplexing",
+      "Head-of-line blocking",
+      "Binary framing",
+      "Stream ID",
+      "QUIC UDP"
+    ],
+    "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Multiplexing, Head-of-line blocking, Binary framing, Stream ID, QUIC UDP], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
+  },
+  "investor_026": {
+    "requiredAnalogy": "Nhấc máy nối đường dây điện thoại nói chuyện trực tiếp thay vì cứ 5 giây lại chạy sang gõ cửa hỏi xem có tin mới không",
+    "bannedJargons": [
+      "WebSocket",
+      "HTTP Polling",
+      "Upgrade header",
+      "Full-duplex socket",
+      "Overhead"
+    ],
+    "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [WebSocket, HTTP Polling, Upgrade header, Full-duplex socket, Overhead], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
+  },
+  "investor_027": {
+    "requiredAnalogy": "Thấy đường bắt đầu tắc xe thì cảnh sát giao thông bóp hẹp làn xe vào cao tốc để tránh ùn ứ toàn tuyến",
+    "bannedJargons": [
+      "Congestion window",
+      "Slow start",
+      "Fast retransmit",
+      "TCP Reno",
+      "AIMD"
+    ],
+    "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Congestion window, Slow start, Fast retransmit, TCP Reno, AIMD], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
+  },
+  "investor_028": {
+    "requiredAnalogy": "Mở các cửa hàng đại lý tạp hóa ở từng khu phố để người mua không phải chạy thẳng đến nhà máy sản xuất",
+    "bannedJargons": [
+      "CDN",
+      "Edge server",
+      "Point of presence PoP",
+      "Origin server",
+      "Anycast routing"
+    ],
+    "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [CDN, Edge server, Point of presence PoP, Origin server, Anycast routing], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
+  },
+  "investor_031": {
+    "requiredAnalogy": "Mục lục bách khoa toàn thư chia nhiều nhánh rẽ lớn giúp tìm trúng trang sách chỉ sau 3-4 lần lật",
+    "bannedJargons": [
+      "B-Tree",
+      "B+Tree",
+      "Binary search tree",
+      "Branching factor",
+      "Disk I/O seeks"
+    ],
+    "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [B-Tree, B+Tree, Binary search tree, Branching factor, Disk I/O seeks], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
+  },
+  "investor_032": {
+    "requiredAnalogy": "Đổi hàng tận tay: đưa tiền thì nhận bánh, nếu bánh rơi vỡ thì tiền phải trả lại nguyên vẹn không sứt mẻ",
+    "bannedJargons": [
+      "Atomicity",
+      "ACID",
+      "Rollback",
+      "Commit",
+      "Transaction log"
+    ],
+    "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Atomicity, ACID, Rollback, Commit, Transaction log], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
+  },
+  "investor_033": {
+    "requiredAnalogy": "Nhìn trộm bài thi của bạn khi bạn chưa kịp nộp, sau đó bạn xóa đi sửa lại khiến mình chép phải đáp án sai",
+    "bannedJargons": [
+      "Read uncommitted",
+      "Repeatable read",
+      "Serializable",
+      "Dirty read",
+      "Phantom read"
+    ],
+    "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Read uncommitted, Repeatable read, Serializable, Dirty read, Phantom read], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
+  },
+  "investor_034": {
+    "requiredAnalogy": "Chụp bức ảnh trạng thái cuốn sổ tại đúng thời điểm bắt đầu đọc để người khác viết tiếp vào trang mới mà không ảnh hưởng",
+    "bannedJargons": [
+      "MVCC",
+      "xmin",
+      "xmax",
+      "Tuple version",
+      "Vacuum cleanup"
+    ],
+    "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [MVCC, xmin, xmax, Tuple version, Vacuum cleanup], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
+  },
+  "investor_035": {
+    "requiredAnalogy": "Ghi nhanh biên lai vào cuốn sổ tay bỏ túi trước rồi cuối ngày mới thong thả chép vào sổ cái kế toán lớn",
+    "bannedJargons": [
+      "Write-Ahead Logging",
+      "WAL",
+      "Sequential write",
+      "Random I/O",
+      "Crash recovery"
+    ],
+    "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Write-Ahead Logging, WAL, Sequential write, Random I/O, Crash recovery], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
+  },
+  "investor_036": {
+    "requiredAnalogy": "Bảng tính Excel có hàng cột khuôn mẫu chặt chẽ so với tập kẹp hồ sơ chứa các tờ tài liệu tự do tùy biến",
+    "bannedJargons": [
+      "Relational DB",
+      "NoSQL",
+      "Document store",
+      "Schema migration",
+      "Horizontal scaling"
+    ],
+    "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Relational DB, NoSQL, Document store, Schema migration, Horizontal scaling], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
+  },
+  "investor_037": {
+    "requiredAnalogy": "Chia hồ sơ công dân thành nhiều tủ theo chữ cái đầu của họ để nhiều nhân viên cùng tra cứu một lúc",
+    "bannedJargons": [
+      "Sharding",
+      "Shard key",
+      "Horizontal partitioning",
+      "Router proxy",
+      "Cross-shard query"
+    ],
+    "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Sharding, Shard key, Horizontal partitioning, Router proxy, Cross-shard query], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
+  },
+  "investor_038": {
+    "requiredAnalogy": "Tổng kho vừa xuất hàng nhưng người quản lý chi nhánh chưa nhận được điện thoại thông báo nên tưởng vẫn còn hàng",
+    "bannedJargons": [
+      "Replication lag",
+      "Master-slave",
+      "Asynchronous replication",
+      "Read replica",
+      "Eventual consistency"
+    ],
+    "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Replication lag, Master-slave, Asynchronous replication, Read replica, Eventual consistency], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
+  },
+  "investor_039": {
+    "requiredAnalogy": "Ghi giấy note dán tạm lên bảng rồi định kỳ tổng hợp gom các tờ cùng chủ đề lại thành tệp sổ ngăn nắp",
+    "bannedJargons": [
+      "LSM-Tree",
+      "MemTable",
+      "SSTable",
+      "Compaction",
+      "Sequential write"
+    ],
+    "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [LSM-Tree, MemTable, SSTable, Compaction, Sequential write], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
+  },
+  "investor_044": {
+    "requiredAnalogy": "Kim tự tháp xếp người đứng đầu ở đỉnh cao nhất, mỗi khi có người mới chỉ so tài với người cấp trên trực tiếp",
+    "bannedJargons": [
+      "Binary heap",
+      "Priority queue",
+      "Heapify",
+      "Complete binary tree",
+      "O(log N)"
+    ],
+    "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Binary heap, Priority queue, Heapify, Complete binary tree, O(log N)], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
+  },
+  "investor_045": {
+    "requiredAnalogy": "Cây gia phả các chữ cái ghép thành từ, đi theo từng nhánh chữ cái là tới từ cần tìm",
+    "bannedJargons": [
+      "Trie",
+      "Prefix tree",
+      "Node transition",
+      "Autocomplete",
+      "Alphabet branch"
+    ],
+    "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Trie, Prefix tree, Node transition, Autocomplete, Alphabet branch], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
+  },
+  "investor_046": {
+    "requiredAnalogy": "Vệt dầu loang trên mặt nước lan dần ra xung quanh, điểm nào chạm dầu trước thì đó là khoảng cách gần nhất",
+    "bannedJargons": [
+      "Dijkstra",
+      "Greedy approach",
+      "Relaxation",
+      "Shortest path",
+      "Edge weights"
+    ],
+    "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Dijkstra, Greedy approach, Relaxation, Shortest path, Edge weights], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
+  },
+  "investor_047": {
+    "requiredAnalogy": "Làm tính nhẩm nếu đã ghi kết quả bài toán con ra nháp thì gặp lại chỉ việc đọc đáp án chứ không tính lại từ đầu",
+    "bannedJargons": [
+      "Dynamic programming",
+      "Memoization",
+      "Overlapping subproblems",
+      "Optimal substructure",
+      "Call stack"
+    ],
+    "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Dynamic programming, Memoization, Overlapping subproblems, Optimal substructure, Call stack], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
+  },
+  "investor_050": {
+    "requiredAnalogy": "Dùng vài chiếc lưới lọc mắt thưa: nếu con cá không lọt chiếc nào thì chắc chắn không có, nhưng nếu lọt thì chưa chắc chắn 100%",
+    "bannedJargons": [
+      "Bloom filter",
+      "False positive",
+      "Bit array",
+      "Hash functions",
+      "Probabilistic data structure"
+    ],
+    "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Bloom filter, False positive, Bit array, Hash functions, Probabilistic data structure], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
+  },
+  "investor_051": {
+    "requiredAnalogy": "Danh thiếp có ghi bảng hướng dẫn số máy nhánh để máy tự bấm số chuyển tiếp cuộc gọi đến đúng người phụ trách",
+    "bannedJargons": [
+      "vtable",
+      "vptr",
+      "Virtual function",
+      "Dynamic dispatch",
+      "Late binding"
+    ],
+    "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [vtable, vptr, Virtual function, Dynamic dispatch, Late binding], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
+  },
+  "investor_052": {
+    "requiredAnalogy": "Lắp ráp chiếc xe từ các phụ tùng độc lập thay vì đúc nguyên khối một chiếc xe gắn chặt không thể tháo rời",
+    "bannedJargons": [
+      "Inheritance",
+      "Composition",
+      "Tight coupling",
+      "Is-a vs Has-a",
+      "Fragile base class"
+    ],
+    "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Inheritance, Composition, Tight coupling, Is-a vs Has-a, Fragile base class], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
+  },
+  "investor_053": {
+    "requiredAnalogy": "Khóa cửa buồng bỏ phiếu: kiểm tra bên ngoài không ai mới bước vào khóa chốt trong để bỏ phiếu",
+    "bannedJargons": [
+      "Singleton pattern",
+      "Double-checked locking",
+      "Thread safety",
+      "Volatile keyword",
+      "Lazy initialization"
+    ],
+    "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Singleton pattern, Double-checked locking, Thread safety, Volatile keyword, Lazy initialization], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
+  },
+  "investor_056": {
+    "requiredAnalogy": "Một chiếc dao xếp đa năng làm được đủ thứ nhưng mỗi việc đều làm vụng về và hỏng một lưỡi là vứt cả con dao",
+    "bannedJargons": [
+      "Single responsibility",
+      "SOLID",
+      "God class",
+      "Refactoring",
+      "Cohesion"
+    ],
+    "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Single responsibility, SOLID, God class, Refactoring, Cohesion], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
+  },
+  "investor_059": {
+    "requiredAnalogy": "Người dọn nhà đi từ cửa chính dán nhãn vào tất cả đồ đạc đang nối với nhau, đồ nào không dán nhãn sẽ bị vứt ra xe rác",
+    "bannedJargons": [
+      "Garbage collector",
+      "Mark and sweep",
+      "GC roots",
+      "Reachability",
+      "Stop the world"
+    ],
+    "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Garbage collector, Mark and sweep, GC roots, Reachability, Stop the world], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
+  },
+  "investor_061": {
+    "requiredAnalogy": "Hai chi nhánh mất liên lạc điện thoại: hoặc đóng cửa ngừng bán hàng, hoặc bán đại rồi chấp nhận có lúc bán hớ trùng hàng",
+    "bannedJargons": [
+      "CAP theorem",
+      "Network partition",
+      "Consistency",
+      "Availability",
+      "Split-brain"
+    ],
+    "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [CAP theorem, Network partition, Consistency, Availability, Split-brain], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
+  },
+  "investor_062": {
+    "requiredAnalogy": "Hồ chứa nước thủy điện xả nước điều hòa từ từ giúp hạ lưu không bị lũ quét làm vỡ đê",
+    "bannedJargons": [
+      "Message queue",
+      "Backpressure",
+      "Kafka",
+      "Buffer",
+      "Consumer lag"
+    ],
+    "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Message queue, Backpressure, Kafka, Buffer, Consumer lag], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
+  },
+  "investor_063": {
+    "requiredAnalogy": "Một gia đình cùng nấu cơm trong một bếp so với việc mỗi món ăn phải đặt làm ở một nhà hàng khác nhau qua bưu điện",
+    "bannedJargons": [
+      "Microservices",
+      "Monolith",
+      "Network latency",
+      "Distributed transaction",
+      "IPC overhead"
+    ],
+    "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Microservices, Monolith, Network latency, Distributed transaction, IPC overhead], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
+  },
+  "investor_064": {
+    "requiredAnalogy": "Xếp các bàn ăn thành một vòng tròn, người khách chỉ cần đi vòng theo chiều kim đồng hồ đến bàn gần nhất",
+    "bannedJargons": [
+      "Consistent hashing",
+      "Hash ring",
+      "Virtual nodes",
+      "Cache stampede",
+      "Modulo hashing"
+    ],
+    "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Consistent hashing, Hash ring, Virtual nodes, Cache stampede, Modulo hashing], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
+  },
+  "investor_065": {
+    "requiredAnalogy": "Cuộc bỏ phiếu quá bán của các ủy viên: ai nhận được trên 50% số phiếu ủng hộ đầu tiên sẽ trở thành tổ trưởng",
+    "bannedJargons": [
+      "Raft consensus",
+      "Leader election",
+      "Heartbeat timeout",
+      "Split-brain",
+      "Quorum majority"
+    ],
+    "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Raft consensus, Leader election, Heartbeat timeout, Split-brain, Quorum majority], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
+  },
+  "investor_066": {
+    "requiredAnalogy": "Chiếc thùng nhỏ liên tục được nhỏ giọt đồng xu, khách muốn vào cổng phải lấy một đồng xu từ thùng ra",
+    "bannedJargons": [
+      "Rate limiting",
+      "Token bucket",
+      "Leaky bucket",
+      "Burst capacity",
+      "HTTP 429"
+    ],
+    "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Rate limiting, Token bucket, Leaky bucket, Burst capacity, HTTP 429], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
+  },
+  "investor_067": {
+    "requiredAnalogy": "Cầu dao điện tự động nhảy ngắt nguồn khi trong nhà có thiết bị chập điện để bảo vệ cả mạng lưới",
+    "bannedJargons": [
+      "Circuit breaker",
+      "Fail-fast",
+      "Fallback response",
+      "Timeout cascade",
+      "Half-open state"
+    ],
+    "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Circuit breaker, Fail-fast, Fallback response, Timeout cascade, Half-open state], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
+  },
+  "investor_068": {
+    "requiredAnalogy": "Chiếc vé có mã vạch duy nhất: quét qua cổng lần đầu thì mở cửa, quét lần 2 máy chỉ báo vé đã qua cổng",
+    "bannedJargons": [
+      "Idempotency key",
+      "Unique constraint",
+      "Duplicate payment",
+      "POST request idempotency",
+      "Deduplication"
+    ],
+    "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Idempotency key, Unique constraint, Duplicate payment, POST request idempotency, Deduplication], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
+  },
+  "investor_069": {
+    "requiredAnalogy": "Chiếc phòng họp có bảng cắm chìa khóa hẹn giờ: ai cắm chìa thì được dùng, nếu người đó ngất đi thì sau 5 phút khóa tự nhả",
+    "bannedJargons": [
+      "Distributed lock",
+      "Redis SETNX",
+      "Redlock",
+      "Lock expiration TTL",
+      "Race condition"
+    ],
+    "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Distributed lock, Redis SETNX, Redlock, Lock expiration TTL, Race condition], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
+  },
+  "investor_075": {
+    "requiredAnalogy": "Tan học lệch giờ giữa các khối lớp để học sinh không ùa ra cổng cùng một giây gây kẹt cứng cổng trường",
+    "bannedJargons": [
+      "TTL Time to live",
+      "Jitter",
+      "Cache expiration",
+      "Simultaneous expiry",
+      "Random delta"
+    ],
+    "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [TTL Time to live, Jitter, Cache expiration, Simultaneous expiry, Random delta], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
+  },
+  "investor_076": {
+    "requiredAnalogy": "Gửi tin nhắn bằng mật mã nhị phân viết tắt gọn gàng thay vì viết một bức thư văn bản dài dòng có dấu phẩy ngoặc kép",
+    "bannedJargons": [
+      "Protobuf",
+      "gRPC",
+      "Binary serialization",
+      "Payload size",
+      "Schema compilation"
+    ],
+    "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Protobuf, gRPC, Binary serialization, Payload size, Schema compilation], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
+  },
+  "investor_078": {
+    "requiredAnalogy": "Thông tin cần tìm đã ghi đầy đủ ngay trên bìa cuốn sách, người đọc không cần lật vào các trang bên trong",
+    "bannedJargons": [
+      "Covering index",
+      "Index-only scan",
+      "Table lookup",
+      "Clustered index",
+      "I/O elimination"
+    ],
+    "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Covering index, Index-only scan, Table lookup, Clustered index, I/O elimination], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
+  },
+  "investor_080": {
+    "requiredAnalogy": "Viết nháp lên bảng tạm rồi để đó làm việc tiếp, nếu đột ngột mất điện trước khi kịp chép vào sổ thì trang nháp bay mất",
+    "bannedJargons": [
+      "Page cache",
+      "Dirty pages",
+      "fsync syscall",
+      "Flush to disk",
+      "Asynchronous I/O"
+    ],
+    "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Page cache, Dirty pages, fsync syscall, Flush to disk, Asynchronous I/O], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
+  },
+  "investor_082": {
+    "requiredAnalogy": "Kẻ gian lừa đóng dấu sẵn vào phong bì của bạn rồi gửi đi, giải pháp là yêu cầu mật mã bí mật dùng 1 lần trong từng phong bì",
+    "bannedJargons": [
+      "CSRF",
+      "Cross-site request forgery",
+      "SameSite cookie",
+      "Anti-CSRF token",
+      "Session hijacking"
+    ],
+    "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [CSRF, Cross-site request forgery, SameSite cookie, Anti-CSRF token, Session hijacking], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
+  },
+  "investor_084": {
+    "requiredAnalogy": "Rót nước tràn ly làm ướt tờ giấy ghi địa chỉ đường về nhà để bên cạnh, kẻ gian thay vào đó bằng địa chỉ nhà hắn",
+    "bannedJargons": [
+      "Buffer overflow",
+      "Return address",
+      "Stack smashing",
+      "Canary",
+      "Memory corruption"
+    ],
+    "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Buffer overflow, Return address, Stack smashing, Canary, Memory corruption], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
+  },
+  "investor_085": {
+    "requiredAnalogy": "Rắc thêm một nhúm hạt tiêu ngẫu nhiên vào món ăn khiến kẻ gian không thể dùng thực đơn có sẵn để đoán vị",
+    "bannedJargons": [
+      "Password salt",
+      "Bcrypt",
+      "Rainbow table",
+      "Rainbow hash",
+      "Key stretching"
+    ],
+    "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Password salt, Bcrypt, Rainbow table, Rainbow hash, Key stretching], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
+  },
+  "investor_087": {
+    "requiredAnalogy": "Phát thẻ ra vào theo chức danh so với việc kiểm tra cả chức danh, thời gian và địa điểm trước khi mở cửa",
+    "bannedJargons": [
+      "RBAC",
+      "ABAC",
+      "Role-based",
+      "Attribute-based",
+      "Permission matrix"
+    ],
+    "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [RBAC, ABAC, Role-based, Attribute-based, Permission matrix], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
+  },
+  "investor_088": {
+    "requiredAnalogy": "Chiếc vé có đóng con dấu chống giả của trưởng ga, nhân viên soát vé chỉ cần soi dấu mà không cần gọi điện về ga trung tâm",
+    "bannedJargons": [
+      "JWT",
+      "HMAC SHA256",
+      "Stateless session",
+      "Cryptographic signature",
+      "Payload tampered"
+    ],
+    "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [JWT, HMAC SHA256, Stateless session, Cryptographic signature, Payload tampered], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
+  },
+  "investor_091": {
+    "requiredAnalogy": "Xây từng ngôi nhà riêng có móng tường riêng so với việc thuê các căn hộ trong cùng một tòa chung cư dùng chung đường nước",
+    "bannedJargons": [
+      "Hypervisor",
+      "Guest OS",
+      "Docker container",
+      "Linux namespaces",
+      "Cgroups"
+    ],
+    "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Hypervisor, Guest OS, Docker container, Linux namespaces, Cgroups], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
+  },
+  "investor_092": {
+    "requiredAnalogy": "Người quản lý khách sạn nhìn sơ đồ các phòng còn giường trống và yêu cầu của khách để xếp phòng hợp lý nhất",
+    "bannedJargons": [
+      "K8s scheduler",
+      "Node affinity",
+      "Resource requests",
+      "Tolerations",
+      "Pod placement"
+    ],
+    "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [K8s scheduler, Node affinity, Resource requests, Tolerations, Pod placement], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
+  },
+  "investor_093": {
+    "requiredAnalogy": "Bật bếp ga đun ấm nước lạnh từ đầu mất thời gian so với việc nước đã sôi sẵn chỉ cần rót vào phích",
+    "bannedJargons": [
+      "Serverless",
+      "Cold start",
+      "AWS Lambda",
+      "MicroVM initialization",
+      "Container reuse"
+    ],
+    "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Serverless, Cold start, AWS Lambda, MicroVM initialization, Container reuse], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
+  },
+  "investor_094": {
+    "requiredAnalogy": "Bản vẽ thiết kế kiến trúc chuẩn xác có thể mang đi xây dựng 100 ngôi nhà giống hệt nhau ở bất kỳ đâu",
+    "bannedJargons": [
+      "Infrastructure as Code",
+      "Terraform",
+      "Declarative configuration",
+      "Drift detection",
+      "State file"
+    ],
+    "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Infrastructure as Code, Terraform, Declarative configuration, Drift detection, State file], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
+  },
+  "investor_096": {
+    "requiredAnalogy": "Kho chứa tiền đặt sâu trong phòng kín không có cửa ra đường lộ, muốn mua đồ dùng phải thông qua người bảo vệ trung gian",
+    "bannedJargons": [
+      "Virtual Private Cloud VPC",
+      "Private subnet",
+      "NAT Gateway",
+      "Public IP",
+      "Route table"
+    ],
+    "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Virtual Private Cloud VPC, Private subnet, NAT Gateway, Public IP, Route table], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
+  },
+  "investor_097": {
+    "requiredAnalogy": "Đồng hồ đo tốc độ xe (Metrics), nhật ký hành trình ghi từng chặng (Logs), và định vị GPS ghi lại toàn bộ chuyến đi (Traces)",
+    "bannedJargons": [
+      "Observability",
+      "Metrics",
+      "Structured logging",
+      "Distributed tracing",
+      "OpenTelemetry"
+    ],
+    "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Observability, Metrics, Structured logging, Distributed tracing, OpenTelemetry], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
+  },
+  "investor_098": {
+    "requiredAnalogy": "Gửi đồ đạc cồng kềnh vào kho gửi hàng chung có mã phiếu gửi thay vì nhét chật cứng tủ quần áo cá nhân trong phòng",
+    "bannedJargons": [
+      "Block storage",
+      "Object storage",
+      "AWS S3",
+      "IOPS",
+      "Flat namespace metadata"
+    ],
+    "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Block storage, Object storage, AWS S3, IOPS, Flat namespace metadata], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
+  },
+  "investor_099": {
+    "requiredAnalogy": "Thả chú chim hoàng yến vào hầm mỏ trước để thử không khí độc, nếu an toàn mới cho toàn bộ đội thợ mỏ xuống làm việc",
+    "bannedJargons": [
+      "Canary deployment",
+      "Blue-green deployment",
+      "Traffic routing",
+      "Rollback",
+      "Zero-downtime"
+    ],
+    "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Canary deployment, Blue-green deployment, Traffic routing, Rollback, Zero-downtime], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
+  },
+  "investor_100": {
+    "requiredAnalogy": "Tập trận giả báo động cháy nổ bất ngờ để đảm bảo mọi người thuần thục lối thoát hiểm khi hỏa hoạn thật xảy ra",
+    "bannedJargons": [
+      "Chaos engineering",
+      "Chaos Monkey",
+      "Fault tolerance",
+      "System resilience",
+      "Blast radius"
+    ],
+    "rubricGuide": "Giải thích đúng bản chất kỹ thuật bằng lăng kính phản biện của Thầy Tuấn (Giảng viên IT), tuyệt đối không dùng các từ cấm [Chaos engineering, Chaos Monkey, Fault tolerance, System resilience, Blast radius], sử dụng phép ẩn dụ trực quan và làm rõ cơ chế bản chất."
+  }
+}

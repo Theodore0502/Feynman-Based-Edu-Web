@@ -14,7 +14,7 @@ import { CatalogTopic } from "@/types/catalog.types";
 export interface MatchedRecordInfo {
   id: string;
   title: string;
-  source: "Bàn Thẩm Định" | "Kho Bài Giảng" | "Tài Liệu Đang Nạp";
+  source: "Kho cá nhân" | "Kho Bài Giảng" | "Tài Liệu Đang Nạp";
   updatedAt?: string;
 }
 
@@ -73,7 +73,7 @@ export const TitleDuplicateAdvisor = {
   checkTitleConflict(params: {
     currentTitle: string;
     currentDocId?: string;
-    userDrafts: ExtractedLessonDraft[];
+    userDrafts: Pick<ExtractedLessonDraft,"id"|"title"|"updatedAt"|"uploadedAt">[];
     catalogTopics: CatalogTopic[];
     otherUploadedDocs?: Array<{ id: string; suggestedTitle: string }>;
   }): TitleConflictAdvice {
@@ -111,7 +111,7 @@ export const TitleDuplicateAdvisor = {
         matches.push({
           id: draft.id,
           title: draftTitle,
-          source: "Bàn Thẩm Định",
+          source: "Kho cá nhân",
           updatedAt: draft.updatedAt || draft.uploadedAt,
         });
         foundVersions.push(extractExistingVersionNumber(draftTitle));
@@ -168,9 +168,9 @@ export const TitleDuplicateAdvisor = {
     const maxVersion = Math.max(...foundVersions, 1);
     const nextVersionNumber = maxVersion + 1;
 
-    // Chọn bản ghi trùng khớp nhất (ưu tiên Bàn Thẩm Định trước)
+    // Chọn bản ghi trùng khớp nhất (ưu tiên Kho cá nhân trước)
     const primaryMatch =
-      matches.find((m) => m.source === "Bàn Thẩm Định") ||
+      matches.find((m) => m.source === "Kho cá nhân") ||
       matches.find((m) => m.source === "Tài Liệu Đang Nạp") ||
       matches[0];
 

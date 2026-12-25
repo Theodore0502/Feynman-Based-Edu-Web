@@ -33,7 +33,7 @@ import {
   RotateCcw,
   AlertTriangle,
 } from "lucide-react";
-import { DEFAULT_PERSONAS } from "@/config/personas.config";
+import { DEFAULT_PERSONAS, getPersonaById } from "@/config/personas.config";
 import {
   QuickDrillService,
   QuickDrillEvaluationResult,
@@ -153,6 +153,7 @@ export const QuickDrillModal: React.FC = () => {
     scrollToBottom();
 
     try {
+      const pDef = getPersonaById(currentQuestion.personaId);
       const result = await QuickDrillService.evaluateAnswer({
         personaId: currentQuestion.personaId,
         personaName: currentQuestion.personaName,
@@ -163,6 +164,12 @@ export const QuickDrillModal: React.FC = () => {
           requiredAnalogy: currentQuestion.criteria.requiredAnalogy,
           bannedJargons: currentQuestion.criteria.bannedJargons || [],
           rubricGuide: currentQuestion.criteria.rubricGuide || "",
+        },
+        pronouns: {
+          selfPronoun: pDef.selfPronoun,
+          userPronoun: pDef.userPronoun,
+          forbiddenPronouns: pDef.forbiddenPronouns,
+          pronounRule: pDef.pronounRule,
         },
         timeSpentSeconds: spent,
         timeLimitSeconds: totalTime,

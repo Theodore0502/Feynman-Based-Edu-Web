@@ -166,6 +166,10 @@ model Persona {
   systemPrompt       String            @map("system_prompt") @db.Text
   curiosityLevel     Int               @default(80) @map("curiosity_level")
   preferredMetaphors Json              @default("[]") @map("preferred_metaphors")
+  selfPronoun        String            @default("mình") @map("self_pronoun")
+  userPronoun        String            @default("bạn") @map("user_pronoun")
+  forbiddenPronouns  Json              @default("[]") @map("forbidden_pronouns")
+  pronounRule        String?           @map("pronoun_rule") @db.Text
   isSystemDefault    Boolean           @default(false) @map("is_system_default")
   createdAt          DateTime          @default(now()) @map("created_at") @db.Timestamptz(6)
 

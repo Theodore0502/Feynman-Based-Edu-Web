@@ -1,0 +1,84 @@
+// Projection for the five curriculum tables in Supabase migrations 20261108 and 20261114.
+// For read queries and validation only. Do not use db push with a partial schema.
+datasource db {
+  provider = "postgresql"
+  url      = env("CURRICULUM_DATABASE_URL")
+}
+
+model AcademicDomain {
+  id          String          @id
+  slug        String          @unique
+  name        String
+  description String
+  iconName    String?         @map("icon_name")
+  color       String?
+  colorHex    String?         @map("color_hex")
+  accentBg    String?         @map("accent_bg")
+  orderIndex  Int?            @map("order_index")
+  createdAt   DateTime        @default(now()) @map("created_at") @db.Timestamptz(6)
+  subjects    DomainSubject[]
+
+  @@map("academic_domains")
+}
+
+model AcademicSubject {
+  id              String          @id
+  slug            String          @unique
+  name            String
+  description     String
+  difficultyLevel Int?            @map("difficulty_level")
+  orderIndex      Int?            @map("order_index")
+  createdAt       DateTime        @default(now()) @map("created_at") @db.Timestamptz(6)
+  domains         DomainSubject[]
+  topics          AcademicTopic[]
+
+  @@map("academic_subjects")
+}
+
+model DomainSubject {
+  id         String          @id @default(dbgenerated("gen_random_uuid()::text"))
+  domainId   String          @map("domain_id")
+  subjectId  String          @map("subject_id")
+  isCore     Boolean?        @map("is_core")
+  orderIndex Int?            @map("order_index")
+  createdAt  DateTime        @default(now()) @map("created_at") @db.Timestamptz(6)
+  domain     AcademicDomain  @relation(fields: [domainId], references: [id], onDelete: Cascade)
+  subject    AcademicSubject @relation(fields: [subjectId], references: [id], onDelete: Cascade)
+
+  @@unique([domainId, subjectId])
+  @@map("domain_subjects")
+}
+
+model AcademicTopic {
+  id                      String          @id
+  subjectId               String          @map("subject_id")
+  title                   String
+  slug                    String
+  summary                 String
+  difficultyLevel         Int             @map("difficulty_level")
+  orderIndex              Int             @map("order_index")
+  estimatedReadingMinutes Int?            @map("estimated_reading_minutes")
+  requiredConcepts        Json            @map("required_concepts")
+  status                  String?
+  highestClarityScore     Int?            @map("highest_clarity_score")
+  activeSessionId         String?         @map("active_session_id")
+  createdAt               DateTime        @default(now()) @map("created_at") @db.Timestamptz(6)
+  subject                 AcademicSubject @relation(fields: [subjectId], references: [id], onDelete: Cascade)
+
+  @@map("academic_topics")
+}
+
+model PersonaDrillQuestion {
+  id               String   @id
+  personaId        String   @map("persona_id")
+  personaName      String   @map("persona_name")
+  topic            String
+  question         String
+  criteria         Json
+  difficulty       String
+  timeLimitSeconds Int      @map("time_limit_seconds")
+  createdAt        DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt        DateTime @default(now()) @map("updated_at") @db.Timestamptz(6)
+
+  @@map("persona_drill_questions")
+}

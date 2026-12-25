@@ -326,7 +326,7 @@ export const LecturesExplorer: React.FC = () => {
                     key={lec.id}
                     onClick={() => {
                       const params = new URLSearchParams({
-                        topic: lec.title,
+                        topic: lec.id,
                       });
                       if (lec.subjectSlug) params.set("subject", lec.subjectSlug);
                       navigate(`/stage/new?${params.toString()}`);

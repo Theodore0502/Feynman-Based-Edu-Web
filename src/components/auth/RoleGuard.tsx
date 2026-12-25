@@ -16,7 +16,7 @@ interface RoleGuardProps {
 }
 
 export const RoleGuard: React.FC<RoleGuardProps> = ({ children, allowedRoles }) => {
-  const { user, isAuthenticated, switchRole } = useAuthStore();
+  const { user, isAuthenticated } = useAuthStore();
   const location = useLocation();
 
   if (!isAuthenticated || !user) {
@@ -47,26 +47,7 @@ export const RoleGuard: React.FC<RoleGuardProps> = ({ children, allowedRoles }) 
             </p>
           </div>
 
-          <div className="pt-2 space-y-2">
-            {isCuratorAllowed && (
-              <button
-                onClick={() => switchRole("curator")}
-                className="w-full py-3 px-4 rounded-2xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-xs flex items-center justify-center gap-2 shadow-md transition-all cursor-pointer"
-              >
-                <ShieldCheck className="w-4 h-4" />
-                <span>Chuyển Sang Kiểm Định Viên (curator123)</span>
-                <ArrowRight className="w-4 h-4 ml-auto" />
-              </button>
-            )}
-            <button
-              onClick={() => switchRole("admin")}
-              className="w-full py-3 px-4 rounded-2xl bg-[#7286D3] hover:bg-[#5066A1] text-white font-bold text-xs flex items-center justify-center gap-2 shadow-md transition-all cursor-pointer"
-            >
-              <ShieldCheck className="w-4 h-4" />
-              <span>Chuyển Sang Quản Trị Viên (admin123)</span>
-              <ArrowRight className="w-4 h-4 ml-auto" />
-            </button>
-          </div>
+          <a href="/library" className="text-indigo-600">Về kho cá nhân</a>
         </div>
       </div>
     );

@@ -3,6 +3,9 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
+    "data:audit": "tsx scripts/audit-data.mts",
+    "data:test": "npm run data:audit && tsx scripts/test-data.mts",
+    "data:export": "npm run data:test && tsx scripts/export-curriculum.mts",
     "dev": "vite",
     "build": "tsc && vite build",
     "preview": "vite preview",

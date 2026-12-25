@@ -106,9 +106,9 @@ Toàn bộ các ca sử dụng (Use-Case) của hệ thống ELIS được phân
 
 ---
 
-### 3.2.4. Đặc tả chi tiết các chức năng chính (kèm Biểu đồ tuần tự)
+### 3.2.4. Đặc tả chi tiết các chức năng chính (kèm Biểu đồ hoạt động phân làn)
 
-Dưới đây là đặc tả chi tiết 8 chức năng chính của hệ thống ELIS, được sắp xếp ưu tiên từ các chức năng đột phá AI và công nghệ giọng nói ấn tượng nhất, mỗi chức năng gồm bảng đặc tả nghiệp vụ và Biểu đồ tuần tự (Sequence Diagram) tương ứng:
+Dưới đây là đặc tả chi tiết 8 chức năng chính của hệ thống ELIS, được sắp xếp ưu tiên từ các chức năng đột phá AI và công nghệ giọng nói ấn tượng nhất, mỗi chức năng gồm bảng đặc tả nghiệp vụ và Biểu đồ hoạt động phân làn (Activity Diagram with Swimlanes) tương ứng:
 
 #### 3.2.4.1. Chức năng chính 1: Giảng đài thực hành Feynman Live 1:1 với AI Persona (UC-CORE-01)
 
@@ -123,8 +123,8 @@ Dưới đây là đặc tả chi tiết 8 chức năng chính của hệ thốn
 | **Luồng ngoại lệ** | - **4a. Mất kết nối mạng / Lỗi API**: Động cơ `buildPersonaFallbackReply` tự động kích hoạt, phản hồi câu thoại gợi mở đúng danh xưng nhân vật, đảm bảo bài học không bị ngắt quãng.<br>- **4b. Người học nói "Không biết"**: AI động viên theo đúng phong thái nhân vật và gợi mở góc nhìn thực tế. |
 | **Hậu điều kiện** | Toàn bộ phiên giảng, các thuật ngữ đã giải thích và điểm sáng rõ được lưu trữ bền vững trên Supabase. |
 
-![Hình 3.2. Biểu đồ tuần tự chức năng Giảng đài thực hành Feynman Live 1:1 (UC-CORE-01)](scratch/diagrams/fig_3_2.png)
-*Hình 3.2. Biểu đồ tuần tự chức năng Giảng đài thực hành Feynman Live 1:1 (UC-CORE-01)*
+![Hình 3.2. Biểu đồ hoạt động phân làn chức năng Giảng đài thực hành Feynman Live 1:1 (UC-CORE-01)](scratch/diagrams/fig_3_2.png)
+*Hình 3.2. Biểu đồ hoạt động phân làn chức năng Giảng đài thực hành Feynman Live 1:1 (UC-CORE-01)*
 
 ---
 
@@ -141,8 +141,8 @@ Dưới đây là đặc tả chi tiết 8 chức năng chính của hệ thốn
 | **Luồng ngoại lệ** | - **1a. Trình duyệt không hỗ trợ Web Speech API**: Ẩn nút Micro, thông báo người học nhập văn bản bằng bàn phím.<br>- **1b. Người dùng từ chối cấp quyền Micro**: Hiển thị hướng dẫn cấp quyền Microphone trên trình duyệt. |
 | **Hậu điều kiện** | Lời nói được chuyển thành văn bản chính xác; âm thanh Persona được phát mượt mà. |
 
-![Hình 3.3. Biểu đồ tuần tự chức năng Giao tiếp giọng nói hai chiều STT & TTS (UC-CORE-02)](scratch/diagrams/fig_3_3.png)
-*Hình 3.3. Biểu đồ tuần tự chức năng Giao tiếp giọng nói hai chiều STT & TTS (UC-CORE-02)*
+![Hình 3.3. Biểu đồ hoạt động phân làn chức năng Giao tiếp giọng nói hai chiều STT & TTS (UC-CORE-02)](scratch/diagrams/fig_3_3.png)
+*Hình 3.3. Biểu đồ hoạt động phân làn chức năng Giao tiếp giọng nói hai chiều STT & TTS (UC-CORE-02)*
 
 ---
 
@@ -159,8 +159,8 @@ Dưới đây là đặc tả chi tiết 8 chức năng chính của hệ thốn
 | **Luồng ngoại lệ** | - **2a. Không dùng thuật ngữ nhưng giải thích sai**: Hệ thống không gán cờ Jargon mà kích hoạt cờ cảnh báo khái niệm sai để Persona vặn vẹo. |
 | **Hậu điều kiện** | Danh sách bẫy thuật ngữ và lỗ hổng tư duy được lưu vết trong biên bản phiên học. |
 
-![Hình 3.4. Biểu đồ tuần tự chức năng Bóc trần Jargon & Lỗ hổng logic thời gian thực (UC-CORE-03)](scratch/diagrams/fig_3_4.png)
-*Hình 3.4. Biểu đồ tuần tự chức năng Bóc trần Jargon & Lỗ hổng logic thời gian thực (UC-CORE-03)*
+![Hình 3.4. Biểu đồ hoạt động phân làn chức năng Bóc trần Jargon & Lỗ hổng logic thời gian thực (UC-CORE-03)](scratch/diagrams/fig_3_4.png)
+*Hình 3.4. Biểu đồ hoạt động phân làn chức năng Bóc trần Jargon & Lỗ hổng logic thời gian thực (UC-CORE-03)*
 
 ---
 
@@ -177,8 +177,8 @@ Dưới đây là đặc tả chi tiết 8 chức năng chính của hệ thốn
 | **Luồng ngoại lệ** | - **5a. Mất kết nối khi yêu cầu gợi ý**: Tự động lấy các câu ẩn dụ mẫu được chuẩn bị sẵn trong bộ đệm tĩnh `vault_terms`. |
 | **Hậu điều kiện** | Điểm số được hiển thị liên tục, người học nhận được gợi ý trợ giúp kịp thời. |
 
-![Hình 3.5. Biểu đồ tuần tự chức năng Thước đo độ sáng rõ ngôn từ & Gợi ý phép ẩn dụ (UC-CORE-04)](scratch/diagrams/fig_3_5.png)
-*Hình 3.5. Biểu đồ tuần tự chức năng Thước đo độ sáng rõ ngôn từ & Gợi ý phép ẩn dụ (UC-CORE-04)*
+![Hình 3.5. Biểu đồ hoạt động phân làn chức năng Thước đo độ sáng rõ ngôn từ & Gợi ý phép ẩn dụ (UC-CORE-04)](scratch/diagrams/fig_3_5.png)
+*Hình 3.5. Biểu đồ hoạt động phân làn chức năng Thước đo độ sáng rõ ngôn từ & Gợi ý phép ẩn dụ (UC-CORE-04)*
 
 ---
 
@@ -195,8 +195,8 @@ Dưới đây là đặc tả chi tiết 8 chức năng chính của hệ thốn
 | **Luồng ngoại lệ** | - **4a. Phiên đàm thoại quá ngắn (< 3 lượt thoại)**: Thông báo người học cần giảng giải thêm ít nhất 1-2 lượt để có đủ dữ liệu đánh giá học thuật.<br>- **4b. Lỗi API thẩm định**: Sử dụng thuật toán heuristic dự phòng tính điểm trung bình từ các lượt trước đó để kết xuất thẻ. |
 | **Hậu điều kiện** | Bài giảng được cập nhật trạng thái tiến trình, thẻ chứng nhận được lưu trữ bền vững trên Supabase. |
 
-![Hình 3.6. Biểu đồ tuần tự chức năng Thẩm định mức độ thấu suốt & Xuất Thẻ Feynman (UC-CORE-05)](scratch/diagrams/fig_3_6.png)
-*Hình 3.6. Biểu đồ tuần tự chức năng Thẩm định mức độ thấu suốt & Xuất Thẻ Feynman (UC-CORE-05)*
+![Hình 3.6. Biểu đồ hoạt động phân làn chức năng Thẩm định mức độ thấu suốt & Xuất Thẻ Feynman (UC-CORE-05)](scratch/diagrams/fig_3_6.png)
+*Hình 3.6. Biểu đồ hoạt động phân làn chức năng Thẩm định mức độ thấu suốt & Xuất Thẻ Feynman (UC-CORE-05)*
 
 ---
 
@@ -213,8 +213,8 @@ Dưới đây là đặc tả chi tiết 8 chức năng chính của hệ thốn
 | **Luồng ngoại lệ** | - **4a. Người học bấm "Bỏ cuộc"**: Dừng đồng hồ, hiển thị câu giải thích mẫu của Thầy Tuấn hoặc Chị Mai và không trừ điểm. |
 | **Hậu điều kiện** | Kết quả lượt phản xạ được ghi nhận, điểm thưởng XP được cộng vào tài khoản. |
 
-![Hình 3.7. Biểu đồ tuần tự chức năng Đấu trường luyện phản xạ Socratic 60 giây (UC-CORE-06)](scratch/diagrams/fig_3_7.png)
-*Hình 3.7. Biểu đồ tuần tự chức năng Đấu trường luyện phản xạ Socratic 60 giây (UC-CORE-06)*
+![Hình 3.7. Biểu đồ hoạt động phân làn chức năng Đấu trường luyện phản xạ Socratic 60 giây (UC-CORE-06)](scratch/diagrams/fig_3_7.png)
+*Hình 3.7. Biểu đồ hoạt động phân làn chức năng Đấu trường luyện phản xạ Socratic 60 giây (UC-CORE-06)*
 
 ---
 
@@ -231,8 +231,8 @@ Dưới đây là đặc tả chi tiết 8 chức năng chính của hệ thốn
 | **Luồng ngoại lệ** | - **3a. Định dạng không hỗ trợ**: Hiển thị cảnh báo "Định dạng không hợp lệ, vui lòng chỉ tải PDF, DOCX hoặc TXT".<br>- **3b. Tệp vượt 20MB**: Báo lỗi dung lượng vượt ngưỡng cho phép.<br>- **4a. PDF ảnh scan (không có text layer)**: Báo lỗi "Tài liệu dạng ảnh scan, vui lòng sử dụng tài liệu có lớp chữ số". |
 | **Hậu điều kiện** | Văn bản bóc tách và danh mục thuật ngữ được cấu trúc hóa, sẵn sàng truyền vào Socratic Persona Prompt. |
 
-![Hình 3.8. Biểu đồ tuần tự chức năng Bóc tách tài liệu học thuật tự động (UC-CORE-07)](scratch/diagrams/fig_3_8.png)
-*Hình 3.8. Biểu đồ tuần tự chức năng Bóc tách tài liệu học thuật tự động (UC-CORE-07)*
+![Hình 3.8. Biểu đồ hoạt động phân làn chức năng Bóc tách tài liệu học thuật tự động (UC-CORE-07)](scratch/diagrams/fig_3_8.png)
+*Hình 3.8. Biểu đồ hoạt động phân làn chức năng Bóc tách tài liệu học thuật tự động (UC-CORE-07)*
 
 ---
 
@@ -249,8 +249,8 @@ Dưới đây là đặc tả chi tiết 8 chức năng chính của hệ thốn
 | **Luồng ngoại lệ** | - **2a. Mất kết nối Supabase**: Tự động đọc dữ liệu từ tệp bộ đệm tĩnh `three-tier-curriculum.data.ts`, đảm bảo người học vẫn duyệt được đầy đủ 37 môn học.<br>- **5a. Không tìm thấy bài giảng theo từ khóa**: Hiển thị thông báo "Không tìm thấy bài học phù hợp" và đề xuất các chủ đề gần nhất. |
 | **Hậu điều kiện** | Thông tin bài học được chọn được lưu vào bộ nhớ đệm chuẩn bị cho phiên giảng. |
 
-![Hình 3.9. Biểu đồ tuần tự chức năng Khám phá cây chương trình 37 môn học và 555 bài giảng (UC-CORE-08)](scratch/diagrams/fig_3_9.png)
-*Hình 3.9. Biểu đồ tuần tự chức năng Khám phá cây chương trình 37 môn học và 555 bài giảng (UC-CORE-08)*
+![Hình 3.9. Biểu đồ hoạt động phân làn chức năng Khám phá cây chương trình 37 môn học và 555 bài giảng (UC-CORE-08)](scratch/diagrams/fig_3_9.png)
+*Hình 3.9. Biểu đồ hoạt động phân làn chức năng Khám phá cây chương trình 37 môn học và 555 bài giảng (UC-CORE-08)*
 
 ---
 
@@ -271,8 +271,8 @@ Nhóm chức năng phụ đảm nhận vai trò quản trị tài khoản, lưu 
 | **Luồng ngoại lệ** | - **3a. Dữ liệu không hợp lệ**: Email sai định dạng hoặc mật khẩu dưới 6 ký tự, hiển thị cảnh báo đỏ tại ô nhập.<br>- **4a. Xác thực thất bại**: Mật khẩu không đúng hoặc tài khoản chưa đăng ký, hệ thống báo lỗi và cho phép nhập lại.<br>- **4b. Mất kết nối Supabase**: Tự động chuyển sang chế độ Khách vãng lai cục bộ (Local Guest Mode) để trải nghiệm ngoại tuyến. |
 | **Hậu điều kiện** | Phiên đăng nhập được thiết lập, trạng thái người dùng hiển thị trên thanh điều hướng. |
 
-![Hình 3.10. Biểu đồ tuần tự chức năng Đăng ký, Đăng nhập & Xác thực tài khoản (UC-SUB-01)](scratch/diagrams/fig_3_10.png)
-*Hình 3.10. Biểu đồ tuần tự chức năng Đăng ký, Đăng nhập & Xác thực tài khoản (UC-SUB-01)*
+![Hình 3.10. Biểu đồ hoạt động phân làn chức năng Đăng ký, Đăng nhập & Xác thực tài khoản (UC-SUB-01)](scratch/diagrams/fig_3_10.png)
+*Hình 3.10. Biểu đồ hoạt động phân làn chức năng Đăng ký, Đăng nhập & Xác thực tài khoản (UC-SUB-01)*
 
 ---
 
@@ -289,8 +289,8 @@ Nhóm chức năng phụ đảm nhận vai trò quản trị tài khoản, lưu 
 | **Luồng ngoại lệ** | - **2a. Người học mới chưa có dữ liệu**: Hiển thị trạng thái khởi đầu thân thiện kèm nút hướng dẫn "Bắt đầu bài học đầu tiên". |
 | **Hậu điều kiện** | Bàn chỉ huy hiển thị trực quan dữ liệu học tập cá nhân hóa thời gian thực. |
 
-![Hình 3.11. Biểu đồ tuần tự chức năng Bàn chỉ huy tiến độ học tập (UC-SUB-02)](scratch/diagrams/fig_3_11.png)
-*Hình 3.11. Biểu đồ tuần tự chức năng Bàn chỉ huy tiến độ học tập (UC-SUB-02)*
+![Hình 3.11. Biểu đồ hoạt động phân làn chức năng Bàn chỉ huy tiến độ học tập (UC-SUB-02)](scratch/diagrams/fig_3_11.png)
+*Hình 3.11. Biểu đồ hoạt động phân làn chức năng Bàn chỉ huy tiến độ học tập (UC-SUB-02)*
 
 ---
 
@@ -307,8 +307,8 @@ Nhóm chức năng phụ đảm nhận vai trò quản trị tài khoản, lưu 
 | **Luồng ngoại lệ** | - **2a. Kho chưa có thuật ngữ**: Hiển thị trạng thái trống và gợi ý người học tham gia phiên giảng để tích lũy thuật ngữ đầu tiên. |
 | **Hậu điều kiện** | Lịch ôn tập Spaced Repetition của các thuật ngữ được cập nhật trên cơ sở dữ liệu. |
 
-![Hình 3.12. Biểu đồ tuần tự chức năng Kho Thuật Ngữ & Ẩn Dụ cá nhân hóa Vault (UC-SUB-03)](scratch/diagrams/fig_3_12.png)
-*Hình 3.12. Biểu đồ tuần tự chức năng Kho Thuật Ngữ & Ẩn Dụ cá nhân hóa Vault (UC-SUB-03)*
+![Hình 3.12. Biểu đồ hoạt động phân làn chức năng Kho Thuật Ngữ & Ẩn Dụ cá nhân hóa Vault (UC-SUB-03)](scratch/diagrams/fig_3_12.png)
+*Hình 3.12. Biểu đồ hoạt động phân làn chức năng Kho Thuật Ngữ & Ẩn Dụ cá nhân hóa Vault (UC-SUB-03)*
 
 ---
 
@@ -325,8 +325,8 @@ Nhóm chức năng phụ đảm nhận vai trò quản trị tài khoản, lưu 
 | **Luồng ngoại lệ** | - **4a. Quá 36 giờ không học bài**: Hệ thống reset chuỗi Streak về 1 và thông báo khích lệ người học thắp lại ngọn lửa học tập. |
 | **Hậu điều kiện** | Điểm số XP, Cấp bậc và Chuỗi ngày học liên tục được cập nhật tức thì. |
 
-![Hình 3.13. Biểu đồ tuần tự chức năng Động cơ Game hóa (UC-SUB-04)](scratch/diagrams/fig_3_13.png)
-*Hình 3.13. Biểu đồ tuần tự chức năng Động cơ Game hóa (UC-SUB-04)*
+![Hình 3.13. Biểu đồ hoạt động phân làn chức năng Động cơ Game hóa (UC-SUB-04)](scratch/diagrams/fig_3_13.png)
+*Hình 3.13. Biểu đồ hoạt động phân làn chức năng Động cơ Game hóa (UC-SUB-04)*
 
 ---
 
@@ -343,8 +343,8 @@ Nhóm chức năng phụ đảm nhận vai trò quản trị tài khoản, lưu 
 | **Luồng ngoại lệ** | - **5a. Mã shareToken không hợp lệ hoặc đã bị hủy**: Hiển thị trang thông báo "Thẻ chứng nhận không tồn tại hoặc đã hết hạn". |
 | **Hậu điều kiện** | Thẻ chứng nhận năng lực được công khai an toàn, phục vụ mục đích xây dựng hồ sơ năng lực học thuật. |
 
-![Hình 3.14. Biểu đồ tuần tự chức năng Chia sẻ Thẻ Thấu Suốt công khai (UC-SUB-05)](scratch/diagrams/fig_3_14.png)
-*Hình 3.14. Biểu đồ tuần tự chức năng Chia sẻ Thẻ Thấu Suốt công khai (UC-SUB-05)*
+![Hình 3.14. Biểu đồ hoạt động phân làn chức năng Chia sẻ Thẻ Thấu Suốt công khai (UC-SUB-05)](scratch/diagrams/fig_3_14.png)
+*Hình 3.14. Biểu đồ hoạt động phân làn chức năng Chia sẻ Thẻ Thấu Suốt công khai (UC-SUB-05)*
 
 ---
 
@@ -361,8 +361,8 @@ Nhóm chức năng phụ đảm nhận vai trò quản trị tài khoản, lưu 
 | **Luồng ngoại lệ** | - **1a. Tài khoản không có quyền Curator**: `RoleGuard` chặn truy cập và chuyển hướng về Dashboard. |
 | **Hậu điều kiện** | Giáo trình và thuật ngữ được chuẩn hóa học thuật, sẵn sàng phục vụ toàn bộ sinh viên. |
 
-![Hình 3.15. Biểu đồ tuần tự chức năng Kiểm duyệt giáo trình học thuật tải lên (UC-SUB-06)](scratch/diagrams/fig_3_15.png)
-*Hình 3.15. Biểu đồ tuần tự chức năng Kiểm duyệt giáo trình học thuật tải lên (UC-SUB-06)*
+![Hình 3.15. Biểu đồ hoạt động phân làn chức năng Kiểm duyệt giáo trình học thuật tải lên (UC-SUB-06)](scratch/diagrams/fig_3_15.png)
+*Hình 3.15. Biểu đồ hoạt động phân làn chức năng Kiểm duyệt giáo trình học thuật tải lên (UC-SUB-06)*
 
 ---
 
@@ -379,8 +379,8 @@ Nhóm chức năng phụ đảm nhận vai trò quản trị tài khoản, lưu 
 | **Luồng ngoại lệ** | - **5a. Lỗi ràng buộc khóa ngoại**: Báo lỗi và không cho phép xóa bài học nếu đã có người học tham gia phiên giảng liên kết. |
 | **Hậu điều kiện** | Cây tri thức đào tạo CNTT được cập nhật nhất quán và an toàn. |
 
-![Hình 3.16. Biểu đồ tuần tự chức năng Quản trị chương trình đào tạo 37 môn học (UC-SUB-07)](scratch/diagrams/fig_3_16.png)
-*Hình 3.16. Biểu đồ tuần tự chức năng Quản trị chương trình đào tạo 37 môn học (UC-SUB-07)*
+![Hình 3.16. Biểu đồ hoạt động phân làn chức năng Quản trị chương trình đào tạo 37 môn học (UC-SUB-07)](scratch/diagrams/fig_3_16.png)
+*Hình 3.16. Biểu đồ hoạt động phân làn chức năng Quản trị chương trình đào tạo 37 môn học (UC-SUB-07)*
 
 ---
 
@@ -397,8 +397,8 @@ Nhóm chức năng phụ đảm nhận vai trò quản trị tài khoản, lưu 
 | **Luồng ngoại lệ** | - **3a. Không có khiếu nại nào**: Hiển thị trạng thái "Hộp thư kiểm toán trống". |
 | **Hậu điều kiện** | Tiêu chí chấm điểm được cập nhật; các khiếu nại học thuật được phân xử minh bạch. |
 
-![Hình 3.17. Biểu đồ tuần tự chức năng Cấu hình Rubric & Trung tâm kiểm toán khiếu nại (UC-SUB-08)](scratch/diagrams/fig_3_17.png)
-*Hình 3.17. Biểu đồ tuần tự chức năng Cấu hình Rubric & Trung tâm kiểm toán khiếu nại (UC-SUB-08)*
+![Hình 3.17. Biểu đồ hoạt động phân làn chức năng Cấu hình Rubric & Trung tâm kiểm toán khiếu nại (UC-SUB-08)](scratch/diagrams/fig_3_17.png)
+*Hình 3.17. Biểu đồ hoạt động phân làn chức năng Cấu hình Rubric & Trung tâm kiểm toán khiếu nại (UC-SUB-08)*
 
 ---
 
@@ -415,8 +415,8 @@ Nhóm chức năng phụ đảm nhận vai trò quản trị tài khoản, lưu 
 | **Luồng ngoại lệ** | - **5a. Khóa API không hợp lệ hoặc hết hạn quota**: Hệ thống cảnh báo đỏ "Khóa API không hoạt động, vui lòng kiểm tra lại". |
 | **Hậu điều kiện** | Toàn bộ các yêu cầu gọi AI trên toàn hệ thống sẽ áp dụng cấu hình và tham số mới. |
 
-![Hình 3.18. Biểu đồ tuần tự chức năng Cấu hình tham số AI & Cài đặt hệ thống (UC-SUB-09)](scratch/diagrams/fig_3_18.png)
-*Hình 3.18. Biểu đồ tuần tự chức năng Cấu hình tham số AI & Cài đặt hệ thống (UC-SUB-09)*
+![Hình 3.18. Biểu đồ hoạt động phân làn chức năng Cấu hình tham số AI & Cài đặt hệ thống (UC-SUB-09)](scratch/diagrams/fig_3_18.png)
+*Hình 3.18. Biểu đồ hoạt động phân làn chức năng Cấu hình tham số AI & Cài đặt hệ thống (UC-SUB-09)*
 
 ---
 
@@ -433,8 +433,8 @@ Nhóm chức năng phụ đảm nhận vai trò quản trị tài khoản, lưu 
 | **Luồng ngoại lệ** | - Không có luồng ngoại lệ: Động cơ dự phòng hoạt động 100% cục bộ trên trình duyệt bằng mã TypeScript thuần, không phụ thuộc vào bất kỳ dịch vụ ngoài nào. |
 | **Hậu điều kiện** | Phiên học không bị gián đoạn; trải nghiệm học tập của người học được bảo vệ liền mạch. |
 
-![Hình 3.19. Biểu đồ tuần tự chức năng Động cơ dự phòng thông minh bảo toàn danh xưng (UC-SUB-10)](scratch/diagrams/fig_3_19.png)
-*Hình 3.19. Biểu đồ tuần tự chức năng Động cơ dự phòng thông minh bảo toàn danh xưng (UC-SUB-10)*
+![Hình 3.19. Biểu đồ hoạt động phân làn chức năng Động cơ dự phòng thông minh bảo toàn danh xưng (UC-SUB-10)](scratch/diagrams/fig_3_19.png)
+*Hình 3.19. Biểu đồ hoạt động phân làn chức năng Động cơ dự phòng thông minh bảo toàn danh xưng (UC-SUB-10)*
 
 ---
 
@@ -754,7 +754,237 @@ So sánh thời gian xử lý và lượng token tiêu thụ giữa giải pháp
 
 ---
 
-## 3.7. Kết luận chương 3
+## 3.7. Thiết kế kỹ thuật chi tiết: Biểu đồ lớp tổng quát và Mô hình cơ sở dữ liệu
+
+Nhằm hoàn thiện bức tranh thiết kế kỹ thuật từ tầng tương tác người dùng tới tầng lưu trữ vật lý, phần này trình bày chi tiết Biểu đồ lớp tổng quát (General Class Diagram) và Từ điển dữ liệu (Database Schema Dictionary) của nền tảng ELIS.
+
+### 3.7.1. Biểu đồ lớp tổng quát của hệ thống (General Class Diagram)
+
+Biểu đồ lớp tổng quát (Hình 3.27) mô hình hóa cấu trúc hướng đối tượng của nền tảng ELIS, phân tách tường minh giữa **Tầng thực thể dữ liệu (Domain Entities)** và **Tầng dịch vụ xử lý nghiệp vụ (Service Layer)**:
+
+1. **Tầng thực thể dữ liệu (Domain Entities)**: Đại diện cho các đối tượng nghiệp vụ cốt lõi trong hệ thống:
+   - `Profile`: Quản lý danh tính người học, điểm thưởng kinh nghiệm (`totalXp`), chuỗi chuyên cần (`streakCount`) và nhật ký hoạt động.
+   - `AcademicSubject` & `AcademicTopic`: Cấu trúc cây tri thức 37 môn học và 555 bài giảng, lưu trữ các khái niệm bắt buộc (`requiredConcepts`) và danh mục biệt ngữ cấm (`commonJargons`).
+   - `Persona`: Thực thể nhân vật AI phản biện, lưu trữ mức độ tò mò (`curiosityLevel`), Prompt hệ thống và bộ quy tắc ràng buộc danh xưng nghiêm ngặt (`selfPronoun`, `userPronoun`, `forbiddenPronouns`).
+   - `LearningSession` & `SessionMessage`: Quản lý phiên đàm thoại Feynman 1:1, lưu trữ nội dung trao đổi, liên kết file âm thanh STT và theo dõi điểm sáng rõ tức thời.
+   - `AgentAnalysisLog`: Nhật ký bóc tách chi tiết từng lượt nói, gồm danh sách thuật ngữ Jargon vi phạm, bước nhảy cóc logic và phép ẩn dụ được ghi nhận.
+   - `EvaluationReport`: Báo cáo thẩm định sau phiên học, dùng để sinh Thẻ Thấu Suốt (Feynman Mastery Card) và mã chia sẻ công khai (`shareToken`).
+   - `JargonVaultCard`: Thẻ ghi nhớ thuật ngữ cá nhân hóa, phục vụ thuật toán ôn tập ngắt quãng (Spaced Repetition).
+   - `PersonaDrillQuestion`: Ngân hàng 400 câu hỏi phản xạ nhanh 60 giây có bẫy từ cấm và ẩn dụ bắt buộc.
+
+2. **Tầng dịch vụ & xử lý nghiệp vụ (Service Layer)**: Hiện thực hóa các logic nghiệp vụ thông minh:
+   - `UnifiedTurnController`: Bộ điều phối trung tâm tiếp nhận yêu cầu từ người học, gọi động cơ LLM 1-lệnh, cập nhật trạng thái phiên học và kích hoạt âm thanh TTS.
+   - `SocraticAgentService`: Động cơ hội thoại Socrates sinh phản hồi theo đúng lăng kính nhân vật và hậu kiểm duyệt bảo toàn danh xưng.
+   - `JargonDetectionEngine`: Động cơ quét và đối soát từ vựng cấm kỵ theo ngữ cảnh bài học.
+   - `ClarityScorer`: Thuật toán tổng hợp điểm sáng rõ ngôn từ đa trọng số ($C$) và phát hiện lỗ hổng logic.
+   - `WebSpeechService`: Điều khiển nhận dạng giọng nói STT với thuật toán Base-text offset và giải phóng micro tức thì bằng lệnh `abort()`.
+   - `QuickDrillService`: Quản lý kho câu hỏi phản xạ, chấm điểm tức thì và đồng bộ bộ đệm bền vững.
+
+![Hình 3.27. Biểu đồ lớp tổng quát hệ thống ELIS (General Class Diagram)](scratch/diagrams/fig_3_27.png)
+*Hình 3.27. Biểu đồ lớp tổng quát của hệ thống ELIS (General Class Diagram)*
+
+---
+
+### 3.7.2. Sơ đồ cơ sở dữ liệu quan hệ (Relational Database Schema - ERD)
+
+Sơ đồ cơ sở dữ liệu quan hệ (Hình 3.28) mô hình hóa cấu trúc lưu trữ vật lý của hệ thống trên hệ quản trị PostgreSQL (Supabase) theo ký pháp chân quạ (Crow's Foot Notation). Sơ đồ thể hiện trực quan các ràng buộc khóa chính (PK), khóa ngoại (FK), khóa duy nhất (UK) và bản số quan hệ (Cardinality) giữa các bảng:
+
+1. **Phân hệ Người dùng & Quản trị**: Bảng `profiles` đóng vai trò trung tâm liên kết 1-n với các phiên học (`learning_sessions`), kho thuật ngữ (`jargon_vault_cards`), thông báo (`notifications`) và nhật ký kiểm toán (`audit_logs`). Cấu hình giọng nói cá nhân hóa được chuẩn hóa thành quan hệ 1-1 với `user_ai_configs`.
+2. **Phân hệ Cây tri thức học thuật**: Cấu trúc phân tầng gồm `academic_domains` (1-n) $\rightarrow$ `academic_subjects` (1-n) $\rightarrow$ `academic_topics`. Mỗi bài học định nghĩa tri thức chuẩn gồm các khái niệm cốt lõi (`required_concepts`) và biệt ngữ bẫy (`common_jargons`) để cung cấp bối cảnh cho các phiên học.
+3. **Phân hệ Nhân vật AI phản biện**: Bảng `personas` định hình 4 nhân vật với Prompt hệ thống và ràng buộc danh xưng nghiêm ngặt, liên kết với các phiên học và ngân hàng 400 câu hỏi phản xạ `persona_drill_questions`.
+4. **Phân hệ Phiên học Feynman & Phân tích đa chiều**: Mỗi phiên học `learning_sessions` lưu trữ dòng hội thoại trong `session_messages` (1-n). Mỗi tin nhắn của người học được gắn kèm một bản ghi bóc tách 1:1 trong `agent_analysis_logs` (lưu trữ Jargon vi phạm, bước nhảy logic, ẩn dụ). Khi hoàn thành phiên học, hệ thống tạo bản ghi thẩm định duy nhất trong `evaluation_reports` (1-1) để kết xuất Thẻ Thấu Suốt.
+
+![Hình 3.28. Sơ đồ cơ sở dữ liệu quan hệ hệ thống ELIS (Physical Relational Database Schema)](scratch/diagrams/fig_3_28.png)
+*Hình 3.28. Sơ đồ cơ sở dữ liệu quan hệ của hệ thống ELIS (Physical Relational Database Schema)*
+
+---
+
+### 3.7.3. Đặc tả chi tiết các bảng cơ sở dữ liệu quan hệ (Database Schema Dictionary)
+
+Hệ thống sử dụng cơ sở dữ liệu quan hệ PostgreSQL trên nền tảng Supabase, được thiết kế chuẩn hóa bậc 3 (3NF) nhằm đảm bảo toàn vẹn dữ liệu, tối ưu hóa tốc độ truy vấn và hỗ trợ bảo mật hàng (Row-Level Security - RLS). Dưới đây là đặc tả chi tiết 10 bảng dữ liệu cốt lõi của hệ thống:
+
+#### 1. Bảng `profiles` (Hồ sơ người học & Game hóa tiến trình)
+Lưu trữ thông tin người dùng được liên kết với bảng xác thực `auth.users` của Supabase Auth, tích hợp các chỉ số game hóa (Gamification).
+
+*Bảng 3.29. Cấu trúc bảng profiles*
+
+| Tên cột | Kiểu dữ liệu | Ràng buộc | Diễn giải ý nghĩa |
+| :--- | :--- | :---: | :--- |
+| `id` | UUID | PK, FK | Khóa chính, tham chiếu tới `auth.users.id` |
+| `email` | VARCHAR(255) | UNIQUE, NOT NULL | Địa chỉ thư điện tử đăng nhập của người học |
+| `full_name` | VARCHAR(100) | NULL | Họ và tên hiển thị của người học |
+| `avatar_url` | TEXT | NULL | Đường dẫn ảnh đại diện cá nhân |
+| `primary_domain_id` | UUID | FK, NULL | Tham chiếu ngành học chính trong `academic_domains` |
+| `streak_count` | INTEGER | NOT NULL, DEFAULT 0 | Số ngày học tập liên tục không ngắt quãng |
+| `total_xp` | INTEGER | NOT NULL, DEFAULT 0 | Tổng điểm kinh nghiệm tích lũy từ các phiên học |
+| `last_active_at` | TIMESTAMPTZ | NOT NULL, DEFAULT now() | Thời điểm hoạt động gần nhất để tính chuỗi Streak |
+| `created_at` | TIMESTAMPTZ | NOT NULL, DEFAULT now() | Thời điểm khởi tạo tài khoản |
+
+#### 2. Bảng `personas` (Nhân vật AI phản biện & Ràng buộc danh xưng)
+Lưu trữ định nghĩa các Persona AI, lăng kính nhận thức, mức độ tò mò và các quy tắc xưng hô bất biến.
+
+*Bảng 3.30. Cấu trúc bảng personas*
+
+| Tên cột | Kiểu dữ liệu | Ràng buộc | Diễn giải ý nghĩa |
+| :--- | :--- | :---: | :--- |
+| `id` | UUID | PK, DEFAULT gen_random_uuid() | Khóa chính định danh duy nhất nhân vật |
+| `slug` | VARCHAR(50) | UNIQUE, NOT NULL | Mã định danh dạng URL (`child_10yo`, `non_tech`, ...) |
+| `name` | VARCHAR(100) | NOT NULL | Tên hiển thị đầy đủ (Bé Bắp, Chị Mai, Bác Năm, Thầy Tuấn) |
+| `role_badge` | VARCHAR(100) | NOT NULL | Nhãn đại diện vai trò (Học sinh lớp 4, Nhân viên văn phòng, ...) |
+| `avatar_url` | TEXT | NULL | Đường dẫn ảnh đại diện hoạt hình của Persona |
+| `system_prompt` | TEXT | NOT NULL | Chỉ thị hệ thống định hình tính cách và cách phản biện |
+| `curiosity_level` | INTEGER | NOT NULL, DEFAULT 80 | Mức độ tò mò và tần suất vặn vẹo (thang 0 - 100) |
+| `self_pronoun` | VARCHAR(20) | NOT NULL, DEFAULT 'mình' | Đại từ nhân vật tự xưng (con, mình, bác, tôi) |
+| `user_pronoun` | VARCHAR(20) | NOT NULL, DEFAULT 'bạn' | Đại từ nhân vật gọi người học (chú, bạn, cháu, bạn) |
+| `forbidden_pronouns` | JSONB | NOT NULL, DEFAULT '[]' | Danh sách đại từ tuyệt đối cấm sử dụng |
+| `pronoun_rule` | TEXT | NULL | Quy tắc chỉ dẫn xưng hô bổ sung cho LLM |
+| `is_system_default` | BOOLEAN | NOT NULL, DEFAULT false | Cờ xác định Persona mặc định của hệ thống |
+| `created_at` | TIMESTAMPTZ | NOT NULL, DEFAULT now() | Thời điểm tạo nhân vật |
+
+#### 3. Bảng `academic_topics` (Cây bài học & Khái niệm tri thức CNTT)
+Lưu trữ 555 bài học thuộc 37 học phần chuyên ngành Công nghệ Thông tin, chứa tri thức chuẩn hóa phục vụ đối soát.
+
+*Bảng 3.31. Cấu trúc bảng academic_topics*
+
+| Tên cột | Kiểu dữ liệu | Ràng buộc | Diễn giải ý nghĩa |
+| :--- | :--- | :---: | :--- |
+| `id` | UUID | PK, DEFAULT gen_random_uuid() | Khóa chính định danh bài học |
+| `domain_id` | UUID | FK, NOT NULL | Tham chiếu khối ngành trong `academic_domains` |
+| `subject_id` | UUID | FK, NULL | Tham chiếu học phần môn học trong `academic_subjects` |
+| `title` | VARCHAR(255) | NOT NULL | Tiêu đề bài giảng (ví dụ: "Bắt tay 3 bước TCP") |
+| `slug` | VARCHAR(255) | UNIQUE, NOT NULL | Chuỗi định danh thân thiện URL |
+| `summary` | TEXT | NOT NULL | Tóm tắt lý thuyết ngắn gọn của khái niệm cốt lõi |
+| `required_concepts` | JSONB | NOT NULL, DEFAULT '[]' | Danh sách mắt xích khái niệm bắt buộc phải giải thích |
+| `common_jargons` | JSONB | NOT NULL, DEFAULT '[]' | Danh sách thuật ngữ kỹ thuật cấm buột miệng nói vẹt |
+| `difficulty_level` | INTEGER | NOT NULL, DEFAULT 3 | Mức độ khó của bài học (thang điểm 1 - 5) |
+| `order_index` | INTEGER | NOT NULL, DEFAULT 1 | Thứ tự sắp xếp hiển thị trong lộ trình môn học |
+| `created_at` | TIMESTAMPTZ | NOT NULL, DEFAULT now() | Thời điểm tạo bài học |
+
+#### 4. Bảng `learning_sessions` (Phiên giảng giải Feynman)
+Quản lý vòng đời của một phiên học thực hành giữa người học và một Persona AI cụ thể.
+
+*Bảng 3.32. Cấu trúc bảng learning_sessions*
+
+| Tên cột | Kiểu dữ liệu | Ràng buộc | Diễn giải ý nghĩa |
+| :--- | :--- | :---: | :--- |
+| `id` | UUID | PK, DEFAULT gen_random_uuid() | Khóa chính định danh phiên học |
+| `user_id` | UUID | FK, NOT NULL | Tham chiếu người học trong `profiles.id` |
+| `topic_id` | UUID | FK, NULL | Tham chiếu bài học trong `academic_topics.id` |
+| `persona_id` | UUID | FK, NOT NULL | Tham chiếu Persona đối thoại trong `personas.id` |
+| `custom_topic_title`| VARCHAR(255) | NULL | Tiêu đề tùy chỉnh nếu người học tự nhập chủ đề tự do |
+| `difficulty` | VARCHAR(20) | NOT NULL, DEFAULT 'MEDIUM' | Cấp độ thử thách (EASY, MEDIUM, HARD) |
+| `status` | VARCHAR(20) | NOT NULL, DEFAULT 'ACTIVE' | Trạng thái phiên (`ACTIVE`, `COMPLETED`, `ABANDONED`) |
+| `current_clarity` | INTEGER | NOT NULL, DEFAULT 0 | Điểm sáng rõ ngôn từ tức thời của phiên học |
+| `turn_count` | INTEGER | NOT NULL, DEFAULT 0 | Tổng số lượt thoại đã trao đổi |
+| `duration_seconds` | INTEGER | NOT NULL, DEFAULT 0 | Tổng thời lượng thực hành tính bằng giây |
+| `started_at` | TIMESTAMPTZ | NOT NULL, DEFAULT now() | Thời điểm bắt đầu phiên học |
+| `completed_at` | TIMESTAMPTZ | NULL | Thời điểm hoàn thành phiên học |
+
+#### 5. Bảng `session_messages` (Lượt thoại & Lời giảng)
+Lưu trữ toàn bộ nội dung đối thoại theo dòng thời gian trong phiên giảng giải, hỗ trợ liên kết tệp ghi âm giọng nói.
+
+*Bảng 3.33. Cấu trúc bảng session_messages*
+
+| Tên cột | Kiểu dữ liệu | Ràng buộc | Diễn giải ý nghĩa |
+| :--- | :--- | :---: | :--- |
+| `id` | UUID | PK, DEFAULT gen_random_uuid() | Khóa chính định danh tin nhắn |
+| `session_id` | UUID | FK, NOT NULL | Tham chiếu phiên học trong `learning_sessions.id` |
+| `role` | VARCHAR(20) | NOT NULL | Vai trò phát ngôn (`user`, `assistant`, `system`) |
+| `content` | TEXT | NOT NULL | Nội dung văn bản của lời giảng hoặc câu phản biện AI |
+| `audio_storage_url` | TEXT | NULL | Đường dẫn file âm thanh lưu trữ trên Supabase Storage |
+| `created_at` | TIMESTAMPTZ | NOT NULL, DEFAULT now() | Thời điểm phát ngôn tin nhắn |
+
+#### 6. Bảng `agent_analysis_logs` (Nhật ký bóc tách Jargon & Lỗ hổng logic)
+Ghi nhận kết quả phân tích thời gian thực từ giải pháp Unified Turn Call cho mỗi lượt phát biểu của người học.
+
+*Bảng 3.34. Cấu trúc bảng agent_analysis_logs*
+
+| Tên cột | Kiểu dữ liệu | Ràng buộc | Diễn giải ý nghĩa |
+| :--- | :--- | :---: | :--- |
+| `id` | UUID | PK, DEFAULT gen_random_uuid() | Khóa chính định danh bản ghi phân tích |
+| `message_id` | UUID | FK, UNIQUE, NOT NULL | Tham chiếu duy nhất 1:1 tới `session_messages.id` |
+| `jargons_detected` | JSONB | NOT NULL, DEFAULT '[]' | Danh sách các thuật ngữ kỹ thuật chưa giải thích kịp |
+| `logic_gap_found` | TEXT | NULL | Mô tả chi tiết bước nhảy cóc suy luận bị phát hiện |
+| `detected_analogy` | TEXT | NULL | Phép so sánh ẩn dụ đời thường được ghi nhận trong lượt nói |
+| `turn_clarity_score`| INTEGER | NOT NULL, DEFAULT 0 | Điểm sáng rõ ngôn từ đạt được trong lượt nói này |
+| `concepts_covered` | JSONB | NOT NULL, DEFAULT '[]' | Danh sách khái niệm cốt lõi đã được bao phủ |
+| `created_at` | TIMESTAMPTZ | NOT NULL, DEFAULT now() | Thời điểm hoàn tất phân tích |
+
+#### 7. Bảng `evaluation_reports` (Báo cáo Thẩm định & Thẻ Feynman Mastery Card)
+Lưu trữ kết quả đánh giá tổng kết toàn diện khi phiên giảng giải kết thúc, phục vụ xuất Thẻ Thấu Suốt và chia sẻ xã hội.
+
+*Bảng 3.35. Cấu trúc bảng evaluation_reports*
+
+| Tên cột | Kiểu dữ liệu | Ràng buộc | Diễn giải ý nghĩa |
+| :--- | :--- | :---: | :--- |
+| `id` | UUID | PK, DEFAULT gen_random_uuid() | Khóa chính định danh báo cáo |
+| `session_id` | UUID | FK, UNIQUE, NOT NULL | Tham chiếu duy nhất 1:1 tới `learning_sessions.id` |
+| `clarity_score` | INTEGER | NOT NULL | Điểm sáng rõ ngôn từ tổng kết toàn phiên ($C$) |
+| `logic_completeness`| INTEGER | NOT NULL | Điểm độ hoàn thiện và liên tục của lập luận |
+| `accuracy_score` | INTEGER | NOT NULL, DEFAULT 80 | Điểm độ chuẩn xác kiến thức kỹ thuật so với giáo trình |
+| `best_analogy` | TEXT | NULL | Phép ẩn dụ sáng tạo xuất sắc nhất được vinh danh |
+| `knowledge_gaps` | JSONB | NOT NULL, DEFAULT '[]' | Danh sách các mắt xích kiến thức bị hổng cần bổ trợ |
+| `summary_feedback` | TEXT | NOT NULL | Nhận xét tổng kết và lộ trình cải thiện cá nhân hóa |
+| `share_token` | VARCHAR(64) | UNIQUE, NOT NULL | Mã băm bảo mật ngẫu nhiên để chia sẻ công khai thẻ |
+| `created_at` | TIMESTAMPTZ | NOT NULL, DEFAULT now() | Thời điểm tạo báo cáo thẩm định |
+
+#### 8. Bảng `jargon_vault_cards` (Kho thuật ngữ & Flashcard SRS)
+Lưu trữ các thuật ngữ người học đã chinh phục kèm phép ẩn dụ cá nhân, tích hợp lịch ôn tập lặp lại ngắt quãng (SM-2).
+
+*Bảng 3.36. Cấu trúc bảng jargon_vault_cards*
+
+| Tên cột | Kiểu dữ liệu | Ràng buộc | Diễn giải ý nghĩa |
+| :--- | :--- | :---: | :--- |
+| `id` | UUID | PK, DEFAULT gen_random_uuid() | Khóa chính thẻ thuật ngữ |
+| `user_id` | UUID | FK, NOT NULL | Tham chiếu người học trong `profiles.id` |
+| `topic_id` | UUID | FK, NULL | Tham chiếu chủ đề bài học trong `academic_topics.id` |
+| `jargon_term` | VARCHAR(100) | NOT NULL | Từ khóa chuyên ngành (ví dụ: "B-Tree Index") |
+| `plain_explanation`| TEXT | NOT NULL | Lời giải thích bình dân của chính người học |
+| `analogy_used` | TEXT | NULL | Phép ẩn dụ đời thường đã vận dụng thành công |
+| `mastery_level` | INTEGER | NOT NULL, DEFAULT 1 | Cấp độ thấu suốt thuật ngữ (Level 1 đến Level 5) |
+| `next_review_at` | TIMESTAMPTZ | NOT NULL, DEFAULT now() | Thời điểm ôn tập tiếp theo theo thuật toán SM-2 |
+| `created_at` | TIMESTAMPTZ | NOT NULL, DEFAULT now() | Thời điểm đưa thuật ngữ vào kho Vault |
+
+#### 9. Bảng `persona_drill_questions` (Ngân hàng 400 câu hỏi phản xạ 60 giây)
+Kho dữ liệu chuẩn hóa phục vụ phân hệ Quick Drill Studio, phân bổ đồng đều 100 câu hỏi cho 4 Persona AI.
+
+*Bảng 3.37. Cấu trúc bảng persona_drill_questions*
+
+| Tên cột | Kiểu dữ liệu | Ràng buộc | Diễn giải ý nghĩa |
+| :--- | :--- | :---: | :--- |
+| `id` | TEXT | PK | Khóa chính dạng chuỗi (`child_10yo_001`, `investor_001`) |
+| `persona_id` | TEXT | NOT NULL | Mã định danh Persona (`child_10yo`, `investor`, ...) |
+| `persona_name` | TEXT | NOT NULL | Tên nhân vật (Bé Bắp, Chị Mai, Bác Năm, Thầy Tuấn) |
+| `topic` | TEXT | NOT NULL | Tên chủ đề khái niệm khoa học công nghệ |
+| `question` | TEXT | NOT NULL | Câu hỏi phản xạ đầy thách thức theo giọng điệu nhân vật |
+| `criteria` | JSONB | NOT NULL | Tiêu chí Rubrics gồm ẩn dụ gợi ý và bẫy từ cấm kỵ |
+| `difficulty` | TEXT | NOT NULL, DEFAULT 'MEDIUM' | Độ khó của câu hỏi (`EASY`, `MEDIUM`, `HARD`) |
+| `time_limit_seconds`| INTEGER | NOT NULL, DEFAULT 60 | Thời gian giới hạn đếm ngược (45s, 60s, 90s) |
+| `created_at` | TIMESTAMPTZ | NOT NULL, DEFAULT now() | Thời điểm khởi tạo câu hỏi |
+| `updated_at` | TIMESTAMPTZ | NOT NULL, DEFAULT now() | Thời điểm cập nhật câu hỏi gần nhất |
+
+#### 10. Bảng `audit_logs` (Nhật ký kiểm toán & Giám sát chi phí LLM)
+Ghi nhận toàn diện nhật ký hoạt động hệ thống, phục vụ công tác thanh tra, bảo mật và thống kê chi phí API.
+
+*Bảng 3.38. Cấu trúc bảng audit_logs*
+
+| Tên cột | Kiểu dữ liệu | Ràng buộc | Diễn giải ý nghĩa |
+| :--- | :--- | :---: | :--- |
+| `id` | UUID | PK, DEFAULT gen_random_uuid() | Khóa chính định danh bản ghi kiểm toán |
+| `user_id` | TEXT | NULL | Mã người dùng thao tác (hoặc `anonymous`) |
+| `user_email` | TEXT | NULL | Email người dùng phục vụ truy vết nhanh |
+| `user_role` | VARCHAR(50) | NOT NULL, DEFAULT 'student' | Vai trò người dùng (`student`, `admin`, `system`) |
+| `action` | TEXT | NOT NULL | Hành động thực hiện (`GENERATE_REPLY`, `UPDATE_TOPIC`, ...) |
+| `category` | VARCHAR(50) | NOT NULL, DEFAULT 'CORE' | Phân loại hành động (`AI_ENGINE`, `DATABASE`, `SECURITY`) |
+| `details` | JSONB | NOT NULL, DEFAULT '{}' | Thông tin chi tiết: số token tiêu thụ, tham số gửi nhận |
+| `status` | VARCHAR(20) | NOT NULL, DEFAULT 'SUCCESS' | Trạng thái thực thi (`SUCCESS`, `ERROR`, `WARNING`) |
+| `ip_address` | VARCHAR(50) | NULL | Địa chỉ IP máy khách truy cập |
+| `created_at_gmt7` | VARCHAR(50) | NOT NULL, DEFAULT '' | Thời gian ghi nhận được định dạng múi giờ Việt Nam |
+| `created_at` | TIMESTAMPTZ | NOT NULL, DEFAULT now() | Thời điểm chuẩn UTC lưu trữ trong cơ sở dữ liệu |
+
+---
+
+## 3.8. Kết luận chương 3
 
 Chương 3 đã trình bày chi tiết toàn bộ quy trình thiết kế, triển khai và đánh giá thực nghiệm nền tảng ELIS. Hệ thống đã vượt qua các bài kiểm thử nghiêm ngặt về độ chính xác phân loại Jargon (**94.5%**), tính nhất quán danh xưng Persona (**100%**) và tối ưu hóa độ trễ phản hồi (**giảm 62% thời gian chờ**). Toàn bộ 37 môn học CNTT và 555 bài giảng đã được nạp thành công và vận hành trơn tru trên môi trường thực tế.
 

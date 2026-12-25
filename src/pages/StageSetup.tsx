@@ -1,3 +1,5 @@
+import { readingFor } from "@/data/lesson-reading";
+import { lessonNotes } from "@/data/lesson-notes";
 /**
  * File: src/pages/StageSetup.tsx
  * Mục đích: Giao diện Trang Luyện Tập (/stage/new) - Thiết kế Layout 1:1 Khớp Height Màn Hình:
@@ -16,6 +18,8 @@ import { SupabaseService } from "@/lib/services/supabase-service";
 import { GeminiCurriculumService, buildPersonaFallbackReply } from "@/lib/services/gemini-service";
 import { useSpeechToText } from "@/hooks/useSpeechToText";
 import { VoiceRecorderButton } from "@/components/shared/VoiceRecorderButton";
+import {loadStageLesson} from "@/lib/services/library";
+import type {CatalogTopic} from "@/types/catalog.types";
 import { useAuthStore } from "@/hooks/useAuthStore";
 import { UserProgressService } from "@/lib/services/user-progress-service";
 import {
@@ -48,6 +52,27 @@ interface PracticeChatMessage {
 }
 
 export const StageSetup: React.FC = () => {
+  const [params] = useSearchParams();
+  const key = params.get("topic") ?? "";
+  const uid = useAuthStore(s=>s.user?.id);
+  const remote = /^(private|community)-/.test(key);
+  return remote ? <RemoteStage key={key+uid} id={key} uid={uid}/> : <StageContent key={key}/>;
+};
+
+function RemoteStage({id,uid}:{id:string;uid?:string}) {
+  const [topic,setTopic]=useState<CatalogTopic>();
+  const [failed,fail]=useState(false);
+  useEffect(()=>{
+    let active=true;
+    loadStageLesson(id,uid).then(t=>{if(active)setTopic(t)}).catch(()=>{if(active)fail(true)});
+    return ()=>{active=false};
+  },[id,uid]);
+  if(failed)return <p role="alert" className="p-6">Bài không tồn tại hoặc bạn không có quyền đọc. <a className="underline" href="/library">Về kho cá nhân</a></p>;
+  if(!topic)return <p className="p-6">Đang mở bài…</p>;
+  return <StageContent override={topic}/>;
+}
+
+const StageContent: React.FC<{override?:CatalogTopic}> = ({override}) => {
   const navigate = useNavigate();
   const [searchParams] = useSearchParams();
 
@@ -62,8 +87,8 @@ export const StageSetup: React.FC = () => {
 
   // Nạp toàn bộ dữ liệu nội dung bài học và chú thích tương tác
   const lectureData = useMemo(() => {
-    return buildLectureContent(topicQuery, domainQuery, subjectQuery);
-  }, [topicQuery, domainQuery, subjectQuery]);
+    return buildLectureContent(topicQuery, domainQuery, subjectQuery,override);
+  }, [topicQuery, domainQuery, subjectQuery,override]);
 
   // State cấu hình Persona
   const [availablePersonas, setAvailablePersonas] = useState<PersonaDefinition[]>([]);
@@ -189,6 +214,12 @@ export const StageSetup: React.FC = () => {
       // Gọi API Gemini 1-lệnh thống nhất
       const result = await GeminiCurriculumService.executeLiveTrialTurn({
         topic: lectureData.topic.title,
+        lessonContext: JSON.stringify({
+          concepts: lectureData.topic.requiredConcepts,
+          userProvidedSummary: override?.summary.slice(0,5000),
+          notes: lessonNotes[lectureData.topic.id]?.definitions,
+          example: lessonNotes[lectureData.topic.id]?.example,
+        }),
         persona: currentPersona,
         chatHistory,
         userMessage: userText,
@@ -337,6 +368,7 @@ export const StageSetup: React.FC = () => {
                 <button
                   type="button"
                   onClick={handleOpenFullScreenLiveStage}
+                  hidden={topicQuery.startsWith("private-")}
                   className="p-2 rounded-xl text-slate-500 hover:text-[#5066A1] hover:bg-white border border-transparent hover:border-slate-200 transition-all cursor-pointer"
                   title="Mở rộng Giảng Đài toàn màn hình"
                 >
@@ -520,11 +552,12 @@ export const StageSetup: React.FC = () => {
             {/* Thẻ Tóm tắt bản chất Ground Truth */}
             <div className="p-3.5 rounded-2xl bg-[#EEF2FC]/70 border border-[#E2EAFD] space-y-1">
               <div className="text-xs font-bold text-[#5066A1] uppercase tracking-wider">
-                BẢN CHẤT CỐT LÕI (FEYNMAN GROUND TRUTH)
+                TÓM TẮT BÀI HỌC
               </div>
               <p className="text-xs sm:text-sm text-slate-700 font-medium leading-relaxed">
                 {lectureData.groundTruthSummary}
               </p>
+              {readingFor(lectureData.topic) && <a className="text-xs underline text-blue-700" target="_blank" rel="noopener noreferrer" href={readingFor(lectureData.topic)}>Đọc tài liệu tham khảo</a>}
             </div>
 
             {/* Các phân đoạn văn bản kiến thức nguyên bản */}
@@ -649,7 +682,7 @@ export const StageSetup: React.FC = () => {
                       <span>Khái niệm & Ý nghĩa cốt lõi</span>
                     </div>
                     <p className="text-slate-700 leading-relaxed font-normal text-[11px] sm:text-xs">
-                      {activeAnnotation.plainMeaning}
+                      {activeAnnotation.plainMeaning || "Chưa có định nghĩa đã biên tập cho mục này. Hãy đối chiếu với giáo trình trước khi giảng lại."}
                     </p>
                   </div>
 
@@ -660,7 +693,7 @@ export const StageSetup: React.FC = () => {
                       <span>Gợi ý ví von đời thường</span>
                     </div>
                     <p className="text-slate-700 leading-relaxed italic text-[11px] sm:text-xs">
-                      "{activeAnnotation.analogy}"
+                      {activeAnnotation.analogy || "Bạn gặp khái niệm này trong tình huống nào? Hãy mô tả một trường hợp cụ thể."}
                     </p>
                   </div>
                 </div>

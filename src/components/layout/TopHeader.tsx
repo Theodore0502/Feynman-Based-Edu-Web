@@ -41,7 +41,7 @@ export const TopHeader: React.FC<TopHeaderProps> = () => {
   const pathname = location.pathname;
 
   const { openModal } = useModalStore();
-  const { user, switchRole, logout } = useAuthStore();
+  const { user, logout } = useAuthStore();
   const { streakCount, currentLevel, totalXp, getLevelDetails, lastQuickDrillDate } = useGamificationStore();
   const levelInfo = getLevelDetails();
   const isDrillDoneToday = lastQuickDrillDate === getTodayDateString();
@@ -60,6 +60,8 @@ export const TopHeader: React.FC<TopHeaderProps> = () => {
 
     if (pathname === "/dashboard" || pathname === "/") {
       parts.push({ label: "Tổng quan", active: true });
+    } else if (pathname === "/library") {
+      parts.push({label: "Kho cá nhân", active: true});
     } else if (pathname.startsWith("/lectures")) {
       const segments = pathname.split("/").filter(Boolean);
       parts.push({
@@ -262,24 +264,9 @@ export const TopHeader: React.FC<TopHeaderProps> = () => {
                         : "bg-blue-100 text-blue-700"
                     }`}
                   >
-                    {isAdmin ? "🛡️ Quản Trị Viên (Admin)" : "🎓 Người Học (Learner)"}
+                    {isAdmin ? "🛡️ Quản Trị Viên (Admin)" : user?.role === "curator" ? "Thẩm định viên" : "🎓 Người Học (Learner)"}
                   </span>
                 </div>
-
-                {/* Quick Role Switcher */}
-                <button
-                  onClick={() => {
-                    switchRole(isAdmin ? "learner" : "admin");
-                    setShowUserMenu(false);
-                  }}
-                  className="w-full flex items-center justify-between p-2 rounded-xl text-xs font-bold text-slate-700 hover:bg-[#EEF2FC] hover:text-[#5066A1] transition-colors cursor-pointer"
-                >
-                  <div className="flex items-center gap-2">
-                    <Sliders className="w-3.5 h-3.5 text-[#7286D3]" />
-                    <span>Đổi sang {isAdmin ? "Người Học" : "Quản Trị"}</span>
-                  </div>
-                  <span className="text-[10px] text-slate-400">1-click</span>
-                </button>
 
                 {/* Logout */}
                 <button

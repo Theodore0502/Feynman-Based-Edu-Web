@@ -19,6 +19,23 @@ import {
 import type { DomainCategory, AcademicSubject, CatalogTopic } from "@/types/catalog.types";
 import { SystemLogger } from "./system-logger";
 
+async function loadGraphTopics() {
+  const rows: any[] = [];
+  let expected: number | null = null;
+  do {
+    const { data, count, error } = await supabase.from("academic_topics")
+      .select("*", { count: "exact" }).order("order_index").order("id")
+      .range(rows.length, rows.length + 499);
+    if (error || !data || count == null || (expected != null && expected !== count))
+      throw error ?? new Error("Danh mục thay đổi khi tải");
+    expected = count;
+    if (!data.length && rows.length < expected) throw new Error("Thiếu trang bài học");
+    rows.push(...data);
+  } while (rows.length < expected);
+  if (new Set(rows.map(row => row.id)).size !== expected) throw new Error("Trùng ID bài học");
+  return { data: rows };
+}
+
 export const CurriculumService = {
   /**
    * Lấy danh sách 8 Nhóm Ngành học (Tier 1)
@@ -276,7 +293,7 @@ export const CurriculumService = {
   },
 
   /**
-   * Truy vấn toàn bộ hệ thống tri thức (8 Ngành, 37 Môn, 56 Liên kết, 479 Bài học) từ Supabase
+   * Truy vấn toàn bộ hệ thống tri thức từ Supabase
    * Phục vụ trực tiếp cho Đồ Thị Tri Thức 360° (/topics) và Hệ Thống Tìm Kiếm Phân Cấp.
    */
   async getAllCurriculumGraphData(): Promise<{
@@ -290,10 +307,10 @@ export const CurriculumService = {
         supabase.from("academic_domains").select("*").order("order_index", { ascending: true }),
         supabase.from("academic_subjects").select("*").order("order_index", { ascending: true }),
         supabase.from("domain_subjects").select("*").order("order_index", { ascending: true }),
-        supabase.from("academic_topics").select("*").order("order_index", { ascending: true }),
+        loadGraphTopics(),
       ]);
 
-      if (domRes.error || subRes.error || !domRes.data || !subRes.data) {
+      if (domRes.error || subRes.error || linkRes.error || !linkRes.data || !domRes.data || !subRes.data) {
         return {
           domains: THREE_TIER_DOMAINS,
           subjects: THREE_TIER_SUBJECTS,

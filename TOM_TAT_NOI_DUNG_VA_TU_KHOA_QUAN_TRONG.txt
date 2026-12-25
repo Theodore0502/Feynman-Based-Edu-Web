@@ -1,0 +1,188 @@
+================================================================================
+TÓM TẮT NỘI DUNG ĐỀ TÀI & GIẢI THÍCH CÁC TỪ KHÓA QUAN TRỌNG (HỆ THỐNG ELIS)
+Tài liệu phục vụ ôn tập, thuyết trình và bảo vệ đồ án tốt nghiệp
+================================================================================
+
+PHẦN 1: TÓM TẮT TỔNG QUAN ĐỀ TÀI
+--------------------------------------------------------------------------------
+1. TÊN ĐỀ TÀI & SỨ MỆNH CỐT LÕI:
+   - Tên hệ thống: ELIS - Nền tảng học tập đảo ngược Feynman kết hợp phản biện
+     Socrates và Mô hình ngôn ngữ lớn (Gemini Flash-Lite).
+   - Vấn đề giải quyết: Hiện tượng "Ảo tưởng thấu suốt" (Illusion of Explanatory
+     Depth) trong đào tạo Công nghệ Thông tin - tình trạng sinh viên học vẹt, nhớ
+     thuật ngữ nhưng không hiểu bản chất cơ chế bên dưới.
+   - Cơ chế cốt lõi: Thay vì người học ngồi nghe AI giảng bài, người học phải ĐÓNG
+     VAI GIẢNG VIÊN, dùng giọng nói trực tiếp giảng giải kiến thức cho các Persona
+     AI (Bé Bắp, Chị Mai, Bác Năm, Thầy Tuấn) đóng vai người nghe tò mò, liên tục
+     bị bẻ luận điểm và bắt bẻ thuật ngữ.
+
+2. KIẾN TRÚC KỸ THUẬT & ĐIỂM SÁNG CÔNG NGHỆ:
+   - Kiến trúc tác nhân Socratic 2 tầng: Tầng phân tích ngầm (bóc tách Jargon,
+     bước nhảy logic, phép ẩn dụ) song song với Tầng đối thoại Socratic.
+   - Động cơ hợp nhất 1-lệnh (Unified Turn Call): Gộp toàn bộ việc đánh giá Jargon,
+     chấm điểm Clarity và sinh lời thoại AI vào đúng 1 lần gọi LLM duy nhất.
+     -> Giảm 62.2% độ trễ (xuống còn 1.24s) và tiết kiệm 60% chi phí Token.
+   - Giải thuật Base-Text Offset trên Web Speech API: Khắc phục triệt để lỗi phần
+     cứng lặp từ cấp số nhân khi người học ngắt quãng lời nói trên trình duyệt.
+   - Bảo toàn danh xưng tuyệt đối: Bộ quy tắc Negative Constraints và Dynamic
+     Fallback giúp 4 Persona duy trì 100% đúng đại từ xưng hô.
+
+3. QUY MÔ HỌC LIỆU & KẾT QUẢ ĐẠT ĐƯỢC:
+   - Dữ liệu học thuật: Số hóa 37 môn học CNTT và 555 bài giảng chuyên sâu.
+   - Ngân hàng phản xạ: 400 câu hỏi Quick Drill 60s (100 câu x 4 Persona).
+   - Độ chính xác bóc tách Jargon: Đạt 94.5% (F1-score: 93.8%).
+   - Tính nhất quán danh xưng Persona: Đạt 100.0%.
+
+
+================================================================================
+PHẦN 2: GIẢI THÍCH CHI TIẾT CÁC TỪ KHÓA SƯ PHẠM & TÂM LÝ HỌC
+--------------------------------------------------------------------------------
+
+1. ẢO TƯỞNG THẤU SUỐT (Illusion of Explanatory Depth - IOED):
+   - Định nghĩa: Rào cản tâm lý nhận thức (Rozenblit & Keil, 2002) khiến con người
+     tin rằng mình hiểu rất sâu một cơ chế phức tạp, nhưng khi bị yêu cầu giải
+     thích chi tiết từng bước mà không dùng từ chuyên môn thì hoàn toàn bế tắc.
+   - Trong CNTT: Sinh viên nói vanh vách "Docker là ảo hóa cấp OS", "TCP là bắt
+     tay 3 bước" nhưng không thể giải thích tại sao hoặc cơ chế bên dưới RAM/CPU.
+
+2. PHƯƠNG PHÁP HỌC FEYNMAN (Feynman Technique / Learning by Teaching):
+   - Định nghĩa: Kỹ thuật học tập của nhà vật lý đoạt giải Nobel Richard Feynman.
+     Nguyên lý: "Nếu bạn không thể giải thích điều gì đó cho một đứa trẻ 5 tuổi
+     hiểu, thì bản thân bạn chưa thực sự hiểu nó".
+   - 4 bước Feynman: (1) Chọn khái niệm -> (2) Giảng giải cho người ngoại đạo ->
+     (3) Phát hiện lỗ hổng tri thức -> (4) Đơn giản hóa bằng phép ẩn dụ đời thường.
+
+3. PHƯƠNG PHÁP PHẢN BIỆN SOCRATES (Socratic Probing / Method):
+   - Định nghĩa: Nghệ thuật dạy học không cung cấp câu trả lời sẵn mà liên tục
+     đặt câu hỏi ngược (vặn vẹo, truy vấn căn nguyên) để người học tự nhận ra
+     mâu thuẫn trong lập luận của mình và tự tìm ra chân lý.
+
+4. HIỆU ỨNG HỌC VIÊN BẢO HỘ (Protégé Effect):
+   - Định nghĩa: Hiện tượng tâm lý khi con người nỗ lực học tập, đọc tài liệu và
+     suy nghĩ cẩn thận hơn gấp nhiều lần khi họ có trách nhiệm phải "dạy" lại
+     cho một người khác (ở đây là dạy cho các Persona AI của ELIS).
+
+5. LÝ THUYẾT ẨN DỤ Ý NIỆM (Conceptual Metaphor):
+   - Định nghĩa: Cầu nối nhận thức (Lakoff & Johnson, 1980) mượn một hình ảnh quen
+     thuộc trong đời sống thực để giải thích một khái niệm trừu tượng.
+   - Ví dụ trong ELIS: Ví CPU như "người thợ làm việc", RAM như "mặt bàn thao
+     tác", Ổ cứng SSD như "kho lưu trữ hồ sơ", Bắt tay TCP như "thử bộ đàm".
+
+6. THUẬT TOÁN LẶP LẠI NGẮT QUÃNG SM-2 (Spaced Repetition System - SRS):
+   - Định nghĩa: Thuật toán kinh điển của Piotr Woźniak tính toán khoảng cách thời
+     gian tối ưu giữa các lần ôn tập (1 ngày -> 3 ngày -> 7 ngày -> 16 ngày) dựa
+     trên đường cong quên lãng Ebbinghaus, tích hợp trong Kho Jargon Vault.
+
+7. THANG ĐO NHẬN THỨC BLOOM (Bloom's Taxonomy):
+   - 6 cấp độ nhận thức: Nhớ -> Hiểu -> Vận dụng -> Phân tích -> Đánh giá ->
+     Sáng tạo. ELIS buộc người học vượt qua mức "Nhớ vẹt" để đạt mức "Phân tích
+     và Sáng tạo ẩn dụ".
+
+
+================================================================================
+PHẦN 3: GIẢI THÍCH CHI TIẾT CÁC TỪ KHÓA KỸ THUẬT & CÔNG NGHỆ AI
+--------------------------------------------------------------------------------
+
+1. BIỆT NGỮ CHUYÊN NGÀNH (Jargon) & BẪY TỪ CẤM:
+   - Khái niệm: Các từ ngữ kỹ thuật trừu tượng (như "Virtual Memory", "Kernel",
+     "Polymorphism", "Thread").
+   - Trong ELIS: Jargon bị coi là "vật cản che giấu sự hiểu vẹt". Nếu sinh viên
+     dùng Jargon mà không giải thích bình dân, hệ thống sẽ phát hiện, bôi đỏ và
+     trừ điểm thành phần P_jargon.
+
+2. BƯỚC NHẢY CÓC LOGIC (Logic Gap):
+   - Khái niệm: Hiện tượng người học nói đốt cháy giai đoạn, đưa ra kết luận mà
+     bỏ qua cơ chế nhân quả bắc cầu ở giữa (ví dụ: "cắm mạng vào là có Internet"
+     mà bỏ qua việc định tuyến, phân giải DNS hay đóng gói gói tin).
+
+3. ĐIỂM SÁNG RÕ NGÔN TỪ (Clarity Score - C):
+   - Công thức toán học: C = 0.4 * S_analogy + 0.3 * (100 - P_jargon) + 0.3 * S_logic
+   - S_analogy (40%): Điểm năng lực vận dụng phép ẩn dụ trực quan đời thường.
+   - P_jargon (30%): Điểm phạt biệt ngữ: P_jargon = Min(100, số từ cấm * 20).
+   - S_logic (30%): Điểm mạch lạc, trừ điểm theo mức độ Logic Gap (10, 25, 40 điểm).
+
+4. KIẾN TRÚC TÁC NHÂN 2 TẦNG (2-Layer Agent Architecture):
+   - Tầng 1 (Analysis Engine): Chạy ngầm bóc tách Jargon, Logic Gap, Analogy.
+   - Tầng 2 (Socratic Persona Engine): Nhập vai Persona sinh câu hỏi phản biện.
+
+5. ĐỘNG CƠ HỢP NHẤT 1-LỆNH (Unified Turn Call):
+   - Đột phá kỹ thuật của ELIS: Thay vì gọi API LLM 2 lần riêng biệt (1 lần chấm
+     điểm, 1 lần sinh lời thoại), ELIS gộp chung vào 1 prompt có cấu trúc JSON
+     nghiêm ngặt. Giảm 60% Token và giảm thời gian chờ từ 3.28s xuống 1.24s.
+
+6. GIẢI THUẬT BASE-TEXT OFFSET (Web Speech STT):
+   - Vấn đề: Web Speech API trên trình duyệt khi nói ngắt quãng hoặc bật/tắt mic
+     sẽ tự động ghép đè chuỗi tạm thời (interimResults) làm từ ngữ bị lặp vô tận.
+   - Giải pháp: Thuật toán chụp mốc văn bản gốc (baseSpeechInputRef) và chỉ cộng
+     dồn phần chênh lệch thực sự của lượt phát âm mới nhất.
+
+7. BẢO TOÀN DANH XƯNG (Negative Constraints & Fallback):
+   - Kỹ thuật Prompting đưa danh sách đại từ cấm kỵ vào System Prompt kết hợp hàm
+     kiểm soát hậu kỳ Regex để Persona không bao giờ xưng hô sai danh phận.
+   - Bé Bắp: Con - Chú/Cô  | Chị Mai: Mình - Bạn
+   - Bác Năm: Bác - Cháu   | Thầy Tuấn: Tôi - Bạn
+
+8. LLM-AS-A-JUDGE:
+   - Phương pháp sử dụng chính mô hình ngôn ngữ lớn (Gemini) đóng vai trò giám
+     khảo công tâm chấm điểm các tiêu chí định tính của bài giảng.
+
+9. THẺ THẤU SUỐT FEYNMAN (Feynman Mastery Card):
+   - Thẻ chứng nhận đồ họa tổng kết phiên học, vinh danh cấp độ thấu suốt, câu
+     ẩn dụ hay nhất, chỉ ra 2 mắt xích kiến thức bị hổng và cấp mã chia sẻ công khai.
+
+10. KHO THUẬT NGỮ (Analogy & Jargon Vault):
+    - Phân hệ lưu trữ các thuật ngữ đã được bình dân hóa thành công, hiển thị dạng
+      Flashcard 2 mặt và tự động lên lịch nhắc nhở ôn tập ngắt quãng (SM-2).
+
+11. ĐẤU TRƯỜNG PHẢN XẠ 60 GIÂY (Quick Drill Studio):
+    - Chế độ luyện phản xạ nhanh: Đồng hồ đếm ngược 60s, hiển thị danh sách từ cấm,
+      thử thách người học phải giải thích ngay cơ chế cho Persona mà không phạm quy.
+
+
+================================================================================
+PHẦN 4: 4 HÌNH TƯỢNG NHÂN VẬT AI (PERSONAS) TRONG ELIS
+--------------------------------------------------------------------------------
+1. BÉ BẮP (10 tuổi - Chuẩn ELI5):
+   - Đại từ: Con - Chú/Cô.
+   - Lăng kính: Ngây thơ, thích đồ chơi, Lego, siêu nhân, trường tiểu học.
+   - Nhiệm vụ: Thử thách mức độ bình dân hóa tuyệt đối, bắt bẻ mọi từ ngữ đao to
+     búa lớn mà trẻ em không hiểu.
+
+2. CHỊ MAI (29 tuổi - Người học trái ngành / Nhân sự):
+   - Đại từ: Mình - Bạn (văn phong công sở, đồng nghiệp).
+   - Lăng kính: Quy trình văn phòng, tuyển dụng, siêu thị, quản lý công việc.
+   - Nhiệm vụ: Đòi hỏi tính ứng dụng thực tế, hỏi "cái này áp dụng vào đâu".
+
+3. BÁC NĂM (58 tuổi - Nông dân miền Tây):
+   - Đại từ: Bác - Cháu (chân chất, mộc mạc Nam Bộ).
+   - Lăng kính: Ruộng đồng, tưới tiêu, ghe xuồng, thời tiết, mùa vụ.
+   - Nhiệm vụ: Đòi hỏi các liên tưởng mộc mạc gắn liền với thế giới vật lý đời thường.
+
+4. THẦY TUẤN (45 tuổi - Giảng viên CNTT / Kiến trúc sư Hệ thống):
+   - Đại từ: Tôi - Bạn (nghiêm khắc, học thuật, phản biện đanh thép).
+   - Lăng kính: Vi xử lý, thanh ghi, cơ chế dưới đáy hệ thống (under the hood).
+   - Nhiệm vụ: Trừng phạt các phát biểu mơ hồ, đòi hỏi giải thích đúng bản chất
+     kỹ thuật chứ không được nói chung chung.
+
+
+================================================================================
+PHẦN 5: CÂU HỎI VẤN ĐÁP THƯỜNG GẶP KHI BẢO VỆ ĐỒ ÁN (FAQ)
+--------------------------------------------------------------------------------
+
+Hỏi 1: Tại sao không dùng Chatbot hỏi đáp thông thường (như ChatGPT, RAG)?
+Đáp 1: Chatbot thông thường đặt người học vào thế THỤ ĐỘNG (ngồi đọc câu trả lời
+       của AI), tạo cảm giác "ảo tưởng mình đã hiểu". ELIS đảo ngược lại: Người học
+       bắt buộc phải CHỦ ĐỘNG nói/viết giải thích từ đầu đến cuối, AI chỉ đóng vai
+       người nghe bắt bẻ để bộc lộ lỗ hổng kiến thức.
+
+Hỏi 2: Tại sao lại cấm dùng thuật ngữ chuyên ngành (Jargon)?
+Đáp 2: Vì người học rất dễ "núp bóng" sau thuật ngữ để che giấu sự mơ hồ. Chỉ khi
+       bị cấm dùng từ chuyên môn và bắt buộc dùng ví dụ đời thường, não bộ mới
+       buộc phải tư duy sâu về bản chất nguyên lý vận hành của khái niệm.
+
+Hỏi 3: Đề tài giải quyết vấn đề độ trễ giọng nói thời gian thực như thế nào?
+Đáp 3: Sử dụng Web Speech API chạy cục bộ trên trình duyệt (độ trễ 0ms, không tốn
+       chi phí server) kết hợp Động cơ hợp nhất 1-lệnh (Unified Turn Call) trên
+       Gemini Flash-Lite, giúp toàn bộ chu trình phân tích - chấm điểm - sinh câu
+       phản biện giảm từ 3.28s xuống còn 1.24s.
+================================================================================

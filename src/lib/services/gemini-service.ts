@@ -11,7 +11,7 @@
 
 import { SystemLogger } from "./system-logger";
 import type { AnalyticalResult, MasteryEvaluation, JargonItem, LogicGapItem } from "@/types/agent.types";
-import type { PersonaDefinition } from "@/config/personas.config";
+import { type PersonaDefinition, getPersonaById } from "@/config/personas.config";
 import {
   SafetyViolationInfo,
   checkLocalContentGuardrail,
@@ -106,6 +106,12 @@ export interface QuickDrillEvaluationInput {
     bannedJargons: string[];
     rubricGuide: string;
   };
+  pronouns?: {
+    selfPronoun: string;
+    userPronoun: string;
+    forbiddenPronouns?: string[];
+    pronounRule?: string;
+  };
   timeSpentSeconds: number;
   timeLimitSeconds: number;
 }
@@ -193,6 +199,46 @@ export function buildPersonaFallbackReply(
     return `Oa, con thích ví dụ này của chú lắm! Nhưng mà trong trò chơi đó thì cái "${topic}" này giống như nhân vật hay món đồ chơi nào vậy chú?`;
   }
   return `Dạ chú ơi, chú nói từ đó con chưa tưởng tượng ra được. Chú có thể ví dụ như một trò chơi hay món đồ chơi con hay chơi được không chú?`;
+}
+
+/**
+ * Đảm bảo 100% đại từ xưng hô và phong thái của Persona không bao giờ bị lệch vai (Deterministic Pronoun Post-Guardrail)
+ */
+export function enforcePersonaPronouns(reaction: string, personaId: string): string {
+  if (!reaction) return "";
+  let text = reaction.trim();
+
+  if (personaId === "non_tech") {
+    // Chị Mai: xưng "mình", gọi "bạn". TUYỆT ĐỐI CẤM xưng "em", cấm nói "Dạ em..." hoặc dạ thưa khúm núm
+    text = text.replace(/^Dạ[,\s]*/i, "Ủa, ");
+    text = text.replace(/\bEm\b/g, "Mình");
+    text = text.replace(/\bem\b/g, "mình");
+    text = text.replace(/\s+đâu\s+ạ(?=[.!?\s]|$)/gi, " hết á");
+    text = text.replace(/\s+nhé\s+ạ(?=[.!?\s]|$)/gi, " nha bạn");
+    text = text.replace(/\s+ạ(?=[.!?\s]|$)/gi, "");
+  } else if (personaId === "investor") {
+    // Thầy Tuấn: xưng "tôi", gọi "bạn"
+    text = text.replace(/\bThầy\b/g, "Tôi");
+    text = text.replace(/\bthầy\b/g, "tôi");
+    text = text.replace(/\bEm\b/g, "Bạn");
+    text = text.replace(/\bem\b/g, "bạn");
+    text = text.replace(/\bcháu\b/g, "bạn");
+  } else if (personaId === "farmer") {
+    // Bác Năm: xưng "bác", gọi "cháu"
+    text = text.replace(/\bTao\b/g, "Bác");
+    text = text.replace(/\btao\b/g, "bác");
+    text = text.replace(/\bmày\b/g, "cháu");
+    text = text.replace(/\bMày\b/g, "Cháu");
+  } else if (personaId === "child_10yo") {
+    // Bé Bắp: xưng "con", gọi "chú/cô"
+    text = text.replace(/\bEm\b/g, "Con");
+    text = text.replace(/\bem\b/g, "con");
+    text = text.replace(/\bmình\b/g, "con");
+    text = text.replace(/\bTôi\b/g, "Con");
+    text = text.replace(/\btôi\b/g, "con");
+  }
+
+  return text.trim();
 }
 
 export async function callGeminiRestWithMetrics(
@@ -514,6 +560,7 @@ export const GeminiCurriculumService = {
    * giảm 60% token và loại bỏ hoàn toàn hiện tượng nghẽn mạng song song.
    */
   async executeLiveTrialTurn(params: {
+    lessonContext?: string;
     topic: string;
     persona: PersonaDefinition;
     chatHistory: Array<{ role: string; content: string }>;
@@ -522,6 +569,7 @@ export const GeminiCurriculumService = {
     const { topic, persona, chatHistory, userMessage } = params;
 
     const prompt = buildLiveTrialTurnPrompt({
+      lessonContext: params.lessonContext,
       topic,
       persona,
       chatHistory,
@@ -685,6 +733,16 @@ export const GeminiCurriculumService = {
       };
     }
 
+    if (!input.pronouns) {
+      const pDef = getPersonaById(input.personaId);
+      input.pronouns = {
+        selfPronoun: pDef.selfPronoun,
+        userPronoun: pDef.userPronoun,
+        forbiddenPronouns: pDef.forbiddenPronouns,
+        pronounRule: pDef.pronounRule,
+      };
+    }
+
     const prompt = buildQuickDrillEvaluationPrompt(input);
 
     try {
@@ -699,12 +757,14 @@ export const GeminiCurriculumService = {
           score: 0,
           passed: false,
           verdictTitle: "VI PHẠM TIÊU CHUẨN CỘNG ĐỒNG",
-          personaReaction:
+          personaReaction: enforcePersonaPronouns(
             parsed.personaReaction ||
             getPersonaGuardrailReaction(
               input.personaId,
               parsed.safetyViolation.category || "COMMUNITY_STANDARDS"
             ),
+            input.personaId
+          ),
           safetyViolation: {
             isViolated: true,
             category: parsed.safetyViolation.category || "COMMUNITY_STANDARDS",
@@ -734,11 +794,14 @@ export const GeminiCurriculumService = {
       const bannedWordsUsed = Array.isArray(parsed.bannedWordsUsed) ? parsed.bannedWordsUsed : [];
       const passed = parsed.passed !== undefined ? Boolean(parsed.passed) : score >= 70 && bannedWordsUsed.length === 0;
 
+      const rawReaction = parsed.personaReaction || `Cảm ơn bạn, mình đã nghe câu trả lời rồi!`;
+      const cleanReaction = enforcePersonaPronouns(rawReaction, input.personaId);
+
       return {
         score,
         passed,
         verdictTitle: parsed.verdictTitle || (score >= 85 ? "XUẤT SẮC - BÌNH DÂN HÓA THÀNH CÔNG!" : score >= 70 ? "ĐẠT - ĐÃ GIẢI THÍCH DỄ HIỂU" : "CẦN CẢI THIỆN - HÃY THỬ LẠI"),
-        personaReaction: parsed.personaReaction || `Cảm ơn bạn, mình đã nghe câu trả lời rồi!`,
+        personaReaction: cleanReaction,
         safetyViolation: {
           isViolated: false,
           category: null,
@@ -781,7 +844,7 @@ export const GeminiCurriculumService = {
         score,
         passed,
         verdictTitle: passed ? (score >= 85 ? "XUẤT SẮC - BÌNH DÂN HÓA THÀNH CÔNG!" : "ĐẠT - ĐÃ GIẢI THÍCH DỄ HIỂU") : "CẦN CẢI THIỆN - HÃY THỬ LẠI",
-        personaReaction: fallbackReaction,
+        personaReaction: enforcePersonaPronouns(fallbackReaction, input.personaId),
         analogyAssessment: {
           detectedAnalogy: hasAnalogyWord ? "Hình ảnh so sánh trong câu trả lời" : null,
           isEverydayAndNatural: hasAnalogyWord,

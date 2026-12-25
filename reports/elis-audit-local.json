@@ -1,0 +1,34 @@
+{
+  "counts": {
+    "domains": 9,
+    "subjects": 75,
+    "links": 90,
+    "lessons": 1048,
+    "questions": 400,
+    "nodes": 40,
+    "edges": 42
+  },
+  "errors": {
+    "seedMismatch": [],
+    "graphCycles": [],
+    "invalidEdges": [],
+    "repeatedEdges": [],
+    "repeatedNodes": [],
+    "invalidDomains": [],
+    "invalidSubjects": [],
+    "invalidLessons": [],
+    "invalidDrills": [],
+    "badLinks": [],
+    "repeatedLinks": [],
+    "missingSubject": [],
+    "duplicateKeys": {}
+  },
+  "review": {
+    "unlinked": [],
+    "repeatedNames": [],
+    "placeholders": [],
+    "titleChanges": [],
+    "repeatedText": [],
+    "repeatedRecords": []
+  }
+}

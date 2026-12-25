@@ -23,7 +23,9 @@ import {
 
 export type { QuickDrillEvaluationInput, QuickDrillEvaluationResult };
 
-const STORAGE_DRILL_KEY = "ELIS_DRILL_QUESTIONS_V2";
+import { upgradeDrills } from "@/data/upgrade-drills";
+
+const STORAGE_DRILL_KEY = "ELIS_DRILL_QUESTIONS_V5";
 
 export interface DrillFilterOptions {
   personaId?: string;
@@ -39,13 +41,20 @@ export const QuickDrillService = {
     if (typeof window === "undefined") return INITIAL_PERSONA_DRILL_QUESTIONS;
     try {
       const stored = localStorage.getItem(STORAGE_DRILL_KEY);
-      if (stored) {
-        const parsed = JSON.parse(stored);
-        if (Array.isArray(parsed) && parsed.length > 0) {
-          return parsed;
+      const legacy = stored === null ? (localStorage.getItem("ELIS_DRILL_QUESTIONS_V4") ?? localStorage.getItem("ELIS_DRILL_QUESTIONS_V3")) : null;
+      if (stored !== null || legacy !== null) {
+        const parsed = JSON.parse(stored ?? legacy!);
+        if (Array.isArray(parsed)) {
+          if (stored !== null) return parsed;
+          const upgraded = upgradeDrills(parsed);
+          this._saveLocalQuestions(upgraded);
+          return upgraded;
         }
+        return INITIAL_PERSONA_DRILL_QUESTIONS;
       }
-    } catch {}
+    } catch {
+      return INITIAL_PERSONA_DRILL_QUESTIONS;
+    }
 
     // Khởi tạo mặc định nếu chưa có
     try {

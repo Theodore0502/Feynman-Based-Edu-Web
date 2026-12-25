@@ -1439,11 +1439,11 @@ export const TopicKnowledgeGraph: React.FC = () => {
 
         {/* Top Right Panel: Quick Metrics & Camera Tools */}
         <div className="absolute top-4 right-4 z-20 flex flex-col gap-2.5">
-          {/* Metric Summary Card */}
+          <button onClick={()=>navigate("/library?view=graph")} className="bg-white shadow-sm rounded-xl p-2 text-sm font-semibold text-indigo-700">Mở bản đồ cá nhân →</button>
           <div className="bg-white/95 backdrop-blur-md p-4 rounded-2xl border border-slate-200/90 shadow-lg space-y-3 min-w-[240px]">
             <div className="flex items-center justify-between gap-2 pb-2 border-b border-slate-100">
               <span className="text-[11px] font-black uppercase tracking-wider text-slate-500">
-                Cây Tri Thức
+                Bản đồ chung
               </span>
               <div className="flex items-center gap-1 text-xs font-black text-amber-500">
                 <Flame className="w-3.5 h-3.5 fill-amber-500" />
@@ -1685,7 +1685,7 @@ export const TopicKnowledgeGraph: React.FC = () => {
               </button>
 
               <button
-                onClick={() => handleTeachTopic(selectedNode.name)}
+                onClick={() => handleTeachTopic(selectedNode.level === 3 ? selectedNode.id.replace(/^topic-/, "") : selectedNode.name)}
                 className="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white text-xs font-black shadow-md hover:shadow-lg transition-all flex items-center justify-center gap-2 cursor-pointer"
               >
                 <Sparkles className="w-4 h-4 text-amber-300" />

@@ -95,10 +95,10 @@ export const AdminCurriculumManager: React.FC = () => {
           summary: draftSummary,
           difficulty_level: draftDiff,
         })
-        .eq("id", activeTopic.id);
+        .eq("id", activeTopic.id).select("id").single();
 
       if (error) {
-        console.warn("Cảnh báo lưu Supabase:", error.message);
+        throw error;
       }
 
       setTopics((prev) =>

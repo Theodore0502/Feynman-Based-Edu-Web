@@ -1,0 +1,618 @@
+[
+  {
+    "id": "edge-math-partial-derivatives-math-gradient-descent",
+    "source": "math-partial-derivatives",
+    "target": "math-gradient-descent",
+    "relationType": "PREREQUISITE",
+    "relationship": "PREREQUISITE"
+  },
+  {
+    "id": "edge-math-vectors-math-gradient-descent",
+    "source": "math-vectors",
+    "target": "math-gradient-descent",
+    "relationType": "PREREQUISITE",
+    "relationship": "PREREQUISITE"
+  },
+  {
+    "id": "edge-math-gradient-descent-math-learning-rate-decay",
+    "source": "math-gradient-descent",
+    "target": "math-learning-rate-decay",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  },
+  {
+    "id": "edge-math-gradient-descent-math-adam-optimizer",
+    "source": "math-gradient-descent",
+    "target": "math-adam-optimizer",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  },
+  {
+    "id": "edge-math-vectors-math-linear-transformations",
+    "source": "math-vectors",
+    "target": "math-linear-transformations",
+    "relationType": "PREREQUISITE",
+    "relationship": "PREREQUISITE"
+  },
+  {
+    "id": "edge-math-basis-span-math-linear-transformations",
+    "source": "math-basis-span",
+    "target": "math-linear-transformations",
+    "relationType": "PREREQUISITE",
+    "relationship": "PREREQUISITE"
+  },
+  {
+    "id": "edge-math-linear-transformations-math-determinant",
+    "source": "math-linear-transformations",
+    "target": "math-determinant",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  },
+  {
+    "id": "edge-math-linear-transformations-math-matrix-multiplication",
+    "source": "math-linear-transformations",
+    "target": "math-matrix-multiplication",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  },
+  {
+    "id": "edge-math-determinant-math-eigenvalues-eigenvectors",
+    "source": "math-determinant",
+    "target": "math-eigenvalues-eigenvectors",
+    "relationType": "PREREQUISITE",
+    "relationship": "PREREQUISITE"
+  },
+  {
+    "id": "edge-math-eigenvalues-eigenvectors-math-pca",
+    "source": "math-eigenvalues-eigenvectors",
+    "target": "math-pca",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  },
+  {
+    "id": "edge-math-orthogonal-matrices-math-svd",
+    "source": "math-orthogonal-matrices",
+    "target": "math-svd",
+    "relationType": "PREREQUISITE",
+    "relationship": "PREREQUISITE"
+  },
+  {
+    "id": "edge-math-svd-math-pca",
+    "source": "math-svd",
+    "target": "math-pca",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  },
+  {
+    "id": "edge-math-svd-math-matrix-factorization",
+    "source": "math-svd",
+    "target": "math-matrix-factorization",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  },
+  {
+    "id": "edge-math-partial-derivatives-math-hessian-saddle-points",
+    "source": "math-partial-derivatives",
+    "target": "math-hessian-saddle-points",
+    "relationType": "PREREQUISITE",
+    "relationship": "PREREQUISITE"
+  },
+  {
+    "id": "edge-math-hessian-saddle-points-math-newton-optimization",
+    "source": "math-hessian-saddle-points",
+    "target": "math-newton-optimization",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  },
+  {
+    "id": "edge-math-partial-derivatives-math-taylor-series",
+    "source": "math-partial-derivatives",
+    "target": "math-taylor-series",
+    "relationType": "PREREQUISITE",
+    "relationship": "PREREQUISITE"
+  },
+  {
+    "id": "edge-math-taylor-series-math-euler-formula",
+    "source": "math-taylor-series",
+    "target": "math-euler-formula",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  },
+  {
+    "id": "edge-math-euler-formula-math-fourier-transform",
+    "source": "math-euler-formula",
+    "target": "math-fourier-transform",
+    "relationType": "PREREQUISITE",
+    "relationship": "PREREQUISITE"
+  },
+  {
+    "id": "edge-math-fourier-transform-math-fft",
+    "source": "math-fourier-transform",
+    "target": "math-fft",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  },
+  {
+    "id": "edge-math-fourier-transform-math-wavelets",
+    "source": "math-fourier-transform",
+    "target": "math-wavelets",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  },
+  {
+    "id": "edge-math-gauss-jordan-elimination-math-lu-decomposition",
+    "source": "math-gauss-jordan-elimination",
+    "target": "math-lu-decomposition",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  },
+  {
+    "id": "edge-math-vectors-math-gram-schmidt",
+    "source": "math-vectors",
+    "target": "math-gram-schmidt",
+    "relationType": "PREREQUISITE",
+    "relationship": "PREREQUISITE"
+  },
+  {
+    "id": "edge-math-basis-span-math-gram-schmidt",
+    "source": "math-basis-span",
+    "target": "math-gram-schmidt",
+    "relationType": "PREREQUISITE",
+    "relationship": "PREREQUISITE"
+  },
+  {
+    "id": "edge-math-gram-schmidt-math-qr-decomposition",
+    "source": "math-gram-schmidt",
+    "target": "math-qr-decomposition",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  },
+  {
+    "id": "edge-math-partial-derivatives-math-double-integrals-green",
+    "source": "math-partial-derivatives",
+    "target": "math-double-integrals-green",
+    "relationType": "PREREQUISITE",
+    "relationship": "PREREQUISITE"
+  },
+  {
+    "id": "edge-math-vectors-math-double-integrals-green",
+    "source": "math-vectors",
+    "target": "math-double-integrals-green",
+    "relationType": "PREREQUISITE",
+    "relationship": "PREREQUISITE"
+  },
+  {
+    "id": "edge-math-double-integrals-green-math-stokes-theorem",
+    "source": "math-double-integrals-green",
+    "target": "math-stokes-theorem",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  },
+  {
+    "id": "edge-discrete-graph-fundamentals-discrete-dijkstra-algorithm",
+    "source": "discrete-graph-fundamentals",
+    "target": "discrete-dijkstra-algorithm",
+    "relationType": "PREREQUISITE",
+    "relationship": "PREREQUISITE"
+  },
+  {
+    "id": "edge-discrete-greedy-algorithms-discrete-dijkstra-algorithm",
+    "source": "discrete-greedy-algorithms",
+    "target": "discrete-dijkstra-algorithm",
+    "relationType": "PREREQUISITE",
+    "relationship": "PREREQUISITE"
+  },
+  {
+    "id": "edge-discrete-dijkstra-algorithm-discrete-a-star-search",
+    "source": "discrete-dijkstra-algorithm",
+    "target": "discrete-a-star-search",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  },
+  {
+    "id": "edge-discrete-dijkstra-algorithm-discrete-bellman-ford",
+    "source": "discrete-dijkstra-algorithm",
+    "target": "discrete-bellman-ford",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  },
+  {
+    "id": "edge-discrete-graph-fundamentals-discrete-minimum-spanning-tree",
+    "source": "discrete-graph-fundamentals",
+    "target": "discrete-minimum-spanning-tree",
+    "relationType": "PREREQUISITE",
+    "relationship": "PREREQUISITE"
+  },
+  {
+    "id": "edge-discrete-dsu-discrete-minimum-spanning-tree",
+    "source": "discrete-dsu",
+    "target": "discrete-minimum-spanning-tree",
+    "relationType": "PREREQUISITE",
+    "relationship": "PREREQUISITE"
+  },
+  {
+    "id": "edge-discrete-minimum-spanning-tree-discrete-steiner-tree",
+    "source": "discrete-minimum-spanning-tree",
+    "target": "discrete-steiner-tree",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  },
+  {
+    "id": "edge-discrete-propositional-logic-boolean-discrete-boolean-circuits",
+    "source": "discrete-propositional-logic-boolean",
+    "target": "discrete-boolean-circuits",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  },
+  {
+    "id": "edge-discrete-propositional-logic-boolean-discrete-sat-solvers",
+    "source": "discrete-propositional-logic-boolean",
+    "target": "discrete-sat-solvers",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  },
+  {
+    "id": "edge-discrete-mathematical-induction-recurrence-discrete-master-theorem",
+    "source": "discrete-mathematical-induction-recurrence",
+    "target": "discrete-master-theorem",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  },
+  {
+    "id": "edge-discrete-mathematical-induction-recurrence-discrete-dynamic-programming",
+    "source": "discrete-mathematical-induction-recurrence",
+    "target": "discrete-dynamic-programming",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  },
+  {
+    "id": "edge-discrete-equivalence-relations-partitions-discrete-modular-arithmetic",
+    "source": "discrete-equivalence-relations-partitions",
+    "target": "discrete-modular-arithmetic",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  },
+  {
+    "id": "edge-discrete-equivalence-relations-partitions-discrete-quotient-sets",
+    "source": "discrete-equivalence-relations-partitions",
+    "target": "discrete-quotient-sets",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  },
+  {
+    "id": "edge-discrete-pigeonhole-principle-discrete-ramsey-theory",
+    "source": "discrete-pigeonhole-principle",
+    "target": "discrete-ramsey-theory",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  },
+  {
+    "id": "edge-discrete-graph-fundamentals-discrete-euler-hamilton-cycles",
+    "source": "discrete-graph-fundamentals",
+    "target": "discrete-euler-hamilton-cycles",
+    "relationType": "PREREQUISITE",
+    "relationship": "PREREQUISITE"
+  },
+  {
+    "id": "edge-discrete-euler-hamilton-cycles-discrete-traveling-salesman",
+    "source": "discrete-euler-hamilton-cycles",
+    "target": "discrete-traveling-salesman",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  },
+  {
+    "id": "edge-discrete-euler-hamilton-cycles-discrete-np-completeness",
+    "source": "discrete-euler-hamilton-cycles",
+    "target": "discrete-np-completeness",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  },
+  {
+    "id": "edge-discrete-graph-fundamentals-discrete-bfs-dfs-graph-traversal",
+    "source": "discrete-graph-fundamentals",
+    "target": "discrete-bfs-dfs-graph-traversal",
+    "relationType": "PREREQUISITE",
+    "relationship": "PREREQUISITE"
+  },
+  {
+    "id": "edge-discrete-bfs-dfs-graph-traversal-discrete-topological-sort",
+    "source": "discrete-bfs-dfs-graph-traversal",
+    "target": "discrete-topological-sort",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  },
+  {
+    "id": "edge-discrete-bfs-dfs-graph-traversal-discrete-connected-components",
+    "source": "discrete-bfs-dfs-graph-traversal",
+    "target": "discrete-connected-components",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  },
+  {
+    "id": "edge-discrete-graph-fundamentals-discrete-graph-coloring-four-color",
+    "source": "discrete-graph-fundamentals",
+    "target": "discrete-graph-coloring-four-color",
+    "relationType": "PREREQUISITE",
+    "relationship": "PREREQUISITE"
+  },
+  {
+    "id": "edge-discrete-graph-coloring-four-color-discrete-planar-graphs",
+    "source": "discrete-graph-coloring-four-color",
+    "target": "discrete-planar-graphs",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  },
+  {
+    "id": "edge-discrete-combinatorics-binomial-discrete-generating-functions",
+    "source": "discrete-combinatorics-binomial",
+    "target": "discrete-generating-functions",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  },
+  {
+    "id": "edge-cv-convolution-cnn-cv-pooling-layers",
+    "source": "cv-convolution-cnn",
+    "target": "cv-pooling-layers",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  },
+  {
+    "id": "edge-cv-convolution-cnn-cv-feature-maps",
+    "source": "cv-convolution-cnn",
+    "target": "cv-feature-maps",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  },
+  {
+    "id": "edge-math-partial-derivatives-cv-edge-detection-canny-sobel",
+    "source": "math-partial-derivatives",
+    "target": "cv-edge-detection-canny-sobel",
+    "relationType": "PREREQUISITE",
+    "relationship": "PREREQUISITE"
+  },
+  {
+    "id": "edge-cv-edge-detection-canny-sobel-cv-laplacian-of-gaussian",
+    "source": "cv-edge-detection-canny-sobel",
+    "target": "cv-laplacian-of-gaussian",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  },
+  {
+    "id": "edge-cv-color-spaces-morphology-cv-thresholding-otsu",
+    "source": "cv-color-spaces-morphology",
+    "target": "cv-thresholding-otsu",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  },
+  {
+    "id": "edge-cv-yolo-object-detection-cv-anchor-boxes",
+    "source": "cv-yolo-object-detection",
+    "target": "cv-anchor-boxes",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  },
+  {
+    "id": "edge-cv-yolo-object-detection-cv-nms-filtering",
+    "source": "cv-yolo-object-detection",
+    "target": "cv-nms-filtering",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  },
+  {
+    "id": "edge-cv-sift-harris-corner-cv-ransac",
+    "source": "cv-sift-harris-corner",
+    "target": "cv-ransac",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  },
+  {
+    "id": "edge-cv-sift-harris-corner-cv-image-stitching",
+    "source": "cv-sift-harris-corner",
+    "target": "cv-image-stitching",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  },
+  {
+    "id": "edge-cv-hough-transform-cv-generalized-hough",
+    "source": "cv-hough-transform",
+    "target": "cv-generalized-hough",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  },
+  {
+    "id": "edge-cv-resnet-skip-connections-cv-bottleneck-blocks",
+    "source": "cv-resnet-skip-connections",
+    "target": "cv-bottleneck-blocks",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  },
+  {
+    "id": "edge-cv-resnet-skip-connections-cv-densenet",
+    "source": "cv-resnet-skip-connections",
+    "target": "cv-densenet",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  },
+  {
+    "id": "edge-cv-unet-semantic-segmentation-cv-dice-loss",
+    "source": "cv-unet-semantic-segmentation",
+    "target": "cv-dice-loss",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  },
+  {
+    "id": "edge-cv-unet-semantic-segmentation-cv-transposed-convolution",
+    "source": "cv-unet-semantic-segmentation",
+    "target": "cv-transposed-convolution",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  },
+  {
+    "id": "edge-math-partial-derivatives-cv-optical-flow-lucas-kanade",
+    "source": "math-partial-derivatives",
+    "target": "cv-optical-flow-lucas-kanade",
+    "relationType": "PREREQUISITE",
+    "relationship": "PREREQUISITE"
+  },
+  {
+    "id": "edge-cv-optical-flow-lucas-kanade-cv-horn-schunck",
+    "source": "cv-optical-flow-lucas-kanade",
+    "target": "cv-horn-schunck",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  },
+  {
+    "id": "edge-cv-optical-flow-lucas-kanade-cv-pyramidal-lk",
+    "source": "cv-optical-flow-lucas-kanade",
+    "target": "cv-pyramidal-lk",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  },
+  {
+    "id": "edge-cv-vision-transformers-vit-cv-swin-transformer",
+    "source": "cv-vision-transformers-vit",
+    "target": "cv-swin-transformer",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  },
+  {
+    "id": "edge-cv-vision-transformers-vit-cv-masked-autoencoders",
+    "source": "cv-vision-transformers-vit",
+    "target": "cv-masked-autoencoders",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  },
+  {
+    "id": "edge-cs-pointers-memory-management-cs-stack-vs-heap",
+    "source": "cs-pointers-memory-management",
+    "target": "cs-stack-vs-heap",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  },
+  {
+    "id": "edge-cs-pointers-memory-management-cs-smart-pointers",
+    "source": "cs-pointers-memory-management",
+    "target": "cs-smart-pointers",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  },
+  {
+    "id": "edge-cs-docker-containers-namespaces-cs-cgroups",
+    "source": "cs-docker-containers-namespaces",
+    "target": "cs-cgroups",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  },
+  {
+    "id": "edge-cs-docker-containers-namespaces-cs-kubernetes-orchestration",
+    "source": "cs-docker-containers-namespaces",
+    "target": "cs-kubernetes-orchestration",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  },
+  {
+    "id": "edge-cs-process-vs-thread-concurrency-cs-mutex-semaphore",
+    "source": "cs-process-vs-thread-concurrency",
+    "target": "cs-mutex-semaphore",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  },
+  {
+    "id": "edge-cs-process-vs-thread-concurrency-cs-race-conditions",
+    "source": "cs-process-vs-thread-concurrency",
+    "target": "cs-race-conditions",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  },
+  {
+    "id": "edge-cs-deadlock-coffman-conditions-cs-banker-algorithm",
+    "source": "cs-deadlock-coffman-conditions",
+    "target": "cs-banker-algorithm",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  },
+  {
+    "id": "edge-cs-virtual-memory-paging-cs-tlb-caching",
+    "source": "cs-virtual-memory-paging",
+    "target": "cs-tlb-caching",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  },
+  {
+    "id": "edge-cs-virtual-memory-paging-cs-page-replacement-algorithms",
+    "source": "cs-virtual-memory-paging",
+    "target": "cs-page-replacement-algorithms",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  },
+  {
+    "id": "edge-cs-tcp-3way-handshake-cs-tcp-congestion-control",
+    "source": "cs-tcp-3way-handshake",
+    "target": "cs-tcp-congestion-control",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  },
+  {
+    "id": "edge-cs-tcp-3way-handshake-cs-udp-vs-tcp",
+    "source": "cs-tcp-3way-handshake",
+    "target": "cs-udp-vs-tcp",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  },
+  {
+    "id": "edge-cs-cap-theorem-distributed-systems-cs-eventual-consistency",
+    "source": "cs-cap-theorem-distributed-systems",
+    "target": "cs-eventual-consistency",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  },
+  {
+    "id": "edge-cs-cap-theorem-distributed-systems-cs-paxos-raft-consensus",
+    "source": "cs-cap-theorem-distributed-systems",
+    "target": "cs-paxos-raft-consensus",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  },
+  {
+    "id": "edge-cs-btree-database-indexing-cs-lsm-trees",
+    "source": "cs-btree-database-indexing",
+    "target": "cs-lsm-trees",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  },
+  {
+    "id": "edge-cs-btree-database-indexing-cs-clustered-index",
+    "source": "cs-btree-database-indexing",
+    "target": "cs-clustered-index",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  },
+  {
+    "id": "edge-cs-message-queues-event-driven-cs-kafka-distributed-commit-log",
+    "source": "cs-message-queues-event-driven",
+    "target": "cs-kafka-distributed-commit-log",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  },
+  {
+    "id": "edge-cs-message-queues-event-driven-cs-cqrs-event-sourcing",
+    "source": "cs-message-queues-event-driven",
+    "target": "cs-cqrs-event-sourcing",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  },
+  {
+    "id": "edge-cs-hash-tables-collision-resolution-cs-cuckoo-hashing",
+    "source": "cs-hash-tables-collision-resolution",
+    "target": "cs-cuckoo-hashing",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  },
+  {
+    "id": "edge-cs-hash-tables-collision-resolution-cs-consistent-hashing",
+    "source": "cs-hash-tables-collision-resolution",
+    "target": "cs-consistent-hashing",
+    "relationType": "SUB_CONCEPT",
+    "relationship": "SUB_CONCEPT"
+  }
+]
